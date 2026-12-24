@@ -16,6 +16,9 @@ Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/
     npm run online                # baut und liefert auf Port 4173 aus
     tailscale serve --bg 4173     # einmalig, zeigt die https://….ts.net-Adresse
 
+## Version
+Die Versionsnummer steht nur in `package.json` (Anzeige am Seitenende, auch der MCP-Server liest sie von dort). Erhöhen mit `npm version <neu> --no-git-tag-version`.
+
 ## Rechnen
 Kopfrechnen mit Faustformeln: Fuß/Meter, ft/min und m/s, NM/km, Flugzeit aus Strecke und Geschwindigkeit über Grund (`src/calc/`). Bei Umrechnungen gelten bis zu ±5 % Abweichung als richtig, bei Zeiten ±10 % (mindestens 10 s). Aufgabenarten mit vielen Fehlern kommen öfter. Die Antwort kann getippt oder gesprochen werden.
 
