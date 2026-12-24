@@ -19,7 +19,15 @@ import { Models } from './views/Models'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 
-const views = { learn: 'Lernen', models: '3D-Modelle', weak: 'Schwächen', train: 'Wiederholen', cards: 'Flugfunk', translate: 'Übersetzen', calc: 'Rechnen', qcodes: 'Q-Gruppen', pattern: 'Platzrunde', semi: 'Halbkreisflug', exam: 'Prüfung', stats: 'Statistik' } as const
+const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', stats: 'Statistik' } as const
+// Gliederung des Menüs; die Statistik steht ohne Überschrift abgesetzt am Ende
+const groups: [string, (keyof typeof views)[]][] = [
+  ['Lernen', ['learn', 'models']],
+  ['Abfragen', ['train', 'weak', 'exam']],
+  ['Flugfunk', ['cards', 'translate', 'qcodes']],
+  ['Trainer', ['calc', 'pattern', 'semi']],
+  ['', ['stats']],
+]
 export type View = keyof typeof views | 'chapter'
 export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void }
 
@@ -63,8 +71,12 @@ export default function App() {
         {menu && <div className="backdrop" onClick={() => setMenu(false)} />}
         {/* bleibt im DOM, damit Sprache und Fernsteuerung die Menüpunkte auch bei geschlossenem Menü finden */}
         <nav id="hauptmenue" className={menu ? 'open' : ''}>
-          {(Object.keys(views) as (keyof typeof views)[]).filter(v => v !== 'translate' || texts.length).map(v =>
-            <button key={v} className={v === view ? 'active' : ''} onClick={() => { setMenu(false); ctx.go(v) }}>{views[v]}</button>)}
+          {groups.map(([title, items]) =>
+            <div key={title} role="group" aria-label={title || undefined}>
+              {title && <span aria-hidden="true">{title}</span>}
+              {items.filter(v => v !== 'translate' || texts.length).map(v =>
+                <button key={v} className={v === view ? 'active' : ''} onClick={() => { setMenu(false); ctx.go(v) }}>{views[v]}</button>)}
+            </div>)}
         </nav>
       </header>
       <main>

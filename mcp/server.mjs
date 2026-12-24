@@ -17,7 +17,7 @@ function tool(name, description, inputSchema, method = name) {
 tool('get_screen', 'Was gerade in der App zu sehen ist: Ansicht, Kapitel, Text der Karte oder Frage, Antwortmöglichkeiten, Knöpfe.', {}, 'screen')
 tool('answer', 'Eine Antwortmöglichkeit wählen (1 bis 4). Nur auf Wunsch der lernenden Person, sonst verfälscht es den Lernstand.', { n: z.number().int().min(1).max(4) })
 tool('enter', 'Im Rechen- oder Q-Gruppen-Trainer die Antwort der lernenden Person eingeben, z. B. "760", "1,5", "2:30" oder ein Kurs wie "270". Nur auf ihren Wunsch.', { value: z.string() })
-tool('press', 'Einen Knopf drücken (Beschriftung aus get_screen), z. B. "Weiter", "Zurück", "Lernen", "Schwächen", "Antwort zeigen".', { button: z.string() })
+tool('press', 'Einen Knopf drücken (Beschriftung aus get_screen), z. B. "Weiter", "Zurück", "Lernpfad", "Schwächen", "Antwort zeigen".', { button: z.string() })
 tool('open_chapter', 'Ein Kapitel direkt öffnen (ID aus get_progress).', { id: z.string() })
 tool('select', 'Im Auswahlfeld der Ansicht wählen, z. B. ein Fach.', { option: z.string() })
 tool('get_progress', 'Lernstand: schwache Fragen und Karten, Kapitel mit IDs, letzte Prüfungen.', {}, 'progress')
