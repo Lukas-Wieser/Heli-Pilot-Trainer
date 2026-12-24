@@ -65,6 +65,9 @@ Die Adresse am Handy öffnen und „App installieren“ bzw. „Zum Home-Bildsch
 ## Rechnen
 Kopfrechnen mit Faustformeln: Fuß/Meter, ft/min und m/s, NM/km, Flugzeit aus Strecke und Geschwindigkeit über Grund (`src/calc/`). Bei Umrechnungen gelten bis zu ±5 % Abweichung als richtig, bei Zeiten ±10 % (mindestens 10 s). Aufgabenarten mit vielen Fehlern kommen öfter. Die Antwort kann getippt oder gesprochen werden.
 
+## Platzrunde
+Platzrunden und Anflüge an ausgewählten Flugplätzen (`src/pattern/`): Piste nach Wind, Platzrundenrichtung, Kurs, Höhe, Einflug je nach Anflugrichtung (`entry.ts`), Positionsmeldung, Anflugwinkel. Platzdaten samt Quelle stehen in `src/pattern/fields.ts`, die Karten sind Schemata.
+
 ## Übersetzen (Flugfunk, Englisch → Deutsch)
 Trainer (`src/translate/`, `src/views/Translate.tsx`) für die 32 EFZ- und 33 AFZ-Übersetzungstexte: satzweise oder als ganzer Text, eigene Übersetzung tippen oder diktieren (bei eingeschalteter Sprache zählen als Befehl nur genaue Knopfnamen), mit der Vorlage vergleichen und selbst bewerten.
 
