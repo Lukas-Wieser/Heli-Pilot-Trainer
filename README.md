@@ -51,14 +51,16 @@ Wolkenfotos in App und Screenshots: Wikimedia Commons, zugeschnitten, teils in H
     npm run build    # dist/index.html: eine Datei, läuft offline per Doppelklick
 
 ## Am Handy installieren (läuft dann auch ohne Netz)
-Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/sw.js`). Dafür muss das Handy die App einmal über HTTPS laden. Privat geht das mit [Tailscale](https://tailscale.com) auf PC und Handy (in der Admin-Konsole MagicDNS und HTTPS Certificates einschalten):
+Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/sw.js`). Am Handy <https://lukas-wieser.github.io/Heli-Pilot-Trainer/> öffnen und „App installieren“ bzw. „Zum Home-Bildschirm“ wählen. Danach läuft sie ohne PC und ohne Netz.
+
+Jeder Push auf `main` testet, baut und veröffentlicht die App (`.github/workflows/pages.yml`; einmalig unter Settings → Pages als Quelle „GitHub Actions“ wählen). Updates kommen am Handy an, sobald die App zweimal neu geöffnet wurde.
+
+**Eigener Stand vom PC** (ohne GitHub): mit [Tailscale](https://tailscale.com) auf PC und Handy (in der Admin-Konsole MagicDNS und HTTPS Certificates einschalten):
 
     npm run online                # baut und liefert auf Port 4173 aus
     tailscale serve --bg 4173     # einmalig, zeigt die https://….ts.net-Adresse
 
-Die Adresse am Handy öffnen und „App installieren“ bzw. „Zum Home-Bildschirm“ wählen. Danach läuft sie ohne PC und ohne Netz. Updates: PC an, `npm run online`, App am Handy zweimal neu öffnen.
-
-- Fortschritt ist je Gerät getrennt (Export/Import unter Statistik).
+- Fortschritt ist je Gerät und je Adresse getrennt (Export/Import unter Statistik).
 - Supertonic lädt am Handy einmal das Modell (im WLAN machen), dann liegt es im Cache.
 - Die Spracherkennung braucht am Handy in der Regel Internet.
 
