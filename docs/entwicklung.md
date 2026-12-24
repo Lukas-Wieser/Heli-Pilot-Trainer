@@ -65,7 +65,7 @@ Joystick und Gamepad (`joystick.ts`, Gamepad API): Unter dem Knopf „Joystick�
 - `src/content/chapters.json` + `chapter-questions.json`: Kapitel (Karten und Fragen)
 - `src/content/lessons.json`: ältere Kurzfassungen, aus denen die Kurzkapitel entstanden
 - `src/illustrations*.tsx`: eigene SVG-Illustrationen (Stil und Bausteine in `illustrations-basis.tsx`, Schrift B612, OFL)
-- `src/assets/wolken/`: freie Fotos von Wikimedia Commons (quadratisch zugeschnitten), Nimbostratus und Stratocumulus selbst gerendert (`scripts/wolkenschicht.py`, numpy und Pillow), `<typ>-2.jpg` von NOAA JetStream (gemeinfrei), Urheber und Lizenzen in `src/content/wolken-fotos.json`, die App zeigt den Nachweis auf der Karte. Fragen mit `photo` zeigen eines dieser Bilder (Kapitel „Wolkenquiz“, `shuffle` mischt die Reihenfolge)
+- `src/assets/wolken/`: freie Fotos von Wikimedia Commons (quadratisch zugeschnitten), Nimbostratus und Stratocumulus selbst gerendert (`scripts/wolkenschicht.py`, numpy und Pillow), `<typ>-2.jpg` von NOAA JetStream (gemeinfrei), Urheber und Lizenzen in `src/content/wolken-fotos.json`, die App zeigt den Nachweis auf der Karte. Fragen mit `photo` zeigen eines dieser Bilder (Menüpunkt „Wolkenquiz“ unter Trainer, `shuffle` mischt die Reihenfolge)
 - `src/content/flugfunk.json`: Flugfunk-Karten; die Fragen stammen aus den [Fragenkatalogen des Fernmeldebüros](https://www.fb.gv.at/Pruefungen/fragenkataloge.html), die Antworten sind mit KI erstellt
 
 Fragen und Lernstoff sind KI-erstellt. Was gegen eine Quelle geprüft ist, steht in `src/content/faktencheck.json`; die App zeigt je Inhalt „Belegt“ oder „Noch nicht durch eine Quelle belegt“ an. Stand: `npm run fakten`, nächste offene Inhalte: `npm run fakten -- offen`. Keine Inhalte aus lizenzierten Fragenbanken.

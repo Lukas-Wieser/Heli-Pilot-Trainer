@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { subjects, questions, cards } from './data'
+import { subjects, questions, cards, CLOUD_QUIZ } from './data'
 import { load, save, State } from './store'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
@@ -20,13 +20,13 @@ import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Settings } from './views/Settings'
 
-const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', stats: 'Statistik', settings: 'Einstellungen' } as const
+const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
 // Gliederung des Menüs; Statistik und Einstellungen stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['Lernen', ['learn', 'models']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate', 'qcodes']],
-  ['Trainer', ['calc', 'pattern', 'semi']],
+  ['Trainer', ['calc', 'pattern', 'semi', 'clouds']],
   ['', ['stats', 'settings']],
 ]
 export type View = keyof typeof views | 'chapter'
@@ -48,7 +48,10 @@ export default function App() {
     return () => window.removeEventListener('keydown', onKey)
   }, [menu])
   useEffect(() => {
-    const onOpen = (e: Event) => { setChapter((e as CustomEvent<string>).detail); setView('chapter') }
+    const onOpen = (e: Event) => {
+      const id = (e as CustomEvent<string>).detail
+      setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter')
+    }
     window.addEventListener('pilot:open', onOpen)
     return () => window.removeEventListener('pilot:open', onOpen)
   }, [])
@@ -56,7 +59,7 @@ export default function App() {
   const ctx: Ctx = useMemo(() => ({
     state, subject, chapter, model,
     showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
-    open: id => { setChapter(id); setView('chapter'); window.scrollTo(0, 0) },
+    open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
     update: f => setState(f),
     go: (v, s) => { if (s) setSubject(s); setModel(undefined); setView(v); window.scrollTo(0, 0) },
   }), [state, subject, chapter, model])
@@ -97,6 +100,7 @@ export default function App() {
         {view === 'calc' && <Calc {...ctx} />}
         {view === 'pattern' && <Pattern {...ctx} />}
         {view === 'semi' && <Semi {...ctx} />}
+        {view === 'clouds' && <ChapterView key={CLOUD_QUIZ} {...ctx} chapter={CLOUD_QUIZ} />}
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
         {view === 'settings' && <Settings {...ctx} />}
