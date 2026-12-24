@@ -61,7 +61,7 @@ Die Brücke lauscht nur auf 127.0.0.1:8765 und nimmt nur die lokal laufende App 
 „3D-Modelle“ im Menü: Taumelscheibe und Rotorkopf (`src/models/rotorhead/`, three.js), umschaltbar zwischen vollgelenkig, halbstarr und lagerlos. `scene.ts` zeichnet den gemeinsamen Teil, je Bauart gibt es Kinematik (`articulated.ts`, `kinematics.ts`) und Kopf (`head-*.ts`), Texte in `content.ts` und `src/content/modell-rotorkopf*.json`. Eine weitere Bauart braucht einen Kopf nach dem Typ `Head` und einen Eintrag in `models`.
 Die Bauteile sind in 3D Builds konstruiert (Quelltexte in `cad/`). Nach einer Änderung dort jedes Teil als STL exportieren und `node scripts/stl2mesh.mjs <ordner> src/models/rotorhead/<typ>.json` ausführen, für halbstarr und lagerlos mit `mastmutter,blatt,lager` als drittem Argument (diese Teile kommen aus `vollgelenkig.json`). Lehrmodelle, kein bestimmtes Muster, nicht zum Bauen.
 `npm run build:rotorkopf` baut nur das Modell als eine Datei (`dist/rotorkopf.html`). Alle Knöpfe gehen auch per Sprache und MCP.
-Joystick und Gamepad (`joystick.ts`, Gamepad API): Unter dem Knopf „Joystick“ wird jede Funktion einzeln einer Achse zugeordnet, auch auf verschiedenen Geräten.
+Joystick und Gamepad (`gamepad.ts`, Gamepad API): Unter dem Knopf „Joystick“ wird jede Funktion einzeln einer Achse zugeordnet, auch auf verschiedenen Geräten.
 
 ## Inhalte
 - `src/content/questions.json`: MC-Fragen, die erste Antwort ist die richtige (wird beim Anzeigen gemischt)

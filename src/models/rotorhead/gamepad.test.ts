@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { detect, inputs, Pad, read } from './joystick'
+import { detect, inputs, Pad, read } from './gamepad'
 
 const pad = (id: string, axes: number[], buttons: number[] = []): Pad => ({ id, axes, buttons: buttons.map(value => ({ value })) })
 

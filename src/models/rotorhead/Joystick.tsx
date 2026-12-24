@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { Binding, Bindings, detect, Func, FUNCS, inputs, read } from './joystick'
+import { Binding, Bindings, detect, Func, FUNCS, inputs, read } from './gamepad'
 
 const KEY = 'pilot-trainer:joystick'
 const LABELS: Record<Func, [string, string]> = {
