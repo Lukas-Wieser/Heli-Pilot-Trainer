@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { browserSpeaker, germanVoices, Speaker } from './engines'
-import { loadVoiceSettings, saveVoiceSettings, VoiceSettings as Settings } from './settings'
+import { CHANGED, loadVoiceSettings, saveVoiceSettings, VoiceSettings as Settings } from './settings'
 import { download, isDownloaded, isDownloading, STYLES, supertonicSpeaker } from './supertonic/speaker'
 
 const SAMPLE = 'Die Wolkenbasis liegt bei ca. 3200 ft. Was bedeutet das für deinen Flug?'
@@ -27,6 +27,15 @@ export function VoiceSettings() {
     }
     setLoading(false)
   }
+  useEffect(() => {
+    // die Sprachleiste kann die Stimme ebenfalls ändern und laden
+    const sync = () => {
+      setSettings(loadVoiceSettings())
+      if (isDownloading()) void load()
+    }
+    window.addEventListener(CHANGED, sync)
+    return () => window.removeEventListener(CHANGED, sync)
+  }, [])
   useEffect(() => {
     if (isDownloading()) void load()
     else isDownloaded().then(setDownloaded, () => setDownloaded(false))
