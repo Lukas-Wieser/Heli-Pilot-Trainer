@@ -60,7 +60,7 @@ Jeder Push auf `main` testet, baut und veröffentlicht die App (`.github/workflo
     npm run online                # baut und liefert auf Port 4173 aus
     tailscale serve --bg 4173     # einmalig, zeigt die https://….ts.net-Adresse
 
-- Fortschritt ist je Gerät und je Adresse getrennt (Export/Import unter Statistik).
+- Fortschritt ist je Gerät und je Adresse getrennt (Export/Import unter Einstellungen).
 - Supertonic lädt am Handy einmal das Modell (im WLAN machen), dann liegt es im Cache.
 - Die Spracherkennung braucht am Handy in der Regel Internet.
 
@@ -88,7 +88,7 @@ Trainer für die Halbkreisflugregel (VFR, Österreich; `src/calc/semi.ts`, Bild 
 Knopf „🎤 Sprache“. Die App liest vor und hört zu. Sie versteht die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.
 Spracherkennung: Chrome oder Edge, am besten über `npm run dev` (localhost). Ohne lokales Sprachpaket geht die Aufnahme an den Dienst des Browserherstellers und braucht Internet.
 
-Stimme (unter Statistik): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT).
+Stimme (unter Einstellungen): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT).
 
 ## Fernsteuerung durch Claude Desktop (MCP)
 1. `claude_desktop_config.json` (Claude Desktop: Einstellungen → Entwickler → Konfiguration bearbeiten):
@@ -117,7 +117,7 @@ Die Bauteile sind in 3D Builds konstruiert (Quelltexte in `cad/`). Nach einer Ä
 
 Fragen und Lernstoff sind KI-erstellt. Was gegen eine Quelle geprüft ist, steht in `src/content/faktencheck.json`; die App zeigt je Inhalt „Belegt“ oder „Noch nicht durch eine Quelle belegt“ an. Stand: `npm run fakten`, nächste offene Inhalte: `npm run fakten -- offen`. Keine Inhalte aus lizenzierten Fragenbanken.
 
-Der Fortschritt liegt im `localStorage` des Browsers (Export/Import unter Statistik).
+Der Fortschritt liegt im `localStorage` des Browsers (Export/Import unter Einstellungen).
 
 Stand und Lücken: [docs/abdeckung.md](docs/abdeckung.md)
 
