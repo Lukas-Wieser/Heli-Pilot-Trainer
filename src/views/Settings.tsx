@@ -23,8 +23,8 @@ export function Settings({ state, update, showWelcome }: Ctx) {
     <>
       <VoiceSettings />
       <section className="panel">
-        <h2>App am Handy</h2>
-        <div className="row"><button onClick={showWelcome}>Installationsanleitung anzeigen</button></div>
+        <h2>Begrüßung</h2>
+        <div className="row"><button onClick={showWelcome}>Willkommensfenster anzeigen</button></div>
       </section>
       <section className="panel">
         <h2>Sicherung</h2>

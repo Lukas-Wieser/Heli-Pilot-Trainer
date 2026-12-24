@@ -3,9 +3,11 @@ import { useEffect, useRef } from 'react'
 const KEY = 'pilot-trainer:welcome'
 export const welcomeSeen = () => localStorage.getItem(KEY) !== null
 
-/** Fenster beim ersten Öffnen: Begrüßung, Hinweis und Installation am Handy. */
+/** Fenster beim ersten Öffnen: Begrüßung und Hinweis, am Handy zusätzlich die Installation. */
 export function Welcome({ close }: { close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null)
+  // iPadOS gibt sich als Mac aus, ist aber am Touchscreen erkennbar
+  const mobile = /Android|iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
   const installed = matchMedia('(display-mode: standalone)').matches
   useEffect(() => dialog.current!.showModal(), [])
   const done = () => { localStorage.setItem(KEY, '1'); close() }
@@ -15,7 +17,7 @@ export function Welcome({ close }: { close: () => void }) {
       <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer 🚁</b></div>
       <div className="rulesbody">
         <p>Hallo und schön, dass du da bist! Diese Lern-App begleitet dich durch die CPL(H)/ATPL(H)-Theorie. Viel Spaß beim Lernen!</p>
-        {!installed && <>
+        {mobile && !installed && <>
           <h2>Am Handy zum Startbildschirm hinzufügen</h2>
           <h3>Android (Chrome)</h3>
           <ol>

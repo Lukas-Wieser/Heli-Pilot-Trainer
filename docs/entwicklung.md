@@ -17,7 +17,7 @@ Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/
     tailscale serve --bg 4173     # einmalig, zeigt die https://….ts.net-Adresse
 
 ## Willkommensfenster
-Beim ersten Öffnen zeigt die App Begrüßung, Installationsanleitung fürs Handy und den Hinweis zur Gewährleistung (`src/views/Welcome.tsx`, gemerkt unter `pilot-trainer:welcome` im Speicher des Browsers). Erneut aufrufen: Einstellungen → „Installationsanleitung anzeigen“.
+Beim ersten Öffnen zeigt die App Begrüßung und den Hinweis zur Gewährleistung, am Handy zusätzlich die Installationsanleitung (`src/views/Welcome.tsx`, gemerkt unter `pilot-trainer:welcome` im Speicher des Browsers). Erneut aufrufen: Einstellungen → „Willkommensfenster anzeigen“.
 
 ## Version
 Die Versionsnummer steht nur in `package.json` (Anzeige am Seitenende, auch der MCP-Server liest sie von dort). Erhöhen mit `npm version <neu> --no-git-tag-version`.
