@@ -10,6 +10,8 @@ export interface ListenerEvents {
   /** Erkennungsvarianten eines fertigen Satzes, beste zuerst. */
   onPhrases(phrases: string[]): void
   onError(message: string): void
+  /** Ein Offline-Sprachpaket wäre ladbar; geladen wird erst durch install(). */
+  onDownloadable?(install: () => Promise<boolean>): void
 }
 export interface Listener {
   start(): void
@@ -69,10 +71,15 @@ export function browserListener(events: ListenerEvents): Listener | null {
   }
   rec.onend = () => setTimeout(run, 200) // Chrome beendet nach Pausen von selbst
 
-  // Lokale Erkennung nutzen, wenn der Browser ein deutsches Sprachpaket hat oder laden kann
+  // Lokale Erkennung nutzen, wenn der Browser ein deutsches Sprachpaket hat; laden nur nach Rückfrage
   const local = { langs: ['de-DE'], processLocally: true }
-  Rec.available?.(local).then(async (state: string) => {
-    if (state === 'available' || (state === 'downloadable' && await Rec.install(local))) rec.processLocally = true
+  Rec.available?.(local).then((state: string) => {
+    if (state === 'available') rec.processLocally = true
+    else if (state === 'downloadable') events.onDownloadable?.(async () => {
+      const ok = await Rec.install(local)
+      if (ok) rec.processLocally = true // gilt ab dem nächsten Start der Erkennung
+      return ok
+    })
   }).catch(() => {})
 
   return {

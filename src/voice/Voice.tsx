@@ -6,11 +6,22 @@ import { browserListener } from './engines'
 import { loadVoiceSettings } from './settings'
 import { createSpeaker } from './VoiceSettings'
 
+// „Nicht laden“ gilt bis zum Neuladen der Seite
+let declined = false
+
 const HELP = 'Antworte mit dem Inhalt oder mit eins bis vier. Weiter, zurück, nochmal, stopp. Sag den Namen eines Knopfs, eines Menüpunkts oder Kapitels. Fach und Name wählt ein Fach. Sprache aus beendet.'
 
 export function Voice() {
   const [on, setOn] = useState(false)
   const [status, setStatus] = useState('')
+  const [pack, setPack] = useState<() => Promise<boolean>>()
+  const [loading, setLoading] = useState(false)
+  const loadPack = async () => {
+    setLoading(true)
+    const ok = await pack!().catch(() => false)
+    setLoading(false); setPack(undefined)
+    setStatus(ok ? '✓ Sprachpaket geladen' : 'Sprachpaket konnte nicht geladen werden.')
+  }
 
   useEffect(() => {
     if (!on) return
@@ -23,6 +34,7 @@ export function Voice() {
     const listener = browserListener({
       onPhrases: phrases => { if (!speaking) execute(phrases) },
       onError: setStatus,
+      onDownloadable: install => { if (!declined) setPack(() => install) },
     })
     const listening = () => {
       speaking = false
@@ -95,7 +107,7 @@ export function Voice() {
 
     return () => {
       clearTimeout(timer); observer.disconnect(); window.removeEventListener('keydown', key)
-      listener?.dispose(); speaker.stop(); setStatus('')
+      listener?.dispose(); speaker.stop(); setStatus(''); setPack(undefined)
     }
   }, [on])
 
@@ -103,7 +115,14 @@ export function Voice() {
   return (
     <>
       <button className={`voice ${on ? 'active' : ''}`} onClick={() => setOn(!on)}>{on ? '🎤 Sprache an' : '🎤 Sprache'}</button>
-      {on && <div className="voicebar" role="status">{status}</div>}
+      {on && <div className="voicebar">
+        <span role="status">{status}</span>
+        {pack && <div className="voicepack">
+          <span>Deutsches Sprachpaket für die Offline-Erkennung herunterladen? Ohne Paket verarbeitet der Browserhersteller die Aufnahme online.</span>
+          <button onClick={loadPack} disabled={loading}>{loading ? 'Lädt …' : 'Herunterladen'}</button>
+          {!loading && <button onClick={() => { declined = true; setPack(undefined) }}>Nicht laden</button>}
+        </div>}
+      </div>}
     </>
   )
 }
