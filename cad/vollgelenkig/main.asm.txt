@@ -1,0 +1,16 @@
+partdown 2
+assembly "Vollgelenkiger Rotorkopf" {
+  use hub = part("nabe.part")
+  use nut = part("mastmutter.part")
+  use arm_a = assembly("arm.asm")
+  use arm_b = assembly("arm.asm")
+  use arm_c = assembly("arm.asm")
+  use swash = part("drehscheibe.part")
+  use links = part("pitch_link.part", copies: 3)
+  joint nut_fit = fixed(hub.center, nut.center, same_way: true)
+  joint flap_a = revolute(hub.hinge[0], arm_a.shaft.hinge, same_way: true, limit: -8..15 deg, at: 0 deg)
+  joint flap_b = revolute(hub.hinge[1], arm_b.shaft.hinge, same_way: true, limit: -8..15 deg, at: 0 deg)
+  joint flap_c = revolute(hub.hinge[2], arm_c.shaft.hinge, same_way: true, limit: -8..15 deg, at: 0 deg)
+  joint swash_fit = fixed(hub.center, swash.center, same_way: true, offset_a: place(origin: [0, 0, -175], z: [0, 0, 1]))
+  joint link_fit = fixed(swash.links, links.bottom, same_way: true)
+}

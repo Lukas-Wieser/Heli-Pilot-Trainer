@@ -1,0 +1,1800 @@
+[
+ {
+  "id": "met1",
+  "s": "050",
+  "title": "Die Atmosphäre",
+  "intro": "Woraus die Luft besteht und wie sie geschichtet ist.",
+  "steps": [
+   {
+    "card": {
+     "title": "Zusammensetzung",
+     "fig": "luft",
+     "points": [
+      "78 % Stickstoff, 21 % Sauerstoff, rund 1 % Argon und andere Gase (darunter ca. 0,04 % CO₂).",
+      "Dazu Wasserdampf mit 0 bis 4 %. Er ist der Träger des Wetters.",
+      "Das Mischungsverhältnis bleibt mit der Höhe gleich, der Druck und damit der Sauerstoffpartialdruck sinken."
+     ],
+     "text": "Die Luft ist ein Gasgemisch. Den größten Teil macht mit 78 Prozent der Stickstoff aus, der Sauerstoff kommt auf 21 Prozent, und rund 1 Prozent entfällt auf Argon und andere Gase, darunter etwa 0,04 Prozent Kohlendioxid. Dazu kommen 0 bis 4 Prozent Wasserdampf, der das Wetter trägt. Mit der Höhe ändert sich die Mischung nicht. Was sinkt, ist der Druck, und damit auch der Teildruck des Sauerstoffs."
+    }
+   },
+   {
+    "quiz": "L-met1-1"
+   },
+   {
+    "card": {
+     "title": "Die Schichten",
+     "points": [
+      "Troposphäre: hier findet das Wetter statt. Die Temperatur nimmt mit der Höhe ab.",
+      "Tropopause: Grenze, in ISA bei 11 km (36 090 ft). Am Pol tiefer (ca. 8 km / 26 000 ft), am Äquator höher (ca. 16 km / 52 000 ft).",
+      "Darüber Stratosphäre (mit Ozonschicht), Mesosphäre, Thermosphäre."
+     ],
+     "fig": "schichten",
+     "text": "Die Atmosphäre ist in Schichten gegliedert. Ganz unten liegt die Troposphäre. Hier spielt sich das Wetter ab, und die Temperatur nimmt nach oben ab. Ihre Obergrenze heißt Tropopause. In der Normatmosphäre liegt sie bei 11 Kilometern oder 36 090 Fuß, über den Polen tiefer, bei etwa 8 Kilometern oder 26 000 Fuß, und über dem Äquator höher, bei etwa 16 Kilometern oder 52 000 Fuß. Darüber folgen die Stratosphäre mit der Ozonschicht, die Mesosphäre und die Thermosphäre."
+    }
+   },
+   {
+    "quiz": "L-met1-2"
+   },
+   {
+    "card": {
+     "title": "ISA: die Normatmosphäre",
+     "points": [
+      "Meereshöhe: 15 °C, 1013,25 hPa, 1,225 kg/m³, trockene Luft.",
+      "Temperaturabnahme 0,65 °C je 100 m (≈ 2 °C je 1000 ft).",
+      "Von 11 bis 20 km (36 090 bis 65 600 ft) konstant −56,5 °C."
+     ],
+     "fig": "isa",
+     "tip": "Merke: ISA-Temperatur = 15 − 2 × Höhe in Tausend Fuß.",
+     "text": "Damit man Instrumente und Leistungsdaten vergleichen kann, gibt es die internationale Normatmosphäre, kurz ISA. Sie nimmt in Meereshöhe 15 Grad Celsius, 1013,25 Hektopascal, eine Dichte von 1,225 Kilogramm pro Kubikmeter und trockene Luft an. Die Temperatur sinkt um 0,65 Grad je 100 Meter, also um rund 2 Grad je 1000 Fuß. Von 11 bis 20 Kilometern, also von rund 36 000 bis 65 600 Fuß, bleibt sie konstant bei minus 56,5 Grad. Als Faustformel gilt: 15 minus 2 mal die Höhe in Tausend Fuß."
+    }
+   },
+   {
+    "quiz": "050-49"
+   },
+   {
+    "quiz": "050-50"
+   }
+  ]
+ },
+ {
+  "id": "met2",
+  "s": "050",
+  "title": "Luftdruck und Höhenmessung",
+  "intro": "Warum der Höhenmesser nur so gut ist wie seine Einstellung.",
+  "steps": [
+   {
+    "card": {
+     "title": "Was ist Luftdruck?",
+     "points": [
+      "Gewichtskraft der Luftsäule pro Fläche. Einheit hPa.",
+      "Gemessen mit Quecksilber- oder Dosenbarometer. Normaldruck entspricht 760 mm Hg."
+     ],
+     "fig": "barometer",
+     "text": "Luftdruck ist das Gewicht der Luftsäule, die auf einer Fläche lastet. Man gibt ihn in Hektopascal an und misst ihn mit einem Quecksilberbarometer oder einem Dosenbarometer. Der Normaldruck entspricht einer Quecksilbersäule von 760 Millimetern."
+    }
+   },
+   {
+    "card": {
+     "title": "Druck nimmt mit der Höhe ab",
+     "points": [
+      "Exponentiell: alle ca. 18 000 ft (5500 m) halbiert sich der Druck.",
+      "Barometrische Höhenstufe: Höhe je 1 hPa. Am Boden ca. 27 ft (8 m), in 18 000 ft (5500 m) ca. 48 ft (15 m; Lehrbücher runden oft auf 16 m)."
+     ],
+     "fig": "hoehenstufe",
+     "text": "Nach oben hin wird die Luftsäule kürzer, deshalb sinkt der Druck. Er tut das nicht gleichmäßig, sondern halbiert sich etwa alle 18 000 Fuß, das sind 5500 Meter. Wie viele Höhenmeter einem Hektopascal entsprechen, nennt man barometrische Höhenstufe. In Bodennähe sind das etwa 8 Meter oder 27 Fuß, in 18 000 Fuß oder 5500 Metern schon etwa 15 Meter oder 48 Fuß. Lehrbücher runden oft auf 16 Meter."
+    }
+   },
+   {
+    "quiz": "L-met2-3"
+   },
+   {
+    "quiz": "L-met2-4"
+   },
+   {
+    "card": {
+     "title": "QNH, QFE, Standard",
+     "fig": "qnh",
+     "points": [
+      "QNH: Höhenmesser zeigt Höhe über Meer (am Boden die Platzhöhe).",
+      "QFE: Höhenmesser zeigt am Platz null.",
+      "1013,25 hPa: Flugflächen (FL).",
+      "Ins Tief oder in die Kälte geflogen bist du tiefer, als der Höhenmesser zeigt."
+     ],
+     "tip": "From high to low, look out below.",
+     "text": "Am Höhenmesser stellst du einen Bezugsdruck ein. Mit dem QNH zeigt er die Höhe über dem Meer, am Boden also die Platzhöhe. Mit dem QFE zeigt er am Platz null. Mit 1013,25 Hektopascal fliegst du nach Flugflächen. Vorsicht beim Flug in ein Tiefdruckgebiet oder in kalte Luft: Dort bist du tiefer, als der Höhenmesser anzeigt. Der Merkspruch dazu lautet: From high to low, look out below."
+    }
+   },
+   {
+    "quiz": "022-21"
+   },
+   {
+    "quiz": "022-22"
+   }
+  ]
+ },
+ {
+  "id": "met3",
+  "s": "050",
+  "title": "Feuchte, Temperatur und Wolken",
+  "intro": "Wie aus unsichtbarem Wasserdampf Wolken werden.",
+  "steps": [
+   {
+    "card": {
+     "title": "Luftfeuchtigkeit",
+     "points": [
+      "Wie viel Wasserdampf die Luft halten kann, hängt nur von der Temperatur ab. Warme Luft hält mehr.",
+      "Relative Feuchte = vorhandene / maximal mögliche Feuchte.",
+      "Taupunkt: Temperatur, bei der die Luft gesättigt ist. Spread = Temperatur − Taupunkt."
+     ],
+     "fig": "feuchte",
+     "text": "Luft kann nur eine begrenzte Menge Wasserdampf aufnehmen, und diese Menge hängt von der Temperatur ab: Warme Luft fasst mehr als kalte. Die relative Feuchte gibt an, wie viel vom möglichen Höchstwert tatsächlich vorhanden ist. Kühlt man die Luft ab, erreicht sie irgendwann die Sättigung. Diese Temperatur heißt Taupunkt. Den Abstand zwischen Temperatur und Taupunkt nennt man Spread."
+    }
+   },
+   {
+    "quiz": "L-met3-5"
+   },
+   {
+    "card": {
+     "title": "Adiabatische Vorgänge",
+     "points": [
+      "Ein aufsteigendes Luftpaket dehnt sich aus und kühlt ab, ohne Wärme auszutauschen.",
+      "Trocken: 1 °C je 100 m.",
+      "Gesättigt: 0,5–0,6 °C je 100 m, weil Kondensation Wärme freisetzt. Im Bild: 20 → 14 °C auf 1000 m statt 20 → 10 °C."
+     ],
+     "fig": "adiabat",
+     "text": "Steigt ein Luftpaket auf, dehnt es sich aus und kühlt dabei ab, ohne Wärme mit der Umgebung auszutauschen. Das nennt man adiabatisch. Solange die Luft ungesättigt ist, verliert sie 1 Grad je 100 Meter. Ist sie gesättigt, kondensiert Wasserdampf und setzt Wärme frei. Dann sind es nur noch 0,5 bis 0,6 Grad je 100 Meter. Das Bild stellt beide Fälle nebeneinander: Auf 1000 Metern kühlt trockene Luft von 20 auf 10 Grad ab, gesättigte nur auf 14 Grad."
+    }
+   },
+   {
+    "quiz": "050-52"
+   },
+   {
+    "quiz": "L-met3-6"
+   },
+   {
+    "card": {
+     "title": "Stabil oder labil?",
+     "points": [
+      "Umgebungsluft kühlt mit der Höhe stärker ab als das Luftpaket: labil. Es steigt weiter (Quellwolken, Böen).",
+      "Kühlt sie weniger ab: stabil (Schichtwolken, Dunst).",
+      "Inversion: Temperatur steigt mit der Höhe. Sie sperrt Vertikalbewegungen."
+     ],
+     "fig": "stabil",
+     "text": "Ob Luft weiter aufsteigt, entscheidet der Vergleich mit ihrer Umgebung. Kühlt die Umgebung mit der Höhe stärker ab als das aufsteigende Paket, bleibt dieses wärmer und steigt weiter. Die Schichtung ist dann labil, mit Quellwolken und Böen. Kühlt die Umgebung weniger ab, ist die Schichtung stabil, mit Schichtwolken und Dunst. Bei einer Inversion nimmt die Temperatur nach oben sogar zu. Sie sperrt alle Vertikalbewegungen."
+    }
+   },
+   {
+    "quiz": "L-met3-7"
+   },
+   {
+    "card": {
+     "title": "Wolkenbildung",
+     "points": [
+      "Thermisch: erwärmte Luft steigt und kondensiert an der Basis (Cumulus).",
+      "Basis-Faustformel: Spread × 400 ft (≈ 125 m je °C)."
+     ],
+     "fig": "thermik",
+     "text": "An sonnigen Tagen erwärmt sich Luft am Boden, steigt auf und kühlt ab. Dort, wo sie kondensiert, entsteht die Basis einer Cumuluswolke. Ihre Höhe kannst du schätzen: Nimm den Spread und multipliziere ihn mit 400 Fuß, das sind etwa 125 Meter je Grad."
+    }
+   },
+   {
+    "quiz": "050-51"
+   },
+   {
+    "card": {
+     "title": "Orografische Wolken und Stau",
+     "points": [
+      "Wind drückt Luft am Berg hinauf. Ab dem Kondensationsniveau bildet sich Staubewölkung.",
+      "Luv: Wolken, Niederschlag, schlechte Sicht über den Bergen."
+     ],
+     "fig": "stau",
+     "text": "Wolken können auch ohne Thermik entstehen. Drückt der Wind Luft an einem Berg hinauf, kühlt sie ab, und ab dem Kondensationsniveau bildet sich Staubewölkung. Auf der windzugewandten Seite, dem Luv, musst du mit Wolken, Niederschlag und schlechter Sicht über den Bergen rechnen."
+    }
+   },
+   {
+    "card": {
+     "title": "Wolkenfamilien",
+     "points": [
+      "Hoch (ca. 16 500–45 000 ft, 5–13 km in mittleren Breiten): Ci, Cc, Cs. Bestehen überwiegend aus Eis.",
+      "Mittel (ca. 6500–23 000 ft, 2–7 km): Ac, As.",
+      "Tief (bis 6500 ft, 2 km): St, Sc. Ns (mittleres Stockwerk, reicht meist tief hinab) bringt Dauerregen.",
+      "Vertikal: Cu, Cb."
+     ],
+     "fig": "stockwerke",
+     "text": "Wolken teilt man nach ihrer Höhe ein. Hoch, in mittleren Breiten etwa zwischen 16 500 und 45 000 Fuß, also 5 bis 13 Kilometern, liegen Cirrus, Cirrocumulus und Cirrostratus, die überwiegend aus Eis bestehen. Im mittleren Stockwerk, etwa 6500 bis 23 000 Fuß oder 2 bis 7 Kilometer, findest du Altocumulus und Altostratus. Tief, bis 6500 Fuß oder 2 Kilometer, liegen Stratus und Stratocumulus. Der Nimbostratus gehört zum mittleren Stockwerk, reicht meist tief hinab und bringt Dauerregen. Cumulus und Cumulonimbus wachsen in die Höhe."
+    }
+   },
+   {
+    "card": {
+     "title": "Wolkentypen im Überblick",
+     "points": [
+      "Name verrät die Form: Cirro = hoch, Alto = mittelhoch, Stratus = Schicht, Cumulus = Haufen, Nimbus = Regen.",
+      "Halo: Cirrostratus. Sonne wie durch Mattglas, ohne Halo: Altostratus.",
+      "Cirrocumulus: sehr kleine Körner ohne Schatten. Altocumulus: größere Ballen mit Schatten.",
+      "Bild antippen zum Vergrößern."
+     ],
+     "fig": "wolken-typen",
+     "text": "Es gibt zehn Wolkengattungen. Ihre Namen setzen sich aus wenigen Bausteinen zusammen: Cirro steht für hoch, Alto für mittelhoch, Stratus für Schicht, Cumulus für Haufen und Nimbus für Regen. Cirrostratus ist ein durchscheinender Schleier, der oft einen Halo um die Sonne erzeugt. Beim Altostratus sieht man die Sonne nur schwach, wie durch Mattglas, und es gibt keinen Halo. Cirrocumulus besteht aus sehr kleinen Körnern ohne Schatten, Altocumulus aus größeren Ballen mit Schatten. Lenticularis und Mamma sind keine eigenen Gattungen, sondern Sonderformen."
+    }
+   },
+   {
+    "quiz": "L-met3-10"
+   },
+   {
+    "quiz": "L-met3-11"
+   },
+   {
+    "quiz": "L-met3-8"
+   },
+   {
+    "quiz": "L-met3-9"
+   }
+  ]
+ },
+ {
+  "id": "met3-quiz",
+  "s": "050",
+  "title": "Wolkenquiz",
+  "intro": "Wolken am Bild erkennen.",
+  "shuffle": true,
+  "steps": [
+   {
+    "quiz": "wolke-cirrus"
+   },
+   {
+    "quiz": "wolke-cirrocumulus"
+   },
+   {
+    "quiz": "wolke-cirrostratus"
+   },
+   {
+    "quiz": "wolke-altocumulus"
+   },
+   {
+    "quiz": "wolke-altostratus"
+   },
+   {
+    "quiz": "wolke-nimbostratus"
+   },
+   {
+    "quiz": "wolke-stratocumulus"
+   },
+   {
+    "quiz": "wolke-stratus"
+   },
+   {
+    "quiz": "wolke-cumulus"
+   },
+   {
+    "quiz": "wolke-cumulonimbus"
+   },
+   {
+    "quiz": "wolke-lenticularis"
+   },
+   {
+    "quiz": "wolke-mammatus"
+   }
+  ]
+ },
+ {
+  "id": "met4",
+  "s": "050",
+  "title": "Wind",
+  "intro": "Woher er kommt und wie er sich am Boden verhält.",
+  "steps": [
+   {
+    "card": {
+     "title": "Hoch und Tief",
+     "points": [
+      "Luft strömt vom Hoch ins Tief (Druckgradientkraft). Enge Isobaren bedeuten starken Wind.",
+      "Im Tief steigt Luft: Wolken. Im Hoch sinkt sie: Auflösung.",
+      "Nordhalbkugel: Hoch im Uhrzeigersinn, Tief dagegen."
+     ],
+     "fig": "hochtief",
+     "text": "Wind entsteht durch Druckunterschiede: Die Luft wird vom Hoch zum Tief getrieben. Je enger die Isobaren auf der Wetterkarte liegen, desto stärker weht es. Im Tief steigt die Luft auf und bildet Wolken, im Hoch sinkt sie ab und die Wolken lösen sich auf. Auf der Nordhalbkugel dreht der Wind um das Hoch im Uhrzeigersinn und um das Tief gegen den Uhrzeigersinn."
+    }
+   },
+   {
+    "quiz": "050-55"
+   },
+   {
+    "card": {
+     "title": "Coriolis und Reibung",
+     "points": [
+      "Corioliskraft lenkt auf der Nordhalbkugel nach rechts, am Pol am stärksten, am Äquator null.",
+      "Ohne Reibung: geostrophischer Wind parallel zu den Isobaren.",
+      "Am Boden bremst Reibung: Wind schwächer und ca. 30° zum Tief hin gedreht."
+     ],
+     "fig": "reibung",
+     "text": "Die Erddrehung lenkt bewegte Luft ab, auf der Nordhalbkugel nach rechts. Diese Corioliskraft ist am Pol am stärksten und am Äquator null. Ohne Reibung weht der Wind deshalb parallel zu den Isobaren, man spricht vom geostrophischen Wind. In Bodennähe bremst die Reibung. Der Wind wird schwächer und dreht um etwa 30 Grad zum Tief hin."
+    }
+   },
+   {
+    "quiz": "L-met4-10"
+   },
+   {
+    "card": {
+     "title": "Seewind und Landwind",
+     "points": [
+      "Tag: Land wird wärmer, Luft steigt, Wind vom Wasser zum Land. Maximum am Nachmittag.",
+      "Nacht: umgekehrt, Landwind."
+     ],
+     "fig": "seewind",
+     "text": "An der Küste wechselt der Wind mit der Tageszeit. Tagsüber wird das Land wärmer als das Wasser, die Luft darüber steigt auf, und vom Wasser her strömt Luft nach. Dieser Seewind ist am Nachmittag am stärksten. Nachts kehrt sich das um, dann weht der Landwind."
+    }
+   },
+   {
+    "card": {
+     "title": "Landwind bei Nacht",
+     "points": [
+      "Das Land kühlt rascher ab als das Wasser. Die Zirkulation kehrt sich um."
+     ],
+     "fig": "landwind",
+     "text": "In der Nacht kühlt das Land schneller aus als das Wasser. Dadurch dreht sich die Zirkulation um, und der Wind weht vom Land hinaus aufs Wasser."
+    }
+   },
+   {
+    "quiz": "L-met4-11"
+   },
+   {
+    "card": {
+     "title": "Talwind und Bergwind",
+     "points": [
+      "Tag: Talwind, talaufwärts (anabatisch).",
+      "Nacht: Bergwind, kalte Luft fließt talwärts (katabatisch)."
+     ],
+     "fig": "talwind",
+     "text": "Auch im Gebirge gibt es einen Tagesgang. Tagsüber weht der Talwind talaufwärts, man nennt ihn anabatisch. Nachts fließt kalte Luft talwärts. Das ist der Bergwind, ein katabatischer Wind."
+    }
+   },
+   {
+    "card": {
+     "title": "Bergwind bei Nacht",
+     "points": [
+      "Ausgekühlte Luft sinkt von den Hängen ins Tal und fließt hinaus."
+     ],
+     "fig": "bergwind",
+     "text": "Nachts kühlt die Luft an den Hängen aus. Sie sinkt ins Tal und fließt talauswärts."
+    }
+   },
+   {
+    "quiz": "L-met4-12"
+   }
+  ]
+ },
+ {
+  "id": "met5",
+  "s": "050",
+  "title": "Fronten",
+  "intro": "Die Wettermaschine der mittleren Breiten.",
+  "steps": [
+   {
+    "card": {
+     "title": "Was ist eine Front?",
+     "points": [
+      "Grenze zwischen zwei Luftmassen. Die vorrückende Luft gibt der Front den Namen.",
+      "Fronten gehören zu Tiefdruckgebieten.",
+      "Querschnitt: Warmfront, Warmsektor, Kaltfront."
+     ],
+     "fig": "front",
+     "text": "Eine Front ist die Grenze zwischen zwei Luftmassen. Benannt wird sie nach der Luft, die vorrückt: Schiebt warme Luft nach, ist es eine Warmfront, schiebt kalte Luft nach, eine Kaltfront. Fronten gehören zu Tiefdruckgebieten. Im Querschnitt durch ein Tief findest du Warmfront, Warmsektor und Kaltfront."
+    }
+   },
+   {
+    "quiz": "L-met5-13"
+   },
+   {
+    "card": {
+     "title": "Warmfront",
+     "points": [
+      "Warmluft gleitet flach auf Kaltluft auf (Ausdehnung bis ca. 1000 km).",
+      "Folge: Ci → Cs → As → Ns, Dauerniederschlag, schlechte Sicht."
+     ],
+     "fig": "warmfront",
+     "text": "An der Warmfront gleitet warme Luft flach auf die kalte auf, über eine Strecke von bis zu etwa 1000 Kilometern. Die Wolken kündigen sie an: zuerst Cirrus, dann Cirrostratus, Altostratus und schließlich Nimbostratus. Es folgen Dauerniederschlag und schlechte Sicht."
+    }
+   },
+   {
+    "quiz": "L-met5-14"
+   },
+   {
+    "card": {
+     "title": "Kaltfront",
+     "points": [
+      "Kaltluft schiebt sich keilförmig unter die Warmluft.",
+      "Schauer, Gewitter, Böen, Windsprung. Danach Rückseitenwetter mit guter Sicht.",
+      "Bei labiler Warmluft besonders heftig."
+     ],
+     "fig": "kaltfront",
+     "text": "An der Kaltfront schiebt sich kalte Luft wie ein Keil unter die warme. Das bringt Schauer, Gewitter, Böen und einen Windsprung, besonders heftig, wenn die Warmluft labil geschichtet ist. Nach dem Durchzug folgt das Rückseitenwetter mit guter Sicht."
+    }
+   },
+   {
+    "quiz": "050-53"
+   },
+   {
+    "card": {
+     "title": "Okklusion",
+     "points": [
+      "Die schnellere Kaltfront holt die Warmfront ein.",
+      "Die Warmluft wird vom Boden abgehoben. Wettererscheinungen beider Fronten kombiniert.",
+      "Kaltfront- oder Warmfrontokklusion, je nachdem, welche Kaltluft kälter ist."
+     ],
+     "fig": "okklusion",
+     "text": "Die Kaltfront zieht schneller als die Warmfront und holt sie ein. Dann entsteht eine Okklusion. Die Warmluft wird dabei vom Boden abgehoben, und die Wettererscheinungen beider Fronten treten gemeinsam auf. Ob man von einer Kaltfront- oder Warmfrontokklusion spricht, hängt davon ab, welche der beiden Kaltluftmassen kälter ist."
+    }
+   },
+   {
+    "quiz": "L-met5-15"
+   }
+  ]
+ },
+ {
+  "id": "met6",
+  "s": "050",
+  "title": "Gefahren: Nebel, Föhn, Gewitter",
+  "intro": "Was für den Hubschrauber besonders kritisch ist.",
+  "steps": [
+   {
+    "card": {
+     "title": "Nebel",
+     "fig": "nebel",
+     "points": [
+      "Sicht unter 1 km. Braucht hohe Feuchte, wenig Wind, Kondensationskerne.",
+      "Strahlungsnebel: klare Nacht, Boden kühlt aus.",
+      "Advektionsnebel: feuchtwarme Luft über kaltem Boden. Verdunstungsnebel: kalte Luft über warmem Wasser.",
+      "Hangnebel: Wind schiebt feuchte Luft den Hang hinauf, sie kühlt adiabatisch ab. Talnebel ist ein Sonderfall des Strahlungsnebels."
+     ],
+     "text": "Von Nebel spricht man, wenn die Sicht unter 1 Kilometer liegt. Er braucht hohe Feuchte, wenig Wind und Kondensationskerne. Strahlungsnebel entsteht in klaren Nächten, wenn der Boden auskühlt. Advektionsnebel bildet sich, wenn feuchtwarme Luft über kalten Boden strömt. Verdunstungsnebel entsteht, wenn kalte Luft über warmem Wasser liegt. Hangnebel bildet sich, wenn der Wind feuchte Luft einen Hang hinaufschiebt und sie dabei bis zum Taupunkt abkühlt. Talnebel ist ein Sonderfall des Strahlungsnebels."
+    }
+   },
+   {
+    "quiz": "050-54"
+   },
+   {
+    "quiz": "P-met6-1"
+   },
+   {
+    "card": {
+     "title": "Föhn",
+     "points": [
+      "Stau und Niederschlag im Luv (Abkühlung feuchtadiabatisch).",
+      "Im Lee trockenadiabatische Erwärmung: warm, trocken, gute Sicht, aber turbulent."
+     ],
+     "fig": "foehn",
+     "text": "Beim Föhn strömt Luft über ein Gebirge. Im Luv staut sie sich, kühlt feuchtadiabatisch ab und regnet aus. Im Lee sinkt sie ab und erwärmt sich trockenadiabatisch, also stärker, als sie sich zuvor abgekühlt hat. Dort ist es deshalb warm, trocken und die Sicht ist gut, aber es kann turbulent sein."
+    }
+   },
+   {
+    "quiz": "L-met6-16"
+   },
+   {
+    "card": {
+     "title": "Leewellen und Rotoren",
+     "points": [
+      "Stabile Schichtung und kräftiger Wind quer zum Kamm erzeugen Wellen.",
+      "Linsenwolken (Lenticularis) markieren Wellen. Rotorwolken markieren schwere Turbulenz."
+     ],
+     "fig": "leewellen",
+     "tip": "Gebirgsflug: Kämme mit Höhenreserve und im 45°-Winkel anfliegen.",
+     "text": "Weht kräftiger Wind quer zu einem Bergkamm und ist die Luft stabil geschichtet, schwingt sie hinter dem Berg in Wellen weiter. Linsenförmige Wolken, die Lenticularis, zeigen diese Wellen an. Rotorwolken darunter warnen vor schwerer Turbulenz. Kämme solltest du mit Höhenreserve und im Winkel von 45 Grad anfliegen."
+    }
+   },
+   {
+    "quiz": "L-met6-17"
+   },
+   {
+    "card": {
+     "title": "Gewitter",
+     "points": [
+      "Braucht Labilität, Feuchte und Hebung.",
+      "Aufbaustadium: nur Aufwinde. Reifestadium: Auf- und Abwinde, Hagel, Blitz. Zerfall: nur Abwinde. Jedes Stadium dauert im Mittel etwa 30 Minuten.",
+      "Böenwalze kann weit vor dem Gewitter liegen (bis ca. 20 km und mehr). Großen Abstand halten."
+     ],
+     "fig": "gewitter",
+     "text": "Für ein Gewitter braucht es labile Schichtung, Feuchte und Hebung. Es durchläuft drei Stadien. Im Aufbaustadium gibt es nur Aufwinde. Im Reifestadium treten Auf- und Abwinde zugleich auf, dazu Hagel und Blitze. Im Zerfallsstadium bleiben nur Abwinde. Jedes Stadium dauert im Mittel etwa 30 Minuten. Die Böenwalze kann dem Gewitter 20 Kilometer und mehr vorauslaufen, halte also großen Abstand."
+    }
+   },
+   {
+    "card": {
+     "title": "Der Cumulonimbus",
+     "points": [
+      "Amboss zeigt, dass die Wolke die Tropopause erreicht.",
+      "Gefahren: Turbulenz, Vereisung, Hagel, Windscherung, Blitz."
+     ],
+     "fig": "cb-gefahren",
+     "text": "Der Cumulonimbus ist die Gewitterwolke. Sein Amboss zeigt, dass die Wolke bis zur Tropopause reicht. In und um den Cumulonimbus drohen Turbulenz, Vereisung, Hagel, Windscherung und Blitzschlag."
+    }
+   },
+   {
+    "quiz": "050-57"
+   }
+  ]
+ },
+ {
+  "id": "met7",
+  "s": "050",
+  "title": "METAR und TAF",
+  "intro": "Ist-Wetter und Vorhersage richtig lesen.",
+  "steps": [
+   {
+    "card": {
+     "title": "METAR lesen",
+     "fig": "metar",
+     "points": [
+      "METAR: Wetterbeobachtung am Flugplatz. Reihenfolge: Platz, Zeit, Wind, Sicht, Wetter, Wolken, Temperatur/Taupunkt, QNH.",
+      "Wind: Richtung rechtweisend, aus der er kommt, in Knoten. G = Böen (gust), VRB = umlaufend.",
+      "Sicht in Metern, 9999 = 10 km oder mehr.",
+      "M vor Temperatur oder Taupunkt bedeutet minus."
+     ],
+     "text": "Ein METAR beschreibt das Wetter, wie es am Flugplatz beobachtet wurde. Die Gruppen stehen immer in derselben Reihenfolge: Flugplatz, Tag und Zeit in UTC, Wind, Sicht, Wettererscheinungen, Wolken, Temperatur und Taupunkt, QNH. Die Windrichtung ist rechtweisend und gibt an, woher der Wind kommt. G steht für Böen, VRB für umlaufenden Wind. Die Sicht wird in Metern angegeben, 9999 heißt 10 Kilometer oder mehr. Ein M vor einer Temperatur bedeutet minus."
+    }
+   },
+   {
+    "quiz": "P-met7-1"
+   },
+   {
+    "card": {
+     "title": "Wolken, Sicht und CAVOK",
+     "fig": "wolkenmengen",
+     "points": [
+      "FEW 1–2, SCT 3–4, BKN 5–7, OVC 8 Achtel.",
+      "Wolkenuntergrenze in hundert Fuß über Platzhöhe: BKN025 = 2500 ft.",
+      "CAVOK: Sicht mindestens 10 km, keine Wolken unter 5000 ft bzw. der höheren Minimum Sector Altitude, keine CB oder TCU, kein signifikantes Wetter.",
+      "Wetterkürzel: RA Regen, SN Schnee, TS Gewitter, SH Schauer, FZ gefrierend; − leicht, + stark."
+     ],
+     "text": "Die Bewölkung wird in Achteln angegeben. FEW sind 1 bis 2 Achtel, SCT 3 bis 4, BKN 5 bis 7 und OVC 8 Achtel. Die Zahl dahinter ist die Untergrenze in hundert Fuß über Platzhöhe. CAVOK ersetzt Sicht, Wetter und Wolken, wenn die Sicht mindestens 10 Kilometer beträgt, unter 5000 Fuß oder unter der höheren Minimum Sector Altitude keine Wolken liegen, keine Cumulonimbus oder Towering Cumulus vorhanden sind und kein signifikantes Wetter herrscht."
+    }
+   },
+   {
+    "quiz": "P-met7-2"
+   },
+   {
+    "card": {
+     "title": "TAF und Änderungsgruppen",
+     "fig": "taf",
+     "points": [
+      "TAF: Flugplatzwettervorhersage für einen Zeitraum, bis 30 Stunden.",
+      "BECMG: Änderung, die sich im Zeitfenster einstellt und bleibt.",
+      "TEMPO: zeitweise, je Auftreten unter 1 Stunde und insgesamt unter der Hälfte des Zeitraums.",
+      "FM: ab diesem Zeitpunkt neue Verhältnisse. PROB30/40: Wahrscheinlichkeit in Prozent."
+     ],
+     "text": "Der TAF ist die Vorhersage für den Flugplatz. BECMG beschreibt eine Änderung, die sich innerhalb des Zeitfensters einstellt und dann bleibt. TEMPO steht für zeitweise Änderungen, die jeweils weniger als eine Stunde dauern und insgesamt weniger als die Hälfte des Zeitraums ausmachen. FM bedeutet, dass ab diesem Zeitpunkt neue Verhältnisse gelten. PROB30 oder PROB40 gibt die Wahrscheinlichkeit an."
+    }
+   },
+   {
+    "quiz": "P-met7-3"
+   }
+  ]
+ },
+ {
+  "id": "met8",
+  "s": "050",
+  "title": "Sicht, Inversion und Vereisung",
+  "intro": "Drei Wettergefahren, die leise kommen.",
+  "steps": [
+   {
+    "card": {
+     "title": "Nebel und Dunst",
+     "fig": "sicht",
+     "points": [
+      "FG (Nebel, fog): Sicht unter 1 km, Wassertröpfchen.",
+      "BR (feuchter Dunst, mist): Wassertröpfchen, Sicht 1 bis 5 km.",
+      "HZ (trockener Dunst, haze): trockene Teilchen, Sicht 1 bis 5 km.",
+      "Ein kleiner Spread kündigt Nebel an."
+     ],
+     "text": "Von Nebel, FG, spricht man bei einer Sicht unter 1 Kilometer. BR ist feuchter Dunst aus Wassertröpfchen bei 1 bis 5 Kilometer Sicht. HZ ist trockener Dunst aus Staub oder anderen Teilchen. Liegen Temperatur und Taupunkt eng beisammen, musst du mit Nebel rechnen."
+    }
+   },
+   {
+    "quiz": "P-met8-1"
+   },
+   {
+    "card": {
+     "title": "Inversion",
+     "fig": "inversion",
+     "points": [
+      "Inversion: Die Temperatur nimmt mit der Höhe zu statt ab.",
+      "Bodeninversion durch Ausstrahlung in klaren Nächten, Absinkinversion im Hochdruckgebiet.",
+      "Sie wirkt als Sperrschicht: kaum Konvektion, ruhige Luft.",
+      "Darunter sammeln sich Dunst, Abgase und Nebel."
+     ],
+     "text": "Normalerweise wird es mit der Höhe kälter. In einer Inversion ist es umgekehrt: Wärmere Luft liegt über kälterer. Am Boden entsteht sie durch Ausstrahlung in klaren Nächten, in der Höhe durch absinkende Luft im Hochdruckgebiet. Sie wirkt wie ein Deckel. Darunter ist die Luft ruhig, aber Dunst, Abgase und Nebel sammeln sich an."
+    }
+   },
+   {
+    "quiz": "P-met8-2"
+   },
+   {
+    "card": {
+     "title": "Vereisung",
+     "fig": "vereisung",
+     "points": [
+      "Ursache: unterkühlte Wassertropfen, die beim Aufprall gefrieren.",
+      "Raueis: kleine Tropfen, kälter, rau und milchig. Klareis: große Tropfen, wärmer, glatt und durchsichtig.",
+      "Am häufigsten zwischen −8 und −12 °C, unter −20 °C selten.",
+      "Eis verformt das Profil: weniger Auftrieb, mehr Widerstand, früherer Strömungsabriss."
+     ],
+     "text": "Vereisung entsteht durch unterkühlte Wassertropfen, also flüssiges Wasser unter 0 Grad, das beim Aufprall gefriert. Raueis bildet sich aus kleinen Tropfen und ist rau und milchig. Klareis entsteht aus größeren Tropfen bei höheren Temperaturen, ist glatt und durchsichtig. Am häufigsten ist Vereisung zwischen minus 8 und minus 12 Grad. Eis verändert das Profil, verringert den Auftrieb und erhöht den Widerstand."
+    }
+   },
+   {
+    "quiz": "P-met8-3"
+   }
+  ]
+ },
+ {
+  "id": "poh1",
+  "s": "082",
+  "title": "Auftrieb am Rotor",
+  "intro": "Ein Rotorblatt ist ein drehender Flügel.",
+  "steps": [
+   {
+    "card": {
+     "title": "Vier Kräfte",
+     "points": [
+      "Auftrieb gegen Gewicht, Schub gegen Widerstand.",
+      "Beim Hubschrauber erzeugt der Rotor beides: die geneigte Rotorscheibe liefert Auftrieb und Vortrieb."
+     ],
+     "fig": "kraefte",
+     "text": "Vier Kräfte bestimmen den Flug: Der Auftrieb wirkt gegen das Gewicht, der Schub gegen den Widerstand. Beim Hubschrauber liefert der Rotor beides. Neigst du die Rotorscheibe, entsteht aus seiner Kraft neben dem Auftrieb auch Vortrieb."
+    }
+   },
+   {
+    "quiz": "L-poh1-18"
+   },
+   {
+    "card": {
+     "title": "Anstellwinkel am Blatt",
+     "points": [
+      "Einstellwinkel: Profilsehne zur Rotorebene. Vom Piloten gesteuert.",
+      "Anstellwinkel: Profilsehne zur Anströmung. Der induzierte Durchfluss verkleinert ihn.",
+      "Zu großer Anstellwinkel führt zum Strömungsabriss."
+     ],
+     "fig": "profil",
+     "text": "Am Rotorblatt musst du zwei Winkel unterscheiden. Der Einstellwinkel liegt zwischen Profilsehne und Rotorebene, ihn steuert der Pilot. Der Anstellwinkel liegt zwischen Profilsehne und Anströmung. Weil der Rotor Luft von oben durchzieht, der sogenannte induzierte Durchfluss, ist der Anstellwinkel kleiner als der Einstellwinkel. Wird er zu groß, reißt die Strömung ab."
+    }
+   },
+   {
+    "quiz": "L-poh1-19"
+   },
+   {
+    "card": {
+     "title": "Drehmoment und Heckrotor",
+     "points": [
+      "Das Triebwerk dreht den Rotor, der Rumpf will sich entgegengesetzt drehen.",
+      "Der Heckrotor gleicht das aus und steuert um die Hochachse.",
+      "Mehr Leistung bedeutet mehr Drehmoment und mehr Pedal."
+     ],
+     "fig": "drehmoment",
+     "text": "Das Triebwerk dreht den Rotor in eine Richtung, und der Rumpf will sich dagegen drehen. Der Heckrotor gleicht dieses Moment aus und dient zugleich dazu, um die Hochachse zu steuern. Gibst du mehr Leistung, wächst das Drehmoment, und du brauchst mehr Pedal."
+    }
+   },
+   {
+    "quiz": "082-83"
+   }
+  ]
+ },
+ {
+  "id": "poh2",
+  "s": "082",
+  "title": "Steuerung",
+  "intro": "Collective, Cyclic, Pedale.",
+  "steps": [
+   {
+    "card": {
+     "title": "Die drei Steuer",
+     "points": [
+      "Collective: ändert alle Einstellwinkel gleich. Steigen und Sinken.",
+      "Cyclic: ändert den Einstellwinkel je Umlaufposition. Neigt die Scheibe.",
+      "Pedale: Heckrotorschub. Drehen um die Hochachse."
+     ],
+     "fig": "steuer",
+     "text": "Du steuerst den Hubschrauber mit drei Elementen. Der Collective verändert den Einstellwinkel aller Blätter gleich, damit steigst und sinkst du. Der Cyclic verändert den Einstellwinkel je nach Umlaufposition und neigt so die Rotorscheibe. Mit den Pedalen änderst du den Schub des Heckrotors und drehst um die Hochachse."
+    }
+   },
+   {
+    "quiz": "082-76"
+   },
+   {
+    "quiz": "082-75"
+   },
+   {
+    "card": {
+     "title": "Taumelscheibe",
+     "points": [
+      "Unterer Teil steht, oberer dreht mit dem Rotor.",
+      "Heben: Collective. Kippen: Cyclic.",
+      "Wegen der Kreiselwirkung wird die Eingabe ca. 90° vor der gewünschten Kippung wirksam."
+     ],
+     "model": "halbstarr",
+     "fig": "taumel",
+     "text": "Die Taumelscheibe überträgt deine Eingaben auf den drehenden Rotor. Ihr unterer Teil steht fest, der obere dreht sich mit. Hebst du sie an, wirkt das wie der Collective, kippst du sie, wie der Cyclic. Weil sich der Rotor wie ein Kreisel verhält, wird die Eingabe etwa 90 Grad vor der Stelle gegeben, an der die Kippung wirken soll."
+    }
+   },
+   {
+    "quiz": "L-poh2-20"
+   }
+  ]
+ },
+ {
+  "id": "poh3",
+  "s": "082",
+  "title": "Schweben und Vorwärtsflug",
+  "intro": "Bodeneffekt, Übergangsauftrieb und Asymmetrie.",
+  "steps": [
+   {
+    "card": {
+     "title": "Bodeneffekt",
+     "points": [
+      "In Bodennähe (bis etwa ein Rotordurchmesser) kann der Abwind nicht frei abfließen.",
+      "Weniger induzierter Widerstand: weniger Leistung zum Schweben.",
+      "Am besten über glattem, festem Untergrund. Hohes Gras, unebenes Gelände und Wasser mindern ihn."
+     ],
+     "fig": "boden",
+     "text": "Nahe am Boden, bis etwa in Höhe eines Rotordurchmessers, kann der Abwind des Rotors nicht frei abfließen. Dadurch sinkt der induzierte Widerstand, und du brauchst zum Schweben weniger Leistung. Am stärksten ist dieser Bodeneffekt über glattem, festem Untergrund. Hohes Gras, unebenes Gelände und Wasser schwächen ihn."
+    }
+   },
+   {
+    "quiz": "034-38"
+   },
+   {
+    "card": {
+     "title": "Leistungsbedarf",
+     "points": [
+      "Schweben braucht viel Leistung.",
+      "Mit Fahrt sinkt der Bedarf (Translational Lift, spürbar ab ca. 16–24 kt).",
+      "Minimum bei etwa Vy, darüber steigt er durch den Parasitärwiderstand."
+     ],
+     "fig": "leistung",
+     "text": "Zum Schweben brauchst du viel Leistung. Nimmst du Fahrt auf, sinkt der Bedarf. Diesen Übergangsauftrieb spürst du etwa ab 16 bis 24 Knoten. Am niedrigsten ist der Leistungsbedarf ungefähr bei Vy. Wirst du schneller, steigt er wieder, weil der schädliche Widerstand zunimmt."
+    }
+   },
+   {
+    "quiz": "082-77"
+   },
+   {
+    "quiz": "034-39"
+   },
+   {
+    "card": {
+     "title": "Dissymmetry of Lift",
+     "points": [
+      "Vorlaufendes Blatt: Umfangs- plus Fluggeschwindigkeit. Rücklaufendes: Differenz.",
+      "Ausgleich: vorlaufendes Blatt schlägt hoch (kleinerer Anstellwinkel), rücklaufendes runter.",
+      "Grenze: Strömungsabriss am rücklaufenden Blatt. Er bestimmt VNE mit."
+     ],
+     "fig": "asym",
+     "text": "Im Vorwärtsflug sind die beiden Rotorseiten ungleich angeströmt. Beim vorlaufenden Blatt addiert sich die Fluggeschwindigkeit zur Umfangsgeschwindigkeit, beim rücklaufenden wird sie abgezogen. Zum Ausgleich schlägt das vorlaufende Blatt nach oben und verkleinert so seinen Anstellwinkel, das rücklaufende schlägt nach unten. Die Grenze setzt der Strömungsabriss am rücklaufenden Blatt. Er bestimmt die Höchstgeschwindigkeit mit."
+    }
+   },
+   {
+    "quiz": "082-73"
+   },
+   {
+    "quiz": "082-74"
+   }
+  ]
+ },
+ {
+  "id": "poh4",
+  "s": "082",
+  "title": "Autorotation",
+  "intro": "Fliegen ohne Triebwerk.",
+  "steps": [
+   {
+    "card": {
+     "title": "Prinzip",
+     "points": [
+      "Triebwerk weg: Freilauf trennt, Collective sofort senken.",
+      "Die Luft strömt nun von unten durch den Rotor und hält ihn in Drehung.",
+      "Vor dem Boden: Flare (Fahrt und Sinken abbauen), dann mit Collective abfangen."
+     ],
+     "fig": "auto",
+     "text": "Fällt das Triebwerk aus, trennt der Freilauf den Rotor vom Antrieb, und du senkst sofort den Collective. Beim Sinken strömt die Luft nun von unten durch den Rotor und hält ihn in Drehung. Kurz vor dem Boden baust du mit dem Flare Fahrt und Sinken ab und fängst dann mit dem Collective ab."
+    }
+   },
+   {
+    "quiz": "082-79"
+   },
+   {
+    "quiz": "L-poh4-21"
+   },
+   {
+    "card": {
+     "title": "Höhen-Geschwindigkeits-Diagramm",
+     "points": [
+      "Markiert Bereiche, aus denen eine Autorotation kaum gelingt: niedrig und langsam (außer ganz knapp über Grund) sowie sehr tief und schnell.",
+      "Die genauen Werte stehen im Flughandbuch des Musters."
+     ],
+     "fig": "hv",
+     "text": "Das Höhen-Geschwindigkeits-Diagramm zeigt, wo eine Autorotation kaum gelingt. Das ist zum einen der Bereich niedrig und langsam, ausgenommen ganz knapp über Grund, und zum anderen sehr tief und schnell. Die genauen Werte für deinen Hubschrauber stehen im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "034-36"
+   }
+  ]
+ },
+ {
+  "id": "poh5",
+  "s": "082",
+  "title": "Gefährliche Flugzustände",
+  "intro": "Erkennen, bevor es zu spät ist.",
+  "steps": [
+   {
+    "card": {
+     "title": "Vortex Ring State",
+     "points": [
+      "Sinken (ab ca. 300 ft/min), wenig Fahrt, Leistung anliegend.",
+      "Zeichen: Vibration, schlechte Steuerbarkeit, mehr Collective erhöht das Sinken.",
+      "Ausleiten: Fahrt aufnehmen oder seitlich heraus (Vuichard)."
+     ],
+     "fig": "vrs",
+     "text": "Beim Wirbelringstadium sinkt der Rotor in seinen eigenen Abwind. Dazu kommt es bei einer Sinkrate ab etwa 300 Fuß pro Minute, wenig Fahrt und anliegender Leistung. Du merkst es an Vibrationen und schlechter Steuerbarkeit, und mehr Collective verstärkt das Sinken noch. Heraus kommst du, indem du Fahrt aufnimmst oder mit der Vuichard-Technik seitlich aus dem Wirbel fliegst."
+    }
+   },
+   {
+    "quiz": "082-78"
+   },
+   {
+    "card": {
+     "title": "LTE",
+     "fig": "lte",
+     "points": [
+      "Heckrotor verliert Wirkung bei wenig Fahrt, hoher Leistung und ungünstigem Wind.",
+      "Reaktion: Pedal gegen die Drehung, Fahrt aufnehmen, wenn möglich Collective senken."
+     ],
+     "text": "LTE bedeutet, dass der Heckrotor an Wirkung verliert. Das passiert bei wenig Fahrt, hoher Leistung und ungünstigem Wind. Halte mit dem Pedal gegen die Drehung, nimm Fahrt auf und senke, wenn möglich, den Collective."
+    }
+   },
+   {
+    "quiz": "L-poh5-22"
+   },
+   {
+    "card": {
+     "title": "Mast Bumping",
+     "fig": "bumping",
+     "points": [
+      "Zweiblatt-Wippenrotor bei niedrigem g.",
+      "Nie abrupt Cyclic nach vorne drücken. Bei Low-g zuerst sanft ziehen."
+     ],
+     "text": "Mast Bumping droht bei Zweiblattrotoren mit Wippe, wenn die Scheibe entlastet ist, also bei niedrigem g. Drücke den Cyclic nie abrupt nach vorne. Bist du in einer Low-g-Situation, ziehe zuerst sanft, um den Rotor wieder zu belasten."
+    }
+   },
+   {
+    "quiz": "082-80"
+   },
+   {
+    "card": {
+     "title": "Bodenresonanz und Dynamic Rollover",
+     "fig": "bodenres",
+     "points": [
+      "Bodenresonanz: vollgelenkiger Rotor schwingt sich mit dem Fahrwerk auf. Bei normaler Rotordrehzahl abheben. Bei zu niedriger Drehzahl Gas zu und Collective ganz senken.",
+      "Dynamic Rollover: Kippen um eine Kufe. Collective zügig, aber nicht ruckartig senken."
+     ],
+     "text": "Bei der Bodenresonanz schwingt sich ein vollgelenkiger Rotor gemeinsam mit dem Fahrwerk auf. Hast du normale Rotordrehzahl, hebst du ab. Ist die Drehzahl zu niedrig, nimmst du das Gas weg und senkst den Collective ganz. Beim Dynamic Rollover kippt der Hubschrauber um eine Kufe. Dann senkst du den Collective zügig, aber nicht ruckartig."
+    }
+   },
+   {
+    "quiz": "082-81"
+   },
+   {
+    "quiz": "082-82"
+   }
+  ]
+ },
+ {
+  "id": "k1",
+  "s": "010",
+  "title": "Grundlagen und Lizenzen",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Grundlagen und Lizenzen",
+     "fig": "lizenz",
+     "points": [
+      "Die ICAO wurde durch das Abkommen von Chicago (1944) geschaffen. Ihre Anhänge (Annexes) enthalten Standards und Empfehlungen.",
+      "In der EU regelt VO (EU) 1178/2011 (Part-FCL, Part-MED) die Lizenzen. Die Luftverkehrsregeln stehen in SERA, VO (EU) 923/2012.",
+      "CPL(H): Mindestalter 18, Medical Klasse 1. ATPL(H): Mindestalter 21.",
+      "Hubschrauber brauchen für jedes Muster ein eigenes Type Rating."
+     ],
+     "text": "Grundlage der internationalen Zivilluftfahrtorganisation ICAO ist das Abkommen von Chicago aus dem Jahr 1944. Ihre Anhänge enthalten Standards und Empfehlungen. In der EU regelt die Verordnung 1178/2011 die Lizenzen und die Flugmedizin, die Luftverkehrsregeln stehen in SERA, Verordnung 923/2012. Für die CPL H musst du mindestens 18 Jahre alt sein und brauchst ein Medical der Klasse 1, für die ATPL H gilt das Mindestalter 21. Jedes Hubschraubermuster verlangt ein eigenes Type Rating."
+    }
+   },
+   {
+    "quiz": "010-1"
+   },
+   {
+    "quiz": "010-2"
+   },
+   {
+    "quiz": "010-3"
+   },
+   {
+    "quiz": "010-4"
+   },
+   {
+    "quiz": "010-5"
+   }
+  ]
+ },
+ {
+  "id": "k2",
+  "s": "010",
+  "title": "Luftverkehrsregeln",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Luftverkehrsregeln",
+     "fig": "vfr",
+     "points": [
+      "VFR-Mindestwerte in E oberhalb 3000 ft AMSL bzw. 1000 ft AGL (der höhere Wert gilt): 5 km Flugsicht, 1500 m horizontal und 1000 ft vertikal von Wolken (ab 10 000 ft AMSL 8 km Sicht).",
+      "Ausweichregeln: Frontal beide nach rechts. Bei kreuzenden Kursen hat Vorrang, wer von rechts kommt. Überholt wird rechts.",
+      "Mindestflughöhe VFR: über dicht besiedeltem Gebiet 1000 ft über dem höchsten Hindernis im Umkreis von 600 m, sonst 500 ft über Grund, Wasser oder dem höchsten Hindernis im Umkreis von 150 m.",
+      "In F und G bis 3000 ft AMSL bzw. 1000 ft AGL (der höhere Wert gilt) kann die Behörde Hubschraubern weniger als 1500 m Flugsicht erlauben, aber nicht unter 800 m."
+     ],
+     "text": "Im Luftraum E gilt oberhalb von 3000 Fuß über dem Meer oder 1000 Fuß über Grund, je nachdem was höher ist: 5 Kilometer Flugsicht, 1500 Meter seitlicher und 1000 Fuß senkrechter Abstand zu Wolken, ab 10000 Fuß 8 Kilometer Sicht. Beim Ausweichen gilt: Frontal weichen beide nach rechts, bei kreuzenden Kursen hat Vorrang, wer von rechts kommt, und überholt wird rechts. Die Mindestflughöhe ist über dicht besiedeltem Gebiet 1000 Fuß über dem höchsten Hindernis im Umkreis von 600 Metern, sonst 500 Fuß über Grund, Wasser oder dem höchsten Hindernis im Umkreis von 150 Metern. In den Lufträumen F und G kann die Behörde Hubschraubern in niedriger Höhe weniger als 1500 Meter Flugsicht erlauben, aber nicht unter 800 Meter."
+    }
+   },
+   {
+    "quiz": "010-6"
+   },
+   {
+    "quiz": "010-7"
+   },
+   {
+    "quiz": "010-8"
+   },
+   {
+    "quiz": "010-9"
+   },
+   {
+    "quiz": "010-10"
+   },
+   {
+    "card": {
+     "title": "Ausweichregeln",
+     "fig": "ausweichen",
+     "points": [
+      "Gegenkurs: beide weichen nach rechts aus.",
+      "Kreuzende Kurse: Wer den anderen rechts von sich hat, weicht aus.",
+      "Motorluftfahrzeuge weichen Luftschiffen, Segelflugzeugen, Ballonen und Schleppzügen aus.",
+      "Überholen rechts. Landende und Endanflug haben Vorrang."
+     ],
+     "text": "Auf Gegenkurs weichen beide nach rechts aus. Bei kreuzenden Kursen weicht aus, wer den anderen rechts von sich hat. Motorgetriebene Luftfahrzeuge weichen Luftschiffen, Segelflugzeugen, Ballonen und Schleppzügen aus. Überholt wird rechts, der Überholte hat Vorrang. Luftfahrzeuge im Endanflug oder bei der Landung haben Vorrang vor anderen in der Luft und am Boden."
+    }
+   },
+   {
+    "quiz": "P-k2-1"
+   }
+  ]
+ },
+ {
+  "id": "k2-halbkreis",
+  "s": "010",
+  "title": "Halbkreisflugregel",
+  "intro": "Welche Reiseflughöhe zu welchem Kurs gehört, für VFR in Österreich.",
+  "steps": [
+   {
+    "card": {
+     "title": "Die Halbkreisflugregel",
+     "fig": "halbkreis",
+     "points": [
+      "Kurs 000° bis 179°: ungerade Tausender plus 500 ft, also 3500, 5500, 7500, 9500 ft.",
+      "Kurs 180° bis 359°: gerade Tausender plus 500 ft, also 4500, 6500, 8500 ft.",
+      "IFR-Flüge nutzen die vollen Tausender: nach Osten ungerade, nach Westen gerade.",
+      "Die Regel gilt im Reiseflug auf gleichbleibender Höhe. Eine andere Flugverkehrskontrollfreigabe geht vor."
+     ],
+     "text": "Damit sich Flugzeuge mit entgegengesetztem Kurs nicht auf derselben Höhe begegnen, hängt die Reiseflughöhe vom Kurs ab. Fliegst du nach Sichtflugregeln in die östliche Hälfte, von 000° bis 179°, nimmst du ungerade Tausender plus 500 Fuß. In die westliche Hälfte, von 180° bis 359°, nimmst du gerade Tausender plus 500 Fuß. Instrumentenflüge liegen auf den vollen Tausendern, also jeweils 500 Fuß daneben.",
+     "tip": "Merkhilfe: Ost ist ungerade (east is odd). VFR legt immer 500 ft drauf."
+    }
+   },
+   {
+    "quiz": "L-hk-1"
+   },
+   {
+    "quiz": "L-hk-2"
+   },
+   {
+    "card": {
+     "title": "Welcher Kurs zählt?",
+     "fig": "halbkreis-kurs",
+     "points": [
+      "Es zählt der missweisende Kurs über Grund.",
+      "Rechtweisender Kurs minus östliche Missweisung ist der missweisende Kurs.",
+      "Der Steuerkurs mit dem Luvwinkel gegen den Wind ist nicht maßgebend."
+     ],
+     "text": "Aus der Karte misst du den rechtweisenden Kurs. Für die Halbkreisflugregel brauchst du den missweisenden Kurs über Grund, also ziehst du eine östliche Missweisung ab. Nahe 000° und 180° kann das die Kurshälfte ändern: Rechtweisend 183° mit 5° Ost sind missweisend 178°. Das ist die östliche Hälfte. Der Wind ändert nur deinen Steuerkurs, nicht die Kurshälfte."
+    }
+   },
+   {
+    "quiz": "L-hk-3"
+   },
+   {
+    "quiz": "L-hk-4"
+   },
+   {
+    "card": {
+     "title": "Ab wann und mit welcher Einstellung?",
+     "fig": "halbkreis-hoehe",
+     "points": [
+      "Die Regel gilt bei mehr als 3000 ft über Grund oder Wasser.",
+      "Die Übergangshöhe ist in Österreich 10 000 ft MSL. Für Anflüge nach Innsbruck teilt die Flugsicherung eine eigene mit.",
+      "Darunter: Höhe über MSL mit QNH. Darüber: Flugfläche mit 1013 hPa, zum Beispiel FL 105 nach Westen und FL 115 nach Osten.",
+      "Über FL 195 braucht VFR eine vorherige Genehmigung, über FL 285 ist VFR verboten."
+     ],
+     "text": "Die Halbkreisflugregel gilt erst, wenn du mehr als 3000 Fuß über Grund oder Wasser fliegst. In den Bergen liegt diese Grenze also höher als im Flachland. Bis zur Übergangshöhe von 10 000 Fuß über dem Meer stellst du das QNH ein und fliegst Höhen, zum Beispiel 7500 Fuß. Darüber stellst du 1013 Hektopascal ein und fliegst Flugflächen, zum Beispiel Flugfläche 115.",
+     "trainer": true
+    }
+   },
+   {
+    "quiz": "L-hk-5"
+   },
+   {
+    "quiz": "L-hk-6"
+   }
+  ]
+ },
+ {
+  "id": "k3",
+  "s": "021",
+  "title": "Rotorsystem",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Rotorsystem",
+     "model": "vollgelenkig",
+     "fig": "rotorkopf",
+     "points": [
+      "Vollgelenkige Rotoren haben Schlag-, Schwenk- und Blattverstellgelenk.",
+      "Halbstarre (teetering) Rotoren: zwei Blätter, gemeinsames Schlaggelenk (Wippe). Gefahr von Mast Bumping bei niedrigem g.",
+      "Gelenklose/lagerlose Rotoren nehmen Schlagen und Schwenken durch elastische Verformung auf.",
+      "Die Taumelscheibe überträgt kollektive und zyklische Steuereingaben vom ruhenden auf das rotierende System.",
+      "Der Freilauf trennt den Rotor bei Triebwerksausfall vom Triebwerk und ermöglicht Autorotation."
+     ],
+     "text": "Rotorköpfe unterscheiden sich darin, wie sich die Blätter bewegen können. Der vollgelenkige Rotor hat Schlag-, Schwenk- und Blattverstellgelenk. Der halbstarre Rotor hat zwei Blätter auf einer gemeinsamen Wippe und ist bei niedrigem g anfällig für Mast Bumping. Gelenklose und lagerlose Rotoren erlauben Schlagen und Schwenken durch elastische Verformung. Die Taumelscheibe überträgt die Steuereingaben auf den drehenden Teil, und der Freilauf trennt bei Triebwerksausfall den Rotor vom Triebwerk, damit du autorotieren kannst."
+    }
+   },
+   {
+    "quiz": "021-11"
+   },
+   {
+    "quiz": "021-12"
+   },
+   {
+    "quiz": "021-13"
+   },
+   {
+    "quiz": "021-14"
+   },
+   {
+    "quiz": "021-15"
+   }
+  ]
+ },
+ {
+  "id": "k4",
+  "s": "021",
+  "title": "Triebwerk und Kraftstoff",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Triebwerk und Kraftstoff",
+     "fig": "turbine",
+     "points": [
+      "Turbinenhubschrauber nutzen meist Freiturbinen: Gaserzeuger (N1) und Arbeitsturbine (N2) sind nur gasdynamisch gekoppelt.",
+      "Startgrenzen: TOT/ITT beachten. Ein Hot Start ist zu viel Kraftstoff bei zu wenig Drehzahl/Luft.",
+      "Kolbentriebwerk: Vergaservereisung ist auch bei +20 °C und hoher Feuchte möglich.",
+      "AVGAS 100LL ist blau, Jet A-1 farblos bis strohfarben."
+     ],
+     "text": "Die meisten Turbinenhubschrauber haben eine Freiturbine: Gaserzeuger und Arbeitsturbine sind nicht mechanisch verbunden, sondern nur über den Gasstrom. Beim Anlassen musst du die Turbinentemperatur beobachten. Ein Hot Start entsteht durch zu viel Kraftstoff bei zu wenig Drehzahl und Luft. Beim Kolbentriebwerk kann der Vergaser auch bei plus 20 Grad vereisen, wenn die Luft feucht ist. Flugbenzin AVGAS 100 LL ist blau, Jet A-1 farblos bis strohfarben."
+    }
+   },
+   {
+    "quiz": "021-16"
+   },
+   {
+    "quiz": "021-17"
+   },
+   {
+    "quiz": "021-18"
+   },
+   {
+    "quiz": "021-19"
+   },
+   {
+    "card": {
+     "title": "Vergaservereisung",
+     "fig": "vergaser",
+     "points": [
+      "Nur Vergasermotoren. Verdunstung des Kraftstoffs und Druckabfall im Venturi kühlen die Ansaugluft stark ab.",
+      "Möglich auch weit über 0 °C, besonders bei hoher Luftfeuchte; im Sinkflug mit wenig Leistung selbst über 25 °C.",
+      "Hubschrauber: Der Ladedruck (manifold pressure) sinkt, die Drehzahl erst nach großem Leistungsverlust.",
+      "Abhilfe: Vergaservorwärmung (carburetor heat) nach Flughandbuch."
+     ],
+     "text": "Im Vergaser verdunstet Kraftstoff und der Druck sinkt. Beides kühlt die Ansaugluft stark ab, sodass auch bei Plusgraden Eis entstehen kann, im Sinkflug mit wenig Leistung sogar bei mehr als 25 Grad. Beim Hubschrauber erkennst du es am sinkenden Ladedruck. Die Drehzahl fällt erst, wenn schon viel Leistung fehlt. Die Abhilfe ist die Vergaservorwärmung, eingesetzt nach Flughandbuch."
+    }
+   },
+   {
+    "quiz": "P-k4-1"
+   }
+  ]
+ },
+ {
+  "id": "k5",
+  "s": "022",
+  "title": "Druckinstrumente",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Druckinstrumente",
+     "fig": "pitot",
+     "points": [
+      "Fahrtmesser: Differenz aus Gesamtdruck (Pitot) und statischem Druck.",
+      "Höhenmesser und Variometer nutzen nur den statischen Druck.",
+      "QNH: Höhe über MSL. QFE: Höhe über dem Platz. 1013,25 hPa: Flugfläche.",
+      "Von Hoch nach Tief oder ins Kalte: die wahre Höhe ist geringer als die angezeigte („From high to low, look out below“).",
+      "Reihenfolge der Geschwindigkeiten: IAS → CAS (Einbaufehler) → EAS (Kompressibilität) → TAS (Dichte)."
+     ],
+     "text": "Der Fahrtmesser misst den Unterschied zwischen Gesamtdruck aus dem Pitotrohr und statischem Druck. Höhenmesser und Variometer brauchen nur den statischen Druck. Mit QNH zeigt der Höhenmesser die Höhe über dem Meer, mit QFE über dem Platz, mit 1013,25 Hektopascal die Flugfläche. Von hohem zu tiefem Druck oder in kalte Luft fliegend bist du tiefer als angezeigt. Bei der Geschwindigkeit gelangst du von der angezeigten über die berichtigte und die äquivalente zur wahren, indem du nacheinander Einbaufehler, Kompressibilität und Dichte berücksichtigst."
+    }
+   },
+   {
+    "quiz": "022-20"
+   },
+   {
+    "quiz": "022-21"
+   },
+   {
+    "quiz": "022-22"
+   },
+   {
+    "quiz": "022-23"
+   },
+   {
+    "card": {
+     "title": "Verstopfte Anschlüsse",
+     "fig": "verstopft",
+     "points": [
+      "Pitotrohr zu, Drainloch frei: Fahrtmesser geht gegen null.",
+      "Pitotrohr und Drainloch zu: Fahrtmesser verhält sich wie ein Höhenmesser.",
+      "Statik zu: Höhenmesser friert ein, Variometer zeigt null.",
+      "Statik zu: Fahrtmesser zeigt oberhalb der Blockadehöhe zu wenig, darunter zu viel."
+     ],
+     "text": "Ist nur das Pitotrohr verstopft und das Drainloch frei, entweicht der Staudruck und der Fahrtmesser geht gegen null. Sind beide zu, bleibt der Druck eingeschlossen. Dann zeigt der Fahrtmesser beim Steigen mehr und beim Sinken weniger, wie ein Höhenmesser. Ist der statische Anschluss verstopft, friert der Höhenmesser ein, das Variometer zeigt null, und der Fahrtmesser zeigt über der Blockadehöhe zu wenig, darunter zu viel."
+    }
+   },
+   {
+    "quiz": "P-k5-1"
+   }
+  ]
+ },
+ {
+  "id": "k6",
+  "s": "022",
+  "title": "Kreisel und Kompass",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Kreisel und Kompass",
+     "fig": "kreisel",
+     "points": [
+      "Kreisel zeigen Raumstabilität und Präzession.",
+      "Wendezeiger: Drehrate. Künstlicher Horizont: Fluglage. Kurskreisel muss regelmäßig mit dem Kompass verglichen werden.",
+      "Standardkurve (rate one): 3°/s, also 360° in 2 Minuten.",
+      "Kompassdrehfehler (Nordhalbkugel): beim Eindrehen auf Nord früher ausleiten (hinterhereilen), auf Süd später."
+     ],
+     "text": "Kreisel behalten ihre Lage im Raum und weichen bei Krafteinwirkung durch Präzession aus. Der Wendezeiger zeigt die Drehrate, der künstliche Horizont die Fluglage. Den Kurskreisel musst du regelmäßig mit dem Kompass vergleichen. In der Standardkurve drehst du 3 Grad pro Sekunde, ein Vollkreis dauert also 2 Minuten. Beim Kompass gilt auf der Nordhalbkugel: Auf Nordkurse leitest du früher aus, auf Südkurse später."
+    }
+   },
+   {
+    "quiz": "022-24"
+   },
+   {
+    "quiz": "022-25"
+   },
+   {
+    "quiz": "022-26"
+   },
+   {
+    "card": {
+     "title": "Kompassfehler",
+     "fig": "kompass-fehler",
+     "points": [
+      "Drehfehler (Nordhalbkugel): auf Nord früher, auf Süd später ausleiten.",
+      "Beschleunigungsfehler auf Ost/West: beschleunigen zeigt eine Scheinkurve nach Nord, verzögern nach Süd (ANDS).",
+      "Ursache ist die Inklination des Erdmagnetfelds.",
+      "Ablesen im unbeschleunigten Geradeausflug. Kurskreisel etwa alle 15 Minuten abgleichen."
+     ],
+     "text": "Die Kompassfehler kommen von der Neigung des Erdmagnetfelds. Drehst du auf Nord ein, hinkt die Anzeige nach, also leitest du früher aus. Auf Süd eilt sie vor, also später. Auf Ost- oder Westkursen täuscht Beschleunigen eine Kurve nach Norden vor und Verzögern eine nach Süden. Lies den Kompass im unbeschleunigten Geradeausflug ab und vergleiche den Kurskreisel etwa alle 15 Minuten."
+    }
+   },
+   {
+    "quiz": "P-k6-1"
+   }
+  ]
+ },
+ {
+  "id": "k7",
+  "s": "031",
+  "title": "Grundlagen",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Grundlagen",
+     "fig": "hebel",
+     "points": [
+      "Moment = Masse × Hebelarm (ab Bezugsebene). Schwerpunkt = Summe der Momente / Gesamtmasse.",
+      "Hubschrauber haben oft auch eine seitliche Schwerpunktgrenze.",
+      "Schwerpunkt zu weit vorne: Steuerweg nach hinten kann nicht reichen. Zu weit hinten: Steuerweg nach vorne reicht nicht, Höchstgeschwindigkeit begrenzt.",
+      "Basic Empty Mass + Zuladung + Kraftstoff = Abflugmasse."
+     ],
+     "text": "Für die Schwerpunktrechnung bildest du für jede Masse das Moment, also Masse mal Hebelarm ab der Bezugsebene. Die Summe der Momente geteilt durch die Gesamtmasse ergibt den Schwerpunkt. Die Abflugmasse setzt sich aus Leermasse, Zuladung und Kraftstoff zusammen. Hubschrauber haben oft auch eine seitliche Grenze. Liegt der Schwerpunkt zu weit vorne, kann der Steuerweg nach hinten nicht reichen. Liegt er zu weit hinten, reicht der Weg nach vorne nicht, und die Höchstgeschwindigkeit ist begrenzt."
+    }
+   },
+   {
+    "quiz": "031-27"
+   },
+   {
+    "quiz": "031-28"
+   },
+   {
+    "quiz": "031-29"
+   },
+   {
+    "quiz": "031-30"
+   },
+   {
+    "quiz": "031-31"
+   },
+   {
+    "card": {
+     "title": "Beladerechnung",
+     "fig": "belade",
+     "points": [
+      "Je Posten: Masse × Arm = Moment.",
+      "Schwerpunkt = Summe der Momente / Summe der Massen.",
+      "Ergebnis mit vorderer und hinterer Grenze und mit der Höchstmasse vergleichen.",
+      "Kraftstoffverbrauch verschiebt den Schwerpunkt: auch die Landung rechnen."
+     ],
+     "text": "Für jeden Posten multiplizierst du die Masse mit dem Hebelarm. Die Summe der Momente geteilt durch die Gesamtmasse ergibt die Schwerpunktlage. Sie muss zwischen den Grenzen liegen, und die Höchstmasse darf nicht überschritten werden. Weil sich der Schwerpunkt mit dem Verbrauch verschiebt, rechnest du auch den Zustand bei der Landung."
+    }
+   },
+   {
+    "quiz": "P-k7-1"
+   },
+   {
+    "card": {
+     "title": "Hüllkurve: Start und Landung",
+     "fig": "huelle",
+     "points": [
+      "Masse und Schwerpunkt müssen während des ganzen Fluges in den Grenzen des Flughandbuchs bleiben.",
+      "Verbrauchter Kraftstoff verringert die Masse und kann den Schwerpunkt verschieben.",
+      "Beispiel: 1560 kg, 5272 kg·m. Nach 160 kg Verbrauch bei 3,60 m bleiben 1400 kg, 4696 kg·m: Der Schwerpunkt wandert von 3,38 auf 3,35 m."
+     ],
+     "text": "Es genügt nicht, dass der Schwerpunkt beim Start passt. Beim Flug wird Kraftstoff verbraucht, die Masse sinkt, und der Schwerpunkt kann wandern, je nachdem, wo der Tank sitzt. Im Beispiel liegt der Tank hinter dem Schwerpunkt, deshalb wandert dieser beim Leerfliegen nach vorne. Trage deshalb Start und Landung in die Hüllkurve ein. Beide Punkte müssen innerhalb liegen."
+    }
+   },
+   {
+    "quiz": "P-k7-2"
+   }
+  ]
+ },
+ {
+  "id": "k8",
+  "s": "033",
+  "title": "Treibstoff und Zeit",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Treibstoff und Zeit",
+     "fig": "sprit",
+     "points": [
+      "Flugzeit = Distanz / Groundspeed. Kraftstoff = Zeit × Verbrauch + Reserven.",
+      "Endreserve für Hubschrauber (CAT): VFR am Tag mit Bodenmerkmalen 20 Minuten, sonst oder nachts 30 Minuten (Best-Range-Speed). IFR 30 Minuten Warteflug in 1500 ft. Die gültigen Werte stehen im Betriebshandbuch.",
+      "NOTAM, METAR, TAF, SIGMET und Wetterkarten gehören zur Flugvorbereitung."
+     ],
+     "text": "Die Flugzeit ist die Strecke geteilt durch die Geschwindigkeit über Grund. Der Kraftstoffbedarf ist Zeit mal Verbrauch plus Reserven. Die Endreserve im gewerblichen Hubschrauberbetrieb beträgt nach Sichtflugregeln am Tag mit Bodenmerkmalen 20 Minuten, sonst oder nachts 30 Minuten bei der Geschwindigkeit für größte Reichweite. Nach Instrumentenflugregeln sind es 30 Minuten Warteflug in 1500 Fuß. Maßgebend ist dein Betriebshandbuch. Zur Flugvorbereitung gehören NOTAM, METAR, TAF, SIGMET und Wetterkarten."
+    }
+   },
+   {
+    "quiz": "033-32"
+   },
+   {
+    "quiz": "033-33"
+   },
+   {
+    "quiz": "033-34"
+   },
+   {
+    "quiz": "033-35"
+   }
+  ]
+ },
+ {
+  "id": "k9",
+  "s": "034",
+  "title": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+     "fig": "hv",
+     "points": [
+      "Dichtehöhe steigt mit Höhe, Temperatur und (gering) Feuchte. Leistung und Auftrieb sinken.",
+      "Schweben im Bodeneffekt (IGE) braucht weniger Leistung als außerhalb (OGE).",
+      "Die Leistung im Vorwärtsflug ist bei Vy (bestes Steigen, größte Flugdauer) minimal. Best Range ist schneller.",
+      "Das H/V-Diagramm (Dead Man’s Curve) zeigt Höhen-/Geschwindigkeitsbereiche, aus denen eine sichere Autorotation nicht gewährleistet ist.",
+      "CAT-Leistungsklassen 1, 2, 3: PC1 kann bei Triebwerksausfall immer sicher abbrechen oder weiterfliegen."
+     ],
+     "text": "Die Dichtehöhe steigt mit Höhe, Temperatur und, in geringem Maß, mit der Feuchte. Je höher sie ist, desto weniger Leistung und Auftrieb hast du. Im Bodeneffekt brauchst du zum Schweben weniger Leistung als außerhalb. Im Vorwärtsflug ist der Bedarf bei Vy am kleinsten, die größte Reichweite erzielst du schneller. Das H/V-Diagramm zeigt Bereiche, in denen eine sichere Autorotation nicht gewährleistet ist. In Leistungsklasse 1 kannst du bei einem Triebwerksausfall immer sicher abbrechen oder weiterfliegen."
+    }
+   },
+   {
+    "quiz": "034-36"
+   },
+   {
+    "quiz": "034-37"
+   },
+   {
+    "quiz": "034-38"
+   },
+   {
+    "quiz": "034-39"
+   },
+   {
+    "quiz": "034-40"
+   },
+   {
+    "card": {
+     "title": "Dichtehöhe",
+     "fig": "dichtehoehe",
+     "points": [
+      "Dichtehöhe (density altitude): Höhe in der Standardatmosphäre mit derselben Luftdichte.",
+      "Faustformel: Druckhöhe + 120 ft × (Außentemperatur − ISA-Temperatur).",
+      "ISA-Temperatur: 15 °C minus 2 °C je 1000 ft.",
+      "Hohe Dichtehöhe: weniger Rotorauftrieb und Motorleistung. Hohe Feuchte verschärft das etwas."
+     ],
+     "text": "Die Dichtehöhe ist die Höhe, in der die Standardatmosphäre dieselbe Luftdichte hätte. Du schätzt sie aus der Druckhöhe plus 120 Fuß je Grad Abweichung von der Standardtemperatur. Im Beispiel wird aus 2000 Fuß Platzhöhe bei 31 Grad eine Dichtehöhe von rund 4400 Fuß. Rotor und Triebwerk leisten entsprechend weniger."
+    }
+   },
+   {
+    "quiz": "P-k9-1"
+   }
+  ]
+ },
+ {
+  "id": "k10",
+  "s": "040",
+  "title": "Physiologie",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Physiologie",
+     "fig": "hypoxie",
+     "points": [
+      "Hypoxie: oft unbemerkt, mit Euphorie und nachlassendem Urteilsvermögen. Ab etwa 10 000 ft relevant, nachts früher.",
+      "Hyperventilation senkt CO2. Kribbeln und Schwindel sind typisch.",
+      "Nach Tauchen mit Gerät: mindestens 12 h warten, nach Dekompressionstauchgängen oder für Flüge über 8000 ft 24 h.",
+      "Kohlenmonoxid bindet stärker an Hämoglobin als Sauerstoff.",
+      "Räumliche Desorientierung: den Instrumenten trauen, nicht dem Gleichgewichtssinn."
+     ],
+     "text": "Sauerstoffmangel bleibt oft unbemerkt und kann sogar euphorisch machen, während das Urteilsvermögen nachlässt. Er wird ab etwa 10000 Fuß bedeutsam, nachts früher. Bei Hyperventilation sinkt das Kohlendioxid im Blut, typisch sind Kribbeln und Schwindel. Nach dem Gerätetauchen wartest du mindestens 12 Stunden, nach Dekompressionstauchgängen oder für Flüge über 8000 Fuß 24 Stunden. Kohlenmonoxid bindet stärker an den roten Blutfarbstoff als Sauerstoff. Bei räumlicher Desorientierung vertraust du den Instrumenten, nicht dem Gleichgewichtssinn."
+    }
+   },
+   {
+    "quiz": "040-41"
+   },
+   {
+    "quiz": "040-42"
+   },
+   {
+    "quiz": "040-43"
+   },
+   {
+    "quiz": "040-44"
+   },
+   {
+    "quiz": "040-45"
+   },
+   {
+    "card": {
+     "title": "Scheinneigung und Steilspirale",
+     "fig": "desorientierung",
+     "points": [
+      "Bogengänge messen Drehbeschleunigung; sehr langsame oder lange Drehungen bleiben unbemerkt.",
+      "Leans: nach raschem Aufrichten fühlt man sich zur Gegenseite geneigt.",
+      "Graveyard spiral: unbemerkte, immer steilere Sinkflugkurve.",
+      "Gegenmittel: Instrumentenanzeige vor Körpergefühl."
+     ],
+     "text": "Die Bogengänge im Innenohr reagieren auf Drehbeschleunigung. Eine sehr sanft eingeleitete oder lange Kurve nimmst du nicht wahr. Richtest du dann rasch auf, fühlst du dich zur Gegenseite geneigt und lehnst dich dagegen. Gefährlich wird es, wenn du wieder in die alte Kurve zurückdrehst und unbemerkt in eine Steilspirale gerätst. Verlass dich auf die Instrumente."
+    }
+   },
+   {
+    "quiz": "P-k10-1"
+   },
+   {
+    "card": {
+     "title": "Sauerstoff, CO₂ und CO",
+     "fig": "atemnot",
+     "points": [
+      "Hypoxie: Sauerstoffmangel, in 18 000 ft ist nur der halbe Luftdruck vorhanden.",
+      "Hyperventilation: zu viel CO₂ abgeatmet, Kribbeln und Schwindel.",
+      "Kohlenmonoxid: farb- und geruchlos, bindet rund 240-mal stärker an Hämoglobin als Sauerstoff.",
+      "Die Zeichen ähneln sich: im Zweifel wie bei Hypoxie handeln."
+     ],
+     "text": "Bei Hypoxie fehlt Sauerstoff, und oft merkt man es nicht. Bei Hyperventilation wird zu viel Kohlendioxid abgeatmet, typisch ist das Kribbeln. Kohlenmonoxid aus Abgasen ist farb- und geruchlos und bindet rund 240-mal stärker an den Blutfarbstoff als Sauerstoff. Weil sich die Zeichen ähneln, handelst du im Zweifel wie bei Sauerstoffmangel."
+    }
+   },
+   {
+    "quiz": "P-k10-2"
+   }
+  ]
+ },
+ {
+  "id": "k11",
+  "s": "040",
+  "title": "Psychologie und CRM",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Psychologie und CRM",
+     "fig": "tem",
+     "points": [
+      "TEM: Threats erkennen, Errors managen, unerwünschte Flugzustände vermeiden.",
+      "Gefährliche Einstellungen: Anti-Autorität, Impulsivität, Unverwundbarkeit, Macho, Resignation.",
+      "Get-home-itis (Plan Continuation Bias) ist eine häufige Unfallursache."
+     ],
+     "text": "Threat and Error Management heißt: Gefahren erkennen, Fehler beherrschen und unerwünschte Flugzustände vermeiden. Zu den gefährlichen Einstellungen zählen Auflehnung gegen Vorschriften, Impulsivität, das Gefühl der Unverwundbarkeit, Machogehabe und Resignation. Eine häufige Unfallursache ist, am Plan festzuhalten, weil man unbedingt ankommen will."
+    }
+   },
+   {
+    "quiz": "040-46"
+   },
+   {
+    "quiz": "040-47"
+   },
+   {
+    "quiz": "040-48"
+   },
+   {
+    "card": {
+     "title": "Selbstcheck vor dem Flug",
+     "fig": "imsafe",
+     "points": [
+      "IMSAFE prüft dich selbst: Illness, Medication, Stress, Alcohol, Fatigue, Emotion.",
+      "PAVE prüft den ganzen Flug: Pilot, Aircraft, enVironment, External pressures.",
+      "External pressures sind Einflüsse von außen, die dich zum Weiterfliegen drängen, etwa wartende Personen."
+     ],
+     "text": "Vor jedem Flug lohnt ein ehrlicher Selbstcheck. IMSAFE fragt nach Krankheit, Medikamenten, Stress, Alkohol, Müdigkeit und Gefühlslage. PAVE erweitert den Blick auf den ganzen Flug: Pilot, Luftfahrzeug, Umgebung und Druck von außen. Druck von außen entsteht zum Beispiel, wenn jemand am Ziel wartet oder du einen Passagier nicht enttäuschen willst."
+    }
+   },
+   {
+    "quiz": "P-k11-1"
+   }
+  ]
+ },
+ {
+  "id": "k12",
+  "s": "061",
+  "title": "Grundlagen",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Grundlagen",
+     "fig": "einsechzig",
+     "points": [
+      "1 NM = 1,852 km = 1 Bogenminute auf einem Großkreis (Breite).",
+      "TC ± WCA = TH; TH ∓ VAR = MH (East is least, West is best); MH ∓ DEV = CH.",
+      "1-in-60: 1 NM Ablage nach 60 NM entspricht 1°.",
+      "Zeit: 15° Länge = 1 Stunde."
+     ],
+     "text": "Eine nautische Meile sind 1,852 Kilometer, das entspricht einer Bogenminute auf einem Großkreis. Vom rechtweisenden Kurs kommst du mit dem Luvwinkel zum rechtweisenden Steuerkurs, mit der Missweisung zum missweisenden und mit der Deviation zum Kompasssteuerkurs. Nach der 1-zu-60-Regel entspricht eine Meile Ablage nach 60 Meilen einem Grad. 15 Längengrade entsprechen einer Stunde."
+    }
+   },
+   {
+    "quiz": "061-58"
+   },
+   {
+    "quiz": "061-59"
+   },
+   {
+    "quiz": "061-60"
+   },
+   {
+    "quiz": "061-61"
+   },
+   {
+    "quiz": "061-62"
+   },
+   {
+    "quiz": "061-63"
+   },
+   {
+    "card": {
+     "title": "Vom Kartenkurs zum Kompass",
+     "fig": "kursleiter",
+     "points": [
+      "TC + WCA = TH (Luvwinkel: in den Wind vorhalten).",
+      "TH ∓ VAR = MH: Ost abziehen, West addieren.",
+      "MH ∓ DEV = CH: gleiche Vorzeichenregel.",
+      "Beispiel: TC 090°, WCA +8°, VAR 5° E, DEV 2° W ergibt CH 095°."
+     ],
+     "text": "Auf der Karte misst du den rechtweisenden Kurs. Mit dem Luvwinkel erhältst du den rechtweisenden Steuerkurs. Die Missweisung führt zum missweisenden Steuerkurs, Ost wird abgezogen, West addiert. Die Deviation aus der Tabelle führt schließlich zum Kompasssteuerkurs. Im Beispiel werden aus 90 Grad am Ende 95 Grad."
+    }
+   },
+   {
+    "quiz": "P-k12-1"
+   },
+   {
+    "card": {
+     "title": "Winddreieck",
+     "fig": "winddreieck",
+     "points": [
+      "Luftvektor (TH, TAS) plus Windvektor ergibt Bodenvektor (Track, GS).",
+      "sin WCA = Windgeschwindigkeit × sin(Windwinkel) / TAS.",
+      "Seitenwind = Wind × sin(Winkel), Längswind = Wind × cos(Winkel).",
+      "Flugzeit = Strecke / GS."
+     ],
+     "text": "Das Winddreieck verbindet drei Vektoren. Steuerkurs und wahre Eigengeschwindigkeit zusammen mit dem Wind ergeben Kurs und Geschwindigkeit über Grund. Den Luvwinkel bekommst du aus dem Seitenwindanteil geteilt durch die Eigengeschwindigkeit. Die Flugzeit ist Strecke durch Geschwindigkeit über Grund."
+    }
+   },
+   {
+    "quiz": "P-k12-2"
+   }
+  ]
+ },
+ {
+  "id": "k13",
+  "s": "062",
+  "title": "Funknavigation",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Funknavigation",
+     "fig": "vor",
+     "points": [
+      "VOR: 108,00–117,95 MHz, Radiale sind missweisende Richtungen VON der Station.",
+      "NDB/ADF: Lang-/Mittelwelle, störanfällig (Nacht-, Küsten-, Gewittereffekt).",
+      "DME: Schrägentfernung im UHF-Bereich.",
+      "GNSS: mindestens 4 Satelliten für 3D-Position. RAIM braucht mindestens 5.",
+      "QDM: missweisende Peilung ZUR Station. QDR: missweisende Peilung VON der Station."
+     ],
+     "text": "Das VOR arbeitet zwischen 108 und 117,95 Megahertz, seine Radiale sind missweisende Richtungen von der Station weg. Das NDB sendet auf Lang- und Mittelwelle und ist durch Nacht-, Küsten- und Gewittereffekt störanfällig. Das DME misst im UHF-Bereich die Schrägentfernung. Für eine dreidimensionale Position braucht die Satellitennavigation mindestens vier Satelliten, die Integritätsüberwachung RAIM mindestens fünf. QDM ist die missweisende Peilung zur Station, QDR die von der Station."
+    }
+   },
+   {
+    "quiz": "062-64"
+   },
+   {
+    "quiz": "062-65"
+   },
+   {
+    "quiz": "062-66"
+   },
+   {
+    "quiz": "062-67"
+   },
+   {
+    "quiz": "062-68"
+   }
+  ]
+ },
+ {
+  "id": "k14",
+  "s": "070",
+  "title": "Verfahren und Notfälle",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Verfahren und Notfälle",
+     "fig": "aussen",
+     "points": [
+      "Außenlandung: Windrichtung, Größe, Hangneigung, Hindernisse, Oberfläche prüfen.",
+      "Brownout/Whiteout: Verlust der Außenreferenz durch aufgewirbelten Staub oder Schnee.",
+      "Wirbelschleppen: zwischen Abheben und Aufsetzen erzeugen große Flugzeuge starke Randwirbel, die sinken und mit dem Wind driften. Auch Hubschrauber erzeugen starke Wirbel.",
+      "ELT: 406 MHz (Satellit), zusätzlich 121,5 MHz als Peilsignal."
+     ],
+     "text": "Vor einer Außenlandung prüfst du Windrichtung, Größe, Hangneigung, Hindernisse und Oberfläche. Aufgewirbelter Staub oder Schnee kann dir die Außensicht nehmen, das nennt man Brownout oder Whiteout. Große Flugzeuge erzeugen zwischen Abheben und Aufsetzen starke Randwirbel, die sinken und mit dem Wind wandern, auch Hubschrauber erzeugen kräftige Wirbel. Der Notsender ELT alarmiert Satelliten auf 406 Megahertz und sendet zusätzlich auf 121,5 Megahertz ein Peilsignal."
+    }
+   },
+   {
+    "quiz": "070-69"
+   },
+   {
+    "quiz": "070-70"
+   },
+   {
+    "quiz": "070-71"
+   },
+   {
+    "quiz": "070-72"
+   },
+   {
+    "card": {
+     "title": "Wirbelschleppen",
+     "fig": "wirbel",
+     "points": [
+      "Entstehen an den Blatt- und Flügelspitzen mit dem Auftrieb; sie sinken mehrere hundert Fuß pro Minute.",
+      "Am stärksten hinter schweren, langsamen Flugzeugen ohne Klappen.",
+      "Landung: über dessen Anflugweg bleiben, hinter dessen Aufsetzpunkt landen. Start: vor dessen Rotationspunkt abheben.",
+      "Hubschrauber im Schweben oder Schwebeflugrollen: drei Rotordurchmesser Abstand."
+     ],
+     "text": "Wirbelschleppen entstehen mit dem Auftrieb an den Spitzen und sinken hinter dem Luftfahrzeug ab. Am stärksten sind sie hinter schweren, langsamen Flugzeugen in sauberer Konfiguration. Bei der Landung bleibst du über dessen Anflugweg und setzt hinter dessen Aufsetzpunkt auf. Beim Start hebst du vor dessen Rotationspunkt ab. Vom schwebenden Hubschrauber hältst du drei Rotordurchmesser Abstand."
+    }
+   },
+   {
+    "quiz": "P-k14-1"
+   },
+   {
+    "card": {
+     "title": "Notlage und Dringlichkeit",
+     "fig": "notruf",
+     "points": [
+      "MAYDAY (dreimal): Not. PAN PAN (dreimal): dringend, aber ohne unmittelbare Gefahr.",
+      "Inhalt: Stelle, Rufzeichen, Art der Lage, Absicht, Position, Höhe und Steuerkurs.",
+      "Zuerst auf der benutzten Frequenz; Notfrequenz 121,500 MHz.",
+      "Squawk 7700 Notfall, 7600 Funkausfall, 7500 Entführung."
+     ],
+     "text": "Eine Notmeldung beginnt mit dreimal MAYDAY, eine Dringlichkeitsmeldung mit dreimal PAN PAN. Danach folgen die gerufene Stelle, dein Rufzeichen, die Art der Lage, deine Absicht sowie Position, Höhe und Steuerkurs. Sende auf der gerade benutzten Frequenz. Die Notfrequenz ist 121,5 Megahertz. Am Transponder steht 7700 für Notfall, 7600 für Funkausfall und 7500 für Entführung."
+    }
+   },
+   {
+    "quiz": "P-k14-2"
+   }
+  ]
+ },
+ {
+  "id": "k15",
+  "s": "090",
+  "title": "Sprechfunk",
+  "short": true,
+  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "steps": [
+   {
+    "card": {
+     "title": "Sprechfunk",
+     "fig": "funk",
+     "points": [
+      "Rangfolge: Notmeldung (MAYDAY) vor Dringlichkeitsmeldung (PAN PAN) vor Peilfunk, Flugsicherheits-, Wetter- und Flugbetriebsmeldungen.",
+      "Verständlichkeit: 1 (unverständlich) bis 5 (ausgezeichnet).",
+      "Freigaben, Pisten, QNH, Transpondercode und Frequenzen sind zurückzulesen.",
+      "WILCO: werde befolgen. ROGER: Meldung erhalten (keine Zustimmung). AFFIRM: ja."
+     ],
+     "text": "Im Sprechfunk haben Meldungen eine Rangfolge: Zuerst kommt die Notmeldung mit Mayday, dann die Dringlichkeitsmeldung mit Pan Pan, danach Peilfunk, Flugsicherheits-, Wetter- und Flugbetriebsmeldungen. Die Verständlichkeit wird von 1, unverständlich, bis 5, ausgezeichnet, bewertet. Freigaben, Pisten, QNH, Transpondercode und Frequenzen liest du zurück. Wilco heißt, du wirst die Anweisung befolgen, Roger nur, dass du die Meldung erhalten hast, und Affirm bedeutet ja."
+    }
+   },
+   {
+    "quiz": "090-84"
+   },
+   {
+    "quiz": "090-85"
+   },
+   {
+    "quiz": "090-86"
+   },
+   {
+    "quiz": "090-87"
+   }
+  ]
+ },
+ {
+  "id": "qgruppen",
+  "s": "062",
+  "title": "Q-Gruppen",
+  "intro": "Peilungen und Höhenmessereinstellungen.",
+  "steps": [
+   {
+    "card": {
+     "title": "Die vier Peilungen",
+     "fig": "peilung",
+     "points": [
+      "QDM: missweisend zur Station (Kurs bei Windstille).",
+      "QDR: missweisend von der Station, wie ein VOR-Radial.",
+      "QUJ: rechtweisend zur Station.",
+      "QTE: rechtweisend von der Station."
+     ],
+     "text": "Q-Gruppen sind Abkürzungen aus drei Buchstaben, die aus der Morsezeit stammen. Bei der Funkpeilung geben vier davon eine Richtung an. Zwei Fragen genügen, um sie zu unterscheiden: Zählt die Richtung zur Station oder von ihr weg, und ist sie auf missweisend Nord oder auf rechtweisend Nord bezogen? Stell im Bild Position und Variation ein und beobachte, wie sich die vier Werte ändern."
+    }
+   },
+   {
+    "quiz": "QG-1"
+   },
+   {
+    "quiz": "QG-2"
+   },
+   {
+    "card": {
+     "title": "Umrechnen mit der Variation",
+     "tip": "Erst den Nordbezug umrechnen, dann bei Bedarf um 180 Grad drehen.",
+     "points": [
+      "QDR = QDM ± 180° und QTE = QUJ ± 180°.",
+      "QTE = QDR + Variation East (− Variation West).",
+      "QDM = QUJ − Variation East (+ Variation West).",
+      "Beispiel (5° East): QDR 090 → QDM 270, QTE 095, QUJ 275."
+     ],
+     "text": "Zwischen Hin- und Rückrichtung liegen immer 180 Grad. Zwischen rechtweisend und missweisend liegt die Variation. Die Merkregel lautet: Variation East, Magnetic Least. Variation West, Magnetic Best. Bei östlicher Variation ist der missweisende Wert also kleiner als der rechtweisende, bei westlicher größer.",
+     "fig": "variation"
+    }
+   },
+   {
+    "quiz": "QG-3"
+   },
+   {
+    "quiz": "QG-4"
+   },
+   {
+    "quiz": "QG-5"
+   },
+   {
+    "card": {
+     "title": "QTF, QGH und Peilklassen",
+     "points": [
+      "QTF: Standort aus der Kreuzpeilung mehrerer Stationen.",
+      "QGH: Anflugverfahren durch die Wolken mit Hilfe von Peilungen.",
+      "Peilklasse A: ±2°, B: ±5°, C: ±10°.",
+      "Klasse D: schlechter als Klasse C."
+     ],
+     "text": "Mit einer einzelnen Peilung kennst du nur eine Richtung. Peilen mehrere Stationen gleichzeitig, schneiden sich die Linien an deinem Standort, das ist die QTF. Beim QGH führt dich die Bodenstelle anhand fortlaufender Peilungen im Sinkflug zum Platz. Wie genau eine Peilung ist, gibt die Peilklasse an.",
+     "fig": "kreuzpeilung"
+    }
+   },
+   {
+    "quiz": "QG-6"
+   },
+   {
+    "quiz": "QG-7"
+   },
+   {
+    "card": {
+     "title": "QNH, QFE, QNE und QFF",
+     "fig": "qnh",
+     "tip": "Prüfungsfalle: QNH ist nicht QFF.",
+     "trainer": "qcodes",
+     "points": [
+      "QNH: Anzeige ist die Höhe über MSL (Altitude).",
+      "QFE: Anzeige ist die Höhe über dem Platz bzw. der Schwelle (Height).",
+      "QNE: Standard 1013,25 hPa, Anzeige ist die Druckhöhe (Flugfläche).",
+      "QFF: mit tatsächlicher Temperatur auf MSL reduziert, nur für die Meteorologie."
+     ],
+     "text": "Der Höhenmesser misst Druck. Welche Höhe er anzeigt, hängt vom eingestellten Bezugsdruck ab. Das QNH ist mit den Annahmen der Standardatmosphäre auf Meereshöhe bezogen, das QFF mit der tatsächlichen Temperatur. Liegt der Platz auf Meereshöhe, sind QNH, QFE und QFF gleich, sonst weichen QNH und QFF in der Regel voneinander ab. QNE nennt man im Sprachgebrauch die Standardeinstellung. Streng nach dem Q-Schlüssel ist damit die Anzeige gemeint, die ein so eingestellter Höhenmesser bei der Landung hätte."
+    }
+   },
+   {
+    "quiz": "QG-8"
+   },
+   {
+    "quiz": "QG-9"
+   }
+  ]
+ }
+]

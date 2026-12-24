@@ -1,0 +1,13 @@
+partdown 2
+part "Blattbolzen" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#e4e9f0"
+  bought
+  sketch shank_plan on xy { shank = circle(d: 10) }
+  shank = extrude(shank_plan, 42, both: true)
+  sketch head_plan on xy(17) { heads = ngon(6, across: 15) }
+  heads = extrude(head_plan, 6)
+  nuts = extrude(head_plan, 6, from: -40)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

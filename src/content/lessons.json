@@ -1,0 +1,199 @@
+[
+ {
+  "s": "010",
+  "t": "Grundlagen und Lizenzen",
+  "points": [
+   "Die ICAO wurde durch das Abkommen von Chicago (1944) geschaffen. Ihre Anhänge (Annexes) enthalten Standards und Empfehlungen.",
+   "In der EU regelt VO (EU) 1178/2011 (Part-FCL, Part-MED) die Lizenzen. Die Luftverkehrsregeln stehen in SERA, VO (EU) 923/2012.",
+   "CPL(H): Mindestalter 18, Medical Klasse 1. ATPL(H): Mindestalter 21.",
+   "PIC-Zeit und Berechtigungen (z. B. Type Rating) sind bei Hubschraubern musterbezogen."
+  ]
+ },
+ {
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "points": [
+   "VFR-Mindestwerte in E oberhalb 3000 ft AMSL bzw. 1000 ft AGL: 5 km Flugsicht, 1500 m horizontal und 1000 ft vertikal von Wolken (ab FL100 8 km Sicht).",
+   "Ausweichregeln: Frontal beide nach rechts. Bei kreuzenden Kursen hat Vorrang, wer von rechts kommt. Überholt wird rechts.",
+   "Mindestflughöhe VFR: über dicht besiedeltem Gebiet 1000 ft über dem höchsten Hindernis im Umkreis von 600 m, sonst 500 ft.",
+   "Hubschrauber dürfen mit Genehmigung bzw. in Class G niedrigere Sichtwerte nutzen."
+  ]
+ },
+ {
+  "s": "021",
+  "t": "Rotorsystem",
+  "points": [
+   "Vollgelenkige Rotoren haben Schlag-, Schwenk- und Blattverstellgelenk.",
+   "Halbstarre (teetering) Rotoren: zwei Blätter, gemeinsames Schlaggelenk (Wippe). Gefahr von Mast Bumping bei niedrigem g.",
+   "Gelenklose/lagerlose Rotoren nehmen Schlagen und Schwenken durch elastische Verformung auf.",
+   "Die Taumelscheibe überträgt kollektive und zyklische Steuereingaben vom ruhenden auf das rotierende System.",
+   "Der Freilauf trennt den Rotor bei Triebwerksausfall vom Triebwerk und ermöglicht Autorotation."
+  ]
+ },
+ {
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "points": [
+   "Turbinenhubschrauber nutzen meist Freiturbinen: Gaserzeuger (N1) und Arbeitsturbine (N2) sind nur gasdynamisch gekoppelt.",
+   "Startgrenzen: TOT/ITT beachten. Ein Hot Start ist zu viel Kraftstoff bei zu wenig Drehzahl/Luft.",
+   "Kolbentriebwerk: Vergaservereisung ist auch bei +20 °C und hoher Feuchte möglich.",
+   "AVGAS 100LL ist blau, Jet A-1 farblos bis strohfarben."
+  ]
+ },
+ {
+  "s": "022",
+  "t": "Druckinstrumente",
+  "points": [
+   "Fahrtmesser: Differenz aus Gesamtdruck (Pitot) und statischem Druck.",
+   "Höhenmesser und Variometer nutzen nur den statischen Druck.",
+   "QNH: Höhe über MSL. QFE: Höhe über dem Platz. 1013,25 hPa: Flugfläche.",
+   "Von Hoch nach Tief oder ins Kalte: die wahre Höhe ist geringer als die angezeigte („From high to low, look out below“).",
+   "Reihenfolge der Geschwindigkeiten: IAS → CAS (Einbaufehler) → EAS (Kompressibilität) → TAS (Dichte)."
+  ]
+ },
+ {
+  "s": "022",
+  "t": "Kreisel und Kompass",
+  "points": [
+   "Kreisel zeigen Raumstabilität und Präzession.",
+   "Wendezeiger: Drehrate. Künstlicher Horizont: Fluglage. Kurskreisel muss regelmäßig mit dem Kompass verglichen werden.",
+   "Standardkurve (rate one): 3°/s, also 360° in 2 Minuten.",
+   "Kompassdrehfehler (Nordhalbkugel): beim Eindrehen auf Nord früher ausleiten (hinterhereilen), auf Süd später."
+  ]
+ },
+ {
+  "s": "031",
+  "t": "Grundlagen",
+  "points": [
+   "Moment = Masse × Hebelarm (ab Bezugsebene). Schwerpunkt = Summe der Momente / Gesamtmasse.",
+   "Hubschrauber haben oft auch eine seitliche Schwerpunktgrenze.",
+   "Schwerpunkt zu weit vorne: Steuerweg nach hinten kann nicht reichen. Zu weit hinten: Steuerweg nach vorne reicht nicht, Höchstgeschwindigkeit begrenzt.",
+   "Basic Empty Mass + Zuladung + Kraftstoff = Abflugmasse."
+  ]
+ },
+ {
+  "s": "033",
+  "t": "Treibstoff und Zeit",
+  "points": [
+   "Flugzeit = Distanz / Groundspeed. Kraftstoff = Zeit × Verbrauch + Reserven.",
+   "Endreserve für Hubschrauber unter VFR (CAT): 20 Minuten bei Best-Range-Speed, mit IFR 30 Minuten. Die gültigen Werte stehen im Betriebshandbuch.",
+   "NOTAM, METAR, TAF, SIGMET und Wetterkarten gehören zur Flugvorbereitung."
+  ]
+ },
+ {
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "points": [
+   "Dichtehöhe steigt mit Höhe, Temperatur und (gering) Feuchte. Leistung und Auftrieb sinken.",
+   "Schweben im Bodeneffekt (IGE) braucht weniger Leistung als außerhalb (OGE).",
+   "Die Leistung im Vorwärtsflug ist bei Vy (bestes Steigen, größte Flugdauer) minimal. Best Range ist schneller.",
+   "Das H/V-Diagramm (Dead Man’s Curve) zeigt Höhen-/Geschwindigkeitsbereiche, aus denen eine sichere Autorotation nicht gewährleistet ist.",
+   "CAT-Leistungsklassen 1, 2, 3: PC1 kann bei Triebwerksausfall immer sicher abbrechen oder weiterfliegen."
+  ]
+ },
+ {
+  "s": "040",
+  "t": "Physiologie",
+  "points": [
+   "Hypoxie: oft unbemerkt, mit Euphorie und nachlassendem Urteilsvermögen. Ab etwa 10 000 ft relevant, nachts früher.",
+   "Hyperventilation senkt CO2. Kribbeln und Schwindel sind typisch.",
+   "Nach Tauchen mit Gerät: mindestens 12 h warten, nach Dekompressionstauchgängen 24 h.",
+   "Kohlenmonoxid bindet stärker an Hämoglobin als Sauerstoff.",
+   "Räumliche Desorientierung: den Instrumenten trauen, nicht dem Gleichgewichtssinn."
+  ]
+ },
+ {
+  "s": "040",
+  "t": "Psychologie und CRM",
+  "points": [
+   "TEM: Threats erkennen, Errors managen, unerwünschte Flugzustände vermeiden.",
+   "Gefährliche Einstellungen: Anti-Autorität, Impulsivität, Unverwundbarkeit, Macho, Resignation.",
+   "Get-home-itis (Plan Continuation Bias) ist eine häufige Unfallursache."
+  ]
+ },
+ {
+  "s": "050",
+  "t": "Atmosphäre",
+  "points": [
+   "ISA auf MSL: 15 °C, 1013,25 hPa, Dichte 1,225 kg/m³.",
+   "Temperaturgradient ISA: 1,98 °C (≈2 °C) je 1000 ft bis zur Tropopause (ca. 36 000 ft).",
+   "Trockenadiabatisch 1 °C/100 m, feuchtadiabatisch im Mittel 0,6 °C/100 m.",
+   "Faustformel Wolkenbasis: (Temperatur − Taupunkt) × 400 ft."
+  ]
+ },
+ {
+  "s": "050",
+  "t": "Fronten, Wind und Gefahren",
+  "points": [
+   "Kaltfront: steile Front, Quellwolken, Schauer, Böen, Windsprung. Warmfront: flach, Schichtwolken, Dauerregen.",
+   "Nordhalbkugel: Wind um das Hoch im Uhrzeigersinn, um das Tief dagegen.",
+   "Nebelarten: Strahlungsnebel (klare, windschwache Nacht), Advektionsnebel (feuchtwarme Luft über kalten Untergrund).",
+   "Gewitter: Aufbau-, Reife-, Zerfallsstadium.",
+   "METAR: aktuelle Beobachtung. TAF: Vorhersage. CAVOK: Sicht ≥10 km, keine Wolken unter 5000 ft bzw. MSA, kein CB/TCU, keine signifikanten Wettererscheinungen."
+  ]
+ },
+ {
+  "s": "061",
+  "t": "Grundlagen",
+  "points": [
+   "1 NM = 1,852 km = 1 Bogenminute auf einem Großkreis (Breite).",
+   "TC ± WCA = TH; TH ∓ VAR = MH (East is least, West is best); MH ∓ DEV = CH.",
+   "1-in-60: 1 NM Ablage nach 60 NM entspricht 1°.",
+   "Zeit: 15° Länge = 1 Stunde."
+  ]
+ },
+ {
+  "s": "062",
+  "t": "Funknavigation",
+  "points": [
+   "VOR: 108,00–117,95 MHz, Radiale sind missweisende Richtungen VON der Station.",
+   "NDB/ADF: Lang-/Mittelwelle, störanfällig (Nacht-, Küsten-, Gewittereffekt).",
+   "DME: Schrägentfernung im UHF-Bereich.",
+   "GNSS: mindestens 4 Satelliten für 3D-Position. RAIM braucht mindestens 5.",
+   "QDM: missweisende Peilung ZUR Station. QDR: missweisende Peilung VON der Station."
+  ]
+ },
+ {
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "points": [
+   "Außenlandung: Windrichtung, Größe, Hangneigung, Hindernisse, Oberfläche prüfen.",
+   "Brownout/Whiteout: Verlust der Außenreferenz durch aufgewirbelten Staub oder Schnee.",
+   "Wirbelschleppen: beim Abheben großer Flugzeuge entstehen Randwirbel, die sinken und mit dem Wind driften. Auch Hubschrauber erzeugen starke Wirbel.",
+   "ELT: 406 MHz (Satellit), zusätzlich 121,5 MHz als Peilsignal."
+  ]
+ },
+ {
+  "s": "082",
+  "t": "Aerodynamik des Rotors",
+  "points": [
+   "Auftrieb entsteht wie am Tragflügel; der Anstellwinkel hängt von Einstellwinkel und Zuströmrichtung ab.",
+   "Dissymmetry of lift: Im Vorwärtsflug hat das vorlaufende Blatt höhere Anströmgeschwindigkeit. Ausgleich durch Schlagen und zyklische Verstellung.",
+   "Rückströmung und Strömungsabriss am rücklaufenden Blatt begrenzen VNE.",
+   "Effective Translational Lift: ab ca. 16–24 kt sinkt der Leistungsbedarf deutlich.",
+   "Coriolis: Schlägt ein Blatt nach oben, rückt sein Schwerpunkt zur Achse und es will beschleunigen (Schwenkbewegung)."
+  ]
+ },
+ {
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "points": [
+   "Vortex Ring State: Sinkflug mit mehr als ca. 300 ft/min, wenig Vorwärtsfahrt, Leistung anliegend. Ausleiten: Fahrt aufnehmen (klassisch) oder Vuichard-Technik.",
+   "Autorotation: Luft strömt von unten durch den Rotor. Collective sofort senken, Drehzahl im grünen Bereich halten.",
+   "LTE (Loss of Tail Rotor Effectiveness): v. a. bei niedriger Fahrt, hoher Leistung und ungünstiger Windrichtung.",
+   "Low-g beim Zweiblattrotor: zuerst sanft Cyclic nach hinten, erst dann querkorrigieren.",
+   "Bodenresonanz: vollgelenkige Rotoren. Bei Rotordrehzahl abheben, sonst Leistung weg und Rotor bremsen.",
+   "Dynamic Rollover: Kippen um eine Kufe. Abhilfe: Collective sanft senken."
+  ]
+ },
+ {
+  "s": "090",
+  "t": "Sprechfunk",
+  "points": [
+   "Rangfolge: Notmeldung (MAYDAY) vor Dringlichkeitsmeldung (PAN PAN) vor Peilfunk, Flugsicherheits-, Wetter- und Flugbetriebsmeldungen.",
+   "Verständlichkeit: 1 (unverständlich) bis 5 (ausgezeichnet).",
+   "Freigaben, Pisten, QNH, Transpondercode und Frequenzen sind zurückzulesen.",
+   "WILCO: werde befolgen. ROGER: Meldung erhalten (keine Zustimmung). AFFIRM: ja."
+  ]
+ }
+]

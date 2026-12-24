@@ -1,0 +1,16 @@
+partdown 2
+assembly "Halbstarrer Rotorkopf" {
+  use querbolzen = part("querbolzen.part")
+  use nabe = part("nabe.part")
+  use nut = part("mastmutter.part")
+  use arm_a = assembly("arm.asm")
+  use arm_b = assembly("arm.asm")
+  use swash = part("drehscheibe.part")
+  use links = part("pitch_link.part", copies: 2)
+  joint teeter = revolute(querbolzen.teeter, nabe.teeter, same_way: true, limit: -10..10 deg, at: 0 deg)
+  joint nut_fit = fixed(querbolzen.o, nut.o, same_way: true, offset_a: place(origin: [0, 0, -7], z: [0, 0, 1], x: [1, 0, 0]))
+  joint arm_fit_a = fixed(nabe.arm[0], arm_a.zapfen.ax, same_way: true)
+  joint arm_fit_b = fixed(nabe.arm[1], arm_b.zapfen.ax, same_way: true)
+  joint swash_fit = fixed(querbolzen.o, swash.center, same_way: true, offset_a: place(origin: [0, 0, -175], z: [0, 0, 1], x: [1, 0, 0]))
+  joint link_fit = fixed(swash.links, links.bottom, same_way: true)
+}

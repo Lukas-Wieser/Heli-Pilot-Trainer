@@ -1,0 +1,73 @@
+[
+ {
+  "title": "Vom Steuerknüppel zum Blatt",
+  "points": [
+   "Der Pilot steuert in einem stehenden System, die Blätter drehen sich. Die Taumelscheibe verbindet beide.",
+   "Orange steht still, Türkis dreht mit dem Rotor.",
+   "Drehe das Modell und tippe Bauteile an."
+  ]
+ },
+ {
+  "title": "Zwei Scheiben, eine Einheit",
+  "points": [
+   "Die stehende Scheibe wird von der Verdrehsicherung festgehalten, die drehende vom Mitnehmer mitgenommen.",
+   "Beide sitzen auf einer Kugel am Mast. Sie kippen und gleiten immer gemeinsam.",
+   "Pitch Links führen von der drehenden Scheibe zu den Blattverstellhebeln."
+  ]
+ },
+ {
+  "title": "Eine Wippe für beide Blätter",
+  "points": [
+   "Der halbstarre Rotor hat zwei Blätter. Ihre Nabe kippt um ein gemeinsames Schlaggelenk auf dem Mast: Geht ein Blatt hoch, geht das andere runter.",
+   "Die Nabe hängt unter dem Schlaggelenk. Das verhindert weitgehend die Unwucht, die beim Schlagen sonst entstünde.",
+   "Ein eigenes Schwenkgelenk gibt es nicht. Kräfte in der Drehebene nehmen die Blätter durch Biegen auf.",
+   "Anschläge begrenzen das Kippen. Schlagen sie im Flug gegen den Mast, kann er brechen (Mast Bumping)."
+  ]
+ },
+ {
+  "title": "Der Blattgriff im Schnitt",
+  "points": [
+   "Der blaue Blattgriff dreht sich auf zwei Lagern um den hohlen Zapfen der Nabe.",
+   "Das grüne Zug-Torsions-Element im Inneren hält das Blatt gegen die Fliehkraft und verdreht sich beim Verstellen.",
+   "Der Pitch Link bewegt den Griff über den Blattverstellhebel."
+  ]
+ },
+ {
+  "title": "Collective: alle Blätter gleich",
+  "points": [
+   "Collective ziehen verschiebt hier die ganze Taumelscheibe nach oben.",
+   "Beide Pitch Links heben ihren Hebel gleich weit. Der Einstellwinkel wächst an jeder Stelle des Umlaufs um denselben Betrag."
+  ]
+ },
+ {
+  "title": "Cyclic: je nach Umlaufposition",
+  "points": [
+   "Stick nach vorn kippt die Taumelscheibe. Der Pitch Link fährt bei jedem Umlauf einmal hoch und einmal runter.",
+   "Der Einstellwinkel ändert sich damit während des Umlaufs. Der Farbring zeigt, wo er groß (orange) und wo er klein (blau) ist."
+  ]
+ },
+ {
+  "title": "Die Wirkung kommt 90° später",
+  "points": [
+   "Der Rotor dreht hier von oben gesehen gegen den Uhrzeigersinn. Bei Stick vorn ist der Einstellwinkel links am größten und rechts am kleinsten.",
+   "Am höchsten steht das Blatt erst 90° später, also hinten, am tiefsten vorn. Die Rotorebene kippt nach vorn.",
+   "Das Diagramm zeigt denselben Versatz als zwei verschobene Kurven."
+  ]
+ },
+ {
+  "title": "Andere Drehrichtung",
+  "points": [
+   "Dreht der Rotor im Uhrzeigersinn, tauschen die Seiten: Bei Stick vorn ist der Einstellwinkel jetzt rechts am größten.",
+   "Der höchste Punkt bleibt hinten. Der Pilot steuert also gleich."
+  ]
+ },
+ {
+  "title": "Was das Modell vereinfacht",
+  "points": [
+   "Gezeigt ist ein halbstarrer Zweiblattrotor im Schweben. Bei ihm beträgt der Versatz 90°.",
+   "Liegen die Schlaggelenke außerhalb der Mastmitte, sind es etwas weniger, bei gelenklosen Rotoren etwa 75 bis 80°.",
+   "Wie die Taumelscheibe zur Rotorebene steht, hängt von der Anordnung der Blattverstellhebel ab. Hier laufen beide parallel.",
+   "Fahrtwind, Schwenken und Blattverwindung fehlen. Maße und Drehzahl sind nicht maßstäblich."
+  ]
+ }
+]

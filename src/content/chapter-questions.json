@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "L-met1-1",
+  "s": "050",
+  "t": "Die Atmosphäre",
+  "q": "Wie hoch ist der Sauerstoffanteil der Luft in 18 000 ft?",
+  "a": [
+   "Etwa 21 %",
+   "Etwa 10 %",
+   "Etwa 5 %",
+   "Etwa 30 %"
+  ],
+  "e": "Der Anteil bleibt gleich, nur der Partialdruck sinkt."
+ },
+ {
+  "id": "L-met1-2",
+  "s": "050",
+  "t": "Die Atmosphäre",
+  "q": "Wo liegt die Tropopause am höchsten?",
+  "a": [
+   "Über dem Äquator",
+   "Über den Polen",
+   "Über den mittleren Breiten",
+   "Überall gleich hoch"
+  ],
+  "e": "Warme Luft dehnt die Troposphäre aus."
+ },
+ {
+  "id": "L-met2-3",
+  "s": "050",
+  "t": "Luftdruck und Höhenmessung",
+  "q": "In welcher Höhe ist der Luftdruck etwa halb so groß wie am Boden?",
+  "a": [
+   "Etwa 5500 m (18 000 ft)",
+   "Etwa 2000 m",
+   "Etwa 11 000 m",
+   "Etwa 1000 m"
+  ],
+  "e": "Halbierung alle ca. 5500 m."
+ },
+ {
+  "id": "L-met2-4",
+  "s": "050",
+  "t": "Luftdruck und Höhenmessung",
+  "q": "Wie groß ist die barometrische Höhenstufe in Bodennähe?",
+  "a": [
+   "Etwa 27 ft je hPa",
+   "Etwa 100 ft je hPa",
+   "Etwa 8 ft je hPa",
+   "Etwa 3 ft je hPa"
+  ],
+  "e": "Ca. 8 m bzw. 27 ft."
+ },
+ {
+  "id": "L-met3-5",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Die Luft kühlt ab, der Wasserdampfgehalt bleibt gleich. Die relative Feuchte …",
+  "a": [
+   "steigt",
+   "sinkt",
+   "bleibt gleich",
+   "wird null"
+  ],
+  "e": "Kalte Luft kann weniger aufnehmen."
+ },
+ {
+  "id": "L-met3-6",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Warum ist der feuchtadiabatische Gradient kleiner als der trockene?",
+  "a": [
+   "Bei der Kondensation wird Wärme frei",
+   "Feuchte Luft ist schwerer",
+   "Wasser verdunstet und kühlt",
+   "Der Druck fällt langsamer"
+  ],
+  "e": "Latente Wärme."
+ },
+ {
+  "id": "L-met3-7",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Was bewirkt eine Inversion?",
+  "a": [
+   "Sie bremst Aufwinde und hält Dunst darunter fest",
+   "Sie verstärkt die Thermik",
+   "Sie erzeugt immer Gewitter",
+   "Sie erhöht die Sicht am Boden"
+  ],
+  "e": "Sehr stabile Schichtung."
+ },
+ {
+  "id": "L-met3-8",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Welche Wolke bringt typischerweise Dauerniederschlag?",
+  "a": [
+   "Nimbostratus",
+   "Cirrocumulus",
+   "Cumulus humilis",
+   "Altocumulus"
+  ],
+  "e": "Ns: dick, grau, geschichtet."
+ },
+ {
+  "id": "L-met3-9",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Welche Wolken bestehen aus Eiskristallen?",
+  "a": [
+   "Cirrus und Cirrostratus (Ci, Cs)",
+   "Stratus",
+   "Cumulus humilis",
+   "Stratocumulus"
+  ],
+  "e": "Hohe Wolken."
+ },
+ {
+  "id": "L-met3-10",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Welche Wolke erzeugt häufig einen Halo um die Sonne?",
+  "a": [
+   "Cirrostratus",
+   "Altostratus",
+   "Nimbostratus",
+   "Stratus"
+  ],
+  "e": "Cirrostratus ist ein durchscheinender Eisschleier. Altostratus zeigt keinen Halo."
+ },
+ {
+  "id": "L-met3-11",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Du siehst die Sonne nur schwach wie durch Mattglas, ohne Halo. Welche Wolke ist das?",
+  "a": [
+   "Altostratus",
+   "Cirrostratus",
+   "Cumulus",
+   "Cirrocumulus"
+  ],
+  "e": "Altostratus: graue oder bläuliche Schicht, stellenweise dünn genug, um die Sonne zu erahnen."
+ },
+ {
+  "id": "L-met4-10",
+  "s": "050",
+  "t": "Wind",
+  "q": "Du steigst aus der Reibungsschicht (NH). Der Wind …",
+  "a": [
+   "wird stärker und dreht nach rechts",
+   "wird schwächer und dreht nach links",
+   "bleibt gleich",
+   "wird stärker und dreht nach links"
+  ],
+  "e": "Weniger Reibung, mehr Coriolis: Rechtsdrehung."
+ },
+ {
+  "id": "L-met4-11",
+  "s": "050",
+  "t": "Wind",
+  "q": "Woher weht der Wind am Nachmittag an der Küste typischerweise?",
+  "a": [
+   "Vom Meer zum Land",
+   "Vom Land zum Meer",
+   "Parallel zur Küste nach Süden",
+   "Es ist immer windstill"
+  ],
+  "e": "Seewind."
+ },
+ {
+  "id": "L-met4-12",
+  "s": "050",
+  "t": "Wind",
+  "q": "Ein katabatischer Wind ist …",
+  "a": [
+   "abfließende Kaltluft, typisch nachts",
+   "aufsteigende Warmluft am Hang",
+   "ein Höhenwind im Jetstream",
+   "ein Seewind"
+  ],
+  "e": "Kata = hinab."
+ },
+ {
+  "id": "L-met5-13",
+  "s": "050",
+  "t": "Fronten",
+  "q": "Wie verhält sich der Luftdruck vor einer Warmfront?",
+  "a": [
+   "Er fällt",
+   "Er steigt",
+   "Er bleibt konstant",
+   "Er springt nach oben"
+  ],
+  "e": "Fallend vor der Warmfront, steigend nach der Kaltfront."
+ },
+ {
+  "id": "L-met5-14",
+  "s": "050",
+  "t": "Fronten",
+  "q": "Welche Wolkenfolge kündigt eine Warmfront an?",
+  "a": [
+   "Ci, Cs, As, Ns",
+   "Cu, Cb, Ci, Cu",
+   "St, Cu, Cb, Ns",
+   "Ac, Cu, Cb, Ci"
+  ],
+  "e": "Die Bewölkung sinkt ab und verdichtet sich."
+ },
+ {
+  "id": "L-met5-15",
+  "s": "050",
+  "t": "Fronten",
+  "q": "Wie entsteht eine Okklusion?",
+  "a": [
+   "Die Kaltfront holt die Warmfront ein",
+   "Die Warmfront holt die Kaltfront ein",
+   "Zwei Hochs verschmelzen",
+   "Eine Front bleibt stationär"
+  ],
+  "e": "Kaltfronten ziehen schneller."
+ },
+ {
+  "id": "L-met6-16",
+  "s": "050",
+  "t": "Gefahren: Nebel, Föhn, Gewitter",
+  "q": "Warum ist die Föhnluft im Lee wärmer als im Luv auf gleicher Höhe?",
+  "a": [
+   "Aufstieg teils mit 0,6, Abstieg mit 1 °C je 100 m",
+   "Die Sonne scheint nur im Lee",
+   "Reibung am Berg erwärmt",
+   "Der Druck ist im Lee höher"
+  ],
+  "e": "Die Kondensationswärme bleibt in der Luft."
+ },
+ {
+  "id": "L-met6-17",
+  "s": "050",
+  "t": "Gefahren: Nebel, Föhn, Gewitter",
+  "q": "Wo ist bei Leewellen die stärkste Turbulenz zu erwarten?",
+  "a": [
+   "Im Rotorbereich unter den Wellen",
+   "Oberhalb der Linsenwolken",
+   "Weit im Luv",
+   "Überall gleich"
+  ],
+  "e": "Rotoren."
+ },
+ {
+  "id": "L-poh1-18",
+  "s": "082",
+  "t": "Auftrieb am Rotor",
+  "q": "Wie erzeugt ein Hubschrauber im Vorwärtsflug Vortrieb?",
+  "a": [
+   "Durch Neigen der Rotorscheibe nach vorne",
+   "Durch den Heckrotor",
+   "Durch den Rumpf",
+   "Durch höhere Heckrotordrehzahl"
+  ],
+  "e": "Der Schubvektor bekommt eine Komponente nach vorne."
+ },
+ {
+  "id": "L-poh1-19",
+  "s": "082",
+  "t": "Auftrieb am Rotor",
+  "q": "Induzierte Geschwindigkeit nimmt zu, Einstellwinkel bleibt gleich. Der Anstellwinkel …",
+  "a": [
+   "wird kleiner",
+   "wird größer",
+   "bleibt gleich",
+   "wird gleich dem Einstellwinkel"
+  ],
+  "e": "Die Anströmung kommt steiler von oben."
+ },
+ {
+  "id": "L-poh2-20",
+  "s": "082",
+  "t": "Steuerung",
+  "q": "Um wie viel Grad etwa folgt die Schlagbewegung der zyklischen Eingabe nach?",
+  "a": [
+   "90°",
+   "0°",
+   "45°",
+   "180°"
+  ],
+  "e": "Phasenverschiebung."
+ },
+ {
+  "id": "L-poh4-21",
+  "s": "082",
+  "t": "Autorotation",
+  "q": "Woher kommt die Energie, die den Rotor in der Autorotation antreibt?",
+  "a": [
+   "Aus der Höhe: Luft strömt beim Sinken von unten durch",
+   "Aus der Batterie",
+   "Vom Heckrotor",
+   "Aus der Hydraulik"
+  ],
+  "e": "Lageenergie wird umgesetzt."
+ },
+ {
+  "id": "L-poh5-22",
+  "s": "082",
+  "t": "Gefährliche Flugzustände",
+  "q": "Wann ist LTE am wahrscheinlichsten?",
+  "a": [
+   "Langsam, hohe Leistung, ungünstiger Wind",
+   "Schneller Reiseflug",
+   "Autorotation",
+   "Am Boden mit Leerlauf"
+  ],
+  "e": "Der Heckrotor arbeitet am Limit."
+ },
+ {
+  "id": "M-kopf-1",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Welches Bauteil überträgt die Bewegung der drehenden Taumelscheibe auf den Blattverstellhebel?",
+  "a": [
+   "Pitch Link",
+   "Mitnehmer",
+   "Verdrehsicherung",
+   "Rotormast"
+  ],
+  "e": "Der Pitch Link ist die Stange zwischen drehender Taumelscheibe und Blattverstellhebel (Pitch Horn). Der Mitnehmer dreht die Scheibe nur mit."
+ },
+ {
+  "id": "M-kopf-2",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Was macht die Taumelscheibe, wenn nur der Collective bewegt wird?",
+  "a": [
+   "Sie verschiebt sich als Ganzes entlang des Mastes",
+   "Sie kippt nach vorn",
+   "Sie kippt zur Seite",
+   "Sie dreht sich schneller"
+  ],
+  "e": "Dadurch ändern alle Blätter ihren Einstellwinkel gleich. Gekippt wird sie durch den Cyclic."
+ },
+ {
+  "id": "M-kopf-3",
+  "s": "082",
+  "t": "Steuerung",
+  "q": "Schweben, Rotor von oben gesehen gegen den Uhrzeigersinn, Stick nach vorn: Wo ist der Einstellwinkel des Blattes am größten?",
+  "a": [
+   "Links",
+   "Rechts",
+   "Vorn",
+   "Hinten"
+  ],
+  "e": "Die Wirkung kommt rund 90° später: größter Einstellwinkel links, höchster Blattpunkt hinten. Die Rotorebene kippt nach vorn."
+ },
+ {
+  "id": "M-kopf-4",
+  "s": "082",
+  "t": "Steuerung",
+  "q": "Schweben, Rotor von oben gesehen im Uhrzeigersinn, Stick nach vorn: Wo ist der Einstellwinkel des Blattes am größten?",
+  "a": [
+   "Rechts",
+   "Links",
+   "Vorn",
+   "Hinten"
+  ],
+  "e": "Bei umgekehrter Drehrichtung tauschen die Seiten. Der höchste Blattpunkt liegt weiterhin hinten."
+ },
+ {
+  "id": "M-voll-1",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Welches Gelenk erlaubt dem Blatt die Bewegung nach oben und unten?",
+  "a": [
+   "Schlaggelenk",
+   "Schwenkgelenk",
+   "Blattverstelllager",
+   "Schwenkdämpfer"
+  ],
+  "e": "Das Schlaggelenk hat einen waagrechten Bolzen. Am senkrechten Bolzen des Schwenkgelenks eilt das Blatt vor und nach."
+ },
+ {
+  "id": "M-voll-2",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Welches Bauteil hält in diesem Rotorkopf das Blatt gegen die Fliehkraft und lässt sich dabei verdrehen?",
+  "a": [
+   "Zug-Torsions-Element",
+   "Pitch Link",
+   "Schwenkdämpfer",
+   "Blattverstellhebel"
+  ],
+  "e": "Das Zug-Torsions-Element ist zugfest, aber leicht verdrehbar. So bleibt das Blatt verstellbar."
+ },
+ {
+  "id": "M-voll-3",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Ein Blatt schlägt nach oben. Wozu neigt es dabei in der Drehebene?",
+  "a": [
+   "Es eilt vor",
+   "Es eilt nach",
+   "Es bleibt ohne jede Neigung zum Schwenken",
+   "Es verkleinert sprunghaft die Rotordrehzahl"
+  ],
+  "e": "Der Schwerpunkt rückt näher an die Drehachse. Weil der Drehimpuls erhalten bleibt, will das Blatt schneller drehen."
+ },
+ {
+  "id": "M-voll-4",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Welche Bewegung bremst der Schwenkdämpfer?",
+  "a": [
+   "Vor- und Nacheilen des Blattes",
+   "Auf- und Abschlagen des Blattes",
+   "Verstellen des Einstellwinkels",
+   "Kippen der Taumelscheibe"
+  ],
+  "e": "Er sitzt zwischen Hülse und Blatt und dämpft die Bewegung um das Schwenkgelenk."
+ },
+ {
+  "id": "M-kopf-5",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Warum hängt die Nabe eines halbstarren Rotors oft unter dem Schlaggelenk?",
+  "a": [
+   "Damit beim Schlagen kaum Unwucht entsteht",
+   "Damit der Rotor schneller drehen kann",
+   "Damit kein Zug-Torsions-Element nötig ist",
+   "Damit beide Blätter gleichzeitig hochschlagen"
+  ],
+  "e": "Die tiefe Aufhängung (Underslinging) hält den Schwerpunkt der Blätter beim Schlagen nahe der Drehachse."
+ },
+ {
+  "id": "M-kopf-6",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Beim halbstarren Rotor schlägt der Anschlag der Nabe im Flug heftig gegen den Mast. Was droht?",
+  "a": [
+   "Mast beschädigt oder abgetrennt",
+   "Nur ein leichtes Rütteln ohne Folgen",
+   "Der Freilauf trennt das Triebwerk",
+   "Die Rotordrehzahl steigt schlagartig"
+  ],
+  "e": "Das ist Mast Bumping. Es muss unbedingt vermieden werden."
+ },
+ {
+  "id": "M-los-1",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Welches Bauteil umhüllt den Biegeträger und überträgt den Steuerwinkel auf das Blatt?",
+  "a": [
+   "Steuertüte",
+   "Pitch Link",
+   "Mitnehmer",
+   "Elastomerdämpfer"
+  ],
+  "e": "Die Steuertüte ist außen fest mit dem Blatt verbunden. Der Pitch Link dreht sie über den Blattverstellhebel."
+ },
+ {
+  "id": "M-los-2",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Wodurch kann das Blatt beim lagerlosen Rotor schlagen?",
+  "a": [
+   "Der Biegeträger biegt sich elastisch",
+   "Die Nabe kippt als Wippe",
+   "Ein Bolzen lässt das Blatt schwingen",
+   "Der Mast biegt sich mit"
+  ],
+  "e": "Der Biegeträger ist innen dünn und breit und gibt wie eine Blattfeder nach."
+ },
+ {
+  "id": "M-los-3",
+  "s": "082",
+  "t": "Steuerung",
+  "q": "Wie groß ist beim lagerlosen Rotor typisch der Versatz zwischen größtem Einstellwinkel und höchstem Blattpunkt?",
+  "a": [
+   "75 bis 80°",
+   "Genau 90°",
+   "Etwa 45°",
+   "Etwa 120°"
+  ],
+  "e": "Je weiter außen das wirkliche oder gedachte Schlaggelenk liegt, desto kleiner wird der Versatz. 90° gelten nur beim Gelenk in der Mastmitte."
+ },
+ {
+  "id": "M-los-4",
+  "s": "021",
+  "t": "Rotorkopf",
+  "q": "Was hat ein vollgelenkiger Rotorkopf, das einem lagerlosen fehlt?",
+  "a": [
+   "Gelenke und Lager zum Schlagen, Schwenken und Verstellen",
+   "Blattverstellhebel und Pitch Links",
+   "Eine Taumelscheibe",
+   "Dämpfer gegen das Schwenken"
+  ],
+  "e": "Beim lagerlosen Kopf übernimmt der Biegeträger diese Bewegungen. Taumelscheibe, Pitch Links und Dämpfer hat er auch."
+ },
+ {
+  "id": "wolke-cirrus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cirrus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Stratocumulus"
+  ],
+  "e": "Cirrus: zarte weiße Fasern, Flecken oder schmale Bänder.",
+  "photo": "cirrus"
+ },
+ {
+  "id": "wolke-cirrocumulus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cirrocumulus",
+   "Stratocumulus",
+   "Cirrus",
+   "Altostratus"
+  ],
+  "e": "Cirrocumulus: dünne weiße Schicht aus sehr kleinen Körnern oder Rippeln, ohne Schatten.",
+  "photo": "cirrocumulus"
+ },
+ {
+  "id": "wolke-cirrostratus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cirrostratus",
+   "Altostratus",
+   "Stratus",
+   "Cirrocumulus"
+  ],
+  "e": "Der Ring um die Sonne ist ein Halo. Er ist typisch für den durchscheinenden Schleier des Cirrostratus, Altostratus zeigt keinen.",
+  "photo": "cirrostratus"
+ },
+ {
+  "id": "wolke-altocumulus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Altocumulus",
+   "Cirrocumulus",
+   "Cumulus",
+   "Nimbostratus"
+  ],
+  "e": "Altocumulus: Schicht aus Ballen oder Walzen, meist mit schattigen Stellen.",
+  "photo": "altocumulus"
+ },
+ {
+  "id": "wolke-altostratus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Graue Schicht im mittleren Stockwerk, stellenweise heller, kein Halo. Welche Wolke ist das?",
+  "a": [
+   "Altostratus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Cumulus"
+  ],
+  "e": "Altostratus: graue oder bläuliche Schicht, stellenweise dünn genug, um die Sonne zu erahnen, ohne Halo.",
+  "photo": "altostratus"
+ },
+ {
+  "id": "wolke-nimbostratus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Nimbostratus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Cumulus"
+  ],
+  "e": "Nimbostratus: dunkelgraue Schicht mit anhaltendem Niederschlag, so dick, dass sie die Sonne verdeckt.",
+  "photo": "nimbostratus"
+ },
+ {
+  "id": "wolke-stratocumulus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Tiefe Schicht aus großen Ballen und Walzen. Welche Wolke ist das?",
+  "a": [
+   "Stratocumulus",
+   "Stratus",
+   "Cirrocumulus",
+   "Nimbostratus"
+  ],
+  "e": "Stratocumulus: graue oder weißliche Schicht aus Ballen und Walzen, fast immer mit dunklen Stellen.",
+  "photo": "stratocumulus"
+ },
+ {
+  "id": "wolke-stratus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Tiefe, einförmig graue Decke. Welche Wolke ist das?",
+  "a": [
+   "Stratus",
+   "Cumulus",
+   "Cirrostratus",
+   "Altocumulus"
+  ],
+  "e": "Stratus: meist graue Schicht mit recht einförmiger Untergrenze, aus der Sprühregen fallen kann.",
+  "photo": "stratus"
+ },
+ {
+  "id": "wolke-cumulus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cumulus",
+   "Stratus",
+   "Cirrus",
+   "Nimbostratus"
+  ],
+  "e": "Cumulus: dichte, einzelne Haufenwolke mit scharfen Umrissen und Quellkuppen, die Unterseite ist dunkler.",
+  "photo": "cumulus"
+ },
+ {
+  "id": "wolke-cumulonimbus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cumulonimbus",
+   "Nimbostratus",
+   "Stratocumulus",
+   "Cirrostratus"
+  ],
+  "e": "Cumulonimbus: mächtige, hoch reichende Wolke, deren oberer Teil sich oft als Amboss ausbreitet.",
+  "photo": "cumulonimbus"
+ },
+ {
+  "id": "wolke-lenticularis",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Sonderform siehst du hier?",
+  "a": [
+   "Lenticularis",
+   "Mamma",
+   "Amboss (Incus)",
+   "Uncinus"
+  ],
+  "e": "Lenticularis: Linsen- oder Mandelform mit klaren Umrissen, meist durch Gelände ausgelöst.",
+  "photo": "lenticularis"
+ },
+ {
+  "id": "wolke-mammatus",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Sonderform hängt hier an der Wolkenunterseite?",
+  "a": [
+   "Mamma",
+   "Lenticularis",
+   "Uncinus",
+   "Castellanus"
+  ],
+  "e": "Mamma: beutelförmige Ausstülpungen an der Unterseite einer Wolke, zum Beispiel eines Cumulonimbus.",
+  "photo": "mammatus"
+ },
+ {
+  "id": "L-hk-1",
+  "s": "010",
+  "t": "Halbkreisflugregel",
+  "q": "Welche VFR-Reiseflughöhe passt zum missweisenden Kurs über Grund 095°?",
+  "a": [
+   "7500 ft",
+   "6500 ft",
+   "7000 ft",
+   "8500 ft"
+  ],
+  "e": "000° bis 179°: ungerade Tausender plus 500 ft."
+ },
+ {
+  "id": "L-hk-2",
+  "s": "010",
+  "t": "Halbkreisflugregel",
+  "q": "Welche VFR-Reiseflughöhe passt zum missweisenden Kurs über Grund 180°?",
+  "a": [
+   "6500 ft",
+   "5500 ft",
+   "6000 ft",
+   "7500 ft"
+  ],
+  "e": "180° gehört schon zur westlichen Hälfte: gerade Tausender plus 500 ft."
+ },
+ {
+  "id": "L-hk-3",
+  "s": "010",
+  "t": "Halbkreisflugregel",
+  "q": "Welcher Kurs ist für die Halbkreisflugregel maßgebend?",
+  "a": [
+   "Der missweisende Kurs über Grund",
+   "Der rechtweisende Kurs über Grund",
+   "Der missweisende Steuerkurs",
+   "Der Kompasssteuerkurs"
+  ],
+  "e": "Die SERA-Tabelle der Reiseflughöhen ist nach dem missweisenden Kurs über Grund gegliedert."
+ },
+ {
+  "id": "L-hk-4",
+  "s": "010",
+  "t": "Halbkreisflugregel",
+  "q": "Rechtweisender Kurs 002°, Missweisung 5° Ost. Welche VFR-Reiseflughöhe passt?",
+  "a": [
+   "6500 ft",
+   "5500 ft",
+   "7500 ft",
+   "6000 ft"
+  ],
+  "e": "002° minus 5° sind missweisend 357°, also westliche Hälfte: gerade Tausender plus 500 ft."
+ },
+ {
+  "id": "L-hk-5",
+  "s": "010",
+  "t": "Halbkreisflugregel",
+  "q": "Ab wann gilt die Halbkreisflugregel für VFR-Flüge in Österreich?",
+  "a": [
+   "Bei mehr als 3000 ft über Grund oder Wasser",
+   "Bei mehr als 3000 ft über MSL",
+   "Erst über der Übergangshöhe von 10 000 ft",
+   "Bei mehr als 1000 ft über Grund"
+  ],
+  "e": "SERA.5005 (g) und AIP Austria: mehr als 900 m (3000 ft) über Grund oder Wasser."
+ },
+ {
+  "id": "L-hk-6",
+  "s": "010",
+  "t": "Halbkreisflugregel",
+  "q": "VFR-Reiseflug nach Osten über 10 000 ft MSL in Österreich: Was ist richtig?",
+  "a": [
+   "FL 115 mit 1013 hPa",
+   "FL 105 mit 1013 hPa",
+   "11 500 ft mit QNH",
+   "FL 110 mit 1013 hPa"
+  ],
+  "e": "Über der Übergangshöhe von 10 000 ft gilt 1013 hPa. Nach Osten passt FL 115, FL 105 gehört nach Westen, FL 110 ist eine IFR-Stufe."
+ },
+ {
+  "id": "QG-1",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "Welche Q-Gruppe gibt den missweisenden Kurs zur Station an?",
+  "a": [
+   "QDM",
+   "QDR",
+   "QUJ",
+   "QTE"
+  ],
+  "e": "QDM: missweisend und zur Station."
+ },
+ {
+  "id": "QG-2",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "Was bedeutet QTE?",
+  "a": [
+   "Rechtweisende Peilung von der Station",
+   "Rechtweisender Kurs zur Station",
+   "Missweisende Peilung von der Station",
+   "Missweisender Kurs zur Station"
+  ],
+  "e": "QTE passt zur Karte: rechtweisend, von der Station."
+ },
+ {
+  "id": "QG-3",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "QDR 090, Variation 5° East. Wie groß ist das QUJ?",
+  "a": [
+   "275°",
+   "265°",
+   "095°",
+   "270°"
+  ],
+  "e": "QTE = 090 + 5 = 095, QUJ = 095 + 180 = 275."
+ },
+ {
+  "id": "QG-4",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "QTE 200, Variation 10° West. Wie groß ist das QDM?",
+  "a": [
+   "030°",
+   "010°",
+   "210°",
+   "190°"
+  ],
+  "e": "QDR = 200 + 10 = 210, QDM = 210 − 180 = 030."
+ },
+ {
+  "id": "QG-5",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "QDM 310. Wie groß ist das QDR?",
+  "a": [
+   "130°",
+   "310°",
+   "230°",
+   "050°"
+  ],
+  "e": "QDR = QDM ± 180°, die Variation spielt keine Rolle."
+ },
+ {
+  "id": "QG-6",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "Du bekommst eine Peilung der Klasse B. Wie genau ist sie?",
+  "a": [
+   "±5°",
+   "±2°",
+   "±10°",
+   "±1°"
+  ],
+  "e": "A ±2°, B ±5°, C ±10°, D schlechter."
+ },
+ {
+  "id": "QG-7",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "Was erhältst du mit einer QTF?",
+  "a": [
+   "Deinen Standort aus mehreren Peilungen",
+   "Den rechtweisenden Kurs zur Station",
+   "Die Höhenmessereinstellung",
+   "Ein Anflugverfahren"
+  ],
+  "e": "QTF ist eine Standortangabe, meist aus einer Kreuzpeilung."
+ },
+ {
+  "id": "QG-8",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "Welche Einstellung lässt den Höhenmesser am Platz null anzeigen?",
+  "a": [
+   "QFE",
+   "QNH",
+   "QNE",
+   "QFF"
+  ],
+  "e": "QFE ist der Druck am Platz."
+ },
+ {
+  "id": "QG-9",
+  "s": "062",
+  "t": "Q-Gruppen",
+  "q": "Wodurch unterscheidet sich das QFF vom QNH?",
+  "a": [
+   "Es rechnet mit der tatsächlichen Temperatur",
+   "Es rechnet mit der Standardatmosphäre",
+   "Es bezieht sich auf die Platzhöhe statt auf MSL",
+   "Es ist immer 1013,25 hPa"
+  ],
+  "e": "Das QNH nutzt ISA-Annahmen, das QFF die tatsächliche Temperatur."
+ },
+ {
+  "id": "P-met7-1",
+  "s": "050",
+  "t": "METAR und TAF",
+  "q": "Was bedeutet 28012G24KT?",
+  "a": [
+   "Wind aus 280° mit 12 kt, Böen bis 24 kt",
+   "Wind nach 280° mit 12 kt, Böen bis 24 kt",
+   "Wind aus 280° mit 24 kt, Böen bis 12 kt",
+   "Wind aus 028° mit 12 kt in 2400 ft"
+  ],
+  "e": "Richtung, aus der der Wind kommt, dann Mittelwind, G und Spitzenböe."
+ },
+ {
+  "id": "P-met7-2",
+  "s": "050",
+  "t": "METAR und TAF",
+  "q": "Wie viel Himmel bedeckt die Angabe BKN?",
+  "a": [
+   "5 bis 7 Achtel",
+   "1 bis 2 Achtel",
+   "3 bis 4 Achtel",
+   "8 Achtel"
+  ],
+  "e": "BKN steht für broken: 5–7 Oktas."
+ },
+ {
+  "id": "P-met7-3",
+  "s": "050",
+  "t": "METAR und TAF",
+  "q": "Was kündigt die Gruppe TEMPO im TAF an?",
+  "a": [
+   "Zeitweise Änderungen von jeweils unter einer Stunde",
+   "Eine dauerhafte Änderung",
+   "Eine Änderung der Temperatur",
+   "Wetter mit 30 % Wahrscheinlichkeit"
+  ],
+  "e": "Dauerhaft wäre BECMG oder FM, die Wahrscheinlichkeit steht bei PROB."
+ },
+ {
+  "id": "P-met8-1",
+  "s": "050",
+  "t": "Sicht, Inversion und Vereisung",
+  "q": "Die Sicht beträgt 3000 m wegen feiner Wassertröpfchen. Welches Kürzel passt?",
+  "a": [
+   "BR",
+   "FG",
+   "HZ",
+   "FU"
+  ],
+  "e": "FG erst unter 1 km, HZ sind trockene Teilchen, FU ist Rauch."
+ },
+ {
+  "id": "P-met8-2",
+  "s": "050",
+  "t": "Sicht, Inversion und Vereisung",
+  "q": "Was ist bei einer Bodeninversion zu erwarten?",
+  "a": [
+   "Ruhige Luft mit schlechter Sicht unter der Schicht",
+   "Starke Thermik und gute Sicht",
+   "Kräftige Schauer",
+   "Temperaturabnahme von 1 °C je 100 m"
+  ],
+  "e": "Die stabile Schichtung unterbindet die Durchmischung."
+ },
+ {
+  "id": "P-met8-3",
+  "s": "050",
+  "t": "Sicht, Inversion und Vereisung",
+  "q": "Welches Eis entsteht aus großen unterkühlten Tropfen und ist glatt und durchsichtig?",
+  "a": [
+   "Klareis",
+   "Raueis",
+   "Reif",
+   "Graupel"
+  ],
+  "e": "Große Tropfen fließen vor dem Gefrieren auseinander."
+ },
+ {
+  "id": "P-k4-1",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Woran erkennt man beim Hubschrauber mit Kolbenmotor beginnende Vergaservereisung zuerst?",
+  "a": [
+   "Am sinkenden Ladedruck",
+   "An steigender Rotordrehzahl",
+   "An steigendem Öldruck",
+   "An sinkender Außentemperatur"
+  ],
+  "e": "Die Drehzahl fällt erst nach größerem Leistungsverlust."
+ },
+ {
+  "id": "P-k5-1",
+  "s": "022",
+  "t": "Druckinstrumente",
+  "q": "Der statische Anschluss ist verstopft. Was zeigt das Variometer?",
+  "a": [
+   "Dauerhaft null",
+   "Dauerhaft Steigen",
+   "Den wahren Wert verzögert",
+   "Die Fahrt"
+  ],
+  "e": "Ohne Änderung des statischen Drucks gibt es keine Anzeige."
+ },
+ {
+  "id": "P-k6-1",
+  "s": "022",
+  "t": "Kreisel und Kompass",
+  "q": "Nordhalbkugel, Kurs 090°: Was zeigt der Kompass beim Beschleunigen?",
+  "a": [
+   "Eine scheinbare Drehung Richtung Nord",
+   "Eine scheinbare Drehung Richtung Süd",
+   "Keinen Fehler",
+   "Eine Drehung um genau 30° nach Ost"
+  ],
+  "e": "ANDS: Accelerate North, Decelerate South."
+ },
+ {
+  "id": "P-k12-1",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "TH 120°, Variation 4° West. Wie groß ist MH?",
+  "a": [
+   "124°",
+   "116°",
+   "120°",
+   "128°"
+  ],
+  "e": "West is best: addieren."
+ },
+ {
+  "id": "P-k12-2",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "TAS 90 kt, Gegenwind 15 kt genau von vorn, Strecke 50 NM. Wie lange dauert der Flug?",
+  "a": [
+   "40 Minuten",
+   "33 Minuten",
+   "29 Minuten",
+   "45 Minuten"
+  ],
+  "e": "GS = 75 kt, 50 / 75 h = 40 min."
+ },
+ {
+  "id": "P-k7-1",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "800 kg haben den Schwerpunkt bei 2,50 m. 40 kg kommen bei 4,60 m dazu. Wo liegt der neue Schwerpunkt?",
+  "a": [
+   "2,60 m",
+   "2,55 m",
+   "2,71 m",
+   "3,55 m"
+  ],
+  "e": "(2000 + 184) kgm / 840 kg = 2,60 m."
+ },
+ {
+  "id": "P-k9-1",
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "q": "Druckhöhe 4000 ft, Außentemperatur 22 °C. Wie hoch ist die Dichtehöhe ungefähr?",
+  "a": [
+   "5800 ft",
+   "4000 ft",
+   "4900 ft",
+   "7000 ft"
+  ],
+  "e": "ISA in 4000 ft: 7 °C. 15 °C × 120 ft = 1800 ft Zuschlag."
+ },
+ {
+  "id": "P-k10-1",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Welches Organ nimmt Drehbeschleunigungen wahr?",
+  "a": [
+   "Die Bogengänge im Innenohr",
+   "Die Otolithenorgane",
+   "Die Netzhaut",
+   "Das Trommelfell"
+  ],
+  "e": "Utriculus und Sacculus erfassen lineare Beschleunigungen."
+ },
+ {
+  "id": "P-k10-2",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Bei eingeschalteter Kabinenheizung treten Kopfschmerz und Übelkeit auf. Woran ist zuerst zu denken?",
+  "a": [
+   "Kohlenmonoxidvergiftung",
+   "Dekompressionskrankheit",
+   "Unterzuckerung",
+   "Lärmschwerhörigkeit"
+  ],
+  "e": "Heizung aus, Frischluft, Sauerstoff, landen."
+ },
+ {
+  "id": "P-k2-1",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Ein Hubschrauber nähert sich einem Segelflugzeug auf kreuzendem Kurs. Das Segelflugzeug kommt von links. Wer weicht aus?",
+  "a": [
+   "Der Hubschrauber",
+   "Das Segelflugzeug",
+   "Beide nach links",
+   "Wer höher fliegt"
+  ],
+  "e": "Motorluftfahrzeuge weichen Segelflugzeugen auch dann aus, wenn diese von links kommen."
+ },
+ {
+  "id": "P-k14-1",
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "q": "Wie viel Abstand sollen kleine Luftfahrzeuge zu einem schwebenden Hubschrauber halten?",
+  "a": [
+   "Mindestens drei Rotordurchmesser",
+   "Einen Rotordurchmesser",
+   "10 m",
+   "Keinen besonderen"
+  ],
+  "e": "Der Abwind reicht weit über den Rotorkreis hinaus."
+ },
+ {
+  "id": "P-k14-2",
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "q": "Welcher Transpondercode wird bei Funkausfall gesetzt?",
+  "a": [
+   "7600",
+   "7700",
+   "7500",
+   "7000"
+  ],
+  "e": "7700 Notfall, 7500 Entführung, 7000 VFR."
+ },
+ {
+  "id": "P-met6-1",
+  "s": "050",
+  "t": "Gefahren: Nebel, Föhn, Gewitter",
+  "q": "Feuchte Luft wird vom Wind einen Hang hinaufgeschoben und kühlt bis zum Taupunkt ab. Was entsteht?",
+  "a": [
+   "Hangnebel",
+   "Strahlungsnebel",
+   "Verdunstungsnebel",
+   "Trockener Dunst"
+  ],
+  "e": "Ursache ist die adiabatische Abkühlung beim Aufsteigen, nicht die Ausstrahlung des Bodens."
+ },
+ {
+  "id": "P-k7-2",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "Start mit 1560 kg und 5272 kg·m. Verbrauch 160 kg bei 3,60 m Arm. Wo liegt der Schwerpunkt bei der Landung?",
+  "a": [
+   "3,35 m",
+   "3,38 m",
+   "3,41 m",
+   "3,60 m"
+  ],
+  "e": "(5272 − 576) kg·m / 1400 kg = 3,35 m."
+ },
+ {
+  "id": "P-k11-1",
+  "s": "040",
+  "t": "Psychologie und CRM",
+  "q": "Wofür steht das E am Ende von PAVE?",
+  "a": [
+   "External pressures",
+   "Emergency",
+   "Engine",
+   "Experience"
+  ],
+  "e": "Gemeint ist Druck von außen, zum Beispiel wartende Personen oder Termine."
+ }
+]

@@ -1,0 +1,19 @@
+partdown 2
+part "Querbolzen" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#e5484d"
+  made by forge then grind
+  // Sitzt fest auf dem Mast, die Nabe kippt um seine beiden Zapfen
+  sketch collar_plan on xy(-10) { collar = circle(r: 19) }
+  collar = extrude(collar_plan, 20)
+  sketch pin_plan on xz { pin = circle(d: 14) }
+  pins = extrude(pin_plan, 88, both: true)
+  sketch cap_plan on xz(-49) { cap = circle(r: 10.5) }
+  cap = extrude(cap_plan, 5)
+  caps = spin(cap, count: 2, about: z)
+  sketch mast_plan on xy { mast = circle(d: 25.6) }
+  mast_bore = cut(mast_plan)
+  frame teeter = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,25 @@
+partdown 2
+part "Lagerwelle" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#c9d1dc"
+  made by turn then machine
+  param pin_d: length = 11 in 9..13 "Bohrung Schlaggelenk"
+  param shaft_d: length = 18 in 16..20 "Wellendurchmesser"
+  // Auge am Schlaggelenk
+  sketch eye_plan on xz { eye = circle(r: 11.5) }
+  eye = extrude(eye_plan, 22, both: true)
+  // Welle, auf der sich die Blatthülse dreht
+  sketch shaft_plan on yz(4) { shaft = circle(d: shaft_d) }
+  shaft = extrude(shaft_plan, 100)
+  sketch collar_plan on yz(27) { collar = circle(r: 12) }
+  collar = extrude(collar_plan, 6)
+  // Hohl für das Zug-Torsions-Element
+  sketch bore_plan on yz(104) { bore = circle(r: 5.2) }
+  tie_bore = cut(bore_plan, depth: 88)
+  sketch pin_plan on xy(12) { pin = circle(d: 5, center: [22, 0]) }
+  tie_pin_bore = cut(pin_plan)
+  sketch hinge_plan on xz { hinge = circle(d: pin_d) }
+  hinge_bore = cut(hinge_plan)
+  frame hinge = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame feather = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,35 @@
+partdown 2
+part "Rotornabe" {
+  material "Ti-6Al-4V" (density: 0.00443 g/mm3)
+  color "#2f6f9f"
+  made by forge then machine
+  or made by machine, material "7075-T6"
+  param flap_r: length = 50 in 46..60 "Abstand Schlaggelenk von der Drehachse"
+  param pin_d: length = 11 in 9..13 "Bolzen Schlaggelenk"
+  param gap: length = 24 in 23..28 "Lichte Weite der Gabel"
+
+  // Nabenkörper um den Mast
+  sketch barrel_plan on xy(-17) { outline = circle(r: 27) }
+  barrel = extrude(barrel_plan, 34)
+  // Drei Gabelarme, je zwei Wangen und ein Steg zum Nabenkörper
+  sketch cheek_plan on xz { cheek = slot(from: [12, 0], to: [flap_r, 0], width: 30) }
+  cheek_lead = extrude(cheek_plan, 8, from: gap / 2)
+  cheek_trail = extrude(cheek_plan, 8, from: -gap / 2 - 8)
+  sketch web_plan on xy(-15) { web = rect(26, gap + 2, center: [23, 0]) }
+  web = extrude(web_plan, 30)
+  // Unterer Anschlag: begrenzt das Durchhängen des Blattes
+  sketch stop_plan on xy(-19) { stop = rect(flap_r + 18 - 30, gap + 2, center: [(flap_r + 48) / 2, 0]) }
+  droop_stop = extrude(stop_plan, 6.7)
+  arms = spin(cheek_lead + cheek_trail + web, count: 3, about: z)
+  stops = spin(droop_stop, count: 3, about: z)
+  // Bohrungen für die Schlagbolzen
+  sketch bore_plan on xz { bore = circle(d: pin_d, center: [flap_r, 0]) }
+  bore = cut(bore_plan, both: true, depth: 60)
+  bores = spin(bore, count: 3, about: z)
+  // Mastbohrung
+  sketch mast_plan on xy { mast = circle(d: 26) }
+  mast_bore = cut(mast_plan)
+  rim = chamfer(edges(barrel.end, barrel.sides), 1.5)
+  frame hinge = spin(place(origin: [flap_r, 0, 0], z: [0, -1, 0], x: [1, 0, 0]), count: 3, about: z)
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

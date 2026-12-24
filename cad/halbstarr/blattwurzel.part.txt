@@ -1,0 +1,15 @@
+partdown 2
+part "Blattwurzel" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#6c7c97"
+  made by forge then machine
+  sketch tang_plan on xy(-9.5) {
+    outline = path([158, 16], line([184, 16]), spline([[200, 18], [222, 19]]), line([222, -34]), spline([[208, -26], [194, -20]]), line([158, -20]), line([158, 16]))
+  }
+  tang = extrude(tang_plan, 19)
+  tang_rim = chamfer(edges(tang.end + tang.start, tang.sides), 1.5)
+  sketch bolt_plan on xy { bolts = repeat(circle(d: 10), at: [[168, 7], [182, -11]]) }
+  bolt_bores = cut(bolt_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

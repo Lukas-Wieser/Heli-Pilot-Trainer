@@ -1,0 +1,15 @@
+partdown 2
+part "Elastomerdämpfer" {
+  material "Naturkautschuk" (density: 0.0011 g/mm3)
+  color "#2c3444"
+  bought
+  // Gummilagen mit Stahlblechen, zwischen Biegeträger und Steuertüte
+  sketch pad_plan on xy(5) { pad = circle(r: 8.5, center: [94, 0]) }
+  pad = extrude(pad_plan, 7.3)
+  sketch shim_plan on xy(5) { shim = circle(r: 9.6, center: [94, 0]) }
+  shim_a = extrude(shim_plan, 1)
+  shim_b = extrude(shim_plan, 1, from: 2.4)
+  shim_c = extrude(shim_plan, 1, from: 4.8)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

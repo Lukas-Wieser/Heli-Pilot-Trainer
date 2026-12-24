@@ -1,0 +1,16 @@
+partdown 2
+part "Rotorblatt (gekürzt)" {
+  material "Glasfaserverbund" (density: 0.00185 g/mm3)
+  color "#eef3fa"
+  made by layup
+  param length: length = 80 in 15..400 "Gezeigte Länge"
+  // Symmetrisches Profil, Vorderkante bei +Y, Verstellachse im Viertelpunkt
+  sketch foil_plan on yz {
+    foil = path([18, 0], spline([[17, 2], [13.5, 3.7], [7, 5], [-3, 5.4], [-20, 4.3], [-40, 2], [-54, 0.3]]), line([-54, -0.3]), spline([[-40, -2], [-20, -4.3], [-3, -5.4], [7, -5], [13.5, -3.7], [17, -2], [18, 0]]))
+  }
+  foil = extrude(foil_plan, length)
+  frame root = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame tip = place(origin: [length, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,109 @@
+import { useEffect, useState } from 'react'
+import { $$, buttons as screenButtons, choose, label, options as screenOptions, readable, dictationField, dictate, select as screenSelect, enterValue, valueInput } from '../ui/screen'
+import { parseBearing, parseDuration, parseNumber } from '../calc/parse'
+import { parse } from './commands'
+import { browserListener } from './engines'
+import { loadVoiceSettings } from './settings'
+import { createSpeaker } from './VoiceSettings'
+
+const HELP = 'Antworte mit dem Inhalt oder mit eins bis vier. Weiter, zurück, nochmal, stopp. Sag den Namen eines Knopfs, eines Menüpunkts oder Kapitels. Fach und Name wählt ein Fach. Sprache aus beendet.'
+
+export function Voice() {
+  const [on, setOn] = useState(false)
+  const [status, setStatus] = useState('')
+
+  useEffect(() => {
+    if (!on) return
+    const speaker = createSpeaker(loadVoiceSettings(), t => setStatus(t))
+    let speaking = false
+    let spoken = new Set<string>()
+    let panel = document.querySelector('main .panel')
+    let timer = 0
+
+    const listener = browserListener({
+      onPhrases: phrases => { if (!speaking) execute(phrases) },
+      onError: setStatus,
+    })
+    const listening = () => {
+      speaking = false
+      setStatus(listener ? '🎤 hört zu' : 'Nur Vorlesen: dieser Browser erkennt keine Sprache.')
+      listener?.start()
+    }
+    const say = (parts: string[]) => {
+      if (!parts.length) return
+      speaking = true
+      listener?.pause() // nicht die eigene Stimme erkennen
+      setStatus('🔊 liest vor (Mikrofon pausiert)')
+      speaker.say(parts, listening)
+    }
+    const hush = () => { speaker.stop(); listening() }
+
+    const readNew = () => {
+      // Neue Karte oder Frage: auch gleichlautende Texte wieder vorlesen
+      const now = document.querySelector('main .panel')
+      if (now !== panel) { panel = now; spoken = new Set() }
+      const parts = readable()
+      const fresh = parts.filter(p => !spoken.has(p))
+      spoken = new Set(parts)
+      const right = $$('main .option.right')[0]
+      if (right && document.querySelector('main .option.wrong') && fresh.length)
+        fresh.unshift(`Richtig ist Antwort ${right.querySelector('kbd')?.textContent}.`)
+      if (fresh.length) say(fresh)
+    }
+    const observer = new MutationObserver(() => { clearTimeout(timer); timer = window.setTimeout(readNew, 250) })
+    observer.observe(document.querySelector('main')!, { subtree: true, childList: true, characterData: true })
+
+    const execute = (phrases: string[]) => {
+      const buttons = screenButtons()
+      const options = screenOptions().filter(b => !b.disabled)
+      const select = screenSelect()
+      // Freies Eingabefeld: eine Zahl, Zeit oder ein Kurs ist die Antwort
+      const input = valueInput()
+      if (input) for (const phrase of phrases) {
+        if (({ zeit: parseDuration, kurs: parseBearing }[input.dataset.value!] ?? parseNumber)(phrase) === null) continue
+        setStatus(`🎤 „${phrase.trim()}“`)
+        enterValue(phrase)
+        return
+      }
+      // Diktierfeld (Übersetzen): was kein Befehl ist, gehört in den Text
+      const dictation = dictationField()
+      // Die Erkennung liefert mehrere Varianten; die erste passende zählt
+      for (const phrase of phrases) {
+        const c = parse(phrase, buttons.map(label), options.map(label), select ? [...select.options].map(o => o.text) : [], !!dictation)
+        if (!c) continue
+        setStatus(`🎤 „${phrase.trim()}“`)
+        if (c.type === 'option') options[c.n - 1].click()
+        else if (c.type === 'button') buttons[c.index].click()
+        else if (c.type === 'select') {
+          choose(select!, select!.options[c.index].value)
+        }
+        else if (c.type === 'repeat') say(readable())
+        else if (c.type === 'stop') hush()
+        else if (c.type === 'off') setOn(false)
+        else if (c.type === 'help') say([HELP])
+        else window.scrollBy({ top: (c.type === 'down' ? 0.7 : -0.7) * innerHeight, behavior: 'smooth' })
+        return
+      }
+      if (dictation && !dictation.disabled) dictate(phrases[0].trim())
+      setStatus(`🎤 ${dictation && !dictation.disabled ? 'diktiert' : 'nicht verstanden'}: „${phrases[0].trim()}“`)
+    }
+
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') hush() }
+    window.addEventListener('keydown', key)
+    say(['Sprache an. Sag Hilfe für die Befehle.', ...readable()])
+    spoken = new Set(readable())
+
+    return () => {
+      clearTimeout(timer); observer.disconnect(); window.removeEventListener('keydown', key)
+      listener?.dispose(); speaker.stop(); setStatus('')
+    }
+  }, [on])
+
+  if (!('speechSynthesis' in window)) return null
+  return (
+    <>
+      <button className={`voice ${on ? 'active' : ''}`} onClick={() => setOn(!on)}>{on ? '🎤 Sprache an' : '🎤 Sprache'}</button>
+      {on && <div className="voicebar" role="status">{status}</div>}
+    </>
+  )
+}

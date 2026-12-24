@@ -1,0 +1,11 @@
+partdown 2
+part "Steuertüte, Schnitt" {
+  material "Glasfaserverbund" (density: 0.00185 g/mm3)
+  color "#3f97d6"
+  // Nur zur Ansicht: obere Hälfte entfernt
+  whole = import("steuertuete.part")
+  sketch half_plan on xy { half = rect(160, 56.4, center: [150, 0]) }
+  section = cut(half_plan, depth: 40, from: -40)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

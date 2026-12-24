@@ -1,0 +1,1133 @@
+[
+ {
+  "id": "010-1",
+  "s": "010",
+  "t": "Grundlagen und Lizenzen",
+  "q": "Welches Abkommen ist die Grundlage der ICAO?",
+  "a": [
+   "Abkommen von Chicago (1944)",
+   "Warschauer Abkommen (1929)",
+   "Tokioter Abkommen (1963)",
+   "Montrealer Übereinkommen (1999)"
+  ],
+  "e": "Die Chicago Convention schuf die ICAO."
+ },
+ {
+  "id": "010-2",
+  "s": "010",
+  "t": "Grundlagen und Lizenzen",
+  "q": "Welches Mindestalter gilt für die Ausstellung einer CPL(H)?",
+  "a": [
+   "18 Jahre",
+   "17 Jahre",
+   "21 Jahre",
+   "16 Jahre"
+  ],
+  "e": "Part-FCL: CPL 18, ATPL 21."
+ },
+ {
+  "id": "010-3",
+  "s": "010",
+  "t": "Grundlagen und Lizenzen",
+  "q": "Welches Mindestalter gilt für die ATPL(H)?",
+  "a": [
+   "21 Jahre",
+   "18 Jahre",
+   "19 Jahre",
+   "23 Jahre"
+  ],
+  "e": "Part-FCL."
+ },
+ {
+  "id": "010-4",
+  "s": "010",
+  "t": "Grundlagen und Lizenzen",
+  "q": "Welches Medical ist für die Ausübung einer CPL(H) erforderlich?",
+  "a": [
+   "Klasse 1",
+   "Klasse 2",
+   "LAPL-Medical",
+   "Klasse 3"
+  ],
+  "e": "Berufsmäßige Lizenzen brauchen Klasse 1."
+ },
+ {
+  "id": "010-5",
+  "s": "010",
+  "t": "Grundlagen und Lizenzen",
+  "q": "In welcher EU-Verordnung stehen die gemeinsamen Luftverkehrsregeln (SERA)?",
+  "a": [
+   "VO (EU) 923/2012",
+   "VO (EU) 1178/2011",
+   "VO (EU) 965/2012",
+   "VO (EU) 1321/2014"
+  ],
+  "e": "1178/2011 = Aircrew, 965/2012 = Flugbetrieb, 1321/2014 = Instandhaltung."
+ },
+ {
+  "id": "010-6",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Zwei Luftfahrzeuge nähern sich frontal. Was ist zu tun?",
+  "a": [
+   "Beide weichen nach rechts aus",
+   "Beide weichen nach links aus",
+   "Das höhere steigt",
+   "Das schnellere weicht aus"
+  ],
+  "e": "SERA.3210."
+ },
+ {
+  "id": "010-7",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Zwei motorgetriebene Luftfahrzeuge auf kreuzenden Kursen in etwa gleicher Höhe: Wer muss ausweichen?",
+  "a": [
+   "Das Luftfahrzeug, das das andere auf seiner rechten Seite hat",
+   "Das Luftfahrzeug, das das andere auf seiner linken Seite hat",
+   "Das langsamere",
+   "Das niedrigere"
+  ],
+  "e": "Rechts vor links."
+ },
+ {
+  "id": "010-8",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Auf welcher Seite wird ein Luftfahrzeug überholt?",
+  "a": [
+   "Rechts",
+   "Links",
+   "Oberhalb",
+   "Unterhalb"
+  ],
+  "e": "Der Überholende weicht nach rechts aus."
+ },
+ {
+  "id": "010-9",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Mindestflughöhe VFR über dicht besiedeltem Gebiet (außer Start/Landung)?",
+  "a": [
+   "1000 ft über dem höchsten Hindernis im Umkreis von 600 m",
+   "500 ft über Grund",
+   "1500 ft über Grund",
+   "2000 ft im Umkreis von 8 km"
+  ],
+  "e": "SERA.5005 f."
+ },
+ {
+  "id": "010-10",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Welcher Transpondercode signalisiert Funkausfall?",
+  "a": [
+   "7600",
+   "7500",
+   "7700",
+   "7000"
+  ],
+  "e": "7500 Entführung, 7600 Funkausfall, 7700 Notfall."
+ },
+ {
+  "id": "021-11",
+  "s": "021",
+  "t": "Rotorsystem",
+  "q": "Welche Gelenke besitzt ein vollgelenkiger Rotorkopf je Blatt?",
+  "a": [
+   "Schlag-, Schwenk- und Blattverstellgelenk",
+   "Nur Schlaggelenk",
+   "Nur Blattverstellgelenk",
+   "Schlaggelenk und Taumelscheibe"
+  ],
+  "e": "Flapping, lead-lag, feathering."
+ },
+ {
+  "id": "021-12",
+  "s": "021",
+  "t": "Rotorsystem",
+  "q": "Wozu dient der Freilauf im Antriebsstrang?",
+  "a": [
+   "Er entkoppelt den Rotor vom Triebwerk, wenn dieses langsamer dreht",
+   "Er begrenzt die Rotordrehzahl nach oben",
+   "Er bremst den Rotor am Boden",
+   "Er verstellt den Heckrotor"
+  ],
+  "e": "Voraussetzung für Autorotation."
+ },
+ {
+  "id": "021-13",
+  "s": "021",
+  "t": "Rotorsystem",
+  "q": "Welche Komponente überträgt Steuereingaben auf die rotierenden Blätter?",
+  "a": [
+   "Taumelscheibe",
+   "Freilauf",
+   "Hauptgetriebe",
+   "Kupplung"
+  ],
+  "e": "Swashplate."
+ },
+ {
+  "id": "021-14",
+  "s": "021",
+  "t": "Rotorsystem",
+  "q": "Welche Rotorbauart ist besonders anfällig für Mast Bumping?",
+  "a": [
+   "Halbstarrer Zweiblattrotor (teetering)",
+   "Vollgelenkiger Rotor",
+   "Gelenkloser Rotor",
+   "Koaxialrotor"
+  ],
+  "e": "Bei niedrigem g kippt die Scheibe unkontrolliert gegen den Mast."
+ },
+ {
+  "id": "021-15",
+  "s": "021",
+  "t": "Rotorsystem",
+  "q": "Wofür ist der Schwenkdämpfer (lead-lag damper) wichtig?",
+  "a": [
+   "Zur Vermeidung von Bodenresonanz",
+   "Zur Drehzahlregelung",
+   "Zur Kühlung des Getriebes",
+   "Zur Trimmung"
+  ],
+  "e": "Er dämpft Schwenkbewegungen der Blätter."
+ },
+ {
+  "id": "021-16",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Was kennzeichnet eine Freiturbine?",
+  "a": [
+   "Die Arbeitsturbine ist mechanisch nicht mit dem Gaserzeuger verbunden",
+   "Verdichter und Rotor sitzen auf einer Welle",
+   "Sie hat keine Brennkammer",
+   "Sie benötigt keinen Freilauf"
+  ],
+  "e": "Nur gasdynamische Kopplung."
+ },
+ {
+  "id": "021-17",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Welche Farbe hat AVGAS 100LL?",
+  "a": [
+   "Blau",
+   "Grün",
+   "Farblos",
+   "Rot"
+  ],
+  "e": "Farbe dient der Verwechslungsprüfung."
+ },
+ {
+  "id": "021-18",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Wann ist mit Vergaservereisung zu rechnen?",
+  "a": [
+   "Auch bei Temperaturen deutlich über 0 °C bei hoher Luftfeuchte",
+   "Nur unter -10 °C",
+   "Nur im Niederschlag",
+   "Nur bei Volllast"
+  ],
+  "e": "Verdunstung und Druckabfall kühlen das Gemisch stark ab."
+ },
+ {
+  "id": "021-19",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Was ist ein Hot Start?",
+  "a": [
+   "Überschreiten der zulässigen Turbinentemperatur beim Anlassen",
+   "Anlassen eines warmen Triebwerks",
+   "Start bei hoher Außentemperatur",
+   "Anlassen ohne Rotorbremse"
+  ],
+  "e": "Typisch: Der Kraftstoff zündet, bevor genug Luft durch das Triebwerk strömt."
+ },
+ {
+  "id": "022-20",
+  "s": "022",
+  "t": "Druckinstrumente",
+  "q": "Welche Instrumente hängen am Pitot-Anschluss (Gesamtdruck)?",
+  "a": [
+   "Nur der Fahrtmesser",
+   "Fahrtmesser und Höhenmesser",
+   "Höhenmesser und Variometer",
+   "Alle drei"
+  ],
+  "e": "Höhenmesser und Vario: nur Statik."
+ },
+ {
+  "id": "022-21",
+  "s": "022",
+  "t": "Druckinstrumente",
+  "q": "Was zeigt der Höhenmesser bei Einstellung QNH am Boden?",
+  "a": [
+   "Die Platzhöhe über MSL",
+   "Null",
+   "Die Druckhöhe",
+   "Die Dichtehöhe"
+  ],
+  "e": "Bei QFE zeigt er null."
+ },
+ {
+  "id": "022-22",
+  "s": "022",
+  "t": "Druckinstrumente",
+  "q": "Du fliegst mit unverändertem QNH in ein Tiefdruckgebiet. Die wahre Höhe ist …",
+  "a": [
+   "niedriger als angezeigt",
+   "höher als angezeigt",
+   "gleich der angezeigten",
+   "nur von der Temperatur abhängig"
+  ],
+  "e": "High to low, look out below."
+ },
+ {
+  "id": "022-23",
+  "s": "022",
+  "t": "Druckinstrumente",
+  "q": "Die TAS bei konstanter IAS mit zunehmender Höhe …",
+  "a": [
+   "nimmt zu",
+   "nimmt ab",
+   "bleibt gleich",
+   "wird gleich der CAS"
+  ],
+  "e": "Geringere Luftdichte."
+ },
+ {
+  "id": "022-24",
+  "s": "022",
+  "t": "Kreisel und Kompass",
+  "q": "Wie lange dauert ein Vollkreis in der Standardkurve?",
+  "a": [
+   "2 Minuten",
+   "1 Minute",
+   "3 Minuten",
+   "4 Minuten"
+  ],
+  "e": "3°/s."
+ },
+ {
+  "id": "022-25",
+  "s": "022",
+  "t": "Kreisel und Kompass",
+  "q": "Was ist die Präzession eines Kreisels?",
+  "a": [
+   "Ausweichbewegung um 90° in Drehrichtung versetzt zur angreifenden Kraft",
+   "Beharren der Achse im Raum",
+   "Reibung im Lager",
+   "Abweichung durch Eisenteile"
+  ],
+  "e": "Grundprinzip des Wendezeigers."
+ },
+ {
+  "id": "022-26",
+  "s": "022",
+  "t": "Kreisel und Kompass",
+  "q": "Wodurch entsteht die Deviation des Magnetkompasses?",
+  "a": [
+   "Durch Magnetfelder im Luftfahrzeug",
+   "Durch den Unterschied zwischen geografischem und magnetischem Nordpol",
+   "Durch Kreiselpräzession",
+   "Durch Luftdruckänderungen"
+  ],
+  "e": "Der Winkel geografisch/magnetisch ist die Variation (Missweisung)."
+ },
+ {
+  "id": "031-27",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "Masse 80 kg bei Hebelarm 2,5 m. Wie groß ist das Moment?",
+  "a": [
+   "200 kg·m",
+   "32 kg·m",
+   "82,5 kg·m",
+   "2000 kg·m"
+  ],
+  "e": "80 × 2,5."
+ },
+ {
+  "id": "031-28",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "1000 kg bei 2,0 m und 200 kg bei 3,2 m. Wo liegt der Gesamtschwerpunkt?",
+  "a": [
+   "2,20 m",
+   "2,60 m",
+   "2,40 m",
+   "2,05 m"
+  ],
+  "e": "(2000 + 640) / 1200 = 2,2 m."
+ },
+ {
+  "id": "031-29",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "1200 kg mit Schwerpunkt bei 2,20 m. 50 kg werden bei 4,60 m entnommen. Neuer Schwerpunkt?",
+  "a": [
+   "2,10 m",
+   "2,30 m",
+   "2,16 m",
+   "2,00 m"
+  ],
+  "e": "(2640 − 230) / 1150 = 2,096 m."
+ },
+ {
+  "id": "031-30",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "Was ist bei einem zu weit hinten liegenden Schwerpunkt beim Hubschrauber zu erwarten?",
+  "a": [
+   "Der zyklische Steuerweg nach vorne kann nicht ausreichen",
+   "Der zyklische Steuerweg nach hinten kann nicht ausreichen",
+   "Der Heckrotor verliert Wirkung",
+   "Die Rotordrehzahl sinkt"
+  ],
+  "e": "Der Rumpf hängt mit der Nase hoch."
+ },
+ {
+  "id": "031-31",
+  "s": "031",
+  "t": "Grundlagen",
+  "q": "Umrechnung: 100 Liter AVGAS (Dichte 0,72 kg/l) wiegen …",
+  "a": [
+   "72 kg",
+   "100 kg",
+   "139 kg",
+   "80 kg"
+  ],
+  "e": "100 × 0,72."
+ },
+ {
+  "id": "033-32",
+  "s": "033",
+  "t": "Treibstoff und Zeit",
+  "q": "Distanz 90 NM, Groundspeed 120 kt. Flugzeit?",
+  "a": [
+   "45 Minuten",
+   "40 Minuten",
+   "75 Minuten",
+   "90 Minuten"
+  ],
+  "e": "90/120 h."
+ },
+ {
+  "id": "033-33",
+  "s": "033",
+  "t": "Treibstoff und Zeit",
+  "q": "Verbrauch 150 l/h, Flugzeit 1 h 20 min. Verbrauch ohne Reserven?",
+  "a": [
+   "200 l",
+   "180 l",
+   "195 l",
+   "225 l"
+  ],
+  "e": "150 × 4/3."
+ },
+ {
+  "id": "033-34",
+  "s": "033",
+  "t": "Treibstoff und Zeit",
+  "q": "TAS 100 kt, Gegenwindkomponente 20 kt, Strecke 120 NM. Flugzeit?",
+  "a": [
+   "1 h 30 min",
+   "1 h 12 min",
+   "1 h 00 min",
+   "2 h 00 min"
+  ],
+  "e": "GS 80 kt."
+ },
+ {
+  "id": "033-35",
+  "s": "033",
+  "t": "Treibstoff und Zeit",
+  "q": "Was bedeutet NOTAM?",
+  "a": [
+   "Nachricht für Luftfahrer über Einrichtungen, Verfahren und Gefahren",
+   "Wettermeldung eines Flugplatzes",
+   "Flugplan-Bestätigung",
+   "Startfreigabe"
+  ],
+  "e": "Notice to Airmen."
+ },
+ {
+  "id": "034-36",
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "q": "Was zeigt das H/V-Diagramm?",
+  "a": [
+   "Höhen-Geschwindigkeits-Kombinationen, die bei Triebwerksausfall zu meiden sind",
+   "Die höchstzulässige Flughöhe",
+   "Den Kraftstoffverbrauch",
+   "Die Schwerpunktgrenzen"
+  ],
+  "e": "Dead Man’s Curve."
+ },
+ {
+  "id": "034-37",
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "q": "Wie wirkt eine hohe Dichtehöhe?",
+  "a": [
+   "Weniger verfügbare Leistung und schlechtere Schwebeflugleistung",
+   "Mehr Auftrieb",
+   "Geringere TAS bei gleicher IAS",
+   "Kein Einfluss bei Turbinen"
+  ],
+  "e": "Dünnere Luft."
+ },
+ {
+  "id": "034-38",
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "q": "Wann braucht der Hubschrauber zum Schweben weniger Leistung?",
+  "a": [
+   "Im Bodeneffekt (IGE)",
+   "Außerhalb des Bodeneffekts (OGE)",
+   "Bei hoher Dichtehöhe",
+   "Bei Rückenwind über hohem Gras"
+  ],
+  "e": "Geringere induzierte Geschwindigkeit. Hohes Gras mindert den Effekt."
+ },
+ {
+  "id": "034-39",
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "q": "Bei welcher Geschwindigkeit ist der Leistungsbedarf im Horizontalflug am kleinsten?",
+  "a": [
+   "Etwa bei Vy",
+   "Im Schwebeflug",
+   "Bei VNE",
+   "Bei Best-Range-Speed"
+  ],
+  "e": "Minimum der Leistungskurve."
+ },
+ {
+  "id": "034-40",
+  "s": "034",
+  "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
+  "q": "Was bedeutet Leistungsklasse 1?",
+  "a": [
+   "Bei Ausfall des kritischen Triebwerks ist sicherer Startabbruch oder Weiterflug möglich",
+   "Einmotoriger Betrieb ohne Einschränkung",
+   "Notlandung wird akzeptiert",
+   "Nur Nachtflug"
+  ],
+  "e": "Höchstes Sicherheitsniveau."
+ },
+ {
+  "id": "040-41",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Was ist tückisch an Hypoxie?",
+  "a": [
+   "Sie bleibt oft unbemerkt und kann euphorisch machen",
+   "Sie beginnt immer mit Schmerzen",
+   "Sie tritt erst über 25 000 ft auf",
+   "Sie betrifft nur Raucher"
+  ],
+  "e": "Selbstwahrnehmung versagt."
+ },
+ {
+  "id": "040-42",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Was verursacht Hyperventilation im Blut?",
+  "a": [
+   "Absinken des CO2-Gehalts",
+   "Anstieg des CO2-Gehalts",
+   "Sauerstoffmangel durch CO",
+   "Unterzucker"
+  ],
+  "e": "Atmung über Bedarf."
+ },
+ {
+  "id": "040-43",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Warum ist Kohlenmonoxid gefährlich?",
+  "a": [
+   "Es bindet viel stärker an Hämoglobin als Sauerstoff",
+   "Es riecht stechend und reizt",
+   "Es senkt den Luftdruck",
+   "Es ist brennbar"
+  ],
+  "e": "Farb- und geruchlos."
+ },
+ {
+  "id": "040-44",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Wartezeit nach Gerätetauchen ohne Dekompression bis zum Flug?",
+  "a": [
+   "Mindestens 12 Stunden",
+   "1 Stunde",
+   "4 Stunden",
+   "Keine"
+  ],
+  "e": "Dekompressionskrankheit vermeiden."
+ },
+ {
+  "id": "040-45",
+  "s": "040",
+  "t": "Physiologie",
+  "q": "Bei räumlicher Desorientierung in IMC sollst du …",
+  "a": [
+   "den Instrumenten vertrauen",
+   "dem Sitzgefühl folgen",
+   "den Kopf rasch bewegen",
+   "nach draußen schauen"
+  ],
+  "e": "Das Vestibularorgan täuscht."
+ },
+ {
+  "id": "040-46",
+  "s": "040",
+  "t": "Psychologie und CRM",
+  "q": "Wofür steht TEM?",
+  "a": [
+   "Threat and Error Management",
+   "Total Energy Management",
+   "Technical Emergency Manual",
+   "Time and Endurance Monitoring"
+  ],
+  "e": "Bestandteil von CRM."
+ },
+ {
+  "id": "040-47",
+  "s": "040",
+  "t": "Psychologie und CRM",
+  "q": "„Mir passiert schon nichts“ entspricht welcher gefährlichen Einstellung?",
+  "a": [
+   "Unverwundbarkeit",
+   "Resignation",
+   "Impulsivität",
+   "Anti-Autorität"
+  ],
+  "e": "Gegenmittel: Es kann auch mich treffen."
+ },
+ {
+  "id": "040-48",
+  "s": "040",
+  "t": "Psychologie und CRM",
+  "q": "Was beschreibt Plan Continuation Bias?",
+  "a": [
+   "Festhalten am Plan trotz veränderter Bedingungen",
+   "Zu häufiges Umplanen",
+   "Angst vor dem Funk",
+   "Vergessen der Checkliste"
+  ],
+  "e": "Get-there-itis."
+ },
+ {
+  "id": "050-49",
+  "s": "050",
+  "t": "Atmosphäre",
+  "q": "ISA-Temperatur und -Druck in Meereshöhe?",
+  "a": [
+   "15 °C und 1013,25 hPa",
+   "0 °C und 1013,25 hPa",
+   "15 °C und 1000 hPa",
+   "20 °C und 1023 hPa"
+  ],
+  "e": "Standardatmosphäre."
+ },
+ {
+  "id": "050-50",
+  "s": "050",
+  "t": "Atmosphäre",
+  "q": "ISA-Temperatur in 5000 ft?",
+  "a": [
+   "etwa +5 °C",
+   "etwa 0 °C",
+   "etwa +10 °C",
+   "etwa −5 °C"
+  ],
+  "e": "15 − 5×2."
+ },
+ {
+  "id": "050-51",
+  "s": "050",
+  "t": "Atmosphäre",
+  "q": "Temperatur 18 °C, Taupunkt 10 °C. Geschätzte Wolkenbasis?",
+  "a": [
+   "3200 ft AGL",
+   "800 ft AGL",
+   "2000 ft AGL",
+   "8000 ft AGL"
+  ],
+  "e": "8 × 400."
+ },
+ {
+  "id": "050-52",
+  "s": "050",
+  "t": "Atmosphäre",
+  "q": "Trockenadiabatischer Temperaturgradient?",
+  "a": [
+   "1 °C pro 100 m",
+   "0,65 °C pro 100 m",
+   "0,6 °C pro 100 m",
+   "2 °C pro 100 m"
+  ],
+  "e": "Ungesättigte Luft."
+ },
+ {
+  "id": "050-53",
+  "s": "050",
+  "t": "Fronten, Wind und Gefahren",
+  "q": "Welche Bewölkung ist typisch für eine Kaltfront?",
+  "a": [
+   "Cumulus/Cumulonimbus mit Schauern",
+   "Ausgedehnter Nimbostratus mit Nieselregen",
+   "Nur Cirrus",
+   "Keine Wolken"
+  ],
+  "e": "Kaltluft schiebt sich unter Warmluft."
+ },
+ {
+  "id": "050-54",
+  "s": "050",
+  "t": "Fronten, Wind und Gefahren",
+  "q": "Wie entsteht Strahlungsnebel?",
+  "a": [
+   "Nächtliche Ausstrahlung bei klarem Himmel und schwachem Wind",
+   "Feuchte Luft strömt über kalte See",
+   "Hebung an Gebirgen",
+   "Regen in Kaltluft"
+  ],
+  "e": "Boden kühlt die Luft bis zum Taupunkt."
+ },
+ {
+  "id": "050-55",
+  "s": "050",
+  "t": "Fronten, Wind und Gefahren",
+  "q": "Wie dreht der Wind um ein Tief auf der Nordhalbkugel?",
+  "a": [
+   "Gegen den Uhrzeigersinn",
+   "Im Uhrzeigersinn",
+   "Radial nach außen",
+   "Immer aus Westen"
+  ],
+  "e": "Coriolis."
+ },
+ {
+  "id": "050-56",
+  "s": "050",
+  "t": "Fronten, Wind und Gefahren",
+  "q": "Was gehört NICHT zu den Bedingungen für CAVOK?",
+  "a": [
+   "Keine Wolken überhaupt",
+   "Sicht mindestens 10 km",
+   "Kein CB oder TCU",
+   "Keine signifikanten Wettererscheinungen"
+  ],
+  "e": "Wolken oberhalb 5000 ft bzw. der höchsten MSA sind erlaubt."
+ },
+ {
+  "id": "050-57",
+  "s": "050",
+  "t": "Fronten, Wind und Gefahren",
+  "q": "In welchem Gewitterstadium treten Auf- und Abwinde gleichzeitig mit Niederschlag auf?",
+  "a": [
+   "Reifestadium",
+   "Aufbaustadium",
+   "Zerfallsstadium",
+   "Vorstadium"
+  ],
+  "e": "Gefährlichste Phase."
+ },
+ {
+  "id": "061-58",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "Wie lang ist eine nautische Meile?",
+  "a": [
+   "1852 m",
+   "1609 m",
+   "1000 m",
+   "1800 m"
+  ],
+  "e": "Definition."
+ },
+ {
+  "id": "061-59",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "True Heading 090°, Missweisung 4° E. Magnetic Heading?",
+  "a": [
+   "086°",
+   "094°",
+   "090°",
+   "082°"
+  ],
+  "e": "East is least."
+ },
+ {
+  "id": "061-60",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "Nach 30 NM bist du 2 NM rechts vom Kurs. Track Error nach 1-in-60?",
+  "a": [
+   "4°",
+   "2°",
+   "6°",
+   "1°"
+  ],
+  "e": "2/30 × 60."
+ },
+ {
+  "id": "061-61",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "Welchem Längenunterschied entspricht 1 Stunde?",
+  "a": [
+   "15°",
+   "10°",
+   "24°",
+   "30°"
+  ],
+  "e": "360°/24 h."
+ },
+ {
+  "id": "061-62",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "Umrechnung: 100 kt sind etwa …",
+  "a": [
+   "185 km/h",
+   "160 km/h",
+   "100 km/h",
+   "54 km/h"
+  ],
+  "e": "× 1,852."
+ },
+ {
+  "id": "061-63",
+  "s": "061",
+  "t": "Grundlagen",
+  "q": "Was ist die Variation (Ortsmissweisung)?",
+  "a": [
+   "Winkel zwischen geografisch und magnetisch Nord",
+   "Kompassfehler durch das Luftfahrzeug",
+   "Winkel zwischen Kurs und Steuerkurs",
+   "Abweichung durch Beschleunigung"
+  ],
+  "e": "Deviation ist der Fehler durch das Luftfahrzeug."
+ },
+ {
+  "id": "062-64",
+  "s": "062",
+  "t": "Funknavigation",
+  "q": "Was bedeutet QDM?",
+  "a": [
+   "Missweisender Kurs zur Station",
+   "Missweisende Peilung von der Station",
+   "Rechtweisende Peilung von der Station",
+   "Rechtweisender Kurs zur Station"
+  ],
+  "e": "QDR ist die Gegenrichtung."
+ },
+ {
+  "id": "062-65",
+  "s": "062",
+  "t": "Funknavigation",
+  "q": "In welchem Frequenzband arbeitet das VOR?",
+  "a": [
+   "VHF 108,00–117,95 MHz",
+   "LF/MF",
+   "UHF um 1000 MHz",
+   "HF"
+  ],
+  "e": "Sichtweitenausbreitung."
+ },
+ {
+  "id": "062-66",
+  "s": "062",
+  "t": "Funknavigation",
+  "q": "Wie viele Satelliten braucht eine 3D-Positionsbestimmung mindestens?",
+  "a": [
+   "4",
+   "3",
+   "2",
+   "6"
+  ],
+  "e": "Drei Koordinaten und die Uhrzeit."
+ },
+ {
+  "id": "062-67",
+  "s": "062",
+  "t": "Funknavigation",
+  "q": "Was misst das DME?",
+  "a": [
+   "Die Schrägentfernung zur Station",
+   "Die Entfernung über Grund",
+   "Den Kurs zur Station",
+   "Die Höhe"
+  ],
+  "e": "Slant range."
+ },
+ {
+  "id": "062-68",
+  "s": "062",
+  "t": "Funknavigation",
+  "q": "Du befindest dich auf Radial 270 eines VOR. Wo bist du?",
+  "a": [
+   "Westlich der Station",
+   "Östlich der Station",
+   "Nördlich der Station",
+   "Südlich der Station"
+  ],
+  "e": "Radiale zählen von der Station weg."
+ },
+ {
+  "id": "070-69",
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "q": "Auf welcher Frequenz alarmiert ein modernes ELT die Satelliten?",
+  "a": [
+   "406 MHz",
+   "121,5 MHz",
+   "243 MHz",
+   "118 MHz"
+  ],
+  "e": "121,5 MHz dient der Zielpeilung."
+ },
+ {
+  "id": "070-70",
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "q": "Was ist ein Brownout?",
+  "a": [
+   "Verlust der Sichtreferenz durch aufgewirbelten Staub",
+   "Ausfall der Stromversorgung",
+   "Bewusstlosigkeit durch g-Kräfte",
+   "Ausfall der Hydraulik"
+  ],
+  "e": "Gefahr bei Außenlandungen."
+ },
+ {
+  "id": "070-71",
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "q": "Wann erzeugt ein Flugzeug die stärksten Wirbelschleppen?",
+  "a": [
+   "Schwer, langsam, in sauberer Konfiguration",
+   "Leicht, schnell, Klappen ausgefahren",
+   "Beim Rollen",
+   "Im Reiseflug bei maximaler Geschwindigkeit"
+  ],
+  "e": "Heavy, slow, clean."
+ },
+ {
+  "id": "070-72",
+  "s": "070",
+  "t": "Verfahren und Notfälle",
+  "q": "Internationale Notfrequenz (VHF)?",
+  "a": [
+   "121,500 MHz",
+   "123,450 MHz",
+   "118,000 MHz",
+   "122,800 MHz"
+  ],
+  "e": "Guard."
+ },
+ {
+  "id": "082-73",
+  "s": "082",
+  "t": "Aerodynamik des Rotors",
+  "q": "Was versteht man unter Dissymmetry of Lift?",
+  "a": [
+   "Ungleiche Auftriebsverteilung zwischen vor- und rücklaufendem Blatt",
+   "Ungleicher Auftrieb zwischen Haupt- und Heckrotor",
+   "Auftriebsverlust im Bodeneffekt",
+   "Unwucht des Rotors"
+  ],
+  "e": "Ausgleich durch Schlagbewegung."
+ },
+ {
+  "id": "082-74",
+  "s": "082",
+  "t": "Aerodynamik des Rotors",
+  "q": "Wo tritt bei hoher Vorwärtsgeschwindigkeit zuerst Strömungsabriss auf?",
+  "a": [
+   "Am rücklaufenden Blatt",
+   "Am vorlaufenden Blatt",
+   "Gleichzeitig an allen Blättern",
+   "Am Heckausleger"
+  ],
+  "e": "Retreating blade stall."
+ },
+ {
+  "id": "082-75",
+  "s": "082",
+  "t": "Aerodynamik des Rotors",
+  "q": "Womit wird die Neigung der Rotorkreisebene gesteuert?",
+  "a": [
+   "Zyklische Blattverstellung",
+   "Kollektive Blattverstellung",
+   "Pedale",
+   "Drehgriff"
+  ],
+  "e": "Cyclic."
+ },
+ {
+  "id": "082-76",
+  "s": "082",
+  "t": "Aerodynamik des Rotors",
+  "q": "Was ändert der kollektive Blattverstellhebel?",
+  "a": [
+   "Den Einstellwinkel aller Blätter gleichmäßig",
+   "Den Einstellwinkel je nach Umlaufposition",
+   "Den Schub des Heckrotors allein",
+   "Die Neigung des Masts"
+  ],
+  "e": "Collective."
+ },
+ {
+  "id": "082-77",
+  "s": "082",
+  "t": "Aerodynamik des Rotors",
+  "q": "Was ist Translational Lift?",
+  "a": [
+   "Leistungsgewinn durch ungestörte Zuströmung im Vorwärtsflug",
+   "Zusatzauftrieb im Bodeneffekt",
+   "Auftrieb des Rumpfs im Schweben",
+   "Auftrieb durch Autorotation"
+  ],
+  "e": "Weniger induzierter Widerstand."
+ },
+ {
+  "id": "082-78",
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "q": "Welche Bedingungen führen zum Vortex Ring State?",
+  "a": [
+   "Steiler Sinkflug mit Leistung und geringer Vorwärtsfahrt",
+   "Schneller Horizontalflug",
+   "Autorotation mit hoher Fahrt",
+   "Schweben im Bodeneffekt"
+  ],
+  "e": "Der Rotor sinkt in den eigenen Abwind."
+ },
+ {
+  "id": "082-79",
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "q": "Erste Maßnahme bei Triebwerksausfall im Reiseflug?",
+  "a": [
+   "Collective senken",
+   "Collective anheben",
+   "Cyclic nach vorne drücken",
+   "Rotorbremse ziehen"
+  ],
+  "e": "Rotordrehzahl erhalten."
+ },
+ {
+  "id": "082-80",
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "q": "Low-g beim Zweiblattrotor mit Rollbewegung. Richtige Reaktion?",
+  "a": [
+   "Zuerst sanft Cyclic nach hinten, um die Scheibe zu belasten",
+   "Sofort kräftig gegen die Rollbewegung steuern",
+   "Collective voll anheben",
+   "Pedale neutral und warten"
+  ],
+  "e": "Querkorrektur bei entlasteter Scheibe führt zu Mast Bumping."
+ },
+ {
+  "id": "082-81",
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "q": "Wie beendet man Bodenresonanz bei ausreichender Rotordrehzahl?",
+  "a": [
+   "Sofort abheben",
+   "Rotorbremse ziehen",
+   "Cyclic kreisen",
+   "Pedale voll ausschlagen"
+  ],
+  "e": "In der Luft entfällt die Kopplung mit dem Boden."
+ },
+ {
+  "id": "082-82",
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "q": "Was tut man bei beginnendem Dynamic Rollover?",
+  "a": [
+   "Collective zügig, aber nicht ruckartig senken",
+   "Collective rasch anheben",
+   "Cyclic in Kipprichtung",
+   "Drehzahl erhöhen"
+  ],
+  "e": "Schub reduziert das Kippmoment."
+ },
+ {
+  "id": "082-83",
+  "s": "082",
+  "t": "Kritische Flugzustände",
+  "q": "Wozu dient der Heckrotor?",
+  "a": [
+   "Drehmomentausgleich und Steuerung um die Hochachse",
+   "Vortrieb",
+   "Auftrieb im Schweben",
+   "Rollsteuerung"
+  ],
+  "e": "Anti-torque."
+ },
+ {
+  "id": "090-84",
+  "s": "090",
+  "t": "Sprechfunk",
+  "q": "Womit beginnt eine Notmeldung?",
+  "a": [
+   "MAYDAY (dreimal)",
+   "PAN PAN (dreimal)",
+   "SECURITE",
+   "URGENT"
+  ],
+  "e": "PAN PAN = Dringlichkeit."
+ },
+ {
+  "id": "090-85",
+  "s": "090",
+  "t": "Sprechfunk",
+  "q": "Was bedeutet WILCO?",
+  "a": [
+   "Ich habe verstanden und werde befolgen",
+   "Nur erhalten",
+   "Ja",
+   "Warten Sie"
+  ],
+  "e": "Will comply."
+ },
+ {
+  "id": "090-86",
+  "s": "090",
+  "t": "Sprechfunk",
+  "q": "Was bedeutet Verständlichkeit 3?",
+  "a": [
+   "Schwer verständlich",
+   "Unverständlich",
+   "Gut",
+   "Ausgezeichnet"
+  ],
+  "e": "1 unverständlich, 2 zeitweise, 3 schwer, 4 verständlich, 5 ausgezeichnet."
+ },
+ {
+  "id": "090-87",
+  "s": "090",
+  "t": "Sprechfunk",
+  "q": "Was muss zurückgelesen werden?",
+  "a": [
+   "QNH",
+   "Windangabe",
+   "Verkehrsinformation",
+   "Flugplatzwetterbericht"
+  ],
+  "e": "Readback: Freigaben, Piste, QNH, Code, Frequenz, Kurs, Höhe."
+ }
+]

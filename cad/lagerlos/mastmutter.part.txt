@@ -1,0 +1,15 @@
+partdown 2
+part "Mastmutter" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#c9d1dc"
+  made by turn then machine
+  sketch flange_plan on xy(17) { flange = circle(r: 21) }
+  flange = extrude(flange_plan, 4)
+  sketch nut_plan on xy(21) { nut = spin(rect(6, 6, center: [16.5, 0]), count: 12) + circle(r: 17) }
+  nut = extrude(nut_plan, 9)
+  sketch bore_plan on xy { bore = circle(d: 26) }
+  bore = cut(bore_plan)
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

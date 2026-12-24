@@ -1,0 +1,82 @@
+import { useEffect, useMemo, useState } from 'react'
+import { subjects, questions, cards } from './data'
+import { load, save, State } from './store'
+import { Training } from './views/Training'
+import { Exam } from './views/Exam'
+import { Cards } from './views/Cards'
+import { Calc } from './views/Calc'
+import { Pattern } from './views/Pattern'
+import { QCodes } from './views/QCodes'
+import { Translate } from './views/Translate'
+import { texts } from './translate/translate'
+import { Semi } from './views/Semi'
+import { Weak } from './views/Weak'
+import { Remote } from './remote/Remote'
+import { Voice } from './voice/Voice'
+import { Path } from './views/Path'
+import { ChapterView } from './views/Chapter'
+import { Models } from './views/Models'
+import type { HeadType } from './models/rotorhead/content'
+import { Stats } from './views/Stats'
+
+const views = { learn: 'Lernen', models: '3D-Modelle', weak: 'Schwächen', train: 'Wiederholen', cards: 'Flugfunk', translate: 'Übersetzen', calc: 'Rechnen', qcodes: 'Q-Gruppen', pattern: 'Platzrunde', semi: 'Halbkreisflug', exam: 'Prüfung', stats: 'Statistik' } as const
+export type View = keyof typeof views | 'chapter'
+export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void }
+
+export default function App() {
+  const [state, setState] = useState(load)
+  const [view, setView] = useState<View>('learn')
+  const [chapter, setChapter] = useState('')
+  const [model, setModel] = useState<HeadType>()
+  const [subject, setSubject] = useState('all')
+  useEffect(() => save(state), [state])
+  useEffect(() => {
+    const onOpen = (e: Event) => { setChapter((e as CustomEvent<string>).detail); setView('chapter') }
+    window.addEventListener('pilot:open', onOpen)
+    return () => window.removeEventListener('pilot:open', onOpen)
+  }, [])
+
+  const ctx: Ctx = useMemo(() => ({
+    state, subject, chapter, model,
+    showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
+    open: id => { setChapter(id); setView('chapter'); window.scrollTo(0, 0) },
+    update: f => setState(f),
+    go: (v, s) => { if (s) setSubject(s); setModel(undefined); setView(v); window.scrollTo(0, 0) },
+  }), [state, subject, chapter, model])
+
+  return (
+    <>
+      <header>
+        <button className="brand" onClick={() => ctx.go('learn')}>🚁 Pilot Trainer</button>
+        <nav>
+          {(Object.keys(views) as (keyof typeof views)[]).filter(v => v !== 'translate' || texts.length).map(v =>
+            <button key={v} className={v === view ? 'active' : ''} onClick={() => ctx.go(v)}>{views[v]}</button>)}
+          <Voice />
+          <Remote state={state} view={view} chapter={chapter} />
+        </nav>
+      </header>
+      <main>
+        {(view === 'train' || view === 'exam') &&
+          <select value={subject} onChange={e => setSubject(e.target.value)}>
+            <option value="all">Alle Fächer</option>
+            {subjects.map(s => <option key={s.id} value={s.id}>{s.id} {s.name}</option>)}
+          </select>}
+        {view === 'learn' && <Path {...ctx} />}
+        {view === 'chapter' && <ChapterView key={chapter} {...ctx} />}
+        {view === 'models' && <Models {...ctx} />}
+        {view === 'weak' && <Weak {...ctx} />}
+        {view === 'train' && <Training key={subject} {...ctx} />}
+        {view === 'exam' && <Exam key={subject} {...ctx} />}
+        {view === 'cards' && <Cards {...ctx} />}
+        {view === 'translate' && <Translate {...ctx} />}
+        {view === 'calc' && <Calc {...ctx} />}
+        {view === 'pattern' && <Pattern {...ctx} />}
+        {view === 'semi' && <Semi {...ctx} />}
+        {view === 'qcodes' && <QCodes {...ctx} />}
+        {view === 'stats' && <Stats {...ctx} />}
+        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen.</p>
+      </main>
+    </>
+  )
+}
+

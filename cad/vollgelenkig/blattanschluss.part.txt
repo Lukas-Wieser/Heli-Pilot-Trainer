@@ -1,0 +1,27 @@
+partdown 2
+part "Blattanschluss" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#6c7c97"
+  made by forge then machine
+  // Auge am Schwenkgelenk, läuft zum Blatt hin breiter aus
+  sketch tang_plan on xy(-9.5) {
+    outline = path([0, 16], line([26, 16]), spline([[50, 18], [78, 19]]), line([78, -34]), spline([[52, -24], [26, -16]]), line([0, -16]), arc([0, 16], through: [-16, 0]))
+  }
+  tang = extrude(tang_plan, 19)
+  tang_rim = chamfer(edges(tang.end + tang.start, tang.sides), 1.5)
+  // Lagerfuß des Schwenkdämpfers
+  sketch lug_plan on xy(-8) { lug = slot(from: [62, -22], to: [38, -34], width: 18) }
+  lug = extrude(lug_plan, 16)
+  sketch gap_plan on xy(-3.6) { gap = circle(r: 12, center: [38, -34]) + rect(24, 12, center: [26, -34]) }
+  lug_gap = cut(gap_plan, depth: 7.2, from: -7.2)
+  sketch bolt_plan on xy { bolt = circle(d: 6, center: [38, -34]) }
+  lug_bolt = extrude(bolt_plan, 20, both: true)
+  sketch bore_plan on xy { bore = circle(d: 14) }
+  lag_bore = cut(bore_plan)
+  // Sichtbare Blattschrauben
+  sketch screw_plan on xy(-11.5) { screws = repeat(ngon(6, across: 8), at: [[46, 8], [66, 8], [66, -14]]) }
+  screws = extrude(screw_plan, 23)
+  frame lag = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame blade = place(origin: [78, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame damper = place(origin: [38, -34, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

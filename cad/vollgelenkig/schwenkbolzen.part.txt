@@ -1,0 +1,17 @@
+partdown 2
+part "Schwenkbolzen" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#c8820f"
+  made by turn then grind
+  // Senkrechter Bolzen, um ihn schwenkt das Blatt vor und zurück
+  sketch shank_plan on xy(-17) { shank = circle(d: 14) }
+  shank = extrude(shank_plan, 34)
+  sketch head_plan on xy(17) { head = circle(r: 11) }
+  head = extrude(head_plan, 5)
+  sketch nut_plan on xy(-24) { nut = ngon(6, across: 20) }
+  nut = extrude(nut_plan, 7)
+  sketch cap_plan on head.top { cap = ngon(6, across: 10) }
+  cap = cut(cap_plan, depth: 3)
+  soft = chamfer(edges(head.top, head.sides), 1)
+  frame axis_mid = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

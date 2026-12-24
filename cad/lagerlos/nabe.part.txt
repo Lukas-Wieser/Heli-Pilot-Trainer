@@ -1,0 +1,21 @@
+partdown 2
+part "Nabenplatten" {
+  material "Ti-6Al-4V" (density: 0.00443 g/mm3)
+  color "#93a3bb"
+  made by forge then machine
+  or made by machine, material "7075-T6"
+  // Zwei Platten am Mast klemmen die vier Biegeträger
+  sketch barrel_plan on xy(-22) { barrel = circle(r: 20.5) }
+  barrel = extrude(barrel_plan, 39)
+  sketch plate_plan on xy(5) { plate = circle(r: 47) }
+  upper = extrude(plate_plan, 7)
+  lower = extrude(plate_plan, 7, from: -17)
+  rims = chamfer(edges(upper.end, upper.sides), 1.5)
+  sketch bolt_plan on xy { bolts = repeat(circle(d: 7), at: [[36, 11], [36, -11]]) }
+  bolt_bore = cut(bolt_plan)
+  bolt_bores = spin(bolt_bore, count: 4, about: z)
+  sketch mast_plan on xy { mast = circle(d: 26) }
+  mast_bore = cut(mast_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

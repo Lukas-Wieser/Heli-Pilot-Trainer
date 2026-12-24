@@ -1,0 +1,2303 @@
+{
+ "sources": {
+  "commons": {
+   "title": "Wikimedia Commons, Bestimmung laut Fotografen (Bildnachweis auf der Karte)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Clouds"
+  },
+  "wmolent": {
+   "title": "WMO International Cloud Atlas, Lenticularis",
+   "url": "https://cloudatlas.wmo.int/en/clouds-species-lenticularis.html"
+  },
+  "wmomamma": {
+   "title": "WMO International Cloud Atlas, Mamma",
+   "url": "https://cloudatlas.wmo.int/en/clouds-supplementary-features-mamma.html"
+  },
+  "wmoatlas": {
+   "title": "WMO International Cloud Atlas (WMO-Nr. 407), Gattungsdefinitionen",
+   "url": "https://cloudatlas.wmo.int/docs/wmo_407_en-v1.pdf"
+  },
+  "wmolevels": {
+   "title": "WMO International Cloud Atlas, Levels",
+   "url": "https://cloudatlas.wmo.int/en/some-useful-concepts-levels.html"
+  },
+  "wpcloud": {
+   "title": "Wikipedia, Cloud",
+   "url": "https://en.wikipedia.org/wiki/Cloud"
+  },
+  "rechnung": {
+   "title": "nachgerechnet"
+  },
+  "sera3210": {
+   "title": "SERA.3210",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/00850_SERA3210_Right-of-way.htm"
+  },
+  "sera5005": {
+   "title": "SERA.5005",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/01280_SERA5005_Visual_flight_rules.htm"
+  },
+  "fzg": {
+   "title": "Funker-Zeugnisgesetz § 5",
+   "url": "https://www.jusline.at/gesetz/fzg/paragraf/5"
+  },
+  "hfh02": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 2",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch02.pdf"
+  },
+  "hfh11": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 11",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch11.pdf"
+  },
+  "metar": {
+   "title": "SKYbrary METAR",
+   "url": "https://skybrary.aero/articles/meteorological-aerodrome-report-metar"
+  },
+  "atmo": {
+   "title": "Wikipedia, Atmosphere of Earth",
+   "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+  },
+  "airband": {
+   "title": "Wikipedia, Airband",
+   "url": "https://en.wikipedia.org/wiki/Airband"
+  },
+  "ndb": {
+   "title": "Wikipedia, Non-directional beacon",
+   "url": "https://en.wikipedia.org/wiki/Non-directional_beacon"
+  },
+  "qcodes": {
+   "title": "SKYbrary Q-Codes",
+   "url": "https://skybrary.aero/articles/q-codes"
+  },
+  "annex10": {
+   "title": "ICAO Annex 10, Vol. II",
+   "url": "https://www.bazl.admin.ch/dam/de/sd-web/S16bWUG7eTRQ/AN10_V2_cons.pdf"
+  },
+  "notam": {
+   "title": "FAA, What is a NOTAM",
+   "url": "https://www.faa.gov/about/initiatives/notam/what_is_a_notam"
+  },
+  "dan": {
+   "title": "DAN, Flying after diving",
+   "url": "https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/"
+  },
+  "fuel": {
+   "title": "CAT.OP.MPA.191 (britische Fassung)",
+   "url": "https://www.legislation.gov.uk/ukdsi/2024/9780348264685/regulation/7"
+  },
+  "chicago": {
+   "title": "Wikipedia, Chicago Convention",
+   "url": "https://en.wikipedia.org/wiki/Chicago_Convention"
+  },
+  "transponder": {
+   "title": "Wikipedia, Transponder (aeronautics)",
+   "url": "https://en.wikipedia.org/wiki/Transponder_(aeronautics)"
+  },
+  "altimeter": {
+   "title": "Wikipedia, Altimeter setting",
+   "url": "https://en.wikipedia.org/wiki/Altimeter_setting"
+  },
+  "isa": {
+   "title": "Wikipedia, International Standard Atmosphere",
+   "url": "https://en.wikipedia.org/wiki/International_Standard_Atmosphere"
+  },
+  "cloudbase": {
+   "title": "Wikipedia, Cloud base",
+   "url": "https://en.wikipedia.org/wiki/Cloud_base"
+  },
+  "lapse": {
+   "title": "Wikipedia, Lapse rate",
+   "url": "https://en.wikipedia.org/wiki/Lapse_rate"
+  },
+  "coldfront": {
+   "title": "Wikipedia, Cold front",
+   "url": "https://en.wikipedia.org/wiki/Cold_front"
+  },
+  "warmfront": {
+   "title": "Wikipedia, Warm front",
+   "url": "https://en.wikipedia.org/wiki/Warm_front"
+  },
+  "occlusion": {
+   "title": "Wikipedia, Occluded front",
+   "url": "https://en.wikipedia.org/wiki/Occluded_front"
+  },
+  "thunderstorm": {
+   "title": "Wikipedia, Thunderstorm",
+   "url": "https://en.wikipedia.org/wiki/Thunderstorm"
+  },
+  "seabreeze": {
+   "title": "Wikipedia, Sea breeze",
+   "url": "https://en.wikipedia.org/wiki/Sea_breeze"
+  },
+  "mountain": {
+   "title": "Wikipedia, Mountain breeze and valley breeze",
+   "url": "https://en.wikipedia.org/wiki/Mountain_breeze_and_valley_breeze"
+  },
+  "foehn": {
+   "title": "Wikipedia, Foehn wind",
+   "url": "https://en.wikipedia.org/wiki/Foehn_wind"
+  },
+  "leewave": {
+   "title": "Wikipedia, Lee wave",
+   "url": "https://en.wikipedia.org/wiki/Lee_wave"
+  },
+  "pressure": {
+   "title": "Wikipedia, Atmospheric pressure",
+   "url": "https://en.wikipedia.org/wiki/Atmospheric_pressure"
+  },
+  "humidity": {
+   "title": "Wikipedia, Humidity",
+   "url": "https://en.wikipedia.org/wiki/Humidity"
+  },
+  "dewpoint": {
+   "title": "Wikipedia, Dew point",
+   "url": "https://en.wikipedia.org/wiki/Dew_point"
+  },
+  "cirrus": {
+   "title": "Wikipedia, Cirrus cloud",
+   "url": "https://en.wikipedia.org/wiki/Cirrus_cloud"
+  },
+  "co": {
+   "title": "Wikipedia, Carbon monoxide poisoning",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning"
+  },
+  "hypervent": {
+   "title": "Wikipedia, Hyperventilation",
+   "url": "https://en.wikipedia.org/wiki/Hyperventilation"
+  },
+  "spatial": {
+   "title": "Wikipedia, Spatial disorientation",
+   "url": "https://en.wikipedia.org/wiki/Spatial_disorientation"
+  },
+  "planbias": {
+   "title": "Wikipedia, Plan continuation bias",
+   "url": "https://en.wikipedia.org/wiki/Plan_continuation_bias"
+  },
+  "vor": {
+   "title": "Wikipedia, VHF omnidirectional range",
+   "url": "https://en.wikipedia.org/wiki/VHF_omnidirectional_range"
+  },
+  "dme": {
+   "title": "Wikipedia, Distance measuring equipment",
+   "url": "https://en.wikipedia.org/wiki/Distance_measuring_equipment"
+  },
+  "raim": {
+   "title": "Wikipedia, Receiver autonomous integrity monitoring",
+   "url": "https://en.wikipedia.org/wiki/Receiver_autonomous_integrity_monitoring"
+  },
+  "nm": {
+   "title": "Wikipedia, Nautical mile",
+   "url": "https://en.wikipedia.org/wiki/Nautical_mile"
+  },
+  "deviation": {
+   "title": "Wikipedia, Magnetic deviation",
+   "url": "https://en.wikipedia.org/wiki/Magnetic_deviation"
+  },
+  "pitot": {
+   "title": "Wikipedia, Pitot–static system",
+   "url": "https://en.wikipedia.org/wiki/Pitot%E2%80%93static_system"
+  },
+  "airspeed": {
+   "title": "Wikipedia, Airspeed",
+   "url": "https://en.wikipedia.org/wiki/Airspeed"
+  },
+  "brownout": {
+   "title": "Wikipedia, Brownout (aeronautics)",
+   "url": "https://en.wikipedia.org/wiki/Brownout_(aeronautics)"
+  },
+  "procword": {
+   "title": "Wikipedia, Procedure word",
+   "url": "https://en.wikipedia.org/wiki/Procedure_word"
+  },
+  "wmo": {
+   "title": "WMO Cloud Atlas",
+   "url": "https://cloudatlas.wmo.int/en/some-useful-concepts-levels.html"
+  },
+  "fog": {
+   "title": "SKYbrary Fog",
+   "url": "https://skybrary.aero/articles/fog"
+  },
+  "tem": {
+   "title": "SKYbrary TEM",
+   "url": "https://skybrary.aero/articles/threat-and-error-management-tem"
+  },
+  "altim2": {
+   "title": "SKYbrary Altimeter Settings",
+   "url": "https://skybrary.aero/articles/altimeter-pressure-settings"
+  },
+  "hypox": {
+   "title": "FAA, Hypoxia",
+   "url": "https://www.faa.gov/pilots/safety/pilotsafetybrochures/Hypoxia.pdf"
+  },
+  "phak2": {
+   "title": "FAA PHAK, Kap. 2",
+   "url": "https://www.faa.gov/sites/faa.gov/files/04_phak_ch2.pdf"
+  },
+  "hfh04": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 4",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf"
+  },
+  "hfh07": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 7",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch07.pdf"
+  },
+  "caacpl": {
+   "title": "UK CAA, CPL(H)",
+   "url": "https://caa.co.uk/commercial-industry/pilot-licences/helicopters/commercial-pilot-licence-helicopters"
+  },
+  "caaatpl": {
+   "title": "UK CAA, ATPL(H)",
+   "url": "https://caa.co.uk/commercial-industry/pilot-licences/helicopters/airline-transport-pilot-licence-for-helicopters"
+  },
+  "sera8015": {
+   "title": "SERA.8015",
+   "url": "https://legislation.gov.uk/eur/2012/923/annex/section/8"
+  },
+  "homosphere": {
+   "title": "Wikipedia, Homosphere",
+   "url": "https://en.wikipedia.org/wiki/Homosphere"
+  },
+  "watervapor": {
+   "title": "Wikipedia, Water vapor",
+   "url": "https://en.wikipedia.org/wiki/Water_vapor"
+  },
+  "lowp": {
+   "title": "Wikipedia, Low-pressure area",
+   "url": "https://en.wikipedia.org/wiki/Low-pressure_area"
+  },
+  "highp": {
+   "title": "Wikipedia, High-pressure area",
+   "url": "https://en.wikipedia.org/wiki/High-pressure_area"
+  },
+  "coriolis": {
+   "title": "Wikipedia, Coriolis force",
+   "url": "https://en.wikipedia.org/wiki/Coriolis_force"
+  },
+  "geostrophic": {
+   "title": "Wikipedia, Geostrophic wind",
+   "url": "https://en.wikipedia.org/wiki/Geostrophic_wind"
+  },
+  "pbl": {
+   "title": "Wikipedia, Planetary boundary layer",
+   "url": "https://en.wikipedia.org/wiki/Planetary_boundary_layer"
+  },
+  "front": {
+   "title": "Wikipedia, Weather front",
+   "url": "https://en.wikipedia.org/wiki/Weather_front"
+  },
+  "fogwiki": {
+   "title": "Wikipedia, Fog",
+   "url": "https://en.wikipedia.org/wiki/Fog"
+  },
+  "outflow": {
+   "title": "Wikipedia, Outflow boundary",
+   "url": "https://en.wikipedia.org/wiki/Outflow_boundary"
+  },
+  "cb": {
+   "title": "Wikipedia, Cumulonimbus cloud",
+   "url": "https://en.wikipedia.org/wiki/Cumulonimbus_cloud"
+  },
+  "density": {
+   "title": "Wikipedia, Density altitude",
+   "url": "https://en.wikipedia.org/wiki/Density_altitude"
+  },
+  "avgas": {
+   "title": "Wikipedia, Avgas",
+   "url": "https://en.wikipedia.org/wiki/Avgas"
+  },
+  "jetfuel": {
+   "title": "Wikipedia, Jet fuel",
+   "url": "https://en.wikipedia.org/wiki/Jet_fuel"
+  },
+  "carbheat": {
+   "title": "Wikipedia, Carburetor heat",
+   "url": "https://en.wikipedia.org/wiki/Carburetor_heat"
+  },
+  "hotstart": {
+   "title": "Wikipedia, Hot start",
+   "url": "https://en.wikipedia.org/wiki/Hot_start"
+  },
+  "rotor": {
+   "title": "Wikipedia, Helicopter rotor",
+   "url": "https://en.wikipedia.org/wiki/Helicopter_rotor"
+  },
+  "groundres": {
+   "title": "Wikipedia, Ground resonance",
+   "url": "https://en.wikipedia.org/wiki/Ground_resonance"
+  },
+  "cg": {
+   "title": "Wikipedia, Center of gravity of an aircraft",
+   "url": "https://en.wikipedia.org/wiki/Center_of_gravity_of_an_aircraft"
+  },
+  "onein60": {
+   "title": "Wikipedia, 1 in 60 rule",
+   "url": "https://en.wikipedia.org/wiki/1_in_60_rule"
+  },
+  "heading": {
+   "title": "Wikipedia, Heading (navigation)",
+   "url": "https://en.wikipedia.org/wiki/Heading_(navigation)"
+  },
+  "aim72": {
+   "title": "FAA AIM 7-2",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_2.html"
+  },
+  "aim74": {
+   "title": "FAA AIM 7-4",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_4.html"
+  },
+  "aim76": {
+   "title": "FAA AIM 7-6",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_6.html"
+  },
+  "aim81": {
+   "title": "FAA AIM 8-1",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html"
+  },
+  "hfh06": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 6",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch06.pdf"
+  },
+  "elt": {
+   "title": "SKYbrary ELT",
+   "url": "https://skybrary.aero/articles/emergency-locator-transmitter-elt"
+  },
+  "sera5001": {
+   "title": "SERA.5001",
+   "url": "https://legislation.gov.uk/eur/2012/923/annex/section/5/division/SERA.5001/adopted"
+  },
+  "sera14005": {
+   "title": "SERA.14005",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03160_SERA14005_Categories_of_messages.htm"
+  },
+  "sera14095": {
+   "title": "SERA.14095",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03770_SERA14095_Distress_and_urgency_radiotelephony_communication_procedures.htm"
+  },
+  "airops": {
+   "title": "EU-Flugbetriebsregeln, Definitionen (Ratsdokument)",
+   "url": "https://www.parlament.gv.at/dokument/XXIV/EU/82119/imfname_10029871.pdf"
+  },
+  "bansemir": {
+   "title": "Bansemir (Eurocopter), Themenheft Forschung 3, Universität Stuttgart",
+   "url": "https://www.uni-stuttgart.de/presse/archiv/themenheft/03/bansemir.pdf"
+  },
+  "bell505kopf": {
+   "title": "Bell 505 Maintenance Guide, Main Rotor Hub and Blade Assembly",
+   "url": "https://bell-505-guide.gitbook.io/bell-505-maintenance-guide/system-descriptions/main-rotor/main-rotor-hub-and-blade-assembly"
+  },
+  "ch47kopf": {
+   "title": "US Army TM 55-1520-240-23-4, Rotorkopf",
+   "url": "https://chinookhelicopters.tpub.com/TM-55-1520-240-23-4/css/TM-55-1520-240-23-4_20.htm"
+  },
+  "phaselag": {
+   "title": "Wikipedia, Phase lag (rotorcraft)",
+   "url": "https://en.wikipedia.org/wiki/Phase_lag_(rotorcraft)"
+  },
+  "swashplate": {
+   "title": "Wikipedia, Swashplate",
+   "url": "https://en.wikipedia.org/wiki/Swashplate_(aeronautics)"
+  },
+  "aipenr17": {
+   "title": "AIP Austria ENR 1.7, Höhenmessereinstellverfahren (24.12.2026)",
+   "url": "https://eaip.austrocontrol.at/lo/261224/PART_2/LO_ENR_1_7_en.pdf"
+  },
+  "aipenr12": {
+   "title": "AIP Austria ENR 1.2, Sichtflugregeln (24.12.2026)",
+   "url": "https://eaip.austrocontrol.at/lo/261224/PART_2/LO_ENR_1_2_en.pdf"
+  },
+  "seraapp3": {
+   "title": "SERA Anlage 3, Reiseflughöhen",
+   "url": "https://www.legislation.gov.uk/eur/2012/923/annex/appendix/3"
+  },
+  "wpqcodes": {
+   "title": "Wikipedia, Aeronautical Code signals",
+   "url": "https://en.wikipedia.org/wiki/Aeronautical_Code_signals"
+  },
+  "wpalt": {
+   "title": "Wikipedia, Altimeter setting",
+   "url": "https://en.wikipedia.org/wiki/Altimeter_setting"
+  },
+  "hfh09": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 9",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch09.pdf"
+  },
+  "aiplowi": {
+   "title": "AIP Austria LOWI",
+   "url": "https://eaip.austrocontrol.at/lo/261224/PART_3/AD_2/PRI/AD_2_LOWI/LO_AD_2_LOWI_en.pdf"
+  },
+  "fmplatz": {
+   "title": "fliegermagazin, Wie fliegt man eine Platzrunde?",
+   "url": "https://www.fliegermagazin.de/wissen/platzrunde-wie-fliegt-man-richtig-am-flugplatz/"
+  },
+  "akplatz": {
+   "title": "aerokurier, Anflug zur Landung",
+   "url": "https://www.aerokurier.de/praxis/gedraengel-in-der-platzrunde-anflug-zur-landung/"
+  },
+  "skyplatz": {
+   "title": "SKYbrary, Uncontrolled Aerodromes - Procedures",
+   "url": "https://skybrary.aero/articles/uncontrolled-aerodromes-procedures"
+  },
+  "daecplatz": {
+   "title": "DAeC/BWLV, Platzrunden",
+   "url": "https://www.daec.de/media/files/Dateien/Verband/Bundesausschuss_Flugsicherheit/FoB-Platzrunden_BA_Flusi_und_BWLV_Stand_12.9.24.pdf"
+  },
+  "sera3225": {
+   "title": "SERA.3225",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/00940_SERA3225_Operation_on_and_in_the_vicinity_of_an_aerodrome.htm"
+  },
+  "wpmetar": {
+   "title": "Wikipedia, METAR",
+   "url": "https://en.wikipedia.org/wiki/METAR"
+  },
+  "wptaf": {
+   "title": "Wikipedia, Terminal aerodrome forecast",
+   "url": "https://en.wikipedia.org/wiki/Terminal_aerodrome_forecast"
+  },
+  "inversion": {
+   "title": "Wikipedia, Inversion",
+   "url": "https://en.wikipedia.org/wiki/Inversion_(meteorology)"
+  },
+  "atmicing": {
+   "title": "Wikipedia, Atmospheric icing",
+   "url": "https://en.wikipedia.org/wiki/Atmospheric_icing"
+  },
+  "icing": {
+   "title": "Wikipedia, Icing conditions",
+   "url": "https://en.wikipedia.org/wiki/Icing_conditions"
+  },
+  "wpcarb": {
+   "title": "Wikipedia, Carburetor icing",
+   "url": "https://en.wikipedia.org/wiki/Carburetor_icing"
+  },
+  "egast": {
+   "title": "EASA EGAST GA5, Piston Engine Icing",
+   "url": "https://www.easa.europa.eu/sites/default/files/dfu/EGAST_GA5-Piston-Engine-Icing-final.pdf"
+  },
+  "phak8": {
+   "title": "FAA PHAK, Kap. 8",
+   "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+  },
+  "windtri": {
+   "title": "Wikipedia, Wind triangle",
+   "url": "https://en.wikipedia.org/wiki/Wind_triangle"
+  },
+  "dapilot": {
+   "title": "Pilot Institute, Pressure vs. Density Altitude",
+   "url": "https://pilotinstitute.com/pressure-altitude-vs-density-altitude/"
+  },
+  "wake": {
+   "title": "Wikipedia, Wake turbulence",
+   "url": "https://en.wikipedia.org/wiki/Wake_turbulence"
+  }
+ },
+ "checked": {
+  "031-27": {
+   "h": "baf1591b",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "031-28": {
+   "h": "a4dc4583",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "031-29": {
+   "h": "73421925",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "031-31": {
+   "h": "21934187",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "033-32": {
+   "h": "626e960a",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "033-33": {
+   "h": "35c32bde",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "033-34": {
+   "h": "7b5b2982",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "061-60": {
+   "h": "d4cb1553",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "061-61": {
+   "h": "a6493293",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "061-62": {
+   "h": "5cbaaeec",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "022-24": {
+   "h": "63383f99",
+   "src": "rechnung",
+   "date": "2026-12-23"
+  },
+  "010-6": {
+   "h": "3ec62cd5",
+   "src": "sera3210",
+   "date": "2026-12-23"
+  },
+  "010-7": {
+   "h": "e69e7315",
+   "src": "sera3210",
+   "date": "2026-12-23"
+  },
+  "010-8": {
+   "h": "4931dfc4",
+   "src": "sera3210",
+   "date": "2026-12-23"
+  },
+  "010-9": {
+   "h": "b95005a0",
+   "src": "sera5005",
+   "date": "2026-12-23"
+  },
+  "ff-31": {
+   "h": "523e5de4",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "ff-32": {
+   "h": "0d59f918",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "ff-33": {
+   "h": "efff8425",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "ff-34": {
+   "h": "8cb783a3",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "ff-35": {
+   "h": "815ee8f0",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "ff-36": {
+   "h": "d41bb138",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "ff-37": {
+   "h": "f2fd22b1",
+   "src": "fzg",
+   "date": "2026-12-23"
+  },
+  "L-poh1-19": {
+   "h": "5d4d07a4",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "L-poh2-20": {
+   "h": "2e484803",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "082-73": {
+   "h": "7351ef23",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "082-74": {
+   "h": "96257f48",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "082-77": {
+   "h": "63c91245",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "082-83": {
+   "h": "1319f63a",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "034-38": {
+   "h": "7a52fb3c",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "kap:poh3:Bodeneffekt": {
+   "h": "b4bf90c0",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "kap:poh3:Dissymmetry of Lift": {
+   "h": "6418e8c0",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "kap:poh1:Drehmoment und Heckrotor": {
+   "h": "0950efb9",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "021-14": {
+   "h": "c9b27864",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "082-78": {
+   "h": "bc2147a6",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "082-80": {
+   "h": "cab00961",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "082-81": {
+   "h": "04aa0d1b",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "082-82": {
+   "h": "1270fe40",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "kap:poh5:Vortex Ring State": {
+   "h": "ece2cdfb",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "kap:poh5:LTE": {
+   "h": "cb252525",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "kap:poh5:Mast Bumping": {
+   "h": "cd2d4ceb",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "kap:poh5:Bodenresonanz und Dynamic Rollover": {
+   "h": "d3975976",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "050-56": {
+   "h": "4f5896f6",
+   "src": "metar",
+   "date": "2026-12-23"
+  },
+  "L-met1-2": {
+   "h": "6ae9c737",
+   "src": "atmo",
+   "date": "2026-12-23"
+  },
+  "ff-65": {
+   "h": "d3406123",
+   "src": "airband",
+   "date": "2026-12-23"
+  },
+  "ff-95": {
+   "h": "ca061970",
+   "src": "airband",
+   "date": "2026-12-23"
+  },
+  "ff-98": {
+   "h": "42c71431",
+   "src": "airband",
+   "date": "2026-12-23"
+  },
+  "ff-99": {
+   "h": "0bea41af",
+   "src": "airband",
+   "date": "2026-12-23"
+  },
+  "ff-193": {
+   "h": "566374f9",
+   "src": "airband",
+   "date": "2026-12-23"
+  },
+  "070-72": {
+   "h": "1b032279",
+   "src": "airband",
+   "date": "2026-12-23"
+  },
+  "ff-70": {
+   "h": "9a62f0d3",
+   "src": "ndb",
+   "date": "2026-12-23"
+  },
+  "ff-75": {
+   "h": "1750537a",
+   "src": "ndb",
+   "date": "2026-12-23"
+  },
+  "ff-195": {
+   "h": "e21734be",
+   "src": "qcodes",
+   "date": "2026-12-23"
+  },
+  "ff-196": {
+   "h": "8a10259d",
+   "src": "qcodes",
+   "date": "2026-12-23"
+  },
+  "ff-199": {
+   "h": "1019a87c",
+   "src": "qcodes",
+   "date": "2026-12-23"
+  },
+  "062-64": {
+   "h": "cfa51f28",
+   "src": "qcodes",
+   "date": "2026-12-23"
+  },
+  "ff-139": {
+   "h": "6233f054",
+   "src": "annex10",
+   "date": "2026-12-23"
+  },
+  "033-35": {
+   "h": "0b52ec53",
+   "src": "notam",
+   "date": "2026-12-23"
+  },
+  "040-44": {
+   "h": "a990ce22",
+   "src": "dan",
+   "date": "2026-12-23"
+  },
+  "kap:k8:Treibstoff und Zeit": {
+   "h": "2450cdb2",
+   "src": "fuel",
+   "date": "2026-12-23"
+  },
+  "010-1": {
+   "h": "e534924d",
+   "src": "chicago",
+   "date": "2026-12-23"
+  },
+  "010-2": {
+   "h": "3e133247",
+   "src": "caacpl",
+   "date": "2026-12-23"
+  },
+  "010-4": {
+   "h": "f65604cc",
+   "src": "caacpl",
+   "date": "2026-12-23"
+  },
+  "010-3": {
+   "h": "0daec11d",
+   "src": "caaatpl",
+   "date": "2026-12-23"
+  },
+  "010-10": {
+   "h": "ff90b4fb",
+   "src": "transponder",
+   "date": "2026-12-23"
+  },
+  "021-11": {
+   "h": "d355b8b3",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "021-12": {
+   "h": "f3de8892",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "021-13": {
+   "h": "b1d75661",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "021-16": {
+   "h": "90bcada3",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "082-76": {
+   "h": "1742ff68",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "kap:poh2:Die drei Steuer": {
+   "h": "d51025d8",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "kap:poh2:Taumelscheibe": {
+   "h": "d4889526",
+   "src": "hfh04,hfh02",
+   "date": "2026-12-23"
+  },
+  "082-79": {
+   "h": "b071f93c",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "L-poh4-21": {
+   "h": "06e5080d",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "L-poh5-22": {
+   "h": "10fe2d23",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "kap:poh4:Prinzip": {
+   "h": "e27945aa",
+   "src": "hfh11,hfh04",
+   "date": "2026-12-23"
+  },
+  "022-25": {
+   "h": "d4bf98b0",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "034-39": {
+   "h": "af92ccab",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "kap:poh3:Leistungsbedarf": {
+   "h": "109a3f1c",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "034-36": {
+   "h": "42008e6e",
+   "src": "hfh07",
+   "date": "2026-12-23"
+  },
+  "034-37": {
+   "h": "5e8efd84",
+   "src": "hfh07",
+   "date": "2026-12-23"
+  },
+  "kap:poh4:Höhen-Geschwindigkeits-Diagramm": {
+   "h": "9ad1e5e3",
+   "src": "hfh07",
+   "date": "2026-12-23"
+  },
+  "022-20": {
+   "h": "8daa2895",
+   "src": "pitot",
+   "date": "2026-12-23"
+  },
+  "022-21": {
+   "h": "b670c87d",
+   "src": "altimeter",
+   "date": "2026-12-23"
+  },
+  "022-23": {
+   "h": "f385e137",
+   "src": "airspeed",
+   "date": "2026-12-23"
+  },
+  "022-26": {
+   "h": "682d1088",
+   "src": "deviation",
+   "date": "2026-12-23"
+  },
+  "061-63": {
+   "h": "c3c2ef3f",
+   "src": "deviation",
+   "date": "2026-12-23"
+  },
+  "061-58": {
+   "h": "14378a9d",
+   "src": "nm",
+   "date": "2026-12-23"
+  },
+  "040-41": {
+   "h": "4655bb8b",
+   "src": "hypox",
+   "date": "2026-12-23"
+  },
+  "040-42": {
+   "h": "239a005f",
+   "src": "hypervent",
+   "date": "2026-12-23"
+  },
+  "040-43": {
+   "h": "7cdcb0cf",
+   "src": "co",
+   "date": "2026-12-23"
+  },
+  "040-45": {
+   "h": "88a6cca2",
+   "src": "spatial",
+   "date": "2026-12-23"
+  },
+  "040-46": {
+   "h": "80b2052e",
+   "src": "tem",
+   "date": "2026-12-23"
+  },
+  "040-47": {
+   "h": "d998f125",
+   "src": "phak2",
+   "date": "2026-12-23"
+  },
+  "040-48": {
+   "h": "4116d4c5",
+   "src": "planbias",
+   "date": "2026-12-23"
+  },
+  "kap:k11:Psychologie und CRM": {
+   "h": "cdbb7a4d",
+   "src": "tem,phak2,planbias",
+   "date": "2026-12-23"
+  },
+  "050-49": {
+   "h": "1a88b132",
+   "src": "isa",
+   "date": "2026-12-23"
+  },
+  "050-50": {
+   "h": "7e02f918",
+   "src": "isa",
+   "date": "2026-12-23"
+  },
+  "kap:met1:ISA: die Normatmosphäre": {
+   "h": "b74ab6bb",
+   "src": "isa,rechnung",
+   "date": "2026-12-23"
+  },
+  "050-51": {
+   "h": "87a90cd6",
+   "src": "cloudbase",
+   "date": "2026-12-23"
+  },
+  "kap:met3:Wolkenbildung": {
+   "h": "b5aed761",
+   "src": "cloudbase",
+   "date": "2026-12-23"
+  },
+  "050-52": {
+   "h": "4f2dd469",
+   "src": "lapse",
+   "date": "2026-12-23"
+  },
+  "L-met3-6": {
+   "h": "6fe4b182",
+   "src": "lapse",
+   "date": "2026-12-23"
+  },
+  "L-met3-7": {
+   "h": "c94dd079",
+   "src": "lapse",
+   "date": "2026-12-23"
+  },
+  "kap:met3:Adiabatische Vorgänge": {
+   "h": "dc891dc4",
+   "src": "lapse",
+   "date": "2026-12-24"
+  },
+  "kap:met3:Stabil oder labil?": {
+   "h": "8a77c721",
+   "src": "lapse",
+   "date": "2026-12-23"
+  },
+  "050-53": {
+   "h": "c3ba4b46",
+   "src": "coldfront",
+   "date": "2026-12-23"
+  },
+  "050-54": {
+   "h": "b16b253e",
+   "src": "fog",
+   "date": "2026-12-23"
+  },
+  "050-57": {
+   "h": "38824b49",
+   "src": "thunderstorm",
+   "date": "2026-12-23"
+  },
+  "062-65": {
+   "h": "6eaf9b3d",
+   "src": "vor",
+   "date": "2026-12-23"
+  },
+  "062-68": {
+   "h": "a0586446",
+   "src": "vor",
+   "date": "2026-12-23"
+  },
+  "062-66": {
+   "h": "c4b4a8d5",
+   "src": "raim",
+   "date": "2026-12-23"
+  },
+  "062-67": {
+   "h": "a24effef",
+   "src": "dme",
+   "date": "2026-12-23"
+  },
+  "070-70": {
+   "h": "77bcdd4f",
+   "src": "brownout",
+   "date": "2026-12-23"
+  },
+  "090-85": {
+   "h": "2dd55a36",
+   "src": "procword",
+   "date": "2026-12-23"
+  },
+  "090-86": {
+   "h": "052b3d2b",
+   "src": "procword",
+   "date": "2026-12-23"
+  },
+  "090-87": {
+   "h": "5b5af303",
+   "src": "sera8015",
+   "date": "2026-12-23"
+  },
+  "kap:met2:Was ist Luftdruck?": {
+   "h": "6618b3b6",
+   "src": "pressure",
+   "date": "2026-12-23"
+  },
+  "L-met2-4": {
+   "h": "0fd90606",
+   "src": "pressure,altim2",
+   "date": "2026-12-23"
+  },
+  "L-met3-5": {
+   "h": "c2be8695",
+   "src": "humidity",
+   "date": "2026-12-23"
+  },
+  "kap:met3:Luftfeuchtigkeit": {
+   "h": "5b7b5c29",
+   "src": "humidity,dewpoint",
+   "date": "2026-12-23"
+  },
+  "L-met3-8": {
+   "h": "130ffc2b",
+   "src": "warmfront",
+   "date": "2026-12-23"
+  },
+  "L-met5-13": {
+   "h": "c51d2308",
+   "src": "warmfront",
+   "date": "2026-12-23"
+  },
+  "L-met5-14": {
+   "h": "19d305bd",
+   "src": "warmfront",
+   "date": "2026-12-23"
+  },
+  "L-met3-9": {
+   "h": "dcab106c",
+   "src": "cirrus",
+   "date": "2026-12-23"
+  },
+  "kap:met3:Wolkenfamilien": {
+   "h": "370bea35",
+   "src": "wmo,cirrus",
+   "date": "2026-12-23"
+  },
+  "L-met4-11": {
+   "h": "427c17e3",
+   "src": "seabreeze",
+   "date": "2026-12-23"
+  },
+  "kap:met4:Seewind und Landwind": {
+   "h": "285caad2",
+   "src": "seabreeze",
+   "date": "2026-12-23"
+  },
+  "kap:met4:Landwind bei Nacht": {
+   "h": "b16cf2b3",
+   "src": "seabreeze",
+   "date": "2026-12-23"
+  },
+  "L-met4-12": {
+   "h": "2e7a2798",
+   "src": "mountain",
+   "date": "2026-12-23"
+  },
+  "kap:met4:Talwind und Bergwind": {
+   "h": "4ac0c0fc",
+   "src": "mountain",
+   "date": "2026-12-23"
+  },
+  "kap:met4:Bergwind bei Nacht": {
+   "h": "3b6f3159",
+   "src": "mountain",
+   "date": "2026-12-23"
+  },
+  "L-met5-15": {
+   "h": "f72512d7",
+   "src": "occlusion",
+   "date": "2026-12-23"
+  },
+  "kap:met5:Okklusion": {
+   "h": "ea208b95",
+   "src": "occlusion,coldfront",
+   "date": "2026-12-23"
+  },
+  "L-met6-16": {
+   "h": "5be851e6",
+   "src": "foehn,lapse",
+   "date": "2026-12-23"
+  },
+  "L-met6-17": {
+   "h": "411c933b",
+   "src": "leewave",
+   "date": "2026-12-23"
+  },
+  "kap:met3:Orografische Wolken und Stau": {
+   "h": "17e623ce",
+   "src": "foehn",
+   "date": "2026-12-23"
+  },
+  "kap:k13:Funknavigation": {
+   "h": "f0e026d2",
+   "src": "vor,ndb,dme,raim,qcodes",
+   "date": "2026-12-23"
+  },
+  "L-met1-1": {
+   "h": "901e037c",
+   "src": "homosphere",
+   "date": "2026-12-23"
+  },
+  "L-met2-3": {
+   "h": "5ad8dc5a",
+   "src": "rechnung,isa",
+   "date": "2026-12-23"
+  },
+  "022-22": {
+   "h": "24cd43cd",
+   "src": "aim72",
+   "date": "2026-12-23"
+  },
+  "050-55": {
+   "h": "b94a996d",
+   "src": "lowp",
+   "date": "2026-12-23"
+  },
+  "L-met4-10": {
+   "h": "6afb56ab",
+   "src": "geostrophic,pbl",
+   "date": "2026-12-23"
+  },
+  "L-poh1-18": {
+   "h": "dfdeba70",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "082-75": {
+   "h": "6c4c1bfa",
+   "src": "hfh04,hfh02",
+   "date": "2026-12-23"
+  },
+  "021-15": {
+   "h": "de298d88",
+   "src": "groundres",
+   "date": "2026-12-23"
+  },
+  "021-17": {
+   "h": "2c3ac3d2",
+   "src": "avgas",
+   "date": "2026-12-23"
+  },
+  "021-18": {
+   "h": "3de4250c",
+   "src": "carbheat",
+   "date": "2026-12-23"
+  },
+  "021-19": {
+   "h": "5e876dda",
+   "src": "hotstart",
+   "date": "2026-12-23"
+  },
+  "031-30": {
+   "h": "46ca6be5",
+   "src": "hfh06",
+   "date": "2026-12-23"
+  },
+  "034-40": {
+   "h": "86c81c60",
+   "src": "airops",
+   "date": "2026-12-23"
+  },
+  "061-59": {
+   "h": "62fe0404",
+   "src": "heading",
+   "date": "2026-12-23"
+  },
+  "070-69": {
+   "h": "15352293",
+   "src": "elt",
+   "date": "2026-12-23"
+  },
+  "070-71": {
+   "h": "e0cf972c",
+   "src": "aim74",
+   "date": "2026-12-23"
+  },
+  "090-84": {
+   "h": "86170e45",
+   "src": "sera14005,sera14095",
+   "date": "2026-12-23"
+  },
+  "kap:met1:Zusammensetzung": {
+   "h": "36f5a29f",
+   "src": "atmo,homosphere,watervapor",
+   "date": "2026-12-23"
+  },
+  "kap:met2:Druck nimmt mit der Höhe ab": {
+   "h": "d7ed92c6",
+   "src": "rechnung,isa",
+   "date": "2026-12-23"
+  },
+  "kap:met2:QNH, QFE, Standard": {
+   "h": "eff4b0b7",
+   "src": "altimeter,aim72",
+   "date": "2026-12-23"
+  },
+  "kap:met4:Hoch und Tief": {
+   "h": "1bc24ea9",
+   "src": "highp,lowp",
+   "date": "2026-12-23"
+  },
+  "kap:met4:Coriolis und Reibung": {
+   "h": "8de15b25",
+   "src": "coriolis,geostrophic,pbl",
+   "date": "2026-12-23"
+  },
+  "kap:met5:Was ist eine Front?": {
+   "h": "2e0a52c6",
+   "src": "front,coldfront,warmfront",
+   "date": "2026-12-23"
+  },
+  "kap:met6:Nebel": {
+   "h": "d31479e5",
+   "src": "fog,fogwiki",
+   "date": "2026-12-24"
+  },
+  "kap:met6:Leewellen und Rotoren": {
+   "h": "7d248378",
+   "src": "leewave,aim76",
+   "date": "2026-12-23"
+  },
+  "kap:met6:Gewitter": {
+   "h": "71097bb4",
+   "src": "thunderstorm,outflow",
+   "date": "2026-12-24"
+  },
+  "kap:met6:Der Cumulonimbus": {
+   "h": "ed679182",
+   "src": "cb",
+   "date": "2026-12-23"
+  },
+  "kap:poh1:Vier Kräfte": {
+   "h": "6abc522e",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "kap:poh1:Anstellwinkel am Blatt": {
+   "h": "1cefa849",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "kap:k2:Luftverkehrsregeln": {
+   "h": "0ccb7bef",
+   "src": "sera5001,sera5005,sera3210",
+   "date": "2026-12-23"
+  },
+  "kap:k3:Rotorsystem": {
+   "h": "8ea1d025",
+   "src": "rotor,hfh04,hfh11",
+   "date": "2026-12-23"
+  },
+  "kap:k4:Triebwerk und Kraftstoff": {
+   "h": "c13b4415",
+   "src": "hfh04,hotstart,carbheat,avgas,jetfuel",
+   "date": "2026-12-23"
+  },
+  "kap:k5:Druckinstrumente": {
+   "h": "437d7122",
+   "src": "pitot,altimeter,airspeed,aim72",
+   "date": "2026-12-23"
+  },
+  "kap:k7:Grundlagen": {
+   "h": "04e5aa94",
+   "src": "cg,hfh06",
+   "date": "2026-12-23"
+  },
+  "kap:k10:Physiologie": {
+   "h": "f09726b9",
+   "src": "hypox,aim81,hypervent,co,spatial",
+   "date": "2026-12-23"
+  },
+  "kap:k12:Grundlagen": {
+   "h": "857fbded",
+   "src": "nm,heading,onein60,rechnung",
+   "date": "2026-12-23"
+  },
+  "kap:k15:Sprechfunk": {
+   "h": "7c06226c",
+   "src": "sera14005,procword,sera8015",
+   "date": "2026-12-23"
+  },
+  "txt:met1:Zusammensetzung": {
+   "h": "6f113e3f",
+   "src": "atmo,homosphere,watervapor",
+   "date": "2026-12-23"
+  },
+  "txt:met1:ISA: die Normatmosphäre": {
+   "h": "47a1d9f1",
+   "src": "isa,rechnung",
+   "date": "2026-12-23"
+  },
+  "txt:met2:Was ist Luftdruck?": {
+   "h": "09566315",
+   "src": "pressure",
+   "date": "2026-12-23"
+  },
+  "txt:met2:Druck nimmt mit der Höhe ab": {
+   "h": "44cdbb6b",
+   "src": "rechnung,isa",
+   "date": "2026-12-23"
+  },
+  "txt:met2:QNH, QFE, Standard": {
+   "h": "64527535",
+   "src": "altimeter,aim72",
+   "date": "2026-12-23"
+  },
+  "txt:met3:Luftfeuchtigkeit": {
+   "h": "94fbb3c0",
+   "src": "humidity,dewpoint",
+   "date": "2026-12-23"
+  },
+  "txt:met3:Adiabatische Vorgänge": {
+   "h": "634903c7",
+   "src": "lapse",
+   "date": "2026-12-24"
+  },
+  "txt:met3:Stabil oder labil?": {
+   "h": "04f37f18",
+   "src": "lapse",
+   "date": "2026-12-23"
+  },
+  "txt:met3:Wolkenbildung": {
+   "h": "38d65cf8",
+   "src": "cloudbase",
+   "date": "2026-12-23"
+  },
+  "txt:met3:Orografische Wolken und Stau": {
+   "h": "3b0ff947",
+   "src": "foehn",
+   "date": "2026-12-23"
+  },
+  "txt:met3:Wolkenfamilien": {
+   "h": "c040ab99",
+   "src": "wmo,cirrus",
+   "date": "2026-12-23"
+  },
+  "txt:met4:Hoch und Tief": {
+   "h": "5a694951",
+   "src": "highp,lowp",
+   "date": "2026-12-23"
+  },
+  "txt:met4:Coriolis und Reibung": {
+   "h": "acee1164",
+   "src": "coriolis,geostrophic,pbl",
+   "date": "2026-12-23"
+  },
+  "txt:met4:Seewind und Landwind": {
+   "h": "6e47be76",
+   "src": "seabreeze",
+   "date": "2026-12-23"
+  },
+  "txt:met4:Landwind bei Nacht": {
+   "h": "cb7eafda",
+   "src": "seabreeze",
+   "date": "2026-12-23"
+  },
+  "txt:met4:Talwind und Bergwind": {
+   "h": "533d6cc6",
+   "src": "mountain",
+   "date": "2026-12-23"
+  },
+  "txt:met4:Bergwind bei Nacht": {
+   "h": "b104aff2",
+   "src": "mountain",
+   "date": "2026-12-23"
+  },
+  "txt:met5:Was ist eine Front?": {
+   "h": "793a1b3d",
+   "src": "front,coldfront,warmfront",
+   "date": "2026-12-23"
+  },
+  "txt:met5:Okklusion": {
+   "h": "0c69db7e",
+   "src": "occlusion,coldfront",
+   "date": "2026-12-23"
+  },
+  "txt:met6:Nebel": {
+   "h": "4192fa26",
+   "src": "fog,fogwiki",
+   "date": "2026-12-24"
+  },
+  "txt:met6:Leewellen und Rotoren": {
+   "h": "2e699619",
+   "src": "leewave,aim76",
+   "date": "2026-12-23"
+  },
+  "txt:met6:Gewitter": {
+   "h": "e2c6862f",
+   "src": "thunderstorm,outflow",
+   "date": "2026-12-24"
+  },
+  "txt:met6:Der Cumulonimbus": {
+   "h": "3751485b",
+   "src": "cb",
+   "date": "2026-12-23"
+  },
+  "txt:poh1:Vier Kräfte": {
+   "h": "2901558a",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh1:Anstellwinkel am Blatt": {
+   "h": "fe39636b",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh1:Drehmoment und Heckrotor": {
+   "h": "5301731b",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh2:Die drei Steuer": {
+   "h": "b120662e",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "txt:poh2:Taumelscheibe": {
+   "h": "4833b116",
+   "src": "hfh04,hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh3:Bodeneffekt": {
+   "h": "42d1923f",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh3:Leistungsbedarf": {
+   "h": "16d48c9a",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh3:Dissymmetry of Lift": {
+   "h": "befbefff",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "txt:poh4:Prinzip": {
+   "h": "aa590c65",
+   "src": "hfh11,hfh04",
+   "date": "2026-12-23"
+  },
+  "txt:poh4:Höhen-Geschwindigkeits-Diagramm": {
+   "h": "7546d8d9",
+   "src": "hfh07",
+   "date": "2026-12-23"
+  },
+  "txt:poh5:Vortex Ring State": {
+   "h": "2c5cc42c",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "txt:poh5:LTE": {
+   "h": "2bf00c03",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "txt:poh5:Mast Bumping": {
+   "h": "0ddd51ce",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "txt:poh5:Bodenresonanz und Dynamic Rollover": {
+   "h": "4a7b20a0",
+   "src": "hfh11",
+   "date": "2026-12-23"
+  },
+  "txt:k2:Luftverkehrsregeln": {
+   "h": "50adf881",
+   "src": "sera5001,sera5005,sera3210",
+   "date": "2026-12-23"
+  },
+  "txt:k3:Rotorsystem": {
+   "h": "62cfc291",
+   "src": "rotor,hfh04,hfh11",
+   "date": "2026-12-23"
+  },
+  "txt:k4:Triebwerk und Kraftstoff": {
+   "h": "ce9a0828",
+   "src": "hfh04,hotstart,carbheat,avgas,jetfuel",
+   "date": "2026-12-23"
+  },
+  "txt:k5:Druckinstrumente": {
+   "h": "ca485f89",
+   "src": "pitot,altimeter,airspeed,aim72",
+   "date": "2026-12-23"
+  },
+  "txt:k7:Grundlagen": {
+   "h": "8c94e9c1",
+   "src": "cg,hfh06",
+   "date": "2026-12-23"
+  },
+  "txt:k8:Treibstoff und Zeit": {
+   "h": "1f830430",
+   "src": "fuel",
+   "date": "2026-12-23"
+  },
+  "txt:k10:Physiologie": {
+   "h": "e193818c",
+   "src": "hypox,aim81,hypervent,co,spatial",
+   "date": "2026-12-23"
+  },
+  "txt:k11:Psychologie und CRM": {
+   "h": "ed61cf7c",
+   "src": "tem,phak2,planbias",
+   "date": "2026-12-23"
+  },
+  "txt:k12:Grundlagen": {
+   "h": "6827ac1e",
+   "src": "nm,heading,onein60,rechnung",
+   "date": "2026-12-23"
+  },
+  "txt:k13:Funknavigation": {
+   "h": "8f19748b",
+   "src": "vor,ndb,dme,raim,qcodes",
+   "date": "2026-12-23"
+  },
+  "txt:k15:Sprechfunk": {
+   "h": "cb66104c",
+   "src": "sera14005,procword,sera8015",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Vom Steuerknüppel zum Blatt": {
+   "h": "de76f7a6",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Zwei Scheiben, eine Einheit": {
+   "h": "3a3c7a5e",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "M-kopf-1": {
+   "h": "2fe991f7",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Collective: alle Blätter gleich": {
+   "h": "934302bb",
+   "src": "hfh04,swashplate",
+   "date": "2026-12-23"
+  },
+  "M-kopf-2": {
+   "h": "5b771431",
+   "src": "hfh04,swashplate",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Cyclic: je nach Umlaufposition": {
+   "h": "63cbe622",
+   "src": "hfh04,hfh02",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Die Wirkung kommt 90° später": {
+   "h": "760ded3b",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Andere Drehrichtung": {
+   "h": "678edcd2",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "M-kopf-3": {
+   "h": "cb4c67e1",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "M-kopf-4": {
+   "h": "ea700cf7",
+   "src": "hfh02",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Was das Modell vereinfacht": {
+   "h": "4379b5ff",
+   "src": "phaselag",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Jedes Blatt hat eigene Gelenke": {
+   "h": "2f7c6714",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Was das Modell vereinfacht": {
+   "h": "8da04e90",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "M-voll-1": {
+   "h": "dfc039e5",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "M-voll-3": {
+   "h": "59fdccd5",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "M-voll-4": {
+   "h": "a31807d6",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Schlaggelenk: hoch und runter": {
+   "h": "dcd2223d",
+   "src": "hfh04,hfh02,ch47kopf",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Blattverstelllager im Schnitt": {
+   "h": "7de059b8",
+   "src": "ch47kopf",
+   "date": "2026-12-23"
+  },
+  "M-voll-2": {
+   "h": "c92b887a",
+   "src": "ch47kopf",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Schwenkgelenk und Dämpfer": {
+   "h": "c52e690e",
+   "src": "hfh04,ch47kopf",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Die Wirkung kommt knapp 90° später": {
+   "h": "b72508c4",
+   "src": "phaselag",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-vollgelenkig:Warum die Taumelscheibe woandershin kippt": {
+   "h": "cb9759e4",
+   "src": "phaselag",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Eine Wippe für beide Blätter": {
+   "h": "f89e1e61",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "M-kopf-5": {
+   "h": "648dba53",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "M-kopf-6": {
+   "h": "a98d0feb",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Die drei Bauarten im Vergleich": {
+   "h": "46a5270e",
+   "src": "hfh04",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf:Der Blattgriff im Schnitt": {
+   "h": "711904c3",
+   "src": "bell505kopf",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Verformen statt Gelenke": {
+   "h": "110770a0",
+   "src": "hfh04,bansemir",
+   "date": "2026-12-23"
+  },
+  "M-los-4": {
+   "h": "e562736d",
+   "src": "hfh04,bansemir",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Schlagen wie eine Blattfeder": {
+   "h": "7c9043bb",
+   "src": "bansemir",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Die Steuertüte im Schnitt": {
+   "h": "dfc7f47f",
+   "src": "bansemir",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Schwenken und dämpfen": {
+   "h": "d9a252be",
+   "src": "bansemir",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Was das Modell vereinfacht": {
+   "h": "11b0187b",
+   "src": "bansemir",
+   "date": "2026-12-23"
+  },
+  "M-los-1": {
+   "h": "b5d5a565",
+   "src": "bansemir",
+   "date": "2026-12-23"
+  },
+  "M-los-2": {
+   "h": "7477d7da",
+   "src": "bansemir",
+   "date": "2026-12-23"
+  },
+  "modell:rotorkopf-lagerlos:Die Wirkung kommt noch etwas früher": {
+   "h": "1ac7d7ea",
+   "src": "phaselag",
+   "date": "2026-12-23"
+  },
+  "M-los-3": {
+   "h": "3cdfd69d",
+   "src": "phaselag",
+   "date": "2026-12-23"
+  },
+  "kap:met3:Wolkentypen im Überblick": {
+   "h": "ae40a551",
+   "src": "wmoatlas,wpcloud",
+   "date": "2026-12-23"
+  },
+  "txt:met3:Wolkentypen im Überblick": {
+   "h": "d98d6377",
+   "src": "wmoatlas,wpcloud",
+   "date": "2026-12-23"
+  },
+  "L-met3-10": {
+   "h": "849bdcad",
+   "src": "wmoatlas",
+   "date": "2026-12-23"
+  },
+  "L-met3-11": {
+   "h": "72e24b8d",
+   "src": "wmoatlas",
+   "date": "2026-12-23"
+  },
+  "wolke-cirrus": {
+   "h": "981bd915",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-cirrocumulus": {
+   "h": "a51e10ac",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-cirrostratus": {
+   "h": "1c020161",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-altocumulus": {
+   "h": "b1cd9024",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-altostratus": {
+   "h": "784f48d6",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-stratus": {
+   "h": "b0ba83c8",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-cumulus": {
+   "h": "1b643968",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-cumulonimbus": {
+   "h": "12753c49",
+   "src": "wmoatlas,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-nimbostratus": {
+   "h": "9b954414",
+   "src": "wmoatlas",
+   "date": "2026-12-24"
+  },
+  "wolke-stratocumulus": {
+   "h": "35b0e487",
+   "src": "wmoatlas",
+   "date": "2026-12-24"
+  },
+  "wolke-lenticularis": {
+   "h": "418e53dc",
+   "src": "wmolent,commons",
+   "date": "2026-12-24"
+  },
+  "wolke-mammatus": {
+   "h": "5ae1a761",
+   "src": "wmomamma,commons",
+   "date": "2026-12-24"
+  },
+  "kap:k2-halbkreis:Die Halbkreisflugregel": {
+   "h": "035928e6",
+   "src": "seraapp3,sera5005,aipenr17",
+   "date": "2026-12-24"
+  },
+  "txt:k2-halbkreis:Die Halbkreisflugregel": {
+   "h": "326818ae",
+   "src": "seraapp3,sera5005,aipenr17",
+   "date": "2026-12-24"
+  },
+  "L-hk-1": {
+   "h": "d031b9d0",
+   "src": "seraapp3,sera5005,aipenr17",
+   "date": "2026-12-24"
+  },
+  "L-hk-2": {
+   "h": "d90676b7",
+   "src": "seraapp3,sera5005,aipenr17",
+   "date": "2026-12-24"
+  },
+  "kap:k2-halbkreis:Welcher Kurs zählt?": {
+   "h": "f6f52dcd",
+   "src": "seraapp3,aipenr17,rechnung",
+   "date": "2026-12-24"
+  },
+  "txt:k2-halbkreis:Welcher Kurs zählt?": {
+   "h": "ca42fb3a",
+   "src": "seraapp3,aipenr17,rechnung",
+   "date": "2026-12-24"
+  },
+  "L-hk-3": {
+   "h": "2371a2ca",
+   "src": "seraapp3,aipenr17,rechnung",
+   "date": "2026-12-24"
+  },
+  "L-hk-4": {
+   "h": "7d02ae3b",
+   "src": "seraapp3,aipenr17,rechnung",
+   "date": "2026-12-24"
+  },
+  "kap:k2-halbkreis:Ab wann und mit welcher Einstellung?": {
+   "h": "c8049e01",
+   "src": "aipenr17,aipenr12,sera5005",
+   "date": "2026-12-24"
+  },
+  "txt:k2-halbkreis:Ab wann und mit welcher Einstellung?": {
+   "h": "451b3f8a",
+   "src": "aipenr17,aipenr12,sera5005",
+   "date": "2026-12-24"
+  },
+  "L-hk-5": {
+   "h": "02c61b94",
+   "src": "aipenr17,aipenr12,sera5005",
+   "date": "2026-12-24"
+  },
+  "L-hk-6": {
+   "h": "287f31e7",
+   "src": "aipenr17,aipenr12,sera5005",
+   "date": "2026-12-24"
+  },
+  "QG-1": {
+   "h": "67b42b4b",
+   "src": "wpqcodes",
+   "date": "2026-12-24"
+  },
+  "QG-2": {
+   "h": "423f0fd3",
+   "src": "wpqcodes",
+   "date": "2026-12-24"
+  },
+  "kap:qgruppen:Die vier Peilungen": {
+   "h": "7c810db8",
+   "src": "wpqcodes",
+   "date": "2026-12-24"
+  },
+  "QG-7": {
+   "h": "94a8c0d5",
+   "src": "wpqcodes",
+   "date": "2026-12-24"
+  },
+  "QG-8": {
+   "h": "321f8f6f",
+   "src": "wpqcodes",
+   "date": "2026-12-24"
+  },
+  "QG-3": {
+   "h": "791d4a06",
+   "src": "wpqcodes,rechnung",
+   "date": "2026-12-24"
+  },
+  "QG-4": {
+   "h": "a1784339",
+   "src": "wpqcodes,rechnung",
+   "date": "2026-12-24"
+  },
+  "QG-5": {
+   "h": "c324808d",
+   "src": "wpqcodes,rechnung",
+   "date": "2026-12-24"
+  },
+  "kap:qgruppen:Umrechnen mit der Variation": {
+   "h": "6a4e4cfe",
+   "src": "wpqcodes,rechnung",
+   "date": "2026-12-24"
+  },
+  "QG-9": {
+   "h": "8a2e5888",
+   "src": "wpalt",
+   "date": "2026-12-24"
+  },
+  "regeln:calc:Höhe: Fuß und Meter": {
+   "h": "1d1f902c",
+   "src": "rechnung",
+   "date": "2026-12-24"
+  },
+  "regeln:calc:Steigrate: ft/min und m/s": {
+   "h": "1e03472e",
+   "src": "rechnung",
+   "date": "2026-12-24"
+  },
+  "regeln:calc:Strecke: NM und km": {
+   "h": "51d02a39",
+   "src": "rechnung",
+   "date": "2026-12-24"
+  },
+  "regeln:calc:Flugzeit": {
+   "h": "451981bc",
+   "src": "rechnung",
+   "date": "2026-12-24"
+  },
+  "regeln:pattern:Anflugwinkel": {
+   "h": "cbac450e",
+   "src": "hfh09,rechnung",
+   "date": "2026-12-24"
+  },
+  "regeln:pattern:VFR nach Innsbruck": {
+   "h": "14008744",
+   "src": "aiplowi",
+   "date": "2026-12-24"
+  },
+  "regeln:pattern:Einflug in die Platzrunde": {
+   "h": "028ea248",
+   "src": "fmplatz,akplatz",
+   "date": "2026-12-24"
+  },
+  "kap:met7:METAR lesen": {
+   "h": "b0f8c1c3",
+   "src": "metar,wpmetar",
+   "date": "2026-12-24"
+  },
+  "txt:met7:METAR lesen": {
+   "h": "64d5ed8d",
+   "src": "metar,wpmetar",
+   "date": "2026-12-24"
+  },
+  "P-met7-1": {
+   "h": "43ccfc53",
+   "src": "metar,wpmetar",
+   "date": "2026-12-24"
+  },
+  "P-met7-2": {
+   "h": "ce4d388d",
+   "src": "metar,wpmetar",
+   "date": "2026-12-24"
+  },
+  "txt:met7:Wolken, Sicht und CAVOK": {
+   "h": "17c13607",
+   "src": "metar,wpmetar",
+   "date": "2026-12-24"
+  },
+  "P-met7-3": {
+   "h": "9d543de1",
+   "src": "wptaf",
+   "date": "2026-12-24"
+  },
+  "kap:met8:Nebel und Dunst": {
+   "h": "7055e250",
+   "src": "wpmetar",
+   "date": "2026-12-24"
+  },
+  "txt:met8:Nebel und Dunst": {
+   "h": "e6a4a96c",
+   "src": "wpmetar",
+   "date": "2026-12-24"
+  },
+  "P-met8-1": {
+   "h": "1679f698",
+   "src": "wpmetar",
+   "date": "2026-12-24"
+  },
+  "kap:met8:Inversion": {
+   "h": "3f4183b7",
+   "src": "inversion",
+   "date": "2026-12-24"
+  },
+  "txt:met8:Inversion": {
+   "h": "4ba913fd",
+   "src": "inversion",
+   "date": "2026-12-24"
+  },
+  "P-met8-2": {
+   "h": "a9c5fabd",
+   "src": "inversion",
+   "date": "2026-12-24"
+  },
+  "kap:met8:Vereisung": {
+   "h": "c13d8ec5",
+   "src": "atmicing,icing",
+   "date": "2026-12-24"
+  },
+  "txt:met8:Vereisung": {
+   "h": "adbef138",
+   "src": "atmicing,icing",
+   "date": "2026-12-24"
+  },
+  "P-met8-3": {
+   "h": "97b7371c",
+   "src": "atmicing,icing",
+   "date": "2026-12-24"
+  },
+  "kap:k4:Vergaservereisung": {
+   "h": "fc9f4697",
+   "src": "egast,wpcarb",
+   "date": "2026-12-24"
+  },
+  "txt:k4:Vergaservereisung": {
+   "h": "8a59e496",
+   "src": "egast,wpcarb",
+   "date": "2026-12-24"
+  },
+  "P-k4-1": {
+   "h": "a64313d9",
+   "src": "egast,wpcarb",
+   "date": "2026-12-24"
+  },
+  "kap:k5:Verstopfte Anschlüsse": {
+   "h": "941e035c",
+   "src": "phak8",
+   "date": "2026-12-24"
+  },
+  "txt:k5:Verstopfte Anschlüsse": {
+   "h": "3f5f1136",
+   "src": "phak8",
+   "date": "2026-12-24"
+  },
+  "P-k5-1": {
+   "h": "de0d0b9e",
+   "src": "phak8",
+   "date": "2026-12-24"
+  },
+  "kap:k6:Kompassfehler": {
+   "h": "2fe597d6",
+   "src": "phak8",
+   "date": "2026-12-24"
+  },
+  "txt:k6:Kompassfehler": {
+   "h": "929ad320",
+   "src": "phak8",
+   "date": "2026-12-24"
+  },
+  "P-k6-1": {
+   "h": "95a1b650",
+   "src": "phak8",
+   "date": "2026-12-24"
+  },
+  "kap:k12:Vom Kartenkurs zum Kompass": {
+   "h": "309dbc89",
+   "src": "heading,rechnung",
+   "date": "2026-12-24"
+  },
+  "txt:k12:Vom Kartenkurs zum Kompass": {
+   "h": "c47bdf91",
+   "src": "heading,rechnung",
+   "date": "2026-12-24"
+  },
+  "P-k12-1": {
+   "h": "7c78f0c2",
+   "src": "heading,rechnung",
+   "date": "2026-12-24"
+  },
+  "kap:k12:Winddreieck": {
+   "h": "7f3eb550",
+   "src": "windtri,rechnung",
+   "date": "2026-12-24"
+  },
+  "txt:k12:Winddreieck": {
+   "h": "eb3b71bf",
+   "src": "windtri,rechnung",
+   "date": "2026-12-24"
+  },
+  "P-k12-2": {
+   "h": "def247b3",
+   "src": "windtri,rechnung",
+   "date": "2026-12-24"
+  },
+  "kap:k7:Beladerechnung": {
+   "h": "9794095a",
+   "src": "cg,rechnung",
+   "date": "2026-12-24"
+  },
+  "txt:k7:Beladerechnung": {
+   "h": "369280f8",
+   "src": "cg,rechnung",
+   "date": "2026-12-24"
+  },
+  "P-k7-1": {
+   "h": "51cb15ce",
+   "src": "cg,rechnung",
+   "date": "2026-12-24"
+  },
+  "kap:k9:Dichtehöhe": {
+   "h": "8ad1576f",
+   "src": "dapilot,density,rechnung",
+   "date": "2026-12-24"
+  },
+  "txt:k9:Dichtehöhe": {
+   "h": "ec0ce91a",
+   "src": "dapilot,density,rechnung",
+   "date": "2026-12-24"
+  },
+  "P-k9-1": {
+   "h": "eabd5bcf",
+   "src": "dapilot,density,rechnung",
+   "date": "2026-12-24"
+  },
+  "kap:k10:Scheinneigung und Steilspirale": {
+   "h": "f2927283",
+   "src": "spatial",
+   "date": "2026-12-24"
+  },
+  "txt:k10:Scheinneigung und Steilspirale": {
+   "h": "0870d58a",
+   "src": "spatial",
+   "date": "2026-12-24"
+  },
+  "P-k10-1": {
+   "h": "113b75e2",
+   "src": "spatial",
+   "date": "2026-12-24"
+  },
+  "kap:k10:Sauerstoff, CO₂ und CO": {
+   "h": "9aa44d1a",
+   "src": "hypox,hypervent,co",
+   "date": "2026-12-24"
+  },
+  "txt:k10:Sauerstoff, CO₂ und CO": {
+   "h": "0309ad1f",
+   "src": "hypox,hypervent,co",
+   "date": "2026-12-24"
+  },
+  "P-k10-2": {
+   "h": "664c5f5c",
+   "src": "hypox,hypervent,co",
+   "date": "2026-12-24"
+  },
+  "kap:k2:Ausweichregeln": {
+   "h": "d521078c",
+   "src": "sera3210",
+   "date": "2026-12-24"
+  },
+  "txt:k2:Ausweichregeln": {
+   "h": "3f310525",
+   "src": "sera3210",
+   "date": "2026-12-24"
+  },
+  "P-k2-1": {
+   "h": "6dc9a17e",
+   "src": "sera3210",
+   "date": "2026-12-24"
+  },
+  "kap:k14:Wirbelschleppen": {
+   "h": "f9b07b85",
+   "src": "aim74,wake",
+   "date": "2026-12-24"
+  },
+  "txt:k14:Wirbelschleppen": {
+   "h": "dfabafcc",
+   "src": "aim74,wake",
+   "date": "2026-12-24"
+  },
+  "P-k14-1": {
+   "h": "124ea36a",
+   "src": "aim74,wake",
+   "date": "2026-12-24"
+  },
+  "kap:k14:Notlage und Dringlichkeit": {
+   "h": "77adfaed",
+   "src": "sera14095,transponder,airband",
+   "date": "2026-12-24"
+  },
+  "txt:k14:Notlage und Dringlichkeit": {
+   "h": "aac2f775",
+   "src": "sera14095,transponder,airband",
+   "date": "2026-12-24"
+  },
+  "P-k14-2": {
+   "h": "6a213abb",
+   "src": "sera14095,transponder,airband",
+   "date": "2026-12-24"
+  },
+  "P-met6-1": {
+   "h": "f68748d3",
+   "src": "fogwiki",
+   "date": "2026-12-24"
+  },
+  "kap:k11:Selbstcheck vor dem Flug": {
+   "h": "600f12d8",
+   "src": "phak2,aim81",
+   "date": "2026-12-24"
+  },
+  "txt:k11:Selbstcheck vor dem Flug": {
+   "h": "b2f37ba6",
+   "src": "phak2,aim81",
+   "date": "2026-12-24"
+  },
+  "P-k11-1": {
+   "h": "3cb01c38",
+   "src": "phak2",
+   "date": "2026-12-24"
+  },
+  "kap:k7:Hüllkurve: Start und Landung": {
+   "h": "3175474f",
+   "src": "cg,rechnung",
+   "date": "2026-12-24"
+  },
+  "txt:k7:Hüllkurve: Start und Landung": {
+   "h": "01817652",
+   "src": "cg,rechnung",
+   "date": "2026-12-24"
+  },
+  "P-k7-2": {
+   "h": "b1e22e58",
+   "src": "cg,rechnung",
+   "date": "2026-12-24"
+  }
+ }
+}

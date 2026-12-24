@@ -1,0 +1,13 @@
+partdown 2
+part "Nabenbolzen" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#e4e9f0"
+  bought
+  sketch shank_plan on xy { shank = circle(d: 7) }
+  shank = extrude(shank_plan, 34, both: true)
+  sketch head_plan on xy(12) { heads = ngon(6, across: 11) }
+  heads = extrude(head_plan, 5)
+  nuts = extrude(head_plan, 5, from: -29)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

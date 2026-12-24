@@ -1,0 +1,18 @@
+partdown 2
+part "Schlagbolzen" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#cf3f2c"
+  made by turn then grind
+  param pin_d: length = 11 in 9..13 "Durchmesser"
+  // Waagrechter Bolzen, um ihn schlägt das Blatt
+  sketch shank_plan on xz { shank = circle(d: pin_d) }
+  shank = extrude(shank_plan, 40, both: true)
+  // Kopf und Mutter außen an den Wangen
+  sketch head_plan on xz { head = ngon(6, across: 18) }
+  head = extrude(head_plan, 6, from: 20)
+  nut = extrude(head_plan, 6, from: -26)
+  sketch end_plan on xz { stub = circle(d: 8) }
+  stub = extrude(end_plan, 56, both: true)
+  soft = chamfer(edges(head.sides, head.end), 0.8)
+  frame axis_mid = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

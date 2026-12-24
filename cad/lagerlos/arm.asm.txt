@@ -1,0 +1,12 @@
+partdown 2
+assembly "Ein Blattarm" {
+  use traeger = part("biegetraeger.part")
+  use tuete = part("steuertuete.part")
+  use d_oben = part("daempfer.part")
+  use d_unten = part("daempfer.part")
+  use blatt = part("blatt.part")
+  joint cuff_fit = fixed(traeger.o, tuete.o, same_way: true)
+  joint damper_top = fixed(traeger.o, d_oben.o, same_way: true)
+  joint damper_low = fixed(traeger.o, d_unten.o, same_way: true, offset_a: place(origin: [0, 0, 0], z: [0, 0, -1], x: [1, 0, 0]))
+  joint blade_fit = fixed(tuete.o, blatt.o, same_way: true, offset_a: place(origin: [262, 0, 0], z: [0, 0, 1], x: [1, 0, 0]))
+}

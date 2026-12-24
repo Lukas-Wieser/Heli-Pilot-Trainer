@@ -1,0 +1,11 @@
+partdown 2
+part "Blattgriff, Schnitt" {
+  material "7075-T6"
+  color "#3d86b8"
+  // Nur zur Ansicht: obere Hälfte entfernt
+  whole = import("griff.part")
+  sketch half_plan on xy { half = rect(82, 39.2, center: [105, 0]) }
+  section = cut(half_plan, depth: 40, from: -40)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

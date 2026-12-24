@@ -1,0 +1,15 @@
+partdown 2
+part "Dämpferstange" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#e4e9f0"
+  bought
+  // Ursprung im Auge am Blatt, Stange zeigt zur Nabe
+  sketch eye_plan on xy(-3) { eye = circle(r: 8) }
+  eye = extrude(eye_plan, 6)
+  sketch rod_plan on yz(-86) { rod = circle(r: 3.4) }
+  rod = extrude(rod_plan, 82)
+  sketch pin_plan on xy { pin = circle(d: 6) }
+  pin_bore = cut(pin_plan)
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame slide = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

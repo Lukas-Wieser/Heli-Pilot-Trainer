@@ -1,0 +1,14 @@
+partdown 2
+part "Zug-Torsions-Element" {
+  material "304 stainless"
+  color "#d99a2b"
+  made by laser then "stacking"
+  // Lamellenpaket: hält die Fliehkraft und verdreht sich beim Verstellen
+  sketch strap_plan on xy(-3) { strap = slot(from: [22, 0], to: [112, 0], width: 7) }
+  strap = extrude(strap_plan, 6)
+  sketch pin_plan on xy(-9) { inner = circle(d: 5, center: [22, 0]) }
+  inner_pin = extrude(pin_plan, 18)
+  sketch pin_out_plan on xy(-19) { outer = circle(d: 5, center: [112, 0]) }
+  outer_pin = extrude(pin_out_plan, 38)
+  frame seat = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

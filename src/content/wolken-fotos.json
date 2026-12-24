@@ -1,0 +1,92 @@
+[
+ {
+  "typ": "cirrus",
+  "name": "Cirrus",
+  "titel": ", sky, new.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:,_sky,_new.jpg",
+  "urheber": "Splintercell10",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "cirrocumulus",
+  "name": "Cirrocumulus",
+  "titel": "Cirrocumulus stratiformis undulatus 08.07.2011.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cirrocumulus_stratiformis_undulatus_08.07.2011.jpg",
+  "urheber": "GerritR",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "cirrostratus",
+  "name": "Cirrostratus",
+  "titel": "22°-Halo in Cirrostratus fibratus.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:22%C2%B0-Halo_in_Cirrostratus_fibratus.jpg",
+  "urheber": "GerritR",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "altocumulus",
+  "name": "Altocumulus",
+  "titel": "Ac perlucidus.JPG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Ac_perlucidus.JPG",
+  "urheber": "The Great Cloudwatcher",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "typ": "altostratus",
+  "name": "Altostratus",
+  "titel": "Altostratus translucidus am 4.12.2020 in Limburg.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Altostratus_translucidus_am_4.12.2020_in_Limburg.jpg",
+  "urheber": "GerritR",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "stratus",
+  "name": "Stratus",
+  "titel": "Estratos Nebulosus Opacus.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Estratos_Nebulosus_Opacus.jpg",
+  "urheber": "Lucas garbarino",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "cumulus",
+  "name": "Cumulus",
+  "titel": "Cumulus clouds in fair weather.jpeg",
+  "seite": "https://commons.wikimedia.org/wiki/File:Cumulus_clouds_in_fair_weather.jpeg",
+  "urheber": "Michael Jastremski",
+  "lizenz": "CC BY-SA 2.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ {
+  "typ": "cumulonimbus",
+  "name": "Cumulonimbus",
+  "titel": "20200607 Chmura cumulonimbus incus nad Krakowem 1407 0252.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:20200607_Chmura_cumulonimbus_incus_nad_Krakowem_1407_0252.jpg",
+  "urheber": "Jakub Hałun",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "lenticularis",
+  "name": "Lenticularis",
+  "titel": "Altocumulus lenticularis Arctowski Station HD.JPG",
+  "seite": "https://commons.wikimedia.org/wiki/File:Altocumulus_lenticularis_Arctowski_Station_HD.JPG",
+  "urheber": "Acaro",
+  "lizenz": "CC BY-SA 3.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "typ": "mammatus",
+  "name": "Mamma",
+  "titel": "20150513 Cumulonimus Mammatus bei Graz.jpg",
+  "seite": "https://commons.wikimedia.org/wiki/File:20150513_Cumulonimus_Mammatus_bei_Graz.jpg",
+  "urheber": "Sturmjäger",
+  "lizenz": "CC BY-SA 4.0",
+  "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ }
+]

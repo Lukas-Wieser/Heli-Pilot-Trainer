@@ -1,0 +1,20 @@
+partdown 2
+assembly "Ein Blattarm" {
+  use zapfen = part("zapfen.part")
+  use griff = part("griff.part")
+  use tie = part("zugelement.part")
+  use lager_a = part("lager.part")
+  use lager_b = part("lager.part")
+  use wurzel = part("blattwurzel.part")
+  use bolzen_a = part("blattbolzen.part")
+  use bolzen_b = part("blattbolzen.part")
+  use blatt = part("blatt.part")
+  joint feather = revolute(zapfen.ax, griff.ax, same_way: true, limit: -8..25 deg, at: 0 deg)
+  joint tie_fit = fixed(zapfen.o, tie.o, same_way: true)
+  joint lager_fit = fixed(zapfen.o, lager_a.o, same_way: true, offset_a: place(origin: [79, 0, 0], z: [0, 0, 1], x: [1, 0, 0]))
+  joint lager_fit_b = fixed(zapfen.o, lager_b.o, same_way: true, offset_a: place(origin: [124, 0, 0], z: [0, 0, 1], x: [1, 0, 0]))
+  joint root_fit = fixed(griff.o, wurzel.o, same_way: true)
+  joint bolt_a = fixed(griff.o, bolzen_a.o, same_way: true, offset_a: place(origin: [168, 7, 0], z: [0, 0, 1], x: [1, 0, 0]))
+  joint bolt_b = fixed(griff.o, bolzen_b.o, same_way: true, offset_a: place(origin: [182, -11, 0], z: [0, 0, 1], x: [1, 0, 0]))
+  joint blade_fit = fixed(wurzel.o, blatt.o, same_way: true, offset_a: place(origin: [222, 0, 0], z: [0, 0, 1], x: [1, 0, 0]))
+}

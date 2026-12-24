@@ -1,0 +1,58 @@
+[
+ {
+  "title": "Verformen statt Gelenke",
+  "points": [
+   "Der lagerlose Rotorkopf hat keine Schlag-, Schwenk- und Verstelllager. Ein Biegeträger (Flexbeam) aus Faserverbund macht alle drei Bewegungen mit, indem er sich verformt.",
+   "Rot: Zone für das Schlagen. Gold: Zone für Verdrehen und Schwenken. Blau: Steuertüte.",
+   "Drehe das Modell und tippe Bauteile an."
+  ]
+ },
+ {
+  "title": "Schlagen wie eine Blattfeder",
+  "points": [
+   "Innen ist der Biegeträger dünn und breit. Dort biegt er sich auf und ab und ersetzt das Schlaggelenk.",
+   "Das Blatt schlägt um ein gedachtes Schlaggelenk in dieser Zone. Beim EC 135 liegt es bei etwa 9 Prozent der Blattlänge."
+  ]
+ },
+ {
+  "title": "Die Steuertüte im Schnitt",
+  "points": [
+   "Der Pitch Link dreht die blaue Steuertüte über den Blattverstellhebel. Sie ist außen fest mit dem Blatt verbunden und überträgt den Steuerwinkel.",
+   "Der Biegeträger darin ist innen fest eingespannt und verdreht sich mit.",
+   "Bewege den Collective und beobachte die goldene Zone."
+  ]
+ },
+ {
+  "title": "Schwenken und dämpfen",
+  "points": [
+   "Beim Vor- und Nacheilen biegt sich der Biegeträger seitlich.",
+   "Am inneren Ende der Steuertüte sitzen zwei Elastomerdämpfer, die in Schwenkrichtung wirken.",
+   "Das Vor- und Nacheilen beim Schlagen ist hier zweifach vergrößert gezeigt."
+  ]
+ },
+ {
+  "title": "Die Wirkung kommt noch etwas früher",
+  "points": [
+   "Zwischen größtem Einstellwinkel und höchstem Blattpunkt liegen bei gelenklosen und lagerlosen Rotoren typisch 75 bis 80°, im Modell rund 80°.",
+   "Der Versatz hängt vom Abstand des Schlaggelenks zur Mastmitte ab, hier also des gedachten Gelenks.",
+   "Die Ansteuerung ist entsprechend versetzt. Die Rotorebene kippt trotzdem zum Stick."
+  ]
+ },
+ {
+  "title": "Die drei Bauarten im Vergleich",
+  "points": [
+   "Halbstarr: zwei Blätter auf einer gemeinsamen Wippe, ohne Schwenkgelenk.",
+   "Vollgelenkig: mehr als zwei Blätter, jedes mit eigenem Schlag- und Schwenkgelenk und Dämpfer.",
+   "Lagerlos: Faserverbund biegt und verdreht sich, wo die anderen Gelenke und Lager haben.",
+   "Oben kannst du zwischen den Bauarten umschalten."
+  ]
+ },
+ {
+  "title": "Was das Modell vereinfacht",
+  "points": [
+   "Das ist ein Lehrmodell, kein bestimmtes Hubschraubermuster. Form und Reihenfolge der elastischen Zonen unterscheiden sich je nach Muster.",
+   "Gezeigt ist der Schwebeflug. Fahrtwind und Blattverwindung fehlen, die Blätter sind stark gekürzt.",
+   "Maße, Drehzahl und Winkel sind Beispielwerte."
+  ]
+ }
+]

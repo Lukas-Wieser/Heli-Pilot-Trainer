@@ -1,0 +1,39 @@
+partdown 2
+part "Blattgriff mit Steuerhorn" {
+  material "7075-T6"
+  color "#3d86b8"
+  made by forge then machine
+  or made by machine, material "7075-T6"
+  param horn: length = 90 in 80..95 "Hebelarm des Steuerhorns"
+  // Dreht sich auf dem Lagerzapfen
+  sketch sleeve_plan on yz(66) { sleeve = circle(r: 19.5) }
+  sleeve = extrude(sleeve_plan, 88)
+  sleeve_rim = chamfer(edges(sleeve.start + sleeve.end, sleeve.sides), 1.5)
+  // Gabel für die Blattwurzel
+  sketch fork_plan on xy(-17) { fork = rect(56, 40, center: [166, -2], corner: 8) }
+  fork = extrude(fork_plan, 34)
+  sketch gap_plan on xy(-10) { gap = rect(50, 60, center: [181, 0]) }
+  fork_gap = cut(gap_plan, depth: 20, from: -20)
+  sketch bolt_plan on xy { bolts = repeat(circle(d: 10), at: [[168, 7], [182, -11]]) }
+  bolt_bores = cut(bolt_plan)
+  // Steuerhorn zur Vorderkante, sein Ende liegt auf der Schlagachse
+  sketch horn_plan on xy(6) { horn_arm = slot(from: [82, 10], to: [3, horn - 14], width: 22, end_width: 14) }
+  horn_arm = extrude(horn_plan, 12)
+  sketch horn_fork_plan on xy(5) { yoke = rect(21, 22, center: [0, horn - 4], corner: 3) }
+  horn_yoke = extrude(horn_fork_plan, 18)
+  sketch horn_gap_plan on xy { gap = rect(11, 30, center: [0, horn + 7]) }
+  horn_gap = cut(horn_gap_plan)
+  sketch horn_bore_plan on yz { bore = circle(d: 5, center: [horn, 14]) }
+  horn_bolt = extrude(horn_bore_plan, 25, both: true)
+  // Innen: Lagersitz und Anschluss des Zug-Torsions-Elements
+  sketch seat_plan on yz(136) { seat = circle(r: 15) }
+  bearing_seat = cut(seat_plan, depth: 65)
+  sketch mouth_plan on yz(71) { mouth = circle(r: 13.2) }
+  mouth = cut(mouth_plan, depth: 10)
+  sketch tie_plan on yz(151) { tie = circle(r: 5.2) }
+  tie_bore = cut(tie_plan, depth: 20)
+  sketch tie_pin_plan on xy(20) { pin = circle(d: 5, center: [146, 0]) }
+  tie_pin_bore = cut(tie_pin_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

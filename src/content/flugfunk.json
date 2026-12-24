@@ -1,0 +1,1724 @@
+[
+ {
+  "id": "ff-1",
+  "s": "090",
+  "t": "Recht",
+  "q": "Durch wen wird das Fernmeldehoheitsrecht in Österreich ausgeübt?",
+  "a": "Durch den Bund."
+ },
+ {
+  "id": "ff-2",
+  "s": "090",
+  "t": "Recht",
+  "q": "Dürfen Funkanlagen auf österreichischen Luftfahrzeugen ohne Bewilligung errichtet und betrieben werden?",
+  "a": "Nein, Funkanlagen dürfen nur mit entsprechender fernmeldebehördlicher Bewilligung errichtet und betrieben werden."
+ },
+ {
+  "id": "ff-3",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Telekommunikationseinrichtungen unterliegen der fernmeldebehördlichen Aufsicht?",
+  "a": "Alle Telekommunikations- und Funkanlagen."
+ },
+ {
+  "id": "ff-4",
+  "s": "090",
+  "t": "Recht",
+  "q": "Kann der Bund die Einstellung des Betriebes einer Funkanlage anordnen?",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-5",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche österreichische Rechtsvorschrift regelt die Pflicht zur Geheimhaltung für Funkanlagen?",
+  "a": "Das Telekommunikationsgesetz (TKG)."
+ },
+ {
+  "id": "ff-6",
+  "s": "090",
+  "t": "Recht",
+  "q": "Sie empfangen durch Zufall den Polizeifunk. Wozu sind Sie verpflichtet?",
+  "a": "Zur Geheimhaltung; der Inhalt darf weder verwertet noch weitergegeben werden."
+ },
+ {
+  "id": "ff-7",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Maßnahme trifft die Fernmeldebehörde, wenn Sie eine Funkanlage unbefugt in Betrieb nehmen?",
+  "a": "Sie kann die Außerbetriebnahme der Funkanlage anordnen."
+ },
+ {
+  "id": "ff-8",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wann kann eine Funkanlage zugunsten des Bundes für verfallen erklärt werden?",
+  "a": "Wenn sie unbefugt errichtet oder betrieben wurde."
+ },
+ {
+  "id": "ff-9",
+  "s": "090",
+  "t": "Recht",
+  "q": "Eine Funkanlage stört eine andere. Welche Möglichkeiten hat die Fernmeldebehörde?",
+  "a": "Sie kann Auflagen erteilen, Änderungen verlangen oder den Betrieb untersagen."
+ },
+ {
+  "id": "ff-10",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Befugnisse haben die Organe der Fernmeldebehörde aufgrund ihres Aufsichtsrechtes?",
+  "a": "Sie dürfen Funkanlagen kontrollieren, prüfen und besichtigen."
+ },
+ {
+  "id": "ff-11",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wer führt das Strafverfahren bei einem Verstoß gegen das Telekommunikationsgesetz durch?",
+  "a": "Die zuständige Verwaltungsbehörde."
+ },
+ {
+  "id": "ff-12",
+  "s": "090",
+  "t": "Recht",
+  "q": "In welchem Fall verstoßen Sie gegen das Telekommunikationsgesetz?",
+  "a": "Wenn eine Funkanlage ohne die erforderliche Bewilligung betrieben wird."
+ },
+ {
+  "id": "ff-13",
+  "s": "090",
+  "t": "Recht",
+  "q": "Von wem wird eine Verletzung der Geheimhaltungspflicht bestraft?",
+  "a": "Von der zuständigen Verwaltungsbehörde."
+ },
+ {
+  "id": "ff-14",
+  "s": "090",
+  "t": "Recht",
+  "q": "In welchem Fall verstoßen Sie gegen die Geheimhaltungspflicht?",
+  "a": "Wenn Sie den Inhalt empfangener Nachrichten weitergeben oder verwerten."
+ },
+ {
+  "id": "ff-15",
+  "s": "090",
+  "t": "Recht",
+  "q": "Rechtsgrundlage für das Errichten und Betreiben von Funkanlagen in Österreich?",
+  "a": "Das Telekommunikationsgesetz."
+ },
+ {
+  "id": "ff-16",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wer ist für die Erteilung einer Betriebsbewilligung für eine Luftfahrzeugfunkstelle zuständig?",
+  "a": "Die Fernmeldebehörde."
+ },
+ {
+  "id": "ff-17",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wann kann ein Bewilligungsantrag für eine Luftfahrzeugfunkstelle abgelehnt werden?",
+  "a": "Wenn gesetzliche Voraussetzungen nicht erfüllt sind oder Störungen zu erwarten sind."
+ },
+ {
+  "id": "ff-18",
+  "s": "090",
+  "t": "Recht",
+  "q": "Es soll der Standort einer ortsfesten Funkanlage geändert werden. Was ist zu tun?",
+  "a": "Eine Änderung der Bewilligung beantragen."
+ },
+ {
+  "id": "ff-19",
+  "s": "090",
+  "t": "Recht",
+  "q": "In welchem Fall bedarf es einer Abänderung der fernmeldebehördlichen Bewilligung?",
+  "a": "Bei jeder wesentlichen Änderung der Funkanlage."
+ },
+ {
+  "id": "ff-20",
+  "s": "090",
+  "t": "Recht",
+  "q": "Sie tauschen Ihre bisherige Funkanlage gegen eine moderne aus. Was ist zu tun?",
+  "a": "Die Änderung ist der Behörde anzuzeigen bzw. bewilligen zu lassen."
+ },
+ {
+  "id": "ff-21",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wann kann die Fernmeldebehörde die Bewilligung für eine Funkanlage widerrufen?",
+  "a": "Bei Wegfall der Voraussetzungen oder missbräuchlicher Verwendung."
+ },
+ {
+  "id": "ff-22",
+  "s": "090",
+  "t": "Recht",
+  "q": "Innerhalb welcher Frist vom Tage der Bewilligungserteilung an ist eine Funkanlage in Betrieb zu nehmen?",
+  "a": "Innerhalb eines Jahres."
+ },
+ {
+  "id": "ff-23",
+  "s": "090",
+  "t": "Recht",
+  "q": "Was versteht man unter „missbräuchlicher Verwendung“ einer Funkanlage?",
+  "a": "Die Verwendung entgegen den gesetzlichen Vorschriften oder dem Bewilligungszweck."
+ },
+ {
+  "id": "ff-24",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Folgen hat die missbräuchliche Verwendung einer Funkanlage?",
+  "a": "Verwaltungsstrafe und gegebenenfalls Entzug der Bewilligung."
+ },
+ {
+  "id": "ff-25",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Meldungen dürfen Sie mit Ihrer Luftfahrzeugfunkstelle übermitteln?",
+  "a": "Nur Meldungen, die den Flugfunkdienst betreffen."
+ },
+ {
+  "id": "ff-26",
+  "s": "090",
+  "t": "Recht",
+  "q": "Auf welcher Frequenz darf eine bewilligte Funkanlage betrieben werden?",
+  "a": "Nur auf den in der Bewilligung festgelegten Frequenzen."
+ },
+ {
+  "id": "ff-27",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welches Rufzeichen ist von einer Luftfahrzeugfunkstelle zu verwenden?",
+  "a": "Das in der Bewilligungsurkunde festgelegte Rufzeichen."
+ },
+ {
+  "id": "ff-28",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wer stellt Funker-Zeugnisse aus?",
+  "a": "Die Fernmeldebehörde."
+ },
+ {
+  "id": "ff-29",
+  "s": "090",
+  "t": "Recht",
+  "q": "An welche Behörde wenden Sie sich in Angelegenheiten betreffend Funker-Zeugnisse?",
+  "a": "An die Fernmeldebehörde."
+ },
+ {
+  "id": "ff-30",
+  "s": "090",
+  "t": "Recht",
+  "q": "Was ist die rechtliche Grundlage für die Ausübung des Funkdienstes bei österreichischen Luftfahrzeugfunkstellen?",
+  "a": "Das Funker-Zeugnisgesetz."
+ },
+ {
+  "id": "ff-31",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ein BFZ berechtigt zur Ausübung des Sprechfunkdienstes in deutscher Sprache innerhalb Österreichs.",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-32",
+  "s": "090",
+  "t": "Recht",
+  "q": "Für das Bedienen einer Luftfahrzeugfunkstelle innerhalb Österreichs braucht man mindestens",
+  "a": "Ein BFZ."
+ },
+ {
+  "id": "ff-33",
+  "s": "090",
+  "t": "Recht",
+  "q": "Dürfen Sie mit einem BFZ eine österreichische Bodenfunkstelle bedienen?",
+  "a": "Ja, wenn die Bedienung nur im Betätigen einfacher Umschaltvorrichtungen besteht (§ 5 FZG)."
+ },
+ {
+  "id": "ff-34",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Funkstellen dürfen Sie mit einem EFZ bedienen?",
+  "a": "Luftfahrzeug- und Bodenfunkstellen im beweglichen Flugfunkdienst, wenn die Bedienung nur einfache Umschaltvorrichtungen erfordert."
+ },
+ {
+  "id": "ff-35",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ein EFZ verleiht gegenüber einem BFZ nachstehende zusätzliche Berechtigung:",
+  "a": "Durchführung des Flugfunks in englischer Sprache."
+ },
+ {
+  "id": "ff-36",
+  "s": "090",
+  "t": "Recht",
+  "q": "Zum Bedienen einer Bodenfunkstelle in Österreich benötigen Sie zumindest",
+  "a": "Ein BFZ, wenn nur einfache Umschaltvorrichtungen zu bedienen sind (Sprache laut Zeugnis); ohne diese Einschränkung ein AFZ."
+ },
+ {
+  "id": "ff-37",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ein AFZ verleiht gegenüber einem EFZ nachstehende zusätzliche Berechtigung:",
+  "a": "Die Bedienung ohne Beschränkung auf einfache Umschaltvorrichtungen, auch von Luftfahrzeugerdfunkstellen."
+ },
+ {
+  "id": "ff-38",
+  "s": "090",
+  "t": "Recht",
+  "q": "Was ist eine Luftfahrzeugfunkstelle?",
+  "a": "Eine Funkstelle an Bord eines Luftfahrzeuges."
+ },
+ {
+  "id": "ff-39",
+  "s": "090",
+  "t": "Recht",
+  "q": "Was ist eine Bodenfunkstelle?",
+  "a": "Eine ortsfeste Funkstelle des Flugfunkdienstes."
+ },
+ {
+  "id": "ff-40",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ein beweglicher Flugfunkdienst ist ein Funkdienst zwischen",
+  "a": "Luftfahrzeugfunkstellen und Bodenfunkstellen bzw. Luftfahrzeugfunkstellen untereinander."
+ },
+ {
+  "id": "ff-41",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ein Binnenflugfunkdienst ist ein Funkdienst zwischen",
+  "a": "Funkstellen innerhalb Österreichs in deutscher Sprache."
+ },
+ {
+  "id": "ff-42",
+  "s": "090",
+  "t": "Recht",
+  "q": "Dürfen Sie eine österreichische Luftfahrzeugfunkstelle auch ohne Funker-Zeugnis bedienen?",
+  "a": "Nur in gesetzlich vorgesehenen Ausnahmefällen."
+ },
+ {
+  "id": "ff-43",
+  "s": "090",
+  "t": "Recht",
+  "q": "Benötigen Sie zum Bedienen einer österreichischen Luftfahrzeugfunkstelle auf Frequenzen über 30 MHz ein Funker-Zeugnis?",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-44",
+  "s": "090",
+  "t": "Recht",
+  "q": "Darf ein Fluggast Sprechfunkverkehr im Flugfunkdienst durchführen?",
+  "a": "Nein."
+ },
+ {
+  "id": "ff-45",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wer darf grundsätzlich eine österreichische Luftfahrzeugfunkstelle bedienen?",
+  "a": "Personen mit gültigem Funker-Zeugnis."
+ },
+ {
+  "id": "ff-46",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ihr Funkverkehr führt wiederholt zu Beanstandungen. Was geschieht?",
+  "a": "Die Behörde kann Überprüfungsmaßnahmen einleiten und die Berechtigung entziehen."
+ },
+ {
+  "id": "ff-47",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Maßnahmen trifft die Fernmeldebehörde, wenn Sie wegen Notzeichenmissbrauchs rechtskräftig bestraft worden sind?",
+  "a": "Das Funker-Zeugnis kann entzogen werden."
+ },
+ {
+  "id": "ff-48",
+  "s": "090",
+  "t": "Recht",
+  "q": "Können Sie ein Duplikat Ihres Funker-Zeugnisses beantragen?",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-49",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wer stellt aufgrund einer polizeilichen Verlustmeldung ein Duplikat Ihres Funker-Zeugnisses aus?",
+  "a": "Die ausstellende Fernmeldebehörde."
+ },
+ {
+  "id": "ff-50",
+  "s": "090",
+  "t": "Recht",
+  "q": "Ihr Funker-Zeugnis wurde entzogen. Was müssen Sie tun?",
+  "a": "Das Zeugnis unverzüglich abliefern."
+ },
+ {
+  "id": "ff-51",
+  "s": "090",
+  "t": "Recht",
+  "q": "Sie weisen das Funker-Zeugnis bei einer fernmeldebehördlichen Kontrolle nicht vor. Was passiert?",
+  "a": "Es kann eine Verwaltungsstrafe verhängt werden."
+ },
+ {
+  "id": "ff-52",
+  "s": "090",
+  "t": "Recht",
+  "q": "Wie weisen Sie die Berechtigung zur Ausübung des Sprechfunkdienstes nach?",
+  "a": "Durch Vorlage des Funker-Zeugnisses."
+ },
+ {
+  "id": "ff-53",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche Urkunden haben Sie als Funker bei einer fernmeldebehördlichen Kontrolle der Luftfahrzeugfunkstelle vorzuweisen?",
+  "a": "Funker-Zeugnis und Bewilligungsurkunde der Funkstelle."
+ },
+ {
+  "id": "ff-54",
+  "s": "090",
+  "t": "Recht",
+  "q": "Welche internationale Organisation erlässt Regelungen für den weltweiten Funkverkehr?",
+  "a": "Die Internationale Fernmeldeunion (ITU)."
+ },
+ {
+  "id": "ff-55",
+  "s": "090",
+  "t": "Recht",
+  "q": "(A) Welche Unterlagen haben Sie bei einer Kontrolle einer österreichischen Luftfahrzeugfunkstelle im Ausland vorzulegen?",
+  "a": "Das Funker-Zeugnis und die Bewilligungsurkunde der Luftfahrzeugfunkstelle."
+ },
+ {
+  "id": "ff-56",
+  "s": "090",
+  "t": "Recht",
+  "q": "(A) Wenn bei einer Überprüfung der Luftfahrzeugfunkstelle im Ausland keine Bewilligungsurkunde vorgezeigt wird, kann die ausländische Behörde",
+  "a": "Die weitere Benutzung der Luftfahrzeugfunkstelle untersagen."
+ },
+ {
+  "id": "ff-57",
+  "s": "090",
+  "t": "Technik",
+  "q": "Warum wird die Betriebsart „Wechselsprechen“ im UKW-Flugfunkdienst verwendet?",
+  "a": "Weil Sender und Empfänger auf derselben Frequenz arbeiten und daher nicht gleichzeitig gesendet und empfangen werden kann."
+ },
+ {
+  "id": "ff-58",
+  "s": "090",
+  "t": "Technik",
+  "q": "Warum ist nach dem Einschalten der Sprechfunkanlage die eingestellte Frequenz vor einer Aussendung kurz zu beobachten?",
+  "a": "Um festzustellen, ob die Frequenz bereits belegt ist."
+ },
+ {
+  "id": "ff-59",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird mit dem TEST-Knopf bei der VHF-Sprechfunkanlage abgestimmt oder geprüft?",
+  "a": "Die Funktionsfähigkeit der Anlage."
+ },
+ {
+  "id": "ff-60",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wozu dienen Antennen?",
+  "a": "Zum Abstrahlen und Empfangen elektromagnetischer Wellen."
+ },
+ {
+  "id": "ff-61",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was bewirkt zu leises Sprechen beim Funkverkehr?",
+  "a": "Schlechte Verständlichkeit der Aussendung."
+ },
+ {
+  "id": "ff-62",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird mit dem TEST-Knopf beim ADF-Empfänger abgestimmt oder überprüft?",
+  "a": "Die Funktion der Richtungsanzeige und des Empfängers."
+ },
+ {
+  "id": "ff-63",
+  "s": "090",
+  "t": "Technik",
+  "q": "Warum sind die Funkgeräte erst nach dem Anlassen der Triebwerke einzuschalten?",
+  "a": "Um Spannungsspitzen und mögliche Beschädigungen zu vermeiden."
+ },
+ {
+  "id": "ff-64",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wie erfolgt die Stromversorgung von Funkgeräten in Luftfahrzeugen?",
+  "a": "Über das Bordnetz des Luftfahrzeuges."
+ },
+ {
+  "id": "ff-65",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welchen Frequenzbereich umfasst die UKW-Sprechfunkanlage?",
+  "a": "118,000 MHz bis 136,975 MHz."
+ },
+ {
+  "id": "ff-66",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was bewirkt die Betätigung der Mikrophontaste?",
+  "a": "Der Sender wird eingeschaltet."
+ },
+ {
+  "id": "ff-67",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was bewirkt die Nahbesprechung des Mikrophons auf die Aussendung?",
+  "a": "Übersteuerung und verzerrte Aussendung."
+ },
+ {
+  "id": "ff-68",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Einrichtung wird für die Rauschunterdrückung verwendet?",
+  "a": "Die Squelch-Schaltung."
+ },
+ {
+  "id": "ff-69",
+  "s": "090",
+  "t": "Technik",
+  "q": "Mit welcher Bordfunkanlage wird die Richtungsbestimmung zu einem Langwellen-Funkfeuer durchgeführt?",
+  "a": "Mit dem ADF (Automatic Direction Finder)."
+ },
+ {
+  "id": "ff-70",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Kennung hat ein ungerichtetes Funkfeuer (NDB)?",
+  "a": "Eine Morsekennung aus ein bis drei Buchstaben, meist zwei oder drei."
+ },
+ {
+  "id": "ff-71",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Aufgaben haben Schwingquarze in Funkgeräten?",
+  "a": "Sie erzeugen bzw. stabilisieren präzise Frequenzen."
+ },
+ {
+  "id": "ff-72",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wofür dient die automatische Verstärkungsregelung beim Sprechfunkempfänger?",
+  "a": "Zum Ausgleich unterschiedlicher Empfangsfeldstärken."
+ },
+ {
+  "id": "ff-73",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Aufgabe hat das Antennenfilter?",
+  "a": "Es unterdrückt unerwünschte Frequenzen und Störungen."
+ },
+ {
+  "id": "ff-74",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Sender können mit dem ADF-Empfänger empfangen werden?",
+  "a": "NDBs und andere Lang- bzw. Mittelwellensender."
+ },
+ {
+  "id": "ff-75",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welchen Frequenzbereich umfasst der ADF-Empfänger?",
+  "a": "Etwa 190 kHz bis 1750 kHz."
+ },
+ {
+  "id": "ff-76",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wie wird vom ADF-Empfänger die Richtung zum Funkfeuer ermittelt?",
+  "a": "Durch Vergleich der Signale aus Richtantenne und Rundstrahlantenne."
+ },
+ {
+  "id": "ff-77",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was kann mit einem ADF-Empfänger mit Hilfe des BFO empfangen werden?",
+  "a": "Ungemodulierte Telegrafiesignale (CW)."
+ },
+ {
+  "id": "ff-78",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Funkfrequenzen breiten sich quasioptisch aus?",
+  "a": "UKW- und höhere Frequenzen."
+ },
+ {
+  "id": "ff-79",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wovon ist die Reichweite einer UKW-Funkverbindung abhängig?",
+  "a": "Vor allem von der Antennenhöhe."
+ },
+ {
+  "id": "ff-80",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wovon ist die Reichweite einer UKW-Funkverbindung abhängig?",
+  "a": "Von Antennenhöhe, Gelände und Sendeleistung."
+ },
+ {
+  "id": "ff-81",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wovon ist die Reichweite eines ungerichteten Funkfeuers hauptsächlich abhängig?",
+  "a": "Von der Bodenleitfähigkeit und der Sendeleistung."
+ },
+ {
+  "id": "ff-82",
+  "s": "090",
+  "t": "Technik",
+  "q": "In welchen Frequenzbereichen treten Raum- und Bodenwellen auf?",
+  "a": "Im Lang-, Mittel- und Kurzwellenbereich."
+ },
+ {
+  "id": "ff-83",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Störungen beeinflussen die Anzeige des ADF-Empfängers?",
+  "a": "Gewitter, Küsteneffekt, Berge und Reflexionen."
+ },
+ {
+  "id": "ff-84",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was ist die Ursache, wenn die Anzeige am ADF-Empfänger pendelt?",
+  "a": "Schwankende oder gestörte Empfangsbedingungen."
+ },
+ {
+  "id": "ff-85",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was ist die Störursache, wenn beim Empfang ein Pfeifen oder Heulen auftritt?",
+  "a": "Überlagerung mit einer anderen Aussendung."
+ },
+ {
+  "id": "ff-86",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Störungen verursachen beim Empfang ein Krachen und Prasseln?",
+  "a": "Atmosphärische Störungen, insbesondere Gewitter."
+ },
+ {
+  "id": "ff-87",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Störungen können durch Sende- und Empfangsanlagen verursacht werden?",
+  "a": "Funkstörungen und gegenseitige Beeinflussungen."
+ },
+ {
+  "id": "ff-88",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wodurch kann der verzerrte Empfang von Rundfunkaussendungen im UKW-Sprechfunkgerät verursacht werden?",
+  "a": "Durch Übersteuerung des Empfängers."
+ },
+ {
+  "id": "ff-89",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was versteht man unter dem „Funkwetter“?",
+  "a": "Die Ausbreitungsbedingungen elektromagnetischer Wellen in der Atmosphäre."
+ },
+ {
+  "id": "ff-90",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Funkfrequenzen überbrücken große Entfernungen nach Reflexion an der Ionosphäre?",
+  "a": "Kurzwellenfrequenzen."
+ },
+ {
+  "id": "ff-91",
+  "s": "090",
+  "t": "Technik",
+  "q": "In welchem Frequenzbereich entsteht zwischen Boden- und Raumwelle eine „Tote Zone“?",
+  "a": "Im Kurzwellenbereich."
+ },
+ {
+  "id": "ff-92",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wodurch entstehen Schwunderscheinungen?",
+  "a": "Durch Überlagerung mehrerer Ausbreitungswege."
+ },
+ {
+  "id": "ff-93",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Maßnahmen gibt es gegen Schwunderscheinungen?",
+  "a": "Frequenzwechsel oder Verwendung einer anderen Antenne."
+ },
+ {
+  "id": "ff-94",
+  "s": "090",
+  "t": "Technik",
+  "q": "Warum werden Funkaussendungen bezeichnet?",
+  "a": "Zur eindeutigen Identifizierung der Aussendung."
+ },
+ {
+  "id": "ff-95",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Sendeart wird im UKW-Sprechfunk verwendet?",
+  "a": "Amplitudenmodulation (A3E)."
+ },
+ {
+  "id": "ff-96",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wie wird die Sendeleistung von UKW-Sprechfunkanlagen angegeben?",
+  "a": "In Watt."
+ },
+ {
+  "id": "ff-97",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Sendearten werden beim ungerichteten Funkfeuer (NDB) verwendet?",
+  "a": "A1A und A2A."
+ },
+ {
+  "id": "ff-98",
+  "s": "090",
+  "t": "Technik",
+  "q": "In welchem Frequenzbereich wird der UKW-Sprechfunkverkehr abgewickelt?",
+  "a": "118 bis 137 MHz."
+ },
+ {
+  "id": "ff-99",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welcher Kanalabstand wird im UKW-Sprechfunkdienst verwendet?",
+  "a": "8,33 kHz."
+ },
+ {
+  "id": "ff-100",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was versteht man unter Modulation?",
+  "a": "Das Aufprägen von Informationen auf eine Trägerwelle."
+ },
+ {
+  "id": "ff-101",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was versteht man unter dem Modulationsgrad?",
+  "a": "Das Maß der Stärke der Modulation."
+ },
+ {
+  "id": "ff-102",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was versteht man unter Frequenztoleranz?",
+  "a": "Die zulässige Abweichung von der Sollfrequenz."
+ },
+ {
+  "id": "ff-103",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was könnte die Ursache sein, wenn eine Aussendung auch auf anderen Frequenzen hörbar ist?",
+  "a": "Mangelhafte Senderabstimmung oder Oberwellenaussendungen."
+ },
+ {
+  "id": "ff-104",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was versteht man unter einer schädlichen Störung?",
+  "a": "Eine Störung, die einen Funkdienst ernsthaft beeinträchtigt."
+ },
+ {
+  "id": "ff-105",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was versteht man unter einer Einseitenbandaussendung?",
+  "a": "Eine Aussendung mit nur einem Seitenband."
+ },
+ {
+  "id": "ff-106",
+  "s": "090",
+  "t": "Technik",
+  "q": "In welchem Frequenzbereich werden im Flugfunkdienst hauptsächlich Einseitenbandaussendungen verwendet?",
+  "a": "Im Kurzwellenbereich (HF)."
+ },
+ {
+  "id": "ff-107",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Art der Einseitenbandaussendung wird im KW-Flugfunkdienst vorwiegend verwendet?",
+  "a": "J3E (USB)."
+ },
+ {
+  "id": "ff-108",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Sendeart wird bei Radaranlagen verwendet?",
+  "a": "Impulsaussendung."
+ },
+ {
+  "id": "ff-109",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was kann mit Hilfe der Funknavigation ermittelt werden?",
+  "a": "Richtung, Position und Entfernung."
+ },
+ {
+  "id": "ff-110",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welchen Frequenzbereich umfasst die VOR-Bordanlage?",
+  "a": "108,00 bis 117,95 MHz."
+ },
+ {
+  "id": "ff-111",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was kann mit der VOR-Bordanlage empfangen oder ermittelt werden?",
+  "a": "Die Peilung bzw. Radial zur VOR-Station."
+ },
+ {
+  "id": "ff-112",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wodurch kann die Anzeige der VOR-Bordanlage beeinflusst werden?",
+  "a": "Abschattungen und Reflexionen."
+ },
+ {
+  "id": "ff-113",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Kennung sendet die VOR-Bodenanlage aus?",
+  "a": "Eine Morsekennung mit drei Buchstaben."
+ },
+ {
+  "id": "ff-114",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wann wechselt die Anzeige von TO auf FROM?",
+  "a": "Beim Überfliegen der Station."
+ },
+ {
+  "id": "ff-115",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird beim Überflug der VOR-Bodenanlage angezeigt?",
+  "a": "Unsichere bzw. wechselnde Anzeige."
+ },
+ {
+  "id": "ff-116",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was ist der „Cone of Silence“?",
+  "a": "Der Empfangsbereich senkrecht über einer VOR-Station mit unzuverlässiger Anzeige."
+ },
+ {
+  "id": "ff-117",
+  "s": "090",
+  "t": "Technik",
+  "q": "In welchem Frequenzbereich werden ILS-Anlagen betrieben?",
+  "a": "Landekurs: 108,10 bis 111,95 MHz; Gleitweg: 329 bis 335 MHz."
+ },
+ {
+  "id": "ff-118",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Informationen liefert das Instrumentenlandesystem?",
+  "a": "Seiten- und Höhenführung zum Aufsetzen."
+ },
+ {
+  "id": "ff-119",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Kennung sendet der ILS-Landekurssender regelmäßig aus?",
+  "a": "Eine Morsekennung mit drei Buchstaben, beginnend mit „I“."
+ },
+ {
+  "id": "ff-120",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird mit dem Kreuzzeiger-Instrument angezeigt?",
+  "a": "Abweichungen vom Landekurs und Gleitweg."
+ },
+ {
+  "id": "ff-121",
+  "s": "090",
+  "t": "Technik",
+  "q": "Auf welcher Frequenz werden Markierungsfunkfeuer betrieben?",
+  "a": "75 MHz."
+ },
+ {
+  "id": "ff-122",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird mit Markierungsfunkfeuern gekennzeichnet?",
+  "a": "Bestimmte Punkte im Anflugverfahren."
+ },
+ {
+  "id": "ff-123",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird von der Marker-Bordanlage angezeigt?",
+  "a": "Das Überfliegen eines Markers."
+ },
+ {
+  "id": "ff-124",
+  "s": "090",
+  "t": "Technik",
+  "q": "In welchem Frequenzbereich werden DME betrieben?",
+  "a": "960 bis 1215 MHz."
+ },
+ {
+  "id": "ff-125",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Information wird vom DME geliefert?",
+  "a": "Schrägentfernung zur Bodenstation."
+ },
+ {
+  "id": "ff-126",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wann ist eine DME-Anzeige brauchbar?",
+  "a": "Wenn eine direkte Funkverbindung zur Station besteht."
+ },
+ {
+  "id": "ff-127",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Aufgaben haben Radaranlagen?",
+  "a": "Ortung und Überwachung von Luftfahrzeugen."
+ },
+ {
+  "id": "ff-128",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Vorteile haben Primärradaranlagen (SRE)?",
+  "a": "Sie benötigen keinen Transponder an Bord."
+ },
+ {
+  "id": "ff-129",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Vorteile haben Sekundärradaranlagen (SSR)?",
+  "a": "Zusätzlich Identifikation und Höheninformation."
+ },
+ {
+  "id": "ff-130",
+  "s": "090",
+  "t": "Technik",
+  "q": "Wodurch wird eine Aussendung des SSR-Transponders ausgelöst?",
+  "a": "Durch eine Abfrage des Bodenradars."
+ },
+ {
+  "id": "ff-131",
+  "s": "090",
+  "t": "Technik",
+  "q": "Was wird durch das Aufleuchten der REPLY-Lampe angezeigt?",
+  "a": "Dass der Transponder auf eine Radarabfrage antwortet."
+ },
+ {
+  "id": "ff-132",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Aussendungen werden von VHF-Peilanlagen erfasst?",
+  "a": "UKW-Sprechfunkaussendungen von Luftfahrzeugen."
+ },
+ {
+  "id": "ff-133",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Aufgabe hat der VHF-Peiler?",
+  "a": "Ermittlung der Richtung einer UKW-Aussendung."
+ },
+ {
+  "id": "ff-134",
+  "s": "090",
+  "t": "Technik",
+  "q": "Welche Aufgabe hat der Funkhöhenmesser?",
+  "a": "Messung der tatsächlichen Höhe über Grund."
+ },
+ {
+  "id": "ff-135",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Was ist ein SNOWTAM?",
+  "a": "Eine besondere NOTAM-Meldung über das Vorhandensein oder die Beseitigung von Schnee, Eis oder Schneematsch auf Bewegungsflächen eines Flugplatzes."
+ },
+ {
+  "id": "ff-136",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Was wird bei einer Funkpeilung ermittelt?",
+  "a": "Die Richtung einer Funkstelle."
+ },
+ {
+  "id": "ff-137",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Welche Sprachen sind im Normalfall im Funksprechverkehr für Flugsicherungszwecke anzuwenden?",
+  "a": "Deutsch oder Englisch."
+ },
+ {
+  "id": "ff-138",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Woraus ist die Ortskennung eines österreichischen Flughafens ersichtlich?",
+  "a": "Aus der AIP Österreich."
+ },
+ {
+  "id": "ff-139",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Eine Positionsmeldung gehört zum Begriff",
+  "a": "Flugsicherheitsmeldung."
+ },
+ {
+  "id": "ff-140",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Eine Meldung über Betrieb oder Wartung von Einrichtungen, die für die Sicherheit oder Regelmäßigkeit des Flugbetriebes wichtig sind, gehört zum Begriff",
+  "a": "Flugbetriebsmeldung."
+ },
+ {
+  "id": "ff-141",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Welche Vorrangfolge ist richtig?",
+  "a": "Notverkehr, Dringlichkeitsverkehr, Peilverkehr, Flugsicherheitsmeldungen, sonstiger Verkehr."
+ },
+ {
+  "id": "ff-142",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wo können Sie als Pilot in NOTAMs Einsicht nehmen?",
+  "a": "Beim AIS bzw. über die Flugvorbereitungsunterlagen."
+ },
+ {
+  "id": "ff-143",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Welche Sprache ist bei österreichischen Flugplatzkontrollstellen zulässig?",
+  "a": "Deutsch und Englisch."
+ },
+ {
+  "id": "ff-144",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Bei Empfängerausfall muss der Pilot",
+  "a": "Den Flug unter Beachtung der Sichtzeichen und geltenden Verfahren fortsetzen."
+ },
+ {
+  "id": "ff-145",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "VFR-Anflug auf kontrollierten Flugplatz, Funkausfall vor Freigabe zum Einflug in die CTR. Was tun?",
+  "a": "Nicht in die CTR einfliegen und außerhalb der CTR bleiben."
+ },
+ {
+  "id": "ff-146",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Der SSR-Code für Funkausfall lautet",
+  "a": "7600"
+ },
+ {
+  "id": "ff-147",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Der SSR-Code für Notzustand lautet",
+  "a": "7700"
+ },
+ {
+  "id": "ff-148",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Der SSR-Code für Entführung lautet",
+  "a": "7500"
+ },
+ {
+  "id": "ff-149",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Welchen SSR-Code können Sie nicht rasten?",
+  "a": "0000"
+ },
+ {
+  "id": "ff-150",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "VFR-Flug ohne Codezuweisung",
+  "a": "Transpondercode 7000"
+ },
+ {
+  "id": "ff-151",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Die ersten Meldungsteile einer Positionsmeldung lauten",
+  "a": "Positionsbezeichnung, Zeit, Flughöhe."
+ },
+ {
+  "id": "ff-152",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Positionen sind bei Sichtflügen anzugeben",
+  "a": "Durch markante geografische Punkte oder Meldepunkte."
+ },
+ {
+  "id": "ff-153",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Nachstehende volle Rufzeichen österreichischer Luftfahrzeuge sind möglich",
+  "a": "OE-ABC, OE-DXY usw."
+ },
+ {
+  "id": "ff-154",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Nachstehende abgekürzte Rufzeichen österreichischer Luftfahrzeuge sind möglich",
+  "a": "O-BC, O-XY usw. (nach Freigabe durch die Bodenstelle)."
+ },
+ {
+  "id": "ff-155",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Darf beim Erstanruf ein abgekürztes Rufzeichen verwendet werden?",
+  "a": "Nein."
+ },
+ {
+  "id": "ff-156",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Richtige Rufzeichen für Bodenfunkstellen",
+  "a": "Beispielsweise Wien Tower, Graz Tower, Wien Information usw."
+ },
+ {
+  "id": "ff-157",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Die ersten drei Meldungsteile eines Funktests lauten",
+  "a": "Angerufene Stelle, eigenes Rufzeichen, „Funktest“."
+ },
+ {
+  "id": "ff-158",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Was bedeuten die Verständlichkeitsziffern?",
+  "a": "1 = unverständlich bis 5 = vollkommen verständlich."
+ },
+ {
+  "id": "ff-159",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wie werden „unverständlich“ und „verständlich“ in Ziffern ausgedrückt?",
+  "a": "1 und 5."
+ },
+ {
+  "id": "ff-160",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Die Zahl 9615 wird ausgesprochen als",
+  "a": "„Neun sechs eins fünf“."
+ },
+ {
+  "id": "ff-161",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Die Zahl 200,15 wird ausgesprochen als",
+  "a": "„Zwo Null Null Dezimal Eins Fünf“."
+ },
+ {
+  "id": "ff-162",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Die Frequenz 132,050 wird ausgesprochen als",
+  "a": "„Eins Drei Zwei Dezimal Null Fünf Null“."
+ },
+ {
+  "id": "ff-163",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Empfangsbestätigung bei Blindübermittlung und Senderausfall?",
+  "a": "„Quittieren durch Zeichen“."
+ },
+ {
+  "id": "ff-164",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Tower fragt, ob Sie abflugbereit sind.",
+  "a": "„Bereit“."
+ },
+ {
+  "id": "ff-165",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Correct und Negative bedeuten",
+  "a": "„Richtig“ und „Nein“."
+ },
+ {
+  "id": "ff-166",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Genehmigung einer Rechtskurve nach dem Start",
+  "a": "„Genehmigt“."
+ },
+ {
+  "id": "ff-167",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Übermittelte Meldung aufheben",
+  "a": "„Annullieren letzte Freigabe“."
+ },
+ {
+  "id": "ff-168",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Widerruf einer Freigabe",
+  "a": "„Annullieren“."
+ },
+ {
+  "id": "ff-169",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Rechtskurve bestätigen lassen",
+  "a": "„Bestätigen Rechtskurve nach dem Abheben“."
+ },
+ {
+  "id": "ff-170",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Was ist zur Gänze zurückzulesen?",
+  "a": "Freigaben, Start- und Landeanweisungen, Pisten, Höhen, QNH, SSR-Codes und sicherheitsrelevante Anweisungen."
+ },
+ {
+  "id": "ff-171",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Berichtigungen haben wie folgt zu geschehen",
+  "a": "Mit dem Verfahrenswort „Berichtigung“."
+ },
+ {
+  "id": "ff-172",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Nur zweite Hälfte einer Meldung verstanden",
+  "a": "„Wiederholen Sie alles vor …“"
+ },
+ {
+  "id": "ff-173",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Fehler in einer Wiederholung festgestellt",
+  "a": "„Negativ, ich wiederhole ...“."
+ },
+ {
+  "id": "ff-174",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "QNH wiederholen lassen",
+  "a": "„Wiederholen QNH“."
+ },
+ {
+  "id": "ff-175",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Zusammenhängenden Teil wiederholen lassen",
+  "a": "„Wiederholen alles zwischen ... und ...“."
+ },
+ {
+  "id": "ff-176",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Einflugfreigabe in die Kontrollzone",
+  "a": "„Einflug in die Kontrollzone genehmigt“."
+ },
+ {
+  "id": "ff-177",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Vollständig bedeckt / Wolkendecke geschlossen bedeutet",
+  "a": "8 Oktas."
+ },
+ {
+  "id": "ff-178",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Mittel bewölkt bedeutet",
+  "a": "5 bis 7 Oktas."
+ },
+ {
+  "id": "ff-179",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wolkenhöhe bezieht sich auf",
+  "a": "Flugplatzniveau (AGL)."
+ },
+ {
+  "id": "ff-180",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wie werden Uhrzeiten übermittelt?",
+  "a": "In UTC."
+ },
+ {
+  "id": "ff-181",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Was wird buchstabiert?",
+  "a": "Rufzeichen, Kennungen und Angaben, die missverstanden werden könnten."
+ },
+ {
+  "id": "ff-182",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wer hat Anspruch auf Fluginformationsdienst?",
+  "a": "Jeder Luftverkehrsteilnehmer."
+ },
+ {
+  "id": "ff-183",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Worauf hat ein Sichtflug keinen Anspruch?",
+  "a": "Auf Flugverkehrskontrolle."
+ },
+ {
+  "id": "ff-184",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wann darf Hörbereitschaft unterbrochen werden?",
+  "a": "Nur mit Zustimmung der zuständigen Funkstelle."
+ },
+ {
+  "id": "ff-185",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wie wird die Frequenz von FIC verlassen?",
+  "a": "Mit Abmeldung."
+ },
+ {
+  "id": "ff-186",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Mindestanforderung für Radarunterstützung?",
+  "a": "Betriebsbereiter Transponder."
+ },
+ {
+  "id": "ff-187",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Welche Angabe zuerst?",
+  "a": "Die aktuelle Position."
+ },
+ {
+  "id": "ff-188",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Darf vor dem Abflug auf einem kontrollierten Flugplatz ein Flugplan per Funk aufgegeben werden?",
+  "a": "Nein."
+ },
+ {
+  "id": "ff-189",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Darf ein Pilot seinen Flugplan im Sprechfunkweg an FIC übermitteln?",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-190",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Beginn einer Flugplanaufgabe über Funk?",
+  "a": "„Ich habe einen Flugplan“."
+ },
+ {
+  "id": "ff-191",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Auf welcher Frequenz wird normalerweise eine Notmeldung abgesetzt, wenn Verbindung mit einer Bodenstelle besteht?",
+  "a": "Auf der gerade benutzten Frequenz."
+ },
+ {
+  "id": "ff-192",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Mit welcher Phrase wird eine Notmeldung eingeleitet?",
+  "a": "MAYDAY, MAYDAY, MAYDAY."
+ },
+ {
+  "id": "ff-193",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Die UKW-Notfrequenz lautet",
+  "a": "121,500 MHz."
+ },
+ {
+  "id": "ff-194",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Wie lautet das Dringlichkeitszeichen?",
+  "a": "PAN PAN, PAN PAN, PAN PAN."
+ },
+ {
+  "id": "ff-195",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "QDR bedeutet",
+  "a": "Missweisende Peilung von der Station."
+ },
+ {
+  "id": "ff-196",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "QDM bedeutet",
+  "a": "Missweisender Steuerkurs zur Station (bei Windstille)."
+ },
+ {
+  "id": "ff-197",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "QTE 160°, Peilklasse B bedeutet",
+  "a": "Rechtweisende Peilung 160° mit Genauigkeit der Klasse B."
+ },
+ {
+  "id": "ff-198",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "QDM 270°, Peilklasse A bedeutet",
+  "a": "Missweisender Steuerkurs 270° zur Station (bei Windstille) mit Genauigkeit der Klasse A."
+ },
+ {
+  "id": "ff-199",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "Welche Peilwerte unterscheiden sich immer um 180°?",
+  "a": "QDM und QDR."
+ },
+ {
+  "id": "ff-200",
+  "s": "090",
+  "t": "Sonderbestimmungen",
+  "q": "QDM springt plötzlich um etwa 180°",
+  "a": "Sie haben die Peilstation überflogen."
+ },
+ {
+  "id": "ff-201",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Welche Aufgaben hat die Flugverkehrsdienststelle mit dem Rufzeichen DELIVERY?",
+  "a": "Erteilung von Streckenfreigaben und flugbetrieblichen Informationen vor dem Rollen."
+ },
+ {
+  "id": "ff-202",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Welche Aufgaben hat die Flugverkehrskontrollstelle mit dem Namen ARRIVAL?",
+  "a": "Anflugkontrolle und Staffelung ankommender Luftfahrzeuge."
+ },
+ {
+  "id": "ff-203",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Welche Aufgaben hat die Flugverkehrskontrollstelle mit dem Namen DEPARTURE?",
+  "a": "Abflugkontrolle und Staffelung abfliegender Luftfahrzeuge."
+ },
+ {
+  "id": "ff-204",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Was bedeutet ATIS?",
+  "a": "Automatic Terminal Information Service."
+ },
+ {
+  "id": "ff-205",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wie bestätigen Sie den Empfang von ATIS?",
+  "a": "Durch Angabe des Kennbuchstabens der empfangenen ATIS-Information."
+ },
+ {
+  "id": "ff-206",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Was beinhaltet ATIS?",
+  "a": "Wetterinformationen, aktive Piste, Betriebsinformationen und sonstige wichtige Hinweise."
+ },
+ {
+  "id": "ff-207",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wo hören Sie bei einem Abflug ATIS ab?",
+  "a": "Auf der veröffentlichten ATIS-Frequenz des Flugplatzes vor dem Erstkontakt mit ATC."
+ },
+ {
+  "id": "ff-208",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Sie haben Senderausfall und erhalten die Landefreigabe als Blindübermittlung bei Tag. Mit welcher Verfahrenssprechgruppe wird der Tower eine Empfangsbestätigung verlangen?",
+  "a": "„Quittieren durch Zeichen“."
+ },
+ {
+  "id": "ff-209",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Tower fragt, ob Sie abflugbereit sind. Sie sind es. Mit welchem Verfahrenswort antworten Sie?",
+  "a": "„Bereit“."
+ },
+ {
+  "id": "ff-210",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Die Verfahrenswörter CORRECT und NEGATIVE bedeuten:",
+  "a": "„Richtig“ und „Nein“."
+ },
+ {
+  "id": "ff-211",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Sie verlangen von Tower eine Rechtskurve nach dem Abheben. Mit welchem Verfahrenswort wird Tower dies genehmigen?",
+  "a": "„Genehmigt“."
+ },
+ {
+  "id": "ff-212",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Sie wollen eine übermittelte Meldung aufheben. Mit welchen Verfahrenswörtern tun Sie dies?",
+  "a": "„Annullieren letzte Freigabe“."
+ },
+ {
+  "id": "ff-213",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Tower will eine Freigabe widerrufen. Welche Sprechgruppe soll verwendet werden?",
+  "a": "„Annullieren“."
+ },
+ {
+  "id": "ff-214",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Sie erwarten eine Linkskurve nach dem Abheben, werden aber zu einer Rechtskurve angewiesen. Mit welcher Sprechgruppe können Sie die Rechtskurve bestätigen lassen?",
+  "a": "„Bestätigen Rechtskurve nach dem Abheben“."
+ },
+ {
+  "id": "ff-215",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wie lauten die richtigen Verfahrenswörter für „Ja“ und „Nein“?",
+  "a": "„Ja“ = Affirm, „Nein“ = Negative."
+ },
+ {
+  "id": "ff-216",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wie lauten die richtigen Verfahrenswörter für „Verstanden“ und „Werde befolgen“?",
+  "a": "„Verstanden“ = Roger, „Werde befolgen“ = Wilco."
+ },
+ {
+  "id": "ff-217",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Ein Einleitungsanruf lautet richtig:",
+  "a": "Rufzeichen der angerufenen Stelle, Rufzeichen der rufenden Stelle.\nBeispiel:„Wien Tower, OE-ABC“."
+ },
+ {
+  "id": "ff-218",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Bei Nichtverstehen des Rufzeichens der rufenden Station lautet die Phrase richtig:",
+  "a": "„Station calling, say again your callsign“."
+ },
+ {
+  "id": "ff-219",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Berichtigungen haben wie folgt zu geschehen:",
+  "a": "Mit dem Verfahrenswort „Correction“, anschließend die richtige Angabe."
+ },
+ {
+  "id": "ff-220",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Sie haben von einer Meldung nur die zweite Hälfte verstanden. Welche Phrase verwenden Sie?",
+  "a": "„Say again all before …“"
+ },
+ {
+  "id": "ff-221",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wenn bei der Überprüfung einer Wiederholung eine Unrichtigkeit festgestellt wird, hat die Phrase wie folgt zu lauten:",
+  "a": "„Negative, I say again …“"
+ },
+ {
+  "id": "ff-222",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wenn der Pilot will, dass die Bodenfunkstelle das QNH wiederholt, hat die Phrase wie folgt zu lauten:",
+  "a": "„Say again QNH“."
+ },
+ {
+  "id": "ff-223",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Wenn der Pilot will, dass die Bodenfunkstelle einen zusammenhängenden Teil der Meldung wiederholt, hat die Phrase wie folgt zu lauten:",
+  "a": "„Say again all between … and …“"
+ },
+ {
+  "id": "ff-224",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Aus welchen Teilen besteht das Integrated Aeronautical Information Package (IAIP)?",
+  "a": "AIP, AIP Supplements, AIC und NOTAM."
+ },
+ {
+  "id": "ff-226",
+  "s": "090",
+  "t": "EFZ",
+  "q": "Die Kennung eines UKW-Drehfunkfeuers (VOR) besteht in der Regel aus:",
+  "a": "Drei Buchstaben in Morsecode."
+ },
+ {
+  "id": "ff-227",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie lauten die richtigen Buchstaben für Flugregeln und Art des Fluges im Flugplan?",
+  "a": "I = IFR, V = VFR, Y = IFR zuerst dann VFR, Z = VFR zuerst dann IFR."
+ },
+ {
+  "id": "ff-228",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie lauten die richtigen Buchstaben für Flugregeln und Art des Fluges im Flugplan?",
+  "a": "S = Linienflug, N = Nichtlinienflug, G = Allgemeine Luftfahrt, M = Militärflug, X = andere Flugarten."
+ },
+ {
+  "id": "ff-229",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Welche Eintragung des Abflugplatzes und der Abblockzeit im Flugplan ist richtig?",
+  "a": "ICAO-Ortskennung des Flugplatzes und die voraussichtliche Abblockzeit in UTC (vierstellig).\nBeispiel: LOWW 0930"
+ },
+ {
+  "id": "ff-230",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Welche Geschwindigkeits- und Reiseflughöheneintragung (in Flugfläche) im Flugplan ist richtig?",
+  "a": "Geschwindigkeit gefolgt von Flughöhenangabe.\nBeispiel: N0120 F100"
+ },
+ {
+  "id": "ff-231",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie werden dreißigtausend Fuß in Flight Level und Altitude im Flugplan ausgedrückt?",
+  "a": "FL300 beziehungsweise A300."
+ },
+ {
+  "id": "ff-232",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie wird TAS (True Airspeed) in Knoten und in Mach im Flugplan eingetragen?",
+  "a": "In Knoten mit „N“ und vier Ziffern, in Mach mit „M“ und drei Ziffern.\nBeispiele:N0120 = 120 ktM082 = Mach 0,82"
+ },
+ {
+  "id": "ff-233",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Welchen Buchstaben haben Sie im Flugplan nach der Typenbezeichnung einzutragen, wenn die höchstzulässige Abflugmasse 135.000 kg beträgt?",
+  "a": "M (Medium)."
+ },
+ {
+  "id": "ff-234",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Welchen Buchstaben haben Sie im Flugplan nach der Typenbezeichnung einzutragen, wenn die höchstzulässige Abflugmasse 136.999 kg beträgt?",
+  "a": "H (Heavy)."
+ },
+ {
+  "id": "ff-235",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie lautet die Phrase für den Übergang vom Instrumentenflug zum Sichtflug und welcher Zeitparameter ist zu beachten?",
+  "a": "„Cancelling IFR“; der Zeitpunkt des Übergangs ist anzugeben."
+ },
+ {
+  "id": "ff-236",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Mit welcher Phrase und spätestens wann hat ein Sichtflug eine Freigabe für einen Instrumentenflug einzuholen?",
+  "a": "„Request IFR clearance“; vor dem Einflug in Wetterbedingungen, die IFR erfordern."
+ },
+ {
+  "id": "ff-237",
+  "s": "090",
+  "t": "AFZ",
+  "q": "In welcher Reihenfolge wird eine Streckenfreigabe für einen IFR-Flug erteilt?",
+  "a": "Rufzeichen, Streckenfreigabe, Abflugverfahren, Reiseflughöhe, Transpondercode und weitere Anweisungen."
+ },
+ {
+  "id": "ff-238",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Was bedeutet „Clearance expires at 25“?",
+  "a": "Die Freigabe ist nur bis Minute 25 gültig."
+ },
+ {
+  "id": "ff-239",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie sind Strecken- und Startfreigaben zu übermitteln?",
+  "a": "Langsam, deutlich und vollständig; sie müssen vom Piloten vollständig zurückgelesen werden."
+ },
+ {
+  "id": "ff-240",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Dürfen Flugverkehrskontrollstellen Flugbetriebsmeldungen behandeln?",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-241",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Blindübermittlung bedeutet",
+  "a": "Eine Aussendung an eine Station, von der keine Empfangsbestätigung erwartet werden kann."
+ },
+ {
+  "id": "ff-242",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wenn notwendig, dürfen Blindübermittlungen durchgeführt werden",
+  "a": "Ja."
+ },
+ {
+  "id": "ff-243",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Ihr Zielflugplatz hat keine ICAO-Ortskennung. Was tragen Sie im Flugplan ein?",
+  "a": "ZZZZ und den Flugplatznamen im Feld „Other Information“."
+ },
+ {
+  "id": "ff-244",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wie bestätigt eine Bodenfunkstelle den Empfang einer Meldung von einer Luftfahrzeugfunkstelle?",
+  "a": "Durch ihr Rufzeichen oder durch die Wiederholung wesentlicher Teile der Meldung."
+ },
+ {
+  "id": "ff-245",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Sie wollen vom Sichtflug zum Instrumentenflug übergehen. Wie werden die Flugregeln im Flugplan eingetragen?",
+  "a": "Z.  (VFR zuerst, später IFR)"
+ },
+ {
+  "id": "ff-246",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Sie wollen vom Instrumentenflug zum Sichtflug übergehen. Wie werden die Flugregeln im Flugplan eingetragen?",
+  "a": "Y.  (IFR zuerst, später VFR)"
+ },
+ {
+  "id": "ff-247",
+  "s": "090",
+  "t": "AFZ",
+  "q": "Wann ist dem Rufzeichen das Wort „HEAVY“ anzufügen?",
+  "a": "Bei Luftfahrzeugen der Wirbelschleppenkategorie Heavy mit einer höchstzulässigen Startmasse von 136.000 kg oder mehr."
+ }
+]

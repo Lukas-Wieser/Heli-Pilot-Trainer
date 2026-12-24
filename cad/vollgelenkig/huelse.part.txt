@@ -1,0 +1,49 @@
+partdown 2
+part "Blatthülse mit Steuerhorn" {
+  material "7075-T6"
+  color "#3d86b8"
+  made by forge then machine
+  or made by machine, material "7075-T6"
+  param lag_s: length = 140 in 135..150 "Schwenkgelenk hinter dem Schlaggelenk"
+  param horn: length = 75 in 70..85 "Hebelarm des Steuerhorns"
+  // Hülse, dreht sich auf der Lagerwelle
+  sketch sleeve_plan on yz(36) { sleeve = circle(r: 19.5) }
+  sleeve = extrude(sleeve_plan, 86)
+  sleeve_rim = chamfer(edges(sleeve.start + sleeve.end, sleeve.sides), 1.5)
+  // Gabel für das Schwenkgelenk
+  sketch fork_plan on xy(-17) { fork = slot(from: [116, 0], to: [lag_s, 0], width: 36) }
+  fork = extrude(fork_plan, 34)
+  sketch gap_plan on xy(-10) { gap = rect(60, 60, center: [152, 0]) }
+  fork_gap = cut(gap_plan, depth: 20, from: -20)
+  sketch lag_plan on xy { lag = circle(d: 14, center: [lag_s, 0]) }
+  lag_bore = cut(lag_plan)
+  // Steuerhorn zur Vorderkante, sein Ende liegt auf der Achse des Schlaggelenks
+  sketch horn_plan on xy(-6) { horn_arm = slot(from: [50, 14], to: [3, horn - 14], width: 22, end_width: 14) }
+  horn_arm = extrude(horn_plan, 12)
+  sketch horn_fork_plan on xy(-7) { yoke = rect(20, 22, center: [0, horn - 4], corner: 3) }
+  horn_yoke = extrude(horn_fork_plan, 14)
+  sketch horn_gap_plan on xy { gap = rect(10, 30, center: [0, horn + 7]) }
+  horn_gap = cut(horn_gap_plan)
+  sketch horn_bore_plan on yz { bore = circle(d: 5, center: [horn, 0]) }
+  horn_bolt = extrude(horn_bore_plan, 25, both: true)
+  // Lagerfuß für den Schwenkdämpfer an der Hinterkante
+  sketch damper_plan on xy(-8) { lug = slot(from: [62, -12], to: [62, -34], width: 18) }
+  damper_lug = extrude(damper_plan, 16)
+  sketch damper_gap_plan on xy(-3.6) { gap = rect(40, 24, center: [62, -38]) }
+  damper_gap = cut(damper_gap_plan, depth: 7.2, from: -7.2)
+  sketch damper_bolt_plan on xy { bolt = circle(d: 6, center: [62, -34]) }
+  damper_bolt = extrude(damper_bolt_plan, 20, both: true)
+  // Innen: Lagersitz, Dichtungsbund und Anschluss des Zug-Torsions-Elements
+  sketch seat_plan on yz(107) { seat = circle(r: 15) }
+  bearing_seat = cut(seat_plan, depth: 67)
+  sketch mouth_plan on yz(41) { mouth = circle(r: 10.2) }
+  mouth = cut(mouth_plan, depth: 10)
+  sketch tie_plan on yz(118) { tie = circle(r: 5.2) }
+  tie_bore = cut(tie_plan, depth: 20)
+  sketch tie_pin_plan on xy(20) { pin = circle(d: 5, center: [112, 0]) }
+  tie_pin_bore = cut(tie_pin_plan)
+  frame feather = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame lag = place(origin: [lag_s, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame damper = place(origin: [62, -34, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame horn_end = place(origin: [0, horn, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

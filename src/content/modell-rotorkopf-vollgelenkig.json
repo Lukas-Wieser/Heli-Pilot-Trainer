@@ -1,0 +1,59 @@
+[
+ {
+  "title": "Jedes Blatt hat eigene Gelenke",
+  "points": [
+   "Beim vollgelenkigen Rotorkopf kann jedes Blatt für sich schlagen, schwenken und seinen Einstellwinkel ändern. Die Bauart hat mehr als zwei Blätter.",
+   "Rot: Schlaggelenk. Blau: Blattverstelllager. Gold: Schwenkgelenk.",
+   "Drehe das Modell und tippe Bauteile an."
+  ]
+ },
+ {
+  "title": "Schlaggelenk: hoch und runter",
+  "points": [
+   "Ein waagrechter Bolzen verbindet jedes Blatt mit der Nabe. Das Blatt kann auf und ab schlagen, unabhängig von den anderen.",
+   "Der Auftrieb hebt das Blatt, die Fliehkraft zieht es zurück zur Waagrechten.",
+   "Schlagen gleicht im Vorwärtsflug den ungleichen Auftrieb von vor- und rücklaufendem Blatt aus."
+  ]
+ },
+ {
+  "title": "Blattverstelllager im Schnitt",
+  "points": [
+   "Die blaue Hülse dreht sich auf Wälzlagern um die Welle. Der Pitch Link bewegt sie über den Blattverstellhebel.",
+   "Das grüne Zug-Torsions-Element hält das Blatt gegen die Fliehkraft. Es ist zugfest, lässt sich aber leicht verdrehen.",
+   "Bewege den Collective: Das Element verdreht sich mit der Hülse."
+  ]
+ },
+ {
+  "title": "Schwenkgelenk und Dämpfer",
+  "points": [
+   "Am senkrechten Bolzen kann das Blatt in der Drehebene etwas vor- und nacheilen.",
+   "Schlägt das Blatt hoch, rückt sein Schwerpunkt näher an die Drehachse. Es will dann schneller drehen und eilt vor.",
+   "Der Schwenkdämpfer zwischen Hülse und Blatt bremst diese Bewegung.",
+   "Das Vor- und Nacheilen beim Schlagen ist hier dreifach vergrößert gezeigt."
+  ]
+ },
+ {
+  "title": "Die Wirkung kommt knapp 90° später",
+  "points": [
+   "Stick nach vorn: Bei dieser Drehrichtung ist der Einstellwinkel ungefähr links am größten, der höchste Blattpunkt liegt hinten.",
+   "Weil die Schlaggelenke außerhalb der Mastmitte sitzen, beträgt der Versatz etwas weniger als 90°. Üblich sind 80 bis 90°, im Modell rund 85°."
+  ]
+ },
+ {
+  "title": "Warum die Taumelscheibe woandershin kippt",
+  "points": [
+   "Das Ende des Blattverstellhebels liegt auf der Achse des Schlaggelenks. So ändert das Schlagen den Einstellwinkel kaum.",
+   "Der Pitch Link läuft dem Blatt dadurch hier nur 56° voraus, der Versatz beträgt aber rund 85°.",
+   "Die Ansteuerung gleicht das aus: Die Taumelscheibe kippt rund 29° gegen die Drehrichtung versetzt. Die Rotorebene kippt trotzdem genau zum Stick."
+  ]
+ },
+ {
+  "title": "Was das Modell vereinfacht",
+  "points": [
+   "Das ist ein Lehrmodell, kein bestimmtes Hubschraubermuster. Bei anderen Köpfen können die Gelenke anders angeordnet sein.",
+   "Neuere Köpfe ersetzen Lager oft durch Elastomerlager aus Gummi und Stahl.",
+   "Gezeigt ist der Schwebeflug. Fahrtwind und Blattverwindung fehlen, die Blätter sind stark gekürzt.",
+   "Maße, Drehzahl und Winkel sind Beispielwerte."
+  ]
+ }
+]

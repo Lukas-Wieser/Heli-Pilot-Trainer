@@ -1,0 +1,146 @@
+{
+ "calc": [
+  {
+   "title": "Höhe: Fuß und Meter",
+   "fig": "rechnen-hoehe",
+   "points": [
+    "Fuß in Meter: mal 3, dann durch 10. Beispiel: 3000 ft sind rund 900 m, genau 914 m.",
+    "Meter in Fuß: mal 3, plus 10 Prozent. Beispiel: 1000 m sind rund 3300 ft, genau 3281 ft.",
+    "Genau gilt: 1 ft = 0,3048 m."
+   ],
+   "tip": "Der Trainer lässt bei Umrechnungen 5 Prozent Abweichung zu. Beide Faustformeln liegen weniger als 2 Prozent daneben."
+  },
+  {
+   "title": "Steigrate: ft/min und m/s",
+   "fig": "rechnen-steigrate",
+   "points": [
+    "ft/min in m/s: durch 200. Beispiel: 500 ft/min sind rund 2,5 m/s.",
+    "m/s in ft/min: mal 200. Beispiel: 3 m/s sind rund 600 ft/min.",
+    "Genau gilt: 1 m/s = 196,85 ft/min."
+   ],
+   "tip": "Durch 200 geht im Kopf so: halbieren und zwei Stellen streichen."
+  },
+  {
+   "title": "Strecke: NM und km",
+   "fig": "rechnen-strecke",
+   "points": [
+    "NM in km: verdoppeln, minus 10 Prozent. Beispiel: 50 NM sind rund 90 km, genau 92,6 km.",
+    "km in NM: halbieren, plus 10 Prozent. Beispiel: 100 km sind rund 55 NM, genau 54 NM.",
+    "Genau gilt: 1 NM = 1,852 km."
+   ],
+   "tip": "Ein Knoten ist eine nautische Meile pro Stunde. Dieselbe Formel macht deshalb aus Knoten km/h."
+  },
+  {
+   "title": "Flugzeit",
+   "fig": "rechnen-zeit",
+   "points": [
+    "Minuten = Meilen mal 60 durch Knoten. Beispiel: 6 NM mit 90 kt sind 6 × 60 ÷ 90 = 4 Minuten.",
+    "Strecke pro Minute = Knoten durch 60: 60 kt sind 1 NM, 90 kt sind 1,5 NM, 120 kt sind 2 NM pro Minute.",
+    "Es zählt die Geschwindigkeit über Grund, nicht die Eigengeschwindigkeit."
+   ],
+   "tip": "Bei Flugzeiten sind 10 Prozent Abweichung erlaubt, mindestens 10 Sekunden."
+  }
+ ],
+ "pattern": [
+  {
+   "title": "Piste und Richtung",
+   "fig": "platzrunde-schenkel",
+   "points": [
+    "Gestartet und gelandet wird möglichst gegen den Wind: Nimm die Piste, deren Richtung näher an der Windrichtung liegt.",
+    "Pistenkennung mal 10 ist ungefähr die missweisende Richtung: Piste 09 zeigt rund 090°.",
+    "Ohne andere Angabe werden alle Kurven nach links geflogen.",
+    "Liegt die Platzrunde nur auf einer Seite der Piste, ist sie in der einen Richtung links, in der anderen rechts."
+   ],
+   "tip": "Stell dir vor, du startest auf der Piste: Auf welcher Seite liegt die Platzrunde? In diese Richtung drehst du."
+  },
+  {
+   "title": "Kurs, Höhe und Meldung",
+   "fig": "platzrunde-gegenanflug",
+   "points": [
+    "Reihenfolge: Abflug, Querabflug, Gegenanflug, Queranflug, Endanflug.",
+    "Kurs im Gegenanflug: Pistenrichtung plus oder minus 180°. Piste 09 ergibt 270°.",
+    "Höhe über MSL = Platzhöhe plus Höhe über Grund. Beispiel: 1706 ft plus 1000 ft sind rund 2700 ft MSL.",
+    "In der Meldung nennst du Position und Piste, in der Rechtsplatzrunde mit „rechter“: „rechter Gegenanflug, Piste 27“."
+   ],
+   "tip": "Die Platzrundenhöhe steht für jeden Platz in der AIP oder in den Verfahren des Platzes."
+  },
+  {
+   "title": "Einflug in die Platzrunde",
+   "fig": "platzrunde-einflug",
+   "points": [
+    "Hat der Platz eigene Einflugstrecken, gelten diese. Sonst fliegst du in den Gegenanflug ein, und zwar schon auf Platzrundenhöhe.",
+    "Du kommst von der Seite der Platzrunde: im 45-Grad-Winkel in die Mitte des Gegenanflugs.",
+    "Du kommst dort an, wo der Gegenanflug beginnt: geradeaus hinein.",
+    "Du kommst aus der Gegenrichtung zum Gegenanflug: weiträumig außen herum oder den Platz mindestens 500 ft über der Platzrunde überfliegen, danach in den Gegenanflug."
+   ],
+   "tip": "Nie im Sinkflug von oben in die Platzrunde. Ein Direktanflug nur nach Absprache."
+  },
+  {
+   "title": "Einflug von der Gegenseite",
+   "fig": "platzrunde-gegenseite",
+   "points": [
+    "Am vorsichtigsten: weiträumig außen herum und dann in den Gegenanflug.",
+    "Auch in Ordnung: auf Platzrundenhöhe im Horizontalflug über die Platzmitte und in den Gegenanflug eindrehen, wenn dort kein Verkehr stört.",
+    "Überfliegst du den Platz vorher, dann mindestens 500 ft über der Platzrunde. Sinken erst weit außerhalb.",
+    "Abgeraten: direkt in den Querabflug. Dort steigen startende Flugzeuge gerade auf Platzrundenhöhe."
+   ],
+   "tip": "SERA schreibt keinen bestimmten Einflug vor. Die Anflugkarte des Platzes geht immer vor."
+  },
+  {
+   "title": "Anflugwinkel",
+   "fig": "platzrunde-winkel",
+   "points": [
+    "Normalanflug im Hubschrauber: 7 bis 12 Grad. Weniger ist flacher, mehr ist steiler als ein Normalanflug.",
+    "Faustformel für 10 Grad: Höhe in Fuß = Entfernung in Metern mal 0,58.",
+    "Beispiele für 10 Grad: 100 m Entfernung sind 58 ft, 300 m sind 174 ft, 500 m sind 289 ft."
+   ],
+   "tip": "Im Kopf: Entfernung in Metern mal 6, dann durch 10."
+  },
+  {
+   "title": "VFR nach Innsbruck",
+   "fig": "platzrunde-innsbruck",
+   "points": [
+    "ATIS 126,030 vorher abhören. Tower 120,100 für die Platzkontrollzone, Radar 128,975 für die Anflugkontrolle.",
+    "Einflug FOXTROT führt über MIKE 3, Einflug KILO über INDIA. Beide enden in der Warteschleife südlich des Platzes auf 3500 ft MSL.",
+    "Funkausfall nach der Einflugfreigabe: Transponder 7600 und der Freigabe folgen.",
+    "Dann nach MIKE 3 (von FOXTROT) oder nach INDIA (von KILO) auf 3000 ft MSL sinken und südlich des Towers auf Lichtsignale warten."
+   ],
+   "tip": "Stand 24.12.2026. Zum Fliegen gilt nur die aktuelle AIP."
+  }
+ ],
+ "translate": [
+  {
+   "title": "So wird übersetzt",
+   "fig": "ue-ablauf",
+   "points": [
+    "Geprüft wird nur beim EFZ und AFZ: ein englischer Text wird ins Deutsche übersetzt.",
+    "Laut Skript muss die Übersetzung fehlerfrei sein, auch Überschriften (AFZ) und Abkürzungen werden übersetzt.",
+    "Zahlen, Frequenzen, Zeiten, Pisten und Richtungen genau übernehmen."
+   ],
+   "tip": "Die Texte stammen aus einem Skript mit Stand 1999. Welche Texte heute geprüft werden, vorher beim Kurs oder beim Fernmeldebüro klären."
+  },
+  {
+   "title": "Wörter mit fester Übersetzung",
+   "fig": "ue-woerter",
+   "points": [
+    "shall: muss",
+    "should: sollte",
+    "air traffic: Flugverkehr, nicht Luftverkehr",
+    "aircraft (ACFT): Luftfahrzeug, nicht Flugzeug"
+   ],
+   "tip": "Auf „not“, „only“, „unless“ und „except“ achten: sie drehen oder begrenzen die Aussage."
+  },
+  {
+   "title": "Häufige Abkürzungen",
+   "fig": "ue-kurz",
+   "points": [
+    "RWY Piste, TWY Rollbahn, THR Schwelle, GND über Grund, MSL über dem mittleren Meeresspiegel",
+    "ACFT Luftfahrzeug, ARR Ankunft, DEP Abflug, FL Flugfläche",
+    "UFN bis auf weiteres, WEF mit Wirkung vom, WIE mit sofortiger Wirkung",
+    "BCMT Beginn der bürgerlichen Morgendämmerung, ECET Ende der bürgerlichen Abenddämmerung",
+    "FIS Fluginformationsdienst, FIC Fluginformationszentrale, ATC Flugverkehrskontrolle, ATS Flugverkehrsdienste"
+   ],
+   "tip": "NOTAM sind knapp geschrieben. Im Deutschen ganze, lesbare Sätze bilden."
+  }
+ ]
+}

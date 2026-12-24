@@ -1,0 +1,19 @@
+partdown 2
+part "Lagerzapfen" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#c9d1dc"
+  made by turn then grind
+  // Ursprung auf der Verstellachse in Nabenmitte
+  sketch foot_plan on yz(43) { foot = circle(r: 11) }
+  foot = extrude(foot_plan, 14)
+  sketch shaft_plan on yz(56) { shaft = circle(r: 9) }
+  shaft = extrude(shaft_plan, 78)
+  sketch collar_plan on yz(57) { collar = circle(r: 12.5) }
+  collar = extrude(collar_plan, 6)
+  sketch bore_plan on yz(134) { bore = circle(r: 5.2) }
+  tie_bore = cut(bore_plan, depth: 86)
+  sketch pin_plan on xy(20) { pin = circle(d: 5, center: [53, 0]) }
+  tie_pin_bore = cut(pin_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

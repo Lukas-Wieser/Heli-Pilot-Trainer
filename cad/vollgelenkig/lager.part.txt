@@ -1,0 +1,15 @@
+partdown 2
+part "Verstelllager" {
+  material "52100 steel" (density: 0.00781 g/mm3)
+  color "#e4e9f0"
+  bought
+  // Außen- und Innenring mit Kugeln
+  sketch ring_plan on yz(-5) { outer = circle(r: 15) - circle(r: 13) }
+  outer = extrude(ring_plan, 10)
+  sketch inner_plan on yz(-5) { inner = circle(r: 11) - circle(r: 9) }
+  inner = extrude(inner_plan, 10)
+  sketch ball_plan on yz { ball = path([0, 9.9], arc([0, 14.1], radius: 2.1, way: cw)) }
+  ball = revolve(ball_plan, axis: y, at: 0)
+  balls = spin(ball, count: 12, about: x)
+  frame center = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

@@ -1,0 +1,29 @@
+partdown 2
+part "Drehende Taumelscheibe" {
+  material "7075-T6"
+  color "#38d6c4"
+  made by machine
+  param link_r: length = 97.95 in 85..100 "Radius der Pitch-Link-Anschlüsse"
+  param lead: angle = 49.97 in 40..90 "Voreilung gegen das Blatt"
+  sketch ring_plan on xy(-6) { ring = circle(r: 74) - circle(r: 36) }
+  ring = extrude(ring_plan, 13)
+  soft = chamfer(edges(ring.end + ring.start, ring.sides), 1.5)
+  // Gabelköpfe für die Pitch Links
+  sketch fork_plan on xy(-6) { fork = turn(rect(31, 20, center: [link_r - 8.5, 0], corner: 3), lead) }
+  fork = extrude(fork_plan, 12)
+  sketch gap_plan on xy { gap = turn(rect(24, 10, center: [link_r + 4, 0]), lead) }
+  fork_gap = cut(gap_plan)
+  frame bolt_axis = place(origin: [link_r * cos(lead), link_r * sin(lead), 0], z: [-sin(lead), cos(lead), 0], x: [0, 0, 1])
+  sketch bolt_plan on bolt_axis { bolt = circle(d: 5) }
+  bolt = extrude(bolt_plan, 25, both: true)
+  // Lagerböcke für die Mitnehmer
+  sketch driver_plan on xy(-5) { lug = turn(rect(16, 14, center: [77, 0], corner: 2), lead + 45 deg) }
+  driver = extrude(driver_plan, 10)
+  forks = spin(fork + bolt, count: 4, about: z)
+  gaps = spin(fork_gap, count: 4, about: z)
+  drivers = spin(driver, count: 2, about: z)
+  frame center = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame links = spin(place(origin: [link_r * cos(lead), link_r * sin(lead), 0], z: [0, 0, 1], x: [cos(0), 0, 0]), count: 4, about: z)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

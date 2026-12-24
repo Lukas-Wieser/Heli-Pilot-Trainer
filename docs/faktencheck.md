@@ -1,0 +1,17 @@
+# Faktencheck
+
+Regelmäßiger Durchlauf (wöchentlich):
+
+1. `npm run fakten` und `npm run fakten -- offen 40`. Geänderte Inhalte kommen zuerst.
+2. Jeden Inhalt gegen eine Quelle prüfen, die in diesem Durchlauf wirklich geöffnet wurde: Rechtstext (EASA/SERA, RIS), ICAO, FAA-Handbücher, WMO/DWD; Wikipedia nur, wenn nichts Besseres erreichbar ist. Modellwissen und die Flugfunk-Kataloge aus den privaten Unterlagen sind keine Quelle.
+3. Fehler im Text korrigieren (auch in betroffenen Grafiken, `src/illustrations*.tsx`).
+4. Nur vollständig gedeckte Inhalte eintragen: `npm run fakten -- belegt <quelle> <id...>`. Neue Quellen zuerst unter `sources` in `src/content/faktencheck.json` anlegen.
+5. Was sich nicht belegen lässt, bleibt offen und wird in der App so angezeigt.
+
+## Platzrundentrainer
+Monatlich die Angaben in `src/pattern/fields.ts`, `src/pattern/entry.ts` und `lowiSteps()` (`src/pattern/tasks.ts`) gegen die verlinkten Quellen prüfen und das Abrufdatum in `views/Pattern.tsx` nachziehen.
+
+## Bekannte Zweifelsfälle
+- Die Flugfunk-Antworten stammen aus Zusammenfassungen, die selbst Fehler enthielten (z. B. „Frequenzmodulation“ statt Amplitudenmodulation). Vor der Prüfung nicht ungeprüft übernehmen.
+- ff-33, ff-34, ff-36, ff-37 weichen bewusst vom Katalog ab (§ 5 FZG).
+- ff-167 („Annullieren letzte Freigabe“ für das Aufheben einer Meldung) und ff-178 („mittel bewölkt“ = 5–7 Oktas): Wortlaut fraglich, nicht belegt.

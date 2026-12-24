@@ -1,0 +1,22 @@
+partdown 2
+part "Dämpferzylinder" {
+  material "304 stainless"
+  color "#9fb0c6"
+  bought
+  sketch eye_plan on xy(-3) { eye = circle(r: 8) }
+  eye = extrude(eye_plan, 6)
+  sketch neck_plan on yz(5) { neck = circle(r: 3) }
+  neck = extrude(neck_plan, 10)
+  sketch body_plan on yz(12) { body = circle(r: 9) }
+  body = extrude(body_plan, 58)
+  sketch band_plan on yz(12) { band = circle(r: 9.8) }
+  band = extrude(band_plan, 5)
+  sketch gland_plan on yz(65) { gland = circle(r: 9.8) }
+  gland = extrude(gland_plan, 5)
+  sketch pin_plan on xy { pin = circle(d: 6) }
+  pin_bore = cut(pin_plan)
+  sketch bore_plan on yz(70) { bore = circle(r: 3.6) }
+  rod_bore = cut(bore_plan, depth: 50)
+  frame pivot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame slide = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

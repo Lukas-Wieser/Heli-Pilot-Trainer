@@ -1,0 +1,34 @@
+partdown 2
+part "Wippennabe" {
+  material "Ti-6Al-4V" (density: 0.00443 g/mm3)
+  color "#2f6f9f"
+  made by forge then machine
+  or made by machine, material "7075-T6"
+  // Nabenkörper unter der Schlagachse, in der Mitte offen für den Mast
+  sketch body_plan on xy(-25) {
+    body = path([46, 15], line([22, 39]), line([-22, 39]), line([-46, 15]), line([-46, -15]), line([-22, -39]), line([22, -39]), line([46, -15]), line([46, 15]))
+  }
+  body = extrude(body_plan, 22)
+  sketch window_plan on xy { window = rect(48, 48, corner: 10) }
+  window = cut(window_plan)
+  // Anschläge: begrenzen das Kippen gegen den Mast
+  sketch stop_plan on xy(-25) { stop = rect(8, 26, center: [22.6, 0]) }
+  stop = extrude(stop_plan, 7)
+  stops = spin(stop, count: 2, about: z)
+  // Lagerböcke für den Querbolzen
+  sketch ear_plan on xz(-39) { ear = slot(from: [0, -14], to: [0, 0], width: 30) }
+  ear = extrude(ear_plan, 13)
+  ears = spin(ear, count: 2, about: z)
+  sketch pin_plan on xz { pin = circle(d: 14) }
+  pin_bore = cut(pin_plan, both: true, depth: 100)
+  soft = chamfer(edges(body.start, body.sides), 2)
+  // Sitze der Lagerzapfen, um den Konuswinkel nach oben geneigt
+  frame seat = place(origin: [0, 0, -14], z: [cos(2.5 deg), 0, sin(2.5 deg)], x: [0, 1, 0])
+  sketch seat_plan on seat { foot = circle(r: 11) }
+  foot_seat = cut(seat_plan, depth: 17, from: -60)
+  foot_seats = spin(foot_seat, count: 2, about: z)
+  frame teeter = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+  frame arm = spin(place(origin: [0, 0, -14], z: [cos(2.5 deg), 0, sin(2.5 deg)], x: [0, 1, 0]), count: 2, about: z)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}

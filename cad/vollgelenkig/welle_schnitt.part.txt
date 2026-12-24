@@ -1,0 +1,9 @@
+partdown 2
+part "Lagerwelle, Schnitt" {
+  material "4340 steel" (density: 0.00785 g/mm3)
+  color "#c9d1dc"
+  // Nur zur Ansicht: obere Hälfte entfernt
+  whole = import("welle.part")
+  sketch half_plan on xy { half = rect(100, 60, center: [80, 0]) }
+  section = cut(half_plan, depth: 40, from: -40)
+}

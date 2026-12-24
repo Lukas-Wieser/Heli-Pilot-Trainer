@@ -1,0 +1,27 @@
+partdown 2
+part "Biegeträger (Flexbeam)" {
+  material "Glasfaserverbund" (density: 0.00185 g/mm3)
+  color "#f2c230"
+  made by layup
+  // Schlagelastischer Teil: dünn und breit wie eine Blattfeder
+  sketch flap_plan on xz(-18) {
+    profile = path([22, 5], line([47, 5]), spline([[52, 2.8], [58, 2], [68, 2], [76, 2.8], [82, 5]]), line([106, 5]), line([106, -5]), line([82, -5]), spline([[76, -2.8], [68, -2], [58, -2], [52, -2.8], [47, -5]]), line([22, -5]), line([22, 5]))
+  }
+  flap = extrude(flap_plan, 36)
+  // Taille am Sitz der Dämpfer
+  sketch waist_plan on xy { waist = path([84, 30], line([84, 18]), spline([[92, 12.5], [104, 10]]), line([104, 30]), line([84, 30])) }
+  waist = cut(waist_plan)
+  waist_other = mirror(waist, across: xz)
+  // Drill- und schwenkelastischer Teil: Kreuzquerschnitt
+  sketch web_plan on xy(-1.8) { web = rect(120, 20, center: [160, 0]) }
+  web = extrude(web_plan, 3.6)
+  sketch rib_plan on xz(-1.8) { rib = rect(114, 14, center: [164, 0]) }
+  rib = extrude(rib_plan, 3.6)
+  // Übergang ins Blatt
+  sketch end_plan on xy(-5) { end = rect(26, 26, center: [227, -3], corner: 4) }
+  end = extrude(end_plan, 10)
+  sketch bolt_plan on xy { bolts = repeat(circle(d: 7), at: [[36, 11], [36, -11]]) }
+  bolt_bores = cut(bolt_plan)
+  frame o = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame ax = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+}
