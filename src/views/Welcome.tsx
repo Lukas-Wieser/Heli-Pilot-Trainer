@@ -9,7 +9,9 @@ export function Welcome({ close }: { close: () => void }) {
   // iPadOS gibt sich als Mac aus, ist aber am Touchscreen erkennbar
   const mobile = /Android|iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
   const installed = matchMedia('(display-mode: standalone)').matches
-  useEffect(() => dialog.current!.showModal(), [])
+  const start = useRef<HTMLButtonElement>(null)
+  // Fokus erst nach showModal, sonst nimmt ihn der scrollbare Textbereich
+  useEffect(() => { dialog.current!.showModal(); start.current!.focus() }, [])
   const done = () => { localStorage.setItem(KEY, '1'); close() }
 
   return (
@@ -39,7 +41,7 @@ export function Welcome({ close }: { close: () => void }) {
         <p className="warn"><b>In Entwicklung.</b> Keine Gewährleistung für Richtigkeit, Vollständigkeit oder Aktualität. Die Inhalte sind KI-erstellt und nur teilweise geprüft. Nicht für Flugplanung oder Flugbetrieb verwenden.</p>
         <p className="bye">Viel Spaß beim Lernen!</p>
       </div>
-      <div className="welcomefoot"><button className="primary" autoFocus onClick={done}>Los geht’s</button></div>
+      <div className="welcomefoot"><button ref={start} className="primary" onClick={done}>Los geht’s</button></div>
     </dialog>
   )
 }
