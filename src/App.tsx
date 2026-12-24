@@ -29,7 +29,15 @@ export default function App() {
   const [chapter, setChapter] = useState('')
   const [model, setModel] = useState<HeadType>()
   const [subject, setSubject] = useState('all')
+  const [menu, setMenu] = useState(false)
   useEffect(() => save(state), [state])
+  useEffect(() => setMenu(false), [view])
+  useEffect(() => {
+    if (!menu) return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenu(false) }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [menu])
   useEffect(() => {
     const onOpen = (e: Event) => { setChapter((e as CustomEvent<string>).detail); setView('chapter') }
     window.addEventListener('pilot:open', onOpen)
@@ -47,12 +55,16 @@ export default function App() {
   return (
     <>
       <header>
+        <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
         <button className="brand" onClick={() => ctx.go('learn')}>🚁 Pilot Trainer</button>
-        <nav>
+        <span className="where">{view === 'chapter' ? '' : views[view]}</span>
+        <Voice />
+        <Remote state={state} view={view} chapter={chapter} />
+        {menu && <div className="backdrop" onClick={() => setMenu(false)} />}
+        {/* bleibt im DOM, damit Sprache und Fernsteuerung die Menüpunkte auch bei geschlossenem Menü finden */}
+        <nav id="hauptmenue" className={menu ? 'open' : ''}>
           {(Object.keys(views) as (keyof typeof views)[]).filter(v => v !== 'translate' || texts.length).map(v =>
-            <button key={v} className={v === view ? 'active' : ''} onClick={() => ctx.go(v)}>{views[v]}</button>)}
-          <Voice />
-          <Remote state={state} view={view} chapter={chapter} />
+            <button key={v} className={v === view ? 'active' : ''} onClick={() => { setMenu(false); ctx.go(v) }}>{views[v]}</button>)}
         </nav>
       </header>
       <main>
