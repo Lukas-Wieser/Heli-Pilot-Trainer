@@ -17,9 +17,9 @@ const savedView = (): View => {
 }
 // Belegt am 24.12.2026 mit den verlinkten Seiten
 const EXAMPLES: Record<HeadType, { text: string; sources: [string, string][] }> = {
-  vollgelenkig: { text: 'Sikorsky S-76, Hughes 269 bzw. Schweizer 300', sources: [['S-76', 'https://en.wikipedia.org/wiki/Sikorsky_S-76'], ['S300', 'https://en.wikipedia.org/wiki/Schweizer_S300']] },
-  halbstarr: { text: 'Robinson R22, R44 und R66 (mit zusätzlichen Konusgelenken), Bell 206 JetRanger, Bell UH-1', sources: [['R22', 'https://en.wikipedia.org/wiki/Robinson_R22'], ['Main rotor', 'https://en.wikipedia.org/wiki/Main_rotor']] },
-  lagerlos: { text: 'Airbus H135 (EC135), H145 in der Fünfblatt-Version, MD 900 Explorer', sources: [['EC135', 'https://www.aviastar.org/helicopters_eng/eurocopter_ec-135.php'], ['H145', 'https://www.airbus.com/en/newsroom/stories/2019-03-the-h145-from-bluecopter-to-the-big-time'], ['MD 900', 'https://all-aero.com/2025/02/15/mcdonnell-douglas-md-900-md-902-explorer/']] },
+  vollgelenkig: { text: 'Sikorsky S-76, Hughes 269 bzw. Schweizer 300, Enstrom F-28', sources: [['S-76', 'https://en.wikipedia.org/wiki/Sikorsky_S-76'], ['S300', 'https://en.wikipedia.org/wiki/Schweizer_S300'], ['F-28', 'https://www.heli-archive.ch/en/helicopters/in-depth-articles/enstrom-f-28a']] },
+  halbstarr: { text: 'Robinson R22, R44 und R66 (mit zusätzlichen Konusgelenken), Bell 206 JetRanger und LongRanger, Bell UH-1 (bis UH-1N), Bell AH-1 Cobra (bis AH-1W)', sources: [['R22', 'https://en.wikipedia.org/wiki/Robinson_R22'], ['206L', 'https://www.heli-archive.ch/en/helicopters/in-depth-articles/bell-206l-longranger'], ['UH-1N, AH-1W', 'https://en.wikipedia.org/wiki/H-1_upgrade_program'], ['Main rotor', 'https://en.wikipedia.org/wiki/Main_rotor']] },
+  lagerlos: { text: 'Airbus H135 (EC135), H145 in der Fünfblatt-Version, MD 900 Explorer, Bell UH-1Y Venom, Bell AH-1Z Viper', sources: [['EC135', 'https://www.aviastar.org/helicopters_eng/eurocopter_ec-135.php'], ['H145', 'https://www.airbus.com/en/newsroom/stories/2019-03-the-h145-from-bluecopter-to-the-big-time'], ['MD 900', 'https://all-aero.com/2025/02/15/mcdonnell-douglas-md-900-md-902-explorer/'], ['UH-1Y, AH-1Z', 'https://en.wikipedia.org/wiki/H-1_upgrade_program']] },
 }
 /** Was beim Bauartwechsel und Neuöffnen so bleibt, wie es eingestellt ist. */
 const withoutUserSettings = ({ view, collective, right, forward, ...rest }: Partial<ModelState>) => rest
@@ -88,10 +88,14 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
   return (
     <div className="rh" data-model={secret ? undefined : `${says} Drehrichtung ${state.dir > 0 ? 'gegen den Uhrzeigersinn' : 'im Uhrzeigersinn'}.`}>
       <div className="rh-side">
-        <div className="bar"><i style={{ width: `${100 * i / total}%` }} /></div>
         {!secret && <div className="panel">
           <p className="rh-effect" aria-live="polite">{says}</p>
         </div>}
+        {!secret && <div className="panel rh-info">
+          <p className="rh-examples"><b>Beispiele:</b> {EXAMPLES[state.type].text}.</p>
+          <p className="rh-sources">Quellen: {EXAMPLES[state.type].sources.map(([n, url]) => <a key={url} href={url} target="_blank" rel="noreferrer">{n}</a>)}</p>
+        </div>}
+        <div className="bar"><i style={{ width: `${100 * i / total}%` }} /></div>
         <section className={`panel ${q ? 'quiz' : ''}`} key={`${state.type}${i}`}>
           {card && <>
             <h1>{card.card.title}</h1>
@@ -111,10 +115,6 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
               : <span className="row flat"><button onClick={() => { setChosen({}); go(0) }}>Von vorn beginnen</button>{onClose && <button className="primary" onClick={onClose}>{closeLabel}</button>}</span>}
           </div>
         </section>
-        {!secret && <div className="panel rh-info">
-          <p className="rh-examples"><b>Beispiele:</b> {EXAMPLES[state.type].text}.</p>
-          <p className="rh-sources">Quellen: {EXAMPLES[state.type].sources.map(([n, url]) => <a key={url} href={url} target="_blank" rel="noreferrer">{n}</a>)}</p>
-        </div>}
       </div>
 
       <div className="rh-stage">
