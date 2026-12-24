@@ -16,7 +16,7 @@ export function Welcome({ close }: { close: () => void }) {
     <dialog ref={dialog} className="rules welcome" aria-labelledby="willkommen" onClose={done}>
       <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer 🚁</b></div>
       <div className="rulesbody">
-        <p>Hi, cool, dass du Interesse an der Lern-App hast. Viel Spaß beim Lernen!</p>
+        <p>Hi, cool, dass du Interesse an dieser Lern-App hast. Viel Spaß beim Lernen!</p>
         {mobile && !installed && <>
           <h2>Am Handy zum Startbildschirm hinzufügen</h2>
           <h3>Android (Chrome)</h3>
