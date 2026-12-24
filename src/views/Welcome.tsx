@@ -29,7 +29,7 @@ export function Welcome({ close }: { close: () => void }) {
             <li><b>Teilen-Symbol</b> antippen (je nach iOS-Version hinter „…“)</li>
             <li><b>„Zum Home-Bildschirm“</b> wählen</li>
           </ol>
-          <p>Danach braucht die App nur zum Aktualisieren Internet. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
+          <p>Danach muss die App nur zum Aktualisieren online sein. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
         </>}
         <p className="warn"><b>In Entwicklung.</b> Keine Gewährleistung für Richtigkeit, Vollständigkeit oder Aktualität. Die Inhalte sind KI-erstellt und nur teilweise geprüft. Nicht für Flugplanung oder Flugbetrieb verwenden.</p>
       </div>
