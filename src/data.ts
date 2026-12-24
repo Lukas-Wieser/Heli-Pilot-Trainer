@@ -10,6 +10,9 @@ export { subjects }
 export const questions = [...questionsJson, ...chapterQuestionsJson] as Question[]
 export const cards = cardsJson as Card[]
 export const chapters = chaptersJson as Chapter[]
+/** Das Wolkenquiz ist im Menü ein Trainer und gehört nicht zum Lernpfad. */
+export const CLOUD_QUIZ = 'met3-quiz'
+export const pathChapters = chapters.filter(c => c.id !== CLOUD_QUIZ)
 
 const chapterRules = (id: string) => ({ prefix: ['kap', 'txt'].map(p => `${p}:${id}`), cards: chapters.find(c => c.id === id)!.steps.flatMap(s => 'card' in s ? [s.card] : []) })
 const ownRules = (id: keyof typeof trainerJson) => ({ prefix: [`regeln:${id}`], cards: trainerJson[id] as InfoCard[] })
@@ -17,6 +20,7 @@ const ownRules = (id: keyof typeof trainerJson) => ({ prefix: [`regeln:${id}`], 
 export const trainerRules = {
   calc: ownRules('calc'), pattern: ownRules('pattern'), translate: ownRules('translate'),
   semi: chapterRules('k2-halbkreis'), qcodes: chapterRules('qgruppen'),
+  clouds: { ...chapterRules('met3'), cards: chapterRules('met3').cards.filter(c => c.fig === 'stockwerke' || c.fig === 'wolken-typen') },
 }
 
 export const subjectName = (id: string) => subjects.find(s => s.id === id)?.name ?? 'Alle Fächer'

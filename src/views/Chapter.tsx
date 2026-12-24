@@ -1,7 +1,7 @@
 import { en } from '../en'
 import { useMemo, useState, type ReactNode } from 'react'
 import type { Ctx } from '../App'
-import { chapters, questions, subjectName } from '../data'
+import { chapters, pathChapters, questions, subjectName, CLOUD_QUIZ } from '../data'
 import { illustrations } from '../illustrations'
 import { Bildnachweis } from '../illustrations-wolken'
 import { answer, learned, shuffle, withOptions } from '../store'
@@ -9,11 +9,13 @@ import { Fact } from '../facts'
 import type { InfoCard, Step } from '../types'
 import { Peilscheibe } from './Peilscheibe'
 import { Learned } from './Learned'
+import { Rules } from './Rules'
 import { QuestionCard } from './QuestionCard'
 import { useKeys } from './useKeys'
 
 export function ChapterView({ state, update, open, go, showModel, chapter: id }: Ctx) {
   const chapter = chapters.find(c => c.id === id)!
+  const trainer = id === CLOUD_QUIZ
   // Gelernte Karten und richtig beantwortete Fragen nicht nochmal; ist nichts offen, alles zur Wiederholung
   const [open_] = useState(() => {
     const rest = chapter.steps.filter(x => 'card' in x
@@ -65,14 +67,14 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   })
 
   if (!step) {
-    const next = chapters[chapters.indexOf(chapter) + 1]
+    const next = pathChapters[pathChapters.indexOf(chapter) + 1]
     return (
       <section className="panel center">
-        <h1>Kapitel geschafft</h1>
+        <h1>{trainer ? 'Quiz geschafft' : 'Kapitel geschafft'}</h1>
         <p>{en(chapter.title)}</p>
         <div className="row mid">
-          <button onClick={() => go('learn')}>Zum Lernpfad</button>
-          {next && <button className="primary" onClick={() => open(next.id)}>Nächstes: {en(next.title)}</button>}
+          {trainer ? <button className="primary" onClick={showAll}>Nochmal von vorne</button> : <button onClick={() => go('learn')}>Zum Lernpfad</button>}
+          {!trainer && next && <button className="primary" onClick={() => open(next.id)}>Nächstes: {en(next.title)}</button>}
         </div>
       </section>
     )
@@ -80,7 +82,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
 
   return (
     <>
-      <div className="meta"><button onClick={() => go('learn')}>← Lernpfad</button><span>{subjectName(chapter.s)} · {en(chapter.title)}</span>{!all && <button onClick={showAll}>{chapter.shuffle ? 'Alle Fragen zeigen' : 'Gelernte Karten auch zeigen'}</button>}</div>
+      <div className="meta">{trainer ? <Rules of="clouds" /> : <button onClick={() => go('learn')}>← Lernpfad</button>}<span>{subjectName(chapter.s)} · {en(chapter.title)}</span>{!all && <button onClick={showAll}>{chapter.shuffle ? 'Alle Fragen zeigen' : 'Gelernte Karten auch zeigen'}</button>}</div>
       <div className="bar"><i style={{ width: `${100 * i / steps.length}%` }} /></div>
       <section className={`panel ${quiz ? 'quiz' : ''}`} key={i}>
         {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={!!(state.done[chapter.id] || state.seen?.[`${chapter.id}:${(peek ?? (step as { card: InfoCard }).card).title}`])} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} /> : quiz && (
