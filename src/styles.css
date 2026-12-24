@@ -112,7 +112,6 @@ header button.remote.connected { color:var(--good); border-color:var(--good); }
 .welcome h2 { font-size:1.2rem; margin:20px 0 8px; }
 .welcome h3 { font-size:1rem; margin:14px 0 4px; }
 .welcome ol { margin:0; padding-left:22px; }
-.welcome .url { overflow-wrap:anywhere; user-select:all; }
 .welcome .warn { border-left:4px solid var(--accent); padding-left:12px; margin-bottom:0; }
 .welcomefoot { display:flex; justify-content:flex-end; padding:12px 20px; border-top:1px solid var(--line); }
 
