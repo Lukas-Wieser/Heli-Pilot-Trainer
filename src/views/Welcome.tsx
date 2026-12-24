@@ -16,7 +16,7 @@ export function Welcome({ close }: { close: () => void }) {
     <dialog ref={dialog} className="rules welcome" aria-labelledby="willkommen" onClose={done}>
       <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer 🚁</b></div>
       <div className="rulesbody">
-        <p>Hi, cool, dass du Interesse an dieser Lern-App hast. Viel Spaß beim Lernen!</p>
+        <p>Hi, cool, dass du Interesse an dieser Lern-App hast.</p>
         {mobile && !installed && <>
           <h2>Am Handy zum Startbildschirm hinzufügen</h2>
           <h3>Android (Chrome)</h3>
@@ -32,6 +32,7 @@ export function Welcome({ close }: { close: () => void }) {
           <p>Danach muss die App nur zum Aktualisieren online sein. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
         </>}
         <p className="warn"><b>In Entwicklung.</b> Keine Gewährleistung für Richtigkeit, Vollständigkeit oder Aktualität. Die Inhalte sind KI-erstellt und nur teilweise geprüft. Nicht für Flugplanung oder Flugbetrieb verwenden.</p>
+        <p className="bye">Viel Spaß beim Lernen!</p>
       </div>
       <div className="welcomefoot"><button className="primary" autoFocus onClick={done}>Los geht’s</button></div>
     </dialog>
