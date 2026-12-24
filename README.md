@@ -50,7 +50,7 @@ Wolkenfotos in App und Screenshots: Wikimedia Commons, zugeschnitten, teils in H
     npm test
     npm run build    # dist/index.html: eine Datei, läuft offline per Doppelklick
 
-## Am Handy (offline)
+## Am Handy installieren (läuft dann auch ohne Netz)
 Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/sw.js`). Dafür muss das Handy die App einmal über HTTPS laden. Privat geht das mit [Tailscale](https://tailscale.com) auf PC und Handy (in der Admin-Konsole MagicDNS und HTTPS Certificates einschalten):
 
     npm run online                # baut und liefert auf Port 4173 aus
