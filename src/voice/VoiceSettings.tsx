@@ -1,9 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { browserSpeaker, germanVoices, Speaker } from './engines'
-import { loadVoiceSettings, saveVoiceSettings, VoiceSettings as Settings } from './settings'
-import { supertonicSpeaker } from './supertonic/speaker'
+import { CHANGED, loadVoiceSettings, saveVoiceSettings, VoiceSettings as Settings } from './settings'
+import { download, isDownloaded, isDownloading, STYLES, supertonicSpeaker } from './supertonic/speaker'
 
-const STYLES = ['F1', 'F2', 'F3', 'F4', 'F5', 'M1', 'M2', 'M3', 'M4', 'M5']
 const SAMPLE = 'Die Wolkenbasis liegt bei ca. 3200 ft. Was bedeutet das für deinen Flug?'
 
 export function createSpeaker(s: Settings, status: (t: string) => void): Speaker {
@@ -15,6 +14,33 @@ export function VoiceSettings() {
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([])
   const [status, setStatus] = useState('')
   const speaker = useRef<Speaker>(undefined)
+  const [downloaded, setDownloaded] = useState<boolean>()
+  const [loading, setLoading] = useState(false)
+  const load = async () => {
+    setLoading(true)
+    try {
+      await download(setStatus)
+      setDownloaded(true); setStatus('')
+    } catch (e) {
+      console.error(e)
+      setStatus('Download fehlgeschlagen. Bitte Internetverbindung prüfen und erneut versuchen.')
+    }
+    setLoading(false)
+  }
+  useEffect(() => {
+    // die Sprachleiste kann die Stimme ebenfalls ändern und laden
+    const sync = () => {
+      setSettings(loadVoiceSettings())
+      if (isDownloading()) void load()
+    }
+    window.addEventListener(CHANGED, sync)
+    return () => window.removeEventListener(CHANGED, sync)
+  }, [])
+  useEffect(() => {
+    if (isDownloading()) void load()
+    else isDownloaded().then(setDownloaded, () => setDownloaded(false))
+  }, [])
+  const missing = settings.engine === 'supertonic' && !downloaded
   const change = (patch: Partial<Settings>) => {
     speaker.current?.stop()
     const next = { ...settings, ...patch }
@@ -49,10 +75,13 @@ export function VoiceSettings() {
           : <select data-novoice value={settings.style} onChange={e => change({ style: e.target.value })}>
               {STYLES.map(s => <option key={s} value={s}>{s.startsWith('F') ? 'Frau' : 'Mann'} {s.slice(1)}</option>)}
             </select>}
-        <button onClick={test}>Probe hören</button>
+        {missing && downloaded === false && <button onClick={load} disabled={loading}>{loading ? 'Lädt …' : 'Stimme herunterladen (ca. 380 MB)'}</button>}
+        <button onClick={test} disabled={missing}>Probe hören</button>
       </div>
       <p><small>{settings.engine === 'supertonic'
-        ? 'Lädt beim ersten Mal einmalig rund 380 MB von Hugging Face. Am besten über npm run dev in Chrome oder Edge.'
+        ? downloaded
+          ? '✓ Heruntergeladen und auf diesem Gerät gespeichert.'
+          : 'Wird erst nach Klick auf „Stimme herunterladen“ von Hugging Face geladen. Bis dahin liest die Browser-Stimme vor. Am besten in Chrome oder Edge.'
         : 'Die Stimmen mit „Natural“ in Microsoft Edge klingen deutlich besser, brauchen aber Internet.'}</small></p>
       {status && <p role="status">{status}</p>}
     </section>

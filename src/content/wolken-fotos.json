@@ -88,5 +88,95 @@
   "urheber": "Sturmjäger",
   "lizenz": "CC BY-SA 4.0",
   "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "typ": "cirrus-2",
+  "name": "Cirrus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "cirrocumulus-2",
+  "name": "Cirrocumulus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "cirrostratus-2",
+  "name": "Cirrostratus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "altocumulus-2",
+  "name": "Altocumulus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "altostratus-2",
+  "name": "Altostratus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "nimbostratus-2",
+  "name": "Nimbostratus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "stratocumulus-2",
+  "name": "Stratocumulus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "stratus-2",
+  "name": "Stratus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "cumulus-2",
+  "name": "Cumulus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
+ },
+ {
+  "typ": "cumulonimbus-2",
+  "name": "Cumulonimbus",
+  "titel": "Ten Basic Clouds (JetStream)",
+  "seite": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds",
+  "urheber": "NOAA / National Weather Service",
+  "lizenz": "gemeinfrei (US-Behörde)",
+  "lizenzUrl": "https://www.weather.gov/disclaimer"
  }
 ]

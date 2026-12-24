@@ -3,6 +3,7 @@ import questions from '../../content/chapter-questions.json'
 import { Fact } from '../../facts'
 import { withOptions } from '../../store'
 import { QuestionCard } from '../../views/QuestionCard'
+import { hasGamepads, JoystickPanel, useJoystick } from './Joystick'
 import { effect, HeadType, models, PartId } from './content'
 import { RAD } from './kinematics'
 import { Anchor, createScene, Frame, ModelState, View } from './scene'
@@ -36,6 +37,7 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
   const [chosen, setChosen] = useState<Record<string, string>>({})
   const [failed, setFailed] = useState(false)
   const set = (s: Partial<ModelState>) => setState(old => ({ ...old, ...s }))
+  const joystick = useJoystick(set)
 
   const { tour, quiz, parts, fact } = models[state.type]
   const card = tour[i]
@@ -143,10 +145,12 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
               <button className={state.cut ? 'on' : ''} onClick={() => set({ cut: !state.cut, ...(state.part === 'zugelement' || state.part === 'drillzone' ? { part: undefined } : {}) })}>{state.cut ? 'Schnitt schließen' : 'Schnitt zeigen'}</button>
               <button onClick={() => set({ speed: state.speed === 'langsam' ? 'schnell' : state.speed === 'schnell' ? 'halt' : 'langsam' })}>{state.speed === 'langsam' ? 'Schneller' : state.speed === 'schnell' ? 'Rotor anhalten' : 'Zeitlupe'}</button>
               <button onClick={() => set({ dir: state.dir > 0 ? -1 : 1 })}>Drehrichtung</button>
+              {hasGamepads() && <button className={joystick.open ? 'on' : ''} aria-expanded={joystick.open} onClick={joystick.toggle}>Joystick</button>}
             </div>
             <Pad right={state.right} forward={state.forward} set={set} />
           </>}
         </div>
+        {joystick.open && <JoystickPanel j={joystick} />}
         {/* Unsichtbar, nur für Sprach- und MCP-Bedienung */}
         <div className="rh-voice" aria-label="Sprachbefehle">
           <button tabIndex={-1} onClick={() => set({ collective: 1 })}>Collective hoch</button>

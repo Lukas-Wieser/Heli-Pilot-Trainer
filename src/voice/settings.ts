@@ -8,4 +8,11 @@ export function loadVoiceSettings(): VoiceSettings {
   try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') } }
   catch { return DEFAULTS }
 }
-export const saveVoiceSettings = (s: VoiceSettings) => localStorage.setItem(KEY, JSON.stringify(s))
+/** Wird nach jedem Speichern auf window ausgelöst. */
+export const CHANGED = 'voice-settings'
+export function saveVoiceSettings(s: VoiceSettings) {
+  localStorage.setItem(KEY, JSON.stringify(s))
+  window.dispatchEvent(new Event(CHANGED))
+}
+/** Wurde schon einmal eine Stimme gewählt? */
+export const voiceChosen = () => localStorage.getItem(KEY) !== null

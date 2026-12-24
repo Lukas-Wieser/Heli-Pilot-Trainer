@@ -3,14 +3,26 @@ import { $$, buttons as screenButtons, choose, label, options as screenOptions, 
 import { parseBearing, parseDuration, parseNumber } from '../calc/parse'
 import { parse } from './commands'
 import { browserListener } from './engines'
-import { loadVoiceSettings } from './settings'
+import { loadVoiceSettings, saveVoiceSettings, voiceChosen } from './settings'
+import { download, isDownloaded } from './supertonic/speaker'
 import { createSpeaker } from './VoiceSettings'
+
+// „Nicht laden“ gilt bis zum Neuladen der Seite
+let declined = false
 
 const HELP = 'Antworte mit dem Inhalt oder mit eins bis vier. Weiter, zurück, nochmal, stopp. Sag den Namen eines Knopfs, eines Menüpunkts oder Kapitels. Fach und Name wählt ein Fach. Sprache aus beendet.'
 
 export function Voice() {
   const [on, setOn] = useState(false)
   const [status, setStatus] = useState('')
+  const [pack, setPack] = useState<() => Promise<boolean>>()
+  const [loading, setLoading] = useState(false)
+  const loadPack = async () => {
+    setLoading(true)
+    const ok = await pack!().catch(() => false)
+    setLoading(false); setPack(undefined)
+    setStatus(ok ? '✓ Sprachpaket geladen' : 'Sprachpaket konnte nicht geladen werden.')
+  }
 
   useEffect(() => {
     if (!on) return
@@ -23,6 +35,7 @@ export function Voice() {
     const listener = browserListener({
       onPhrases: phrases => { if (!speaking) execute(phrases) },
       onError: setStatus,
+      onDownloadable: install => { if (!declined) setPack(() => install) },
     })
     const listening = () => {
       speaking = false
@@ -95,15 +108,59 @@ export function Voice() {
 
     return () => {
       clearTimeout(timer); observer.disconnect(); window.removeEventListener('keydown', key)
-      listener?.dispose(); speaker.stop(); setStatus('')
+      listener?.dispose(); speaker.stop(); setStatus(''); setPack(undefined)
     }
   }, [on])
+
+  // Vor dem ersten Start: Stimme wählen. Nichts wird ohne Klick geladen.
+  const [ask, setAsk] = useState<'choose' | 'loading' | 'ready'>()
+  const [progress, setProgress] = useState('')
+  const start = () => { setAsk(undefined); setOn(true) }
+  const toggle = async () => {
+    if (on) return setOn(false)
+    if (ask) return setAsk(undefined)
+    // Browser-Stimme ohne await starten, iOS liest sonst nicht vor
+    if (loadVoiceSettings().engine === 'browser' ? voiceChosen() : await isDownloaded()) start()
+    else setAsk('choose')
+  }
+  const useBrowser = () => { saveVoiceSettings({ ...loadVoiceSettings(), engine: 'browser' }); start() }
+  const useNatural = async () => {
+    setAsk('loading'); setProgress('Lädt …')
+    const job = download(setProgress)
+    saveVoiceSettings({ ...loadVoiceSettings(), engine: 'supertonic' })
+    try {
+      await job
+      // wurde die Leiste inzwischen geschlossen, bleibt sie zu
+      setAsk(a => a && 'ready')
+    } catch (e) {
+      console.error(e)
+      setProgress('Download fehlgeschlagen. Bitte Internetverbindung prüfen.')
+      setAsk(a => a && 'choose')
+    }
+  }
 
   if (!('speechSynthesis' in window)) return null
   return (
     <>
-      <button className={`voice ${on ? 'active' : ''}`} onClick={() => setOn(!on)}>{on ? '🎤 Sprache an' : '🎤 Sprache'}</button>
-      {on && <div className="voicebar" role="status">{status}</div>}
+      <button className={`voice ${on ? 'active' : ''}`} onClick={toggle}>{on ? '🎤 Sprache an' : '🎤 Sprache'}</button>
+      {ask && <div className="voicebar">
+        {ask === 'choose' && <div className="voicepack">
+          <span>Welche Stimme soll vorlesen? Ändern kannst du das jederzeit unter Einstellungen.</span>
+          {progress && <span role="status">{progress}</span>}
+          <button onClick={useBrowser}>Browser-Stimme</button>
+          <button onClick={useNatural}>Natürliche Stimme herunterladen (ca. 380 MB)</button>
+        </div>}
+        {ask === 'loading' && <span role="status">{progress}</span>}
+        {ask === 'ready' && <div className="voicepack"><span>✓ Stimme geladen.</span><button onClick={start}>Sprache starten</button></div>}
+      </div>}
+      {on && <div className="voicebar">
+        <span role="status">{status}</span>
+        {pack && <div className="voicepack">
+          <span>Deutsches Sprachpaket für die Offline-Erkennung herunterladen? Ohne Paket verarbeitet der Browserhersteller die Aufnahme online.</span>
+          <button onClick={loadPack} disabled={loading}>{loading ? 'Lädt …' : 'Herunterladen'}</button>
+          {!loading && <button onClick={() => { declined = true; setPack(undefined) }}>Nicht laden</button>}
+        </div>}
+      </div>}
     </>
   )
 }

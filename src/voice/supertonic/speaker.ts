@@ -9,10 +9,23 @@ const STEPS = 5, SPEED = 1.1, PAUSE = 0.15
 
 type Status = (text: string) => void
 
+export const STYLES = ['F1', 'F2', 'F3', 'F4', 'F5', 'M1', 'M2', 'M3', 'M4', 'M5']
+const FILES = ['tts.json', 'unicode_indexer.json', 'duration_predictor.onnx', 'text_encoder.onnx', 'vector_estimator.onnx', 'vocoder.onnx']
+const modelUrl = (file: string) => `${MODEL}/onnx/${file}`
+const styleUrl = (name: string) => `${MODEL}/voice_styles/${name}.json`
+
+// Ersatz, falls der Browser-Cache fehlt oder voll ist (dann nur bis zum Neuladen)
+const memory = new Map<string, Blob>()
+const openCache = () => globalThis.caches?.open('supertonic-3').catch(() => undefined)
+
+async function stored(url: string): Promise<Response | undefined> {
+  const blob = memory.get(url)
+  return blob ? new Response(blob) : (await openCache())?.match(url)
+}
+
 /** Holt eine Datei einmal und behält sie im Browser-Cache (braucht localhost oder https). */
 async function cached(url: string, status: Status): Promise<Response> {
-  const cache = await globalThis.caches?.open('supertonic-3').catch(() => undefined)
-  const hit = await cache?.match(url)
+  const hit = await stored(url)
   if (hit) return hit
   const res = await fetch(url)
   if (!res.ok || !res.body) throw new Error(`${res.status} bei ${url}`)
@@ -26,9 +39,29 @@ async function cached(url: string, status: Status): Promise<Response> {
     if (total > 1e6) status(`Lade ${url.split('/').pop()}: ${Math.round(got / 1e6)} von ${Math.round(total / 1e6)} MB`)
   }
   const blob = new Blob(chunks)
-  await cache?.put(url, new Response(blob)).catch(() => {})
+  const kept = await (await openCache())?.put(url, new Response(blob)).then(() => true, () => false)
+  if (!kept) memory.set(url, blob)
   return new Response(blob)
 }
+
+/** Liegt das Sprachmodell schon auf dem Gerät? Lädt selbst nichts. */
+export async function isDownloaded(): Promise<boolean> {
+  for (const f of FILES) if (!await stored(modelUrl(f))) return false
+  return true
+}
+
+let downloading: Promise<void> | undefined
+let report: Status = () => {}
+
+/** Lädt Modell und alle Stimmen; nur auf ausdrücklichen Wunsch (Button). */
+export function download(status: Status): Promise<void> {
+  report = status // nach einem Ansichtswechsel meldet der laufende Download an die neue Anzeige
+  return downloading ??= (async () => {
+    for (const url of [...FILES.map(modelUrl), ...STYLES.map(styleUrl)]) await cached(url, t => report(t))
+  })().finally(() => { downloading = undefined })
+}
+
+export const isDownloading = () => !!downloading
 
 let engine: Promise<any> | undefined
 const styles: Record<string, Promise<any>> = {}
@@ -40,9 +73,8 @@ async function createEngine(status: Status) {
   ort.env.wasm.wasmPaths = ORT
   setOrt(ort)
   // helper.js erwartet Pfade; Dateien vorher laden und als lokale URLs anbieten
-  const files = ['tts.json', 'unicode_indexer.json', 'duration_predictor.onnx', 'text_encoder.onnx', 'vector_estimator.onnx', 'vocoder.onnx']
   const urls: Record<string, string> = {}
-  for (const f of files) urls[f] = URL.createObjectURL(await (await cached(`${MODEL}/onnx/${f}`, status)).blob())
+  for (const f of FILES) urls[f] = URL.createObjectURL(await (await cached(modelUrl(f), status)).blob())
   const realFetch = window.fetch
   const realCreate = ort.InferenceSession.create
   window.fetch = (input, init) => realFetch(typeof input === 'string' && input.startsWith('model:/') ? urls[input.slice(7)] : input, init)
@@ -59,7 +91,7 @@ async function createEngine(status: Status) {
 }
 
 async function voiceStyle(name: string, status: Status) {
-  const url = URL.createObjectURL(await (await cached(`${MODEL}/voice_styles/${name}.json`, status)).blob())
+  const url = URL.createObjectURL(await (await cached(styleUrl(name), status)).blob())
   try { return await loadVoiceStyle([url]) } finally { URL.revokeObjectURL(url) }
 }
 
@@ -114,6 +146,14 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
       void (async () => {
         let i = 0
         try {
+          // ohne vorherigen Download nie selbst laden
+          if (!engine && !await isDownloaded()) {
+            if (mine !== run) return
+            status('Natürliche Stimme noch nicht heruntergeladen (siehe „Stimme“), nutze Browser-Stimme.')
+            fallback.say(parts, done)
+            return
+          }
+          if (mine !== run) return
           let next = generate(parts[0])
           for (; i < parts.length && mine === run; i++) {
             const samples = await next

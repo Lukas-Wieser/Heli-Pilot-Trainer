@@ -1,7 +1,7 @@
 import { Bild, Label, P } from './illustrations-basis'
 import fotos from './content/wolken-fotos.json'
 
-// Freie Fotos von Wikimedia Commons, quadratisch zugeschnitten (Ns und Sc gerendert mit scripts/wolkenschicht.py); Urheber und Lizenz in content/wolken-fotos.json
+// Freie Fotos: <typ>.jpg von Wikimedia Commons, quadratisch zugeschnitten; <typ>-2.jpg unverändert von NOAA (Ns und Sc gerendert mit scripts/wolkenschicht.py); Urheber und Lizenz in content/wolken-fotos.json
 const bilder = import.meta.glob('./assets/wolken/*.jpg', { eager: true, import: 'default' }) as Record<string, string>
 
 /** Stockwerke mit Höhen für mittlere Breiten (WMO), je drei Kacheln. */
@@ -55,12 +55,12 @@ export const wolkenBilder = {
 /** Bildnachweis, den die Lizenzen der Fotos verlangen. */
 export const Bildnachweis = () => (
   <details className="fact">
-    <summary>Bildnachweis (Wikimedia Commons, zugeschnitten, teils Helligkeit und Kontrast angepasst)</summary>
+    <summary>Bildnachweis (Wikimedia Commons: zugeschnitten, teils Helligkeit und Kontrast angepasst; NOAA)</summary>
     <ul>
       {fotos.map(f => (
         <li key={f.typ}>{f.name}: <a href={f.seite} target="_blank" rel="noreferrer">{f.titel}</a>, {f.urheber}, {f.lizenzUrl ? <a href={f.lizenzUrl} target="_blank" rel="noreferrer">{f.lizenz}</a> : f.lizenz}</li>
       ))}
-      <li>Nimbostratus und Stratocumulus: eigene 3D-Renderings, keine Fotos</li>
+      <li>Nimbostratus und Stratocumulus (erstes Bild): eigene 3D-Renderings, keine Fotos</li>
     </ul>
   </details>
 )

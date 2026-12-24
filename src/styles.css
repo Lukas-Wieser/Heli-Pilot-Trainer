@@ -7,7 +7,10 @@ header .menu::before { content:'☰'; font-size:1.5rem; line-height:1; }
 header .where { flex:1; min-width:0; color:var(--dim); overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
 nav { display:none; position:absolute; top:100%; left:0; z-index:2; width:min(280px,85vw); max-height:calc(100dvh - 70px); overflow-y:auto; flex-direction:column; gap:2px; padding:8px; background:var(--panel); border:1px solid var(--line); border-radius:0 0 12px 0; box-shadow:0 12px 32px #000a; }
 nav.open { display:flex; }
-header nav button { flex:none; text-align:left; }
+nav div { display:flex; flex-direction:column; flex:none; }
+nav div + div { margin-top:4px; padding-top:4px; border-top:1px solid var(--line); }
+nav span { padding:2px 14px; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
+header nav button { text-align:left; padding-top:4px; padding-bottom:4px; }
 .backdrop { position:fixed; inset:0; z-index:1; }
 main { max-width:900px; margin:0 auto; padding:16px; }
 button, select, .file { font:inherit; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:8px 14px; cursor:pointer; }
@@ -64,7 +67,7 @@ table { width:100%; border-collapse:collapse; } td, th { text-align:left; paddin
 .figure svg.ill { max-width:760px; border-radius:12px; font-family:B612,system-ui,sans-serif; }
 .photo { background:#fff; border-radius:12px; padding:8px; cursor:zoom-in; }
 .photo img { max-width:100%; max-height:420px; width:auto; height:min(420px,60vw); object-fit:contain; }
-.cloud { width:min(100%,420px); aspect-ratio:1; border-radius:12px; }
+.cloud { width:min(100%,420px); height:auto; border-radius:12px; }
 .points li { margin-bottom:8px; }
 .tip { border-left:3px solid #ffb454; background:#2a2418; padding:10px 14px; border-radius:0 8px 8px 0; }
 .hero button { margin-right:8px; }
@@ -76,6 +79,8 @@ main > .bar { margin:10px 0; }
 .voice.active, header button.voice { border-color:var(--line); }
 header button.voice.active { border-color:var(--bad); color:var(--bad); }
 .voicebar { position:fixed; left:50%; bottom:12px; transform:translateX(-50%); z-index:3; background:var(--panel); border:1px solid var(--accent); border-radius:20px; padding:6px 16px; max-width:94vw; font-size:.9rem; }
+.voicepack { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:6px 0 2px; }
+.voicebar:has(.voicepack) { width:min(94vw, 26rem); text-align:center; }
 header button.remote.connected { color:var(--good); border-color:var(--good); }
 .fact { font-size: .8rem; opacity: .7; margin: .75rem 0 0 }
 .fact.open { color: #ffb454 }
