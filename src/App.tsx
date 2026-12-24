@@ -18,15 +18,16 @@ import { ChapterView } from './views/Chapter'
 import { Models } from './views/Models'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
+import { Settings } from './views/Settings'
 
-const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', stats: 'Statistik' } as const
-// Gliederung des Menüs; die Statistik steht ohne Überschrift abgesetzt am Ende
+const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', stats: 'Statistik', settings: 'Einstellungen' } as const
+// Gliederung des Menüs; Statistik und Einstellungen stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['Lernen', ['learn', 'models']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate', 'qcodes']],
   ['Trainer', ['calc', 'pattern', 'semi']],
-  ['', ['stats']],
+  ['', ['stats', 'settings']],
 ]
 export type View = keyof typeof views | 'chapter'
 export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void }
@@ -98,6 +99,7 @@ export default function App() {
         {view === 'semi' && <Semi {...ctx} />}
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
+        {view === 'settings' && <Settings {...ctx} />}
         <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen.</p>
       </main>
     </>
