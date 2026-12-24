@@ -21,15 +21,9 @@ export function Welcome({ close }: { close: () => void }) {
         <p>Hi, cool, dass du Interesse an dieser Lern-App hast.</p>
         {mobile && !installed && <>
           <h2>Am Handy zum Startbildschirm hinzufügen</h2>
-          <h3>Android (Chrome)</h3>
           <ol>
-            <li>Menü <b>⋮</b> öffnen</li>
-            <li><b>„App installieren“</b> bzw. <b>„Zum Startbildschirm hinzufügen“</b> wählen</li>
-          </ol>
-          <h3>iPhone / iPad (Safari)</h3>
-          <ol>
-            <li><b>Teilen-Symbol</b> antippen (je nach iOS-Version hinter „…“)</li>
-            <li><b>„Zum Home-Bildschirm“</b> wählen</li>
+            <li>Android (Chrome, Firefox): Menü <b>⋮</b> öffnen<br />iPhone (Safari): <b>Teilen-Symbol</b> antippen</li>
+            <li><b>„Zum Startbildschirm hinzufügen“</b>, <b>„App installieren“</b> bzw. <b>„Zum Home-Bildschirm“</b> wählen</li>
           </ol>
           <p>Danach muss die App nur zum Aktualisieren online sein. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
         </>}
