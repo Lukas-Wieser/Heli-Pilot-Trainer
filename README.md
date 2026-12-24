@@ -51,7 +51,7 @@ Wolkenfotos in App und Screenshots: Wikimedia Commons, zugeschnitten, teils in H
     npm run build    # dist/index.html: eine Datei, läuft offline per Doppelklick
 
 ## Am Handy (offline)
-Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/sw.js`). Dafür braucht das Handy sie einmal über HTTPS. Privat geht das mit [Tailscale](https://tailscale.com) auf PC und Handy (in der Admin-Konsole MagicDNS und HTTPS Certificates einschalten):
+Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/sw.js`). Dafür muss das Handy die App einmal über HTTPS laden. Privat geht das mit [Tailscale](https://tailscale.com) auf PC und Handy (in der Admin-Konsole MagicDNS und HTTPS Certificates einschalten):
 
     npm run online                # baut und liefert auf Port 4173 aus
     tailscale serve --bg 4173     # einmalig, zeigt die https://….ts.net-Adresse
@@ -63,7 +63,7 @@ Die Adresse am Handy öffnen und „App installieren“ bzw. „Zum Home-Bildsch
 - Die Spracherkennung braucht am Handy in der Regel Internet.
 
 ## Rechnen
-Kopfrechnen mit Faustformeln: Fuß/Meter, ft/min und m/s, NM/km, Flugzeit aus Strecke und Geschwindigkeit über Grund (`src/calc/`). Umrechnungen zählen bis ±5 %, Zeiten bis ±10 % (mindestens 10 s). Aufgabenarten mit vielen Fehlern kommen öfter. Die Antwort kann getippt oder gesprochen werden.
+Kopfrechnen mit Faustformeln: Fuß/Meter, ft/min und m/s, NM/km, Flugzeit aus Strecke und Geschwindigkeit über Grund (`src/calc/`). Bei Umrechnungen gelten bis zu ±5 % Abweichung als richtig, bei Zeiten ±10 % (mindestens 10 s). Aufgabenarten mit vielen Fehlern kommen öfter. Die Antwort kann getippt oder gesprochen werden.
 
 ## Platzrunde
 Platzrunden und Anflüge an fünf österreichischen Flugplätzen (LOAN, LOLH, LOKF, LOIJ, LOIH) und in Innsbruck (`src/pattern/`): Piste nach Wind, Platzrundenrichtung, Kurs, Höhe, Einflug je nach Anflugrichtung (`entry.ts`), Positionsmeldung, Anflugwinkel. Platzdaten samt Quelle stehen in `src/pattern/fields.ts`, die Karten sind Schemata.
@@ -71,7 +71,7 @@ Platzrunden und Anflüge an fünf österreichischen Flugplätzen (LOAN, LOLH, LO
 ## Übersetzen (Flugfunk, Englisch → Deutsch)
 Trainer (`src/translate/`, `src/views/Translate.tsx`) für die 32 EFZ- und 33 AFZ-Übersetzungstexte: satzweise oder als ganzer Text, eigene Übersetzung tippen oder diktieren (bei eingeschalteter Sprache zählen als Befehl nur genaue Knopfnamen), mit der Vorlage vergleichen und selbst bewerten.
 
-**Herkunft:** `src/content/uebersetzungen.json` stammt aus Ausbildungsunterlagen eines Fluglehrers (Skript „Englische Übersetzungstexte für die Flugfunkprüfung, Version 6, Stand 1. März 1999“, Verfasser nicht genannt). Ohne die Datei baut die App und blendet den Reiter aus. Inhaltliche Fehler der deutschen Vorlage sind berichtigt und in der App beim Satz vermerkt.
+**Herkunft:** `src/content/uebersetzungen.json` stammt aus Ausbildungsunterlagen eines Fluglehrers (Skript „Englische Übersetzungstexte für die Flugfunkprüfung, Version 6, Stand 1. März 1999“, Verfasser nicht genannt). Ohne die Datei lässt sich die App trotzdem bauen, der Reiter ist dann ausgeblendet. Inhaltliche Fehler der deutschen Vorlage sind berichtigt und in der App beim Satz vermerkt.
 
 ## Q-Gruppen
 Trainer (`src/qcodes/`, `src/views/QCodes.tsx`): Peilungen QDM/QDR/QUJ/QTE mit Variation umrechnen (gradgenau, auch gesprochen: „zwo sieben null“), Bedeutungen der Q-Gruppen samt Höhenmessereinstellungen, interaktive Peilscheibe. Das Kapitel „Q-Gruppen“ (062) erklärt sie.
@@ -83,7 +83,7 @@ Jeder Trainer hat den Knopf „Regeln nachlesen“ (`src/views/Rules.tsx`). Er �
 Trainer für die Halbkreisflugregel (VFR, Österreich; `src/calc/semi.ts`, Bild in `src/illustrations-halbkreis.tsx`): Kurs und Höhe zuordnen, Missweisung, Steuerkurs, Gelände, QNH oder Flugfläche, IFR zum Vergleich. Regel nach SERA.5005 (g), SERA Anlage 3 und AIP Austria ENR 1.2/1.7. Das Kapitel „Halbkreisflugregel“ (010) erklärt sie.
 
 ## Sprachbedienung
-Knopf „🎤 Sprache“. Die App liest vor und hört auf: die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.
+Knopf „🎤 Sprache“. Die App liest vor und hört zu. Sie versteht die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.
 Spracherkennung: Chrome oder Edge, am besten über `npm run dev` (localhost). Ohne lokales Sprachpaket geht die Aufnahme an den Dienst des Browserherstellers und braucht Internet.
 
 Stimme (unter Statistik): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT).
