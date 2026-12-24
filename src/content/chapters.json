@@ -242,31 +242,61 @@
     "quiz": "wolke-cirrus"
    },
    {
+    "quiz": "wolke-cirrus-2"
+   },
+   {
     "quiz": "wolke-cirrocumulus"
+   },
+   {
+    "quiz": "wolke-cirrocumulus-2"
    },
    {
     "quiz": "wolke-cirrostratus"
    },
    {
+    "quiz": "wolke-cirrostratus-2"
+   },
+   {
     "quiz": "wolke-altocumulus"
+   },
+   {
+    "quiz": "wolke-altocumulus-2"
    },
    {
     "quiz": "wolke-altostratus"
    },
    {
+    "quiz": "wolke-altostratus-2"
+   },
+   {
     "quiz": "wolke-nimbostratus"
+   },
+   {
+    "quiz": "wolke-nimbostratus-2"
    },
    {
     "quiz": "wolke-stratocumulus"
    },
    {
+    "quiz": "wolke-stratocumulus-2"
+   },
+   {
     "quiz": "wolke-stratus"
+   },
+   {
+    "quiz": "wolke-stratus-2"
    },
    {
     "quiz": "wolke-cumulus"
    },
    {
+    "quiz": "wolke-cumulus-2"
+   },
+   {
     "quiz": "wolke-cumulonimbus"
+   },
+   {
+    "quiz": "wolke-cumulonimbus-2"
    },
    {
     "quiz": "wolke-lenticularis"

@@ -508,6 +508,20 @@
   "photo": "cirrus"
  },
  {
+  "id": "wolke-cirrus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cirrus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Stratocumulus"
+  ],
+  "e": "Cirrus: zarte weiße Fasern, Flecken oder schmale Bänder.",
+  "photo": "cirrus-2"
+ },
+ {
   "id": "wolke-cirrocumulus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -520,6 +534,20 @@
   ],
   "e": "Cirrocumulus: dünne weiße Schicht aus sehr kleinen Körnern oder Rippeln, ohne Schatten.",
   "photo": "cirrocumulus"
+ },
+ {
+  "id": "wolke-cirrocumulus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cirrocumulus",
+   "Stratocumulus",
+   "Cirrus",
+   "Altostratus"
+  ],
+  "e": "Cirrocumulus: dünne weiße Schicht aus sehr kleinen Körnern oder Rippeln, ohne Schatten.",
+  "photo": "cirrocumulus-2"
  },
  {
   "id": "wolke-cirrostratus",
@@ -536,6 +564,20 @@
   "photo": "cirrostratus"
  },
  {
+  "id": "wolke-cirrostratus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cirrostratus",
+   "Altostratus",
+   "Stratus",
+   "Cirrocumulus"
+  ],
+  "e": "Cirrostratus: durchscheinender, weißlicher Schleier, die Sonne bleibt deutlich sichtbar. Oft, aber nicht immer, mit Halo.",
+  "photo": "cirrostratus-2"
+ },
+ {
   "id": "wolke-altocumulus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -548,6 +590,20 @@
   ],
   "e": "Altocumulus: Schicht aus Ballen oder Walzen, meist mit schattigen Stellen.",
   "photo": "altocumulus"
+ },
+ {
+  "id": "wolke-altocumulus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Altocumulus",
+   "Cirrocumulus",
+   "Cumulus",
+   "Nimbostratus"
+  ],
+  "e": "Altocumulus: Schicht aus Ballen oder Walzen, meist mit schattigen Stellen.",
+  "photo": "altocumulus-2"
  },
  {
   "id": "wolke-altostratus",
@@ -564,6 +620,20 @@
   "photo": "altostratus"
  },
  {
+  "id": "wolke-altostratus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Graue Schicht im mittleren Stockwerk, stellenweise heller, kein Halo. Welche Wolke ist das?",
+  "a": [
+   "Altostratus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Cumulus"
+  ],
+  "e": "Altostratus: graue oder bläuliche Schicht, stellenweise dünn genug, um die Sonne zu erahnen, ohne Halo.",
+  "photo": "altostratus-2"
+ },
+ {
   "id": "wolke-nimbostratus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -576,6 +646,20 @@
   ],
   "e": "Nimbostratus: dunkelgraue Schicht mit anhaltendem Niederschlag, so dick, dass sie die Sonne verdeckt.",
   "photo": "nimbostratus"
+ },
+ {
+  "id": "wolke-nimbostratus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Nimbostratus",
+   "Cirrostratus",
+   "Altocumulus",
+   "Cumulus"
+  ],
+  "e": "Nimbostratus: dunkelgraue Schicht mit anhaltendem Niederschlag, so dick, dass sie die Sonne verdeckt.",
+  "photo": "nimbostratus-2"
  },
  {
   "id": "wolke-stratocumulus",
@@ -592,6 +676,20 @@
   "photo": "stratocumulus"
  },
  {
+  "id": "wolke-stratocumulus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Tiefe Schicht aus großen Ballen und Walzen. Welche Wolke ist das?",
+  "a": [
+   "Stratocumulus",
+   "Stratus",
+   "Cirrocumulus",
+   "Nimbostratus"
+  ],
+  "e": "Stratocumulus: graue oder weißliche Schicht aus Ballen und Walzen, fast immer mit dunklen Stellen.",
+  "photo": "stratocumulus-2"
+ },
+ {
   "id": "wolke-stratus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -604,6 +702,20 @@
   ],
   "e": "Stratus: meist graue Schicht mit recht einförmiger Untergrenze, aus der Sprühregen fallen kann.",
   "photo": "stratus"
+ },
+ {
+  "id": "wolke-stratus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Tiefe, einförmig graue Decke. Welche Wolke ist das?",
+  "a": [
+   "Stratus",
+   "Cumulus",
+   "Cirrostratus",
+   "Altocumulus"
+  ],
+  "e": "Stratus: meist graue Schicht mit recht einförmiger Untergrenze, aus der Sprühregen fallen kann.",
+  "photo": "stratus-2"
  },
  {
   "id": "wolke-cumulus",
@@ -620,6 +732,20 @@
   "photo": "cumulus"
  },
  {
+  "id": "wolke-cumulus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cumulus",
+   "Stratus",
+   "Cirrus",
+   "Nimbostratus"
+  ],
+  "e": "Cumulus: dichte, einzelne Haufenwolke mit scharfen Umrissen und Quellkuppen, die Unterseite ist dunkler.",
+  "photo": "cumulus-2"
+ },
+ {
   "id": "wolke-cumulonimbus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -632,6 +758,20 @@
   ],
   "e": "Cumulonimbus: mächtige, hoch reichende Wolke, deren oberer Teil sich oft als Amboss ausbreitet.",
   "photo": "cumulonimbus"
+ },
+ {
+  "id": "wolke-cumulonimbus-2",
+  "s": "050",
+  "t": "Wolkenquiz",
+  "q": "Welche Wolke siehst du hier?",
+  "a": [
+   "Cumulonimbus",
+   "Nimbostratus",
+   "Stratocumulus",
+   "Cirrostratus"
+  ],
+  "e": "Cumulonimbus: mächtige, hoch reichende Wolke, deren oberer Teil sich oft als Amboss ausbreitet.",
+  "photo": "cumulonimbus-2"
  },
  {
   "id": "wolke-lenticularis",

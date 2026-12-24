@@ -77,6 +77,7 @@ Tests, Build, eigener Server, Sprache, MCP-Fernsteuerung und Aufbau des Codes: [
 Der Code und die eigenen Grafiken stehen unter der [MIT-Lizenz](LICENSE). Davon ausgenommen:
 
 - Wolkenfotos von Wikimedia Commons: CC BY-SA, siehe Bildnachweis oben.
+- Zweites Foto je Wolkengattung im Wolkenquiz: [NOAA JetStream](https://www.noaa.gov/jetstream/clouds/ten-basic-clouds), [gemeinfrei](https://www.weather.gov/disclaimer).
 - Fragen der Flugfunk-Karten: aus den Fragenkatalogen des Fernmeldebüros.
 - Übersetzungstexte (`src/content/uebersetzungen.json`): aus Ausbildungsunterlagen Dritter.
 - `src/voice/supertonic/helper.js`: MIT, Copyright (c) 2025 Supertone Inc.

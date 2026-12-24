@@ -67,7 +67,7 @@ table { width:100%; border-collapse:collapse; } td, th { text-align:left; paddin
 .figure svg.ill { max-width:760px; border-radius:12px; font-family:B612,system-ui,sans-serif; }
 .photo { background:#fff; border-radius:12px; padding:8px; cursor:zoom-in; }
 .photo img { max-width:100%; max-height:420px; width:auto; height:min(420px,60vw); object-fit:contain; }
-.cloud { width:min(100%,420px); aspect-ratio:1; border-radius:12px; }
+.cloud { width:min(100%,420px); height:auto; border-radius:12px; }
 .points li { margin-bottom:8px; }
 .tip { border-left:3px solid #ffb454; background:#2a2418; padding:10px 14px; border-radius:0 8px 8px 0; }
 .hero button { margin-right:8px; }
