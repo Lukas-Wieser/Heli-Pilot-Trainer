@@ -3,9 +3,11 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
 import { createBridge } from './bridge.mjs'
+import { readFileSync } from 'node:fs'
 
 const bridge = createBridge()
-const server = new McpServer({ name: 'pilot-trainer', version: '0.1.0' })
+const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url)))
+const server = new McpServer({ name: 'pilot-trainer', version })
 
 function tool(name, description, inputSchema, method = name) {
   server.registerTool(name, { description, inputSchema }, async args => {

@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { version } from '../package.json'
 import { subjects, questions, cards, CLOUD_QUIZ } from './data'
 import { load, save, State } from './store'
 import { Training } from './views/Training'
@@ -104,7 +105,7 @@ export default function App() {
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
         {view === 'settings' && <Settings {...ctx} />}
-        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen.</p>
+        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version}</p>
       </main>
     </>
   )
