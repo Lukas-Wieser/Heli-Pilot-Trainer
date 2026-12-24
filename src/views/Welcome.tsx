@@ -14,7 +14,7 @@ export function Welcome({ close }: { close: () => void }) {
     <dialog ref={dialog} className="rules welcome" aria-labelledby="willkommen" onClose={done}>
       <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer 🚁</b></div>
       <div className="rulesbody">
-        <p>Hallo und schön, dass du da bist! Diese Lern-App begleitet dich durch die CPL(H)/ATPL(H)-Theorie. Viel Spaß mit der App!</p>
+        <p>Hallo und schön, dass du da bist! Diese Lern-App begleitet dich durch die CPL(H)/ATPL(H)-Theorie. Viel Spaß beim Lernen!</p>
         {!installed && <>
           <h2>Am Handy zum Startbildschirm hinzufügen</h2>
           <h3>Android (Chrome)</h3>
