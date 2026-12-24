@@ -26,11 +26,6 @@ export function Welcome({ close }: { close: () => void }) {
             <li>Menü <b>⋮</b> öffnen</li>
             <li><b>„App installieren“</b> bzw. <b>„Zum Startbildschirm hinzufügen“</b> wählen</li>
           </ol>
-          <h3>Android (Firefox)</h3>
-          <ol>
-            <li>Menü <b>⋮</b> öffnen, ggf. <b>„Mehr“</b> antippen</li>
-            <li><b>„Zum Startbildschirm hinzufügen“</b> wählen</li>
-          </ol>
           <h3>iPhone / iPad (Safari)</h3>
           <ol>
             <li><b>Teilen-Symbol</b> antippen (je nach iOS-Version hinter „…“)</li>
