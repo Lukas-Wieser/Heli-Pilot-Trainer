@@ -14,6 +14,7 @@ import { Semi } from './views/Semi'
 import { Weak } from './views/Weak'
 import { Remote } from './remote/Remote'
 import { Voice } from './voice/Voice'
+import { Welcome, welcomeSeen } from './views/Welcome'
 import { Path } from './views/Path'
 import { ChapterView } from './views/Chapter'
 import { Models } from './views/Models'
@@ -31,7 +32,7 @@ const groups: [string, (keyof typeof views)[]][] = [
   ['', ['stats', 'settings']],
 ]
 export type View = keyof typeof views | 'chapter'
-export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void }
+export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void }
 
 export default function App() {
   const [state, setState] = useState(load)
@@ -40,6 +41,7 @@ export default function App() {
   const [model, setModel] = useState<HeadType>()
   const [subject, setSubject] = useState('all')
   const [menu, setMenu] = useState(false)
+  const [welcome, setWelcome] = useState(() => !welcomeSeen())
   useEffect(() => save(state), [state])
   useEffect(() => setMenu(false), [view])
   useEffect(() => {
@@ -60,6 +62,7 @@ export default function App() {
   const ctx: Ctx = useMemo(() => ({
     state, subject, chapter, model,
     showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
+    showWelcome: () => setWelcome(true),
     open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
     update: f => setState(f),
     go: (v, s) => { if (s) setSubject(s); setModel(undefined); setView(v); window.scrollTo(0, 0) },
@@ -107,6 +110,7 @@ export default function App() {
         {view === 'settings' && <Settings {...ctx} />}
         <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version}</p>
       </main>
+      {welcome && <Welcome close={() => setWelcome(false)} />}
     </>
   )
 }

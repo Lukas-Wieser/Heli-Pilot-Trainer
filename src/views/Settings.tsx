@@ -2,7 +2,7 @@ import { ChangeEvent } from 'react'
 import { VoiceSettings } from '../voice/VoiceSettings'
 import type { Ctx } from '../App'
 
-export function Settings({ state, update }: Ctx) {
+export function Settings({ state, update, showWelcome }: Ctx) {
   const download = () => {
     const a = document.createElement('a')
     a.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' }))
@@ -22,6 +22,10 @@ export function Settings({ state, update }: Ctx) {
   return (
     <>
       <VoiceSettings />
+      <section className="panel">
+        <h2>App am Handy</h2>
+        <div className="row"><button onClick={showWelcome}>Installationsanleitung anzeigen</button></div>
+      </section>
       <section className="panel">
         <h2>Sicherung</h2>
         <div className="row">
