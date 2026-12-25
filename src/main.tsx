@@ -4,6 +4,9 @@ import App from './App'
 import '@fontsource/b612/latin-400.css'
 import '@fontsource/b612/latin-700.css'
 import './styles.css'
+import { initTheme } from './theme'
+
+initTheme()
 
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
 
