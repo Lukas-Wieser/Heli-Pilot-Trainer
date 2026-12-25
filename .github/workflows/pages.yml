@@ -16,15 +16,42 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # für den Versions-Commit
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - run: npm ci
       - run: npm test
+      # Jede neue Version auf main erhöht die letzte Stelle. Wurde die Version
+      # von Hand geändert (z. B. 0.2.0), bleibt sie, wie sie ist.
+      - name: Version erhöhen
+        id: version
+        if: github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          alt=$(git show "$BEFORE:package.json" | node -p "JSON.parse(require('fs').readFileSync(0)).version")
+          neu=$(node -p "require('./package.json').version")
+          if [ "$alt" = "$neu" ]; then
+            npm version patch --no-git-tag-version
+            echo "bumped=true" >> "$GITHUB_OUTPUT"
+          fi
       - run: npm run build
+      # Erst nach erfolgreichem Build committen. Ein Push mit dem GITHUB_TOKEN
+      # startet den Workflow nicht erneut.
+      - name: Version committen
+        if: steps.version.outputs.bumped == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Version $(node -p "require('./package.json').version")" package.json package-lock.json
+          git push origin HEAD:main
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
