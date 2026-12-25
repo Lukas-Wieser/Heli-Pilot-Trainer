@@ -17,15 +17,17 @@ import { Remote } from './remote/Remote'
 import { Voice } from './voice/Voice'
 import { Welcome, welcomeSeen } from './views/Welcome'
 import { Path } from './views/Path'
+import { Home } from './views/Home'
 import { ChapterView } from './views/Chapter'
 import { Models } from './views/Models'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Settings } from './views/Settings'
 
-const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
+const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
 // Gliederung des Menüs; Statistik und Einstellungen stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
+  ['', ['home']],
   ['Lernen', ['learn', 'models']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate', 'qcodes']],
@@ -37,7 +39,7 @@ export interface Ctx { state: State; update: (f: (s: State) => State) => void; s
 
 export default function App() {
   const [state, setState] = useState(load)
-  const [view, setView] = useState<View>('learn')
+  const [view, setView] = useState<View>('home')
   const [chapter, setChapter] = useState('')
   const [model, setModel] = useState<HeadType>()
   const [subject, setSubject] = useState('all')
@@ -76,7 +78,7 @@ export default function App() {
     <>
       <header>
         <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
-        <button className="brand" onClick={() => ctx.go('learn')}>🚁 Pilot Trainer</button>
+        <button className="brand" onClick={() => ctx.go('home')}>🚁 Pilot Trainer</button>
         <span className="where">{view === 'chapter' ? '' : views[view]}</span>
         <Voice />
         <Remote state={state} view={view} chapter={chapter} />
@@ -84,7 +86,7 @@ export default function App() {
         {/* bleibt im DOM, damit Sprache und Fernsteuerung die Menüpunkte auch bei geschlossenem Menü finden */}
         <nav id="hauptmenue" className={menu ? 'open' : ''}>
           {groups.map(([title, items]) =>
-            <div key={title} role="group" aria-label={title || undefined}>
+            <div key={items[0]} role="group" aria-label={title || undefined}>
               {title && <span aria-hidden="true">{title}</span>}
               {items.filter(v => v !== 'translate' || texts.length).map(v =>
                 <button key={v} className={v === view ? 'active' : ''} onClick={() => { setMenu(false); ctx.go(v) }}>{views[v]}</button>)}
@@ -97,6 +99,7 @@ export default function App() {
             <option value="all">Alle Fächer</option>
             {subjects.map(s => <option key={s.id} value={s.id}>{s.id} {s.name}</option>)}
           </select>}
+        {view === 'home' && <Home {...ctx} />}
         {view === 'learn' && <Path {...ctx} />}
         {view === 'chapter' && <ChapterView key={chapter} {...ctx} />}
         {view === 'models' && <Models {...ctx} />}
