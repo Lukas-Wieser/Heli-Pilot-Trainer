@@ -14,4 +14,5 @@ Monatlich die Angaben in `src/pattern/fields.ts`, `src/pattern/entry.ts` und `lo
 ## Bekannte Zweifelsfälle
 - Die Flugfunk-Antworten stammen aus Zusammenfassungen, die selbst Fehler enthielten (z. B. „Frequenzmodulation“ statt Amplitudenmodulation). Vor der Prüfung nicht ungeprüft übernehmen.
 - ff-33, ff-34, ff-36, ff-37 weichen bewusst vom Katalog ab (§ 5 FZG).
-- ff-167 („Annullieren letzte Freigabe“ für das Aufheben einer Meldung) und ff-178 („mittel bewölkt“ = 5–7 Oktas): Wortlaut fraglich, nicht belegt.
+- ff-178 („mittel bewölkt“ = 5–7 Oktas): Wortlaut fraglich, nicht belegt.
+- ff-167/168/212/213 weichen bewusst vom Katalog ab („Annullieren“ ist veraltet): AIC A 8/25 verlangt DISREGARD bzw. CANCEL.
