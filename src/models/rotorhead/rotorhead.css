@@ -1,14 +1,16 @@
+:root { --rh-bg:radial-gradient(90% 80% at 50% 38%,#22365c 0,#111c33 60%,#0b1322 100%); --rh-veil:#0b1322b3; --rh-btn:#0b1322cc; --rh-soft:#a9bcdb; --rh-box:#1b2a47; --rh-pad:#4a5f8a; --rh-p:#ff8a3d; --rh-f:#9fd2ff; }
+:root[data-theme=light] { --rh-bg:radial-gradient(90% 80% at 50% 38%,#fff 0,#e3eaf5 60%,#ccd8ea 100%); --rh-veil:#ffffffc7; --rh-btn:#ffffffd9; --rh-soft:#3d5175; --rh-box:#dfe7f4; --rh-pad:#8fa0c2; --rh-p:#b34700; --rh-f:#1a5f9e; }
 .rh { --rh-top:46px; display:grid; gap:14px; grid-template-columns:minmax(0,1fr); }
 .rh > * { min-width:0; }
 .rh .panel { margin:10px 0 0; }
 .rh .flat { margin:0; }
 .rh-stage { position:relative; }
-.rh-view { position:relative; height:min(58vh,460px); border-radius:16px; overflow:hidden; border:1px solid var(--line); background:radial-gradient(90% 80% at 50% 38%,#22365c 0,#111c33 60%,#0b1322 100%); }
+.rh-view { position:relative; height:min(58vh,460px); border-radius:16px; overflow:hidden; border:1px solid var(--line); background:var(--rh-bg); }
 .rh-view canvas { display:block; touch-action:none; cursor:grab; }
 .rh-view canvas:active { cursor:grabbing; }
 .rh-labels { position:absolute; inset:0; pointer-events:none; }
 .rh-labels span { position:absolute; left:0; top:0; visibility:hidden; white-space:nowrap; font-size:.8rem; line-height:1.2; }
-.rh-labels .side { color:#a9bcdb; font-weight:600; }
+.rh-labels .side { color:var(--rh-soft); font-weight:600; }
 .rh-labels .max, .rh-labels .high, .rh-labels .part { padding:3px 9px; border-radius:12px; font-weight:600; color:#0b1220; background:#ff8a3d; }
 .rh-labels .high { background:#9fd2ff; }
 .rh-labels .part { background:#e6edf7; }
@@ -17,10 +19,10 @@
 .rh-types span { color:var(--dim); font-size:.88rem; }
 .rh-types button { padding:7px 11px; font-size:.88rem; white-space:nowrap; }
 .rh-views { position:absolute; top:8px; left:8px; right:8px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:thin; }
-.rh-views button { flex:none; white-space:nowrap; padding:5px 10px; font-size:.8rem; background:#0b1322cc; }
+.rh-views button { flex:none; white-space:nowrap; padding:5px 10px; font-size:.8rem; background:var(--rh-btn); }
 .rh-actions { position:absolute; right:10px; bottom:165px; display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
-.rh-actions button { padding:6px 10px; font-size:.8rem; background:#0b1322cc; }
-.rh-joy { margin-top:8px; padding:10px 14px; border-radius:12px; background:#1b2a47; font-size:.85rem; overflow-wrap:anywhere; }
+.rh-actions button { padding:6px 10px; font-size:.8rem; background:var(--rh-btn); }
+.rh-joy { margin-top:8px; padding:10px 14px; border-radius:12px; background:var(--rh-box); font-size:.85rem; overflow-wrap:anywhere; }
 .rh-joy p { margin:0 0 6px; color:var(--dim); }
 .rh-joy-row { display:flex; flex-wrap:wrap; gap:6px 10px; align-items:center; padding:4px 0; }
 .rh-joy-row b { min-width:7.5em; } .rh-joy-row span { flex:1 1 12em; min-width:0; }
@@ -28,15 +30,15 @@
 .rh-voice { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
 .rh-parts button { padding:7px 11px; font-size:.88rem; }
 .rh button.on { border-color:var(--accent); color:var(--accent); }
-.rh-part { display:flex; gap:12px; align-items:center; justify-content:space-between; margin-top:8px; padding:10px 14px; border-radius:12px; background:#1b2a47; }
+.rh-part { display:flex; gap:12px; align-items:center; justify-content:space-between; margin-top:8px; padding:10px 14px; border-radius:12px; background:var(--rh-box); }
 .rh-part p { margin:0; } .rh-part button { flex:none; font-size:.88rem; }
 .rh-controls { display:grid; gap:10px; grid-template-columns:minmax(0,1fr); background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:16px; }
 /* Steuerung direkt im 3D-Fenster: Collective links, Cyclic rechts unten */
-.rh-coll, .rh-padbox { position:absolute; bottom:10px; display:flex; flex-direction:column; align-items:center; gap:4px; font-size:.75rem; font-weight:600; color:#a9bcdb; }
-.rh-coll { left:8px; height:min(62%,240px); padding:8px 4px 6px; border-radius:14px; background:#0b1322b3; }
+.rh-coll, .rh-padbox { position:absolute; bottom:10px; display:flex; flex-direction:column; align-items:center; gap:4px; font-size:.75rem; font-weight:600; color:var(--rh-soft); }
+.rh-coll { left:8px; height:min(62%,240px); padding:8px 4px 6px; border-radius:14px; background:var(--rh-veil); }
 .rh-coll input { flex:1; min-height:0; width:36px; margin:0; writing-mode:vertical-lr; direction:rtl; touch-action:none; accent-color:#ffb454; cursor:pointer; }
 .rh-padbox { right:10px; }
-.rh-pad { position:relative; width:118px; height:118px; border-radius:50%; border:1px solid #4a5f8a; touch-action:none; cursor:pointer; background:linear-gradient(#4a5f8a,#4a5f8a) center/1px 76% no-repeat,linear-gradient(#4a5f8a,#4a5f8a) center/76% 1px no-repeat,#0b1322b3; }
+.rh-pad { position:relative; width:118px; height:118px; border-radius:50%; border:1px solid var(--rh-pad); touch-action:none; cursor:pointer; background:linear-gradient(var(--rh-pad),var(--rh-pad)) center/1px 76% no-repeat,linear-gradient(var(--rh-pad),var(--rh-pad)) center/76% 1px no-repeat,var(--rh-veil); }
 .rh-pad i { position:absolute; width:28px; height:28px; margin:-14px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#ffd08f,#ffb454 45%,#b87418); box-shadow:0 3px 8px #0008; }
 .rh-parts { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
 .rh-parts { margin:0; }
@@ -44,15 +46,15 @@
 .rh-examples { margin:0 0 4px; }
 .rh-sources { margin:0; font-size:.78rem; color:var(--dim); } .rh-sources a { color:inherit; margin-left:8px; }
 /* Verlauf unten zwischen Collective und Cyclic */
-.rh-graph { position:absolute; bottom:10px; left:84px; right:140px; max-width:460px; margin:0 auto; padding:5px 4px 2px; border-radius:14px; background:#0b1322b3; pointer-events:none; }
+.rh-graph { position:absolute; bottom:10px; left:84px; right:140px; max-width:460px; margin:0 auto; padding:5px 4px 2px; border-radius:14px; background:var(--rh-veil); pointer-events:none; }
 .rh-side .bar { margin-top:14px; }
 .rh-graph figcaption { display:flex; flex-wrap:wrap; justify-content:center; column-gap:10px; font-size:.7rem; font-weight:600; }
-.rh-graph span.p { color:#ff8a3d; } .rh-graph span.f { color:#9fd2ff; }
+.rh-graph span.p { color:var(--rh-p); } .rh-graph span.f { color:var(--rh-f); }
 .rh-graph svg { display:block; width:100%; height:92px; }
 .rh-graph .grid { stroke:var(--line); } .rh-graph .now { stroke:#6d80a3; stroke-dasharray:3 3; }
-.rh-graph text { fill:#a9bcdb; font-size:10px; }
-.rh-graph path { fill:none; stroke-width:2.5; } .rh-graph path.p { stroke:#ff8a3d; } .rh-graph path.f { stroke:#9fd2ff; }
-.rh-graph circle.p { fill:#ff8a3d; } .rh-graph circle.f { fill:#9fd2ff; }
+.rh-graph text { fill:var(--rh-soft); font-size:10px; }
+.rh-graph path { fill:none; stroke-width:2.5; } .rh-graph path.p { stroke:var(--rh-p); } .rh-graph path.f { stroke:var(--rh-f); }
+.rh-graph circle.p { fill:var(--rh-p); } .rh-graph circle.f { fill:var(--rh-f); }
 @media (min-width:1000px) {
   .rh { grid-template-columns:minmax(0,1.65fr) minmax(0,1fr); width:min(1280px,calc(100vw - 48px)); margin-left:50%; transform:translateX(-50%); align-items:start; grid-template-rows:auto 1fr; }
   .rh-side { grid-column:2; grid-row:1/3; padding-top:var(--rh-top); } .rh-side > :first-child { margin-top:0; }
@@ -61,3 +63,4 @@
 }
 @media (max-width:999px) { .rh-parts { flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px; } .rh-parts button { flex:none; white-space:nowrap; } .rh-controls { order:-1; } .rh-stage { order:-2; } body:not(:has(header)) .rh-stage { position:sticky; top:0; z-index:1; margin:-16px -16px 0; padding:8px 16px; background:var(--bg); } }
 @media (max-width:480px) { .rh-types { gap:4px; } .rh-types span, .rh-types button { font-size:.8rem; } .rh-types button { padding:7px 8px; } .rh-part { display:block; font-size:.9rem; } .rh-part button { margin-top:8px; } .rh-controls { padding:10px; } .rh-view { height:max(56vh,420px); } .rh-coll { left:6px; height:40%; } .rh-padbox { right:6px; } .rh-actions { right:6px; bottom:126px; gap:4px; } .rh-actions button { padding:4px 8px; font-size:.75rem; } .rh-pad { width:88px; height:88px; } .rh-graph { left:74px; right:98px; } .rh-coll { font-size:.68rem; padding-inline:3px; } }
+:root[data-theme=light] .rh-labels .part { color:#fff; background:#16233a; }

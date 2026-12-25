@@ -115,7 +115,7 @@ export default function App() {
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
         {view === 'settings' && <Settings {...ctx} />}
-        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a></p>
+        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a></p>
       </main>
       {welcome && <Welcome close={() => setWelcome(false)} />}
     </>

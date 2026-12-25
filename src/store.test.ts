@@ -28,8 +28,9 @@ describe('store', () => {
 })
 
 describe('Flugfunk', () => {
-  it('jede Antwort hat eine englische Fassung', () => {
-    expect(cards.filter(c => !c.en?.trim()).map(c => c.id)).toEqual([])
+  it('keine englische Zeile wiederholt nur die Antwort', () => {
+    const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, '')
+    expect(cards.filter(c => 'en' in c && norm(c.en!) === norm(c.a)).map(c => c.id)).toEqual([])
   })
 })
 

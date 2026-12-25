@@ -243,6 +243,21 @@ export function createScene(host: HTMLElement, anchors: () => Partial<Record<Anc
   spin.add(arc, head)
   scene.add(spin)
 
+  // Helle Darstellung: kräftigere Blautöne für Ebene und Pfeil, ohne additiven Bodenschein
+  const theme = () => {
+    const light = document.documentElement.dataset.theme === 'light'
+    const line = light ? '#1a5f9e' : '#9fd2ff'
+    ;(disc.material as MeshBasicMaterial).color.set(light ? '#2f7fc4' : '#7fc4ff')
+    ;(disc.material as MeshBasicMaterial).opacity = light ? 0.14 : 0.07
+    ;(edge.material as LineBasicMaterial).color.set(line)
+    arrowM.color.set(line)
+    ;(foot.material as MeshBasicMaterial).color.set(light ? '#8fa3c8' : '#35507c')
+    floor.visible = !light
+  }
+  const themed = new MutationObserver(theme)
+  themed.observe(document.documentElement, { attributeFilter: ['data-theme'] })
+  theme()
+
   // ---- Zustand ----
   let want: ModelState = { collective: 0.35, right: 0, forward: 0, dir: 1, speed: 'langsam', view: 'gesamt', type: 'vollgelenkig' }
   const now: Controls = { collective: want.collective, right: 0, forward: 0 }
@@ -446,6 +461,7 @@ export function createScene(host: HTMLElement, anchors: () => Partial<Record<Anc
     dispose() {
       renderer.setAnimationLoop(null)
       watch.disconnect()
+      themed.disconnect()
       orbit.dispose()
       scene.traverse(o => { if (o instanceof Mesh || o instanceof LineLoop) { o.geometry.dispose(); [o.material].flat().forEach(m => { m.map?.dispose(); m.dispose() }) } })
       env.dispose(); pmrem.dispose(); renderer.dispose()

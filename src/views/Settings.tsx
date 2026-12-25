@@ -1,8 +1,12 @@
-import { ChangeEvent } from 'react'
+import { ChangeEvent, useState } from 'react'
+import { getTheme, setTheme, Theme } from '../theme'
 import { VoiceSettings } from '../voice/VoiceSettings'
 import type { Ctx } from '../App'
 
+const themes: [Theme, string][] = [['dark', 'Dunkel'], ['light', 'Hell'], ['system', 'Wie das Gerät']]
+
 export function Settings({ state, update, showWelcome }: Ctx) {
+  const [theme, choose] = useState(getTheme)
   const download = () => {
     const a = document.createElement('a')
     a.href = URL.createObjectURL(new Blob([JSON.stringify(state)], { type: 'application/json' }))
@@ -21,6 +25,12 @@ export function Settings({ state, update, showWelcome }: Ctx) {
   }
   return (
     <>
+      <section className="panel modes">
+        <h2>Darstellung</h2>
+        <div className="row">
+          {themes.map(([t, label]) => <button key={t} className={t === theme ? 'chosen' : ''} aria-pressed={t === theme} onClick={() => { setTheme(t); choose(t) }}>{label}</button>)}
+        </div>
+      </section>
       <VoiceSettings />
       <section className="panel">
         <h2>Begrüßung</h2>
