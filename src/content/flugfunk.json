@@ -1166,14 +1166,14 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Übermittelte Meldung aufheben",
-  "a": "„Annullieren letzte Freigabe“."
+  "a": "„Ignorieren Sie“ (DISREGARD)."
  },
  {
   "id": "ff-168",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Widerruf einer Freigabe",
-  "a": "„Annullieren“."
+  "a": "„Aufgehoben“ (CANCEL)."
  },
  {
   "id": "ff-169",
@@ -1481,14 +1481,14 @@
   "s": "090",
   "t": "EFZ",
   "q": "Sie wollen eine übermittelte Meldung aufheben. Mit welchen Verfahrenswörtern tun Sie dies?",
-  "a": "„Annullieren letzte Freigabe“."
+  "a": "„Ignorieren Sie“ (DISREGARD). Berichtigung (CORRECTION) nur, wenn ein Fehler durch die richtige Angabe ersetzt wird."
  },
  {
   "id": "ff-213",
   "s": "090",
   "t": "EFZ",
   "q": "Tower will eine Freigabe widerrufen. Welche Sprechgruppe soll verwendet werden?",
-  "a": "„Annullieren“."
+  "a": "„Aufgehoben“ (CANCEL)."
  },
  {
   "id": "ff-214",

@@ -542,6 +542,10 @@
   "aipenr14": {
    "title": "AIP Austria ENR 1.4, Luftraumklassen",
    "url": "https://eaip.austrocontrol.at/lo/261224/PART_2/LO_ENR_1_4_en.pdf"
+  },
+  "aica825": {
+   "title": "Austro Control AIC A 8/25, Sprechfunkverfahren (ab 1.5.2025), Standardwörter und 2.4",
+   "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/LO_Circ_2025_A_08_en_2025-04-25_1004440.pdf"
   }
  },
  "checked": {
@@ -2693,6 +2697,26 @@
   "L-met3-12": {
    "h": "9ce620f1",
    "src": "lapse",
+   "date": "2026-12-25"
+  },
+  "ff-167": {
+   "h": "e9e00933",
+   "src": "aica825",
+   "date": "2026-12-25"
+  },
+  "ff-168": {
+   "h": "be807060",
+   "src": "aica825",
+   "date": "2026-12-25"
+  },
+  "ff-212": {
+   "h": "ba84656d",
+   "src": "aica825",
+   "date": "2026-12-25"
+  },
+  "ff-213": {
+   "h": "c0b2cd3e",
+   "src": "aica825",
    "date": "2026-12-25"
   }
  }
