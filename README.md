@@ -74,10 +74,16 @@ Wolkenfotos in App und Screenshots: Wikimedia Commons, zugeschnitten, teils in H
 Tests, Build, eigener Server, Sprache, MCP-Fernsteuerung und Aufbau des Codes: [docs/entwicklung.md](docs/entwicklung.md). Stand und Lücken der Inhalte: [docs/abdeckung.md](docs/abdeckung.md).
 
 ## Lizenz
-Der Code und die eigenen Grafiken stehen unter der [MIT-Lizenz](LICENSE). Davon ausgenommen:
+Copyright (C) 2026 Lukas Wieser
+
+Der Code und die eigenen Grafiken stehen unter der [GNU Affero General Public License, Version 3](LICENSE) (`AGPL-3.0-only`). Wer eine geänderte Fassung weitergibt oder über ein Netzwerk anbietet, muss deren Quellcode unter derselben Lizenz zugänglich machen. Ohne jede Gewährleistung. Fassungen, die schon unter der MIT-Lizenz veröffentlicht wurden, bleiben unter dieser nutzbar.
+
+Davon ausgenommen:
 
 - Wolkenfotos von Wikimedia Commons: CC BY-SA, siehe Bildnachweis oben.
 - Zweites Foto je Wolkengattung im Wolkenquiz: [NOAA JetStream](https://www.noaa.gov/jetstream/clouds/ten-basic-clouds), [gemeinfrei](https://www.weather.gov/disclaimer).
 - Fragen der Flugfunk-Karten: aus den Fragenkatalogen des Fernmeldebüros.
 - Übersetzungstexte (`src/content/uebersetzungen.json`): aus Ausbildungsunterlagen Dritter.
 - `src/voice/supertonic/helper.js`: MIT, Copyright (c) 2025 Supertone Inc.
+
+Verwendete Komponenten Dritter behalten ihre Lizenzen: React und three.js (MIT), Schrift B612 (SIL OFL 1.1), MCP SDK und zod für die Fernsteuerung (MIT). Erst zur Laufzeit geladen werden onnxruntime-web (MIT) und, nur für die lokale Stimme, das Modell Supertonic 3 (OpenRAIL-M, mit eigenen Nutzungsbeschränkungen).
