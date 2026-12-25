@@ -54,7 +54,7 @@ export function Cards({ state, update }: Ctx) {
         <h2>{en(card.q)}</h2>
         {!open ? <button className="primary" onClick={show}>Antwort zeigen</button> : (
           <>
-            <p className="answer">{en(card.a)}</p>
+            <p className="answer">{card.en ? card.a : en(card.a)}</p>
             {card.en && <div className="answer-en" lang="en"><b>EN</b> {card.en}</div>}
             <Fact id={card.id} item={card} />
             {rated === undefined ? (

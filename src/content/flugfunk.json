@@ -1315,14 +1315,16 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Übermittelte Meldung aufheben",
-  "a": "„Ignorieren Sie“ (DISREGARD)."
+  "a": "„Ignorieren Sie“.",
+  "en": "“DISREGARD”."
  },
  {
   "id": "ff-168",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Widerruf einer Freigabe",
-  "a": "„Aufgehoben“ (CANCEL)."
+  "a": "„Aufgehoben“.",
+  "en": "“CANCEL”."
  },
  {
   "id": "ff-169",
@@ -1604,7 +1606,8 @@
   "s": "090",
   "t": "EFZ",
   "q": "Was bedeutet ATIS?",
-  "a": "Automatic Terminal Information Service."
+  "a": "Automatischer Flugplatz-Informationsdienst.",
+  "en": "Automatic Terminal Information Service."
  },
  {
   "id": "ff-205",
@@ -1666,14 +1669,16 @@
   "s": "090",
   "t": "EFZ",
   "q": "Sie wollen eine übermittelte Meldung aufheben. Mit welchen Verfahrenswörtern tun Sie dies?",
-  "a": "„Ignorieren Sie“ (DISREGARD). Berichtigung (CORRECTION) nur, wenn ein Fehler durch die richtige Angabe ersetzt wird."
+  "a": "„Ignorieren Sie“. „Berichtigung“ nur, wenn ein Fehler durch die richtige Angabe ersetzt wird.",
+  "en": "“DISREGARD”. “CORRECTION” only when an error is replaced by the correct version."
  },
  {
   "id": "ff-213",
   "s": "090",
   "t": "EFZ",
   "q": "Tower will eine Freigabe widerrufen. Welche Sprechgruppe soll verwendet werden?",
-  "a": "„Aufgehoben“ (CANCEL)."
+  "a": "„Aufgehoben“.",
+  "en": "“CANCEL”."
  },
  {
   "id": "ff-214",
@@ -1688,14 +1693,16 @@
   "s": "090",
   "t": "EFZ",
   "q": "Wie lauten die richtigen Verfahrenswörter für „Ja“ und „Nein“?",
-  "a": "„Ja“ = Affirm, „Nein“ = Negative."
+  "a": "„Ja“ = „Positiv“, „Nein“ = „Negativ“.",
+  "en": "“Yes” = AFFIRM, “No” = NEGATIVE."
  },
  {
   "id": "ff-216",
   "s": "090",
   "t": "EFZ",
   "q": "Wie lauten die richtigen Verfahrenswörter für „Verstanden“ und „Werde befolgen“?",
-  "a": "„Verstanden“ = Roger, „Werde befolgen“ = Wilco."
+  "a": "„Verstanden“ bleibt „Verstanden“, „Werde befolgen“ = „Wilco“.",
+  "en": "“Understood” = ROGER, “Will comply” = WILCO."
  },
  {
   "id": "ff-217",
@@ -1710,14 +1717,15 @@
   "s": "090",
   "t": "EFZ",
   "q": "Bei Nichtverstehen des Rufzeichens der rufenden Station lautet die Phrase richtig:",
-  "a": "„Station calling, say again your callsign“."
+  "a": "„Station, die mich ruft, wiederholen Sie Ihr Rufzeichen“.",
+  "en": "“STATION CALLING, SAY AGAIN YOUR CALL SIGN”."
  },
  {
   "id": "ff-219",
   "s": "090",
   "t": "EFZ",
   "q": "Berichtigungen haben wie folgt zu geschehen:",
-  "a": "Mit dem Verfahrenswort „Correction“, anschließend die richtige Angabe.",
+  "a": "Mit dem Verfahrenswort „Berichtigung“, anschließend die richtige Angabe.",
   "en": "With the word “CORRECTION”, followed by the correct version."
  },
  {
@@ -1725,28 +1733,32 @@
   "s": "090",
   "t": "EFZ",
   "q": "Sie haben von einer Meldung nur die zweite Hälfte verstanden. Welche Phrase verwenden Sie?",
-  "a": "„Say again all before …“"
+  "a": "„Wiederholen Sie alles vor …“",
+  "en": "“SAY AGAIN ALL BEFORE …”"
  },
  {
   "id": "ff-221",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn bei der Überprüfung einer Wiederholung eine Unrichtigkeit festgestellt wird, hat die Phrase wie folgt zu lauten:",
-  "a": "„Negative, I say again …“"
+  "a": "„Negativ, ich wiederhole …“",
+  "en": "“NEGATIVE, I SAY AGAIN …”"
  },
  {
   "id": "ff-222",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn der Pilot will, dass die Bodenfunkstelle das QNH wiederholt, hat die Phrase wie folgt zu lauten:",
-  "a": "„Say again QNH“."
+  "a": "„Wiederholen Sie QNH“.",
+  "en": "“SAY AGAIN QNH”."
  },
  {
   "id": "ff-223",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn der Pilot will, dass die Bodenfunkstelle einen zusammenhängenden Teil der Meldung wiederholt, hat die Phrase wie folgt zu lauten:",
-  "a": "„Say again all between … and …“"
+  "a": "„Wiederholen Sie alles zwischen … und …“",
+  "en": "“SAY AGAIN ALL BETWEEN … AND …”"
  },
  {
   "id": "ff-224",
