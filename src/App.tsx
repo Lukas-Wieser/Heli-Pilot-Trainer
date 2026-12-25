@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { version } from '../package.json'
 import { subjects, questions, cards, CLOUD_QUIZ } from './data'
 import { load, save, State } from './store'
+import { useBackNavigation } from './ui/useBackNavigation'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
 import { Cards } from './views/Cards'
@@ -43,6 +44,9 @@ export default function App() {
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   useEffect(() => save(state), [state])
+  useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
+    setView(p.view); setChapter(p.chapter); setModel(p.model ?? undefined); setMenu(false)
+  }, []))
   useEffect(() => setMenu(false), [view])
   useEffect(() => {
     if (!menu) return
