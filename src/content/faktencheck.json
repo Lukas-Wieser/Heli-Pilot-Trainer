@@ -985,9 +985,9 @@
    "date": "2026-12-23"
   },
   "kap:met3:Wolkenbildung": {
-   "h": "b5aed761",
+   "h": "25753ca3",
    "src": "cloudbase",
-   "date": "2026-12-23"
+   "date": "2026-12-25"
   },
   "050-52": {
    "h": "4f2dd469",
@@ -1005,9 +1005,9 @@
    "date": "2026-12-23"
   },
   "kap:met3:Adiabatische Vorgänge": {
-   "h": "dc891dc4",
+   "h": "cf6fb3a8",
    "src": "lapse",
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "kap:met3:Stabil oder labil?": {
    "h": "8a77c721",
@@ -1085,9 +1085,9 @@
    "date": "2026-12-23"
   },
   "kap:met3:Luftfeuchtigkeit": {
-   "h": "5b7b5c29",
-   "src": "humidity,dewpoint",
-   "date": "2026-12-23"
+   "h": "4d7ccaba",
+   "src": "humidity,dewpoint,cloudbase",
+   "date": "2026-12-25"
   },
   "L-met3-8": {
    "h": "130ffc2b",
@@ -1390,9 +1390,9 @@
    "date": "2026-12-23"
   },
   "txt:met3:Adiabatische Vorgänge": {
-   "h": "634903c7",
+   "h": "8560b913",
    "src": "lapse",
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "txt:met3:Stabil oder labil?": {
    "h": "04f37f18",
@@ -1400,9 +1400,9 @@
    "date": "2026-12-23"
   },
   "txt:met3:Wolkenbildung": {
-   "h": "38d65cf8",
+   "h": "9be9df36",
    "src": "cloudbase",
-   "date": "2026-12-23"
+   "date": "2026-12-25"
   },
   "txt:met3:Orografische Wolken und Stau": {
    "h": "3b0ff947",
@@ -2040,9 +2040,9 @@
    "date": "2026-12-24"
   },
   "kap:met8:Nebel und Dunst": {
-   "h": "7055e250",
+   "h": "cfaa89e2",
    "src": "wpmetar",
-   "date": "2026-12-24"
+   "date": "2026-12-25"
   },
   "txt:met8:Nebel und Dunst": {
    "h": "e6a4a96c",
@@ -2298,6 +2298,11 @@
    "h": "b1e22e58",
    "src": "cg,rechnung",
    "date": "2026-12-24"
+  },
+  "L-met3-12": {
+   "h": "9ce620f1",
+   "src": "lapse",
+   "date": "2026-12-25"
   }
  }
 }

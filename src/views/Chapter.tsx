@@ -85,7 +85,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
       <div className="meta">{trainer ? <Rules of="clouds" /> : <button onClick={() => go('learn')}>← Lernpfad</button>}<span>{subjectName(chapter.s)} · {en(chapter.title)}</span>{!all && <button onClick={showAll}>{chapter.shuffle ? 'Alle Fragen zeigen' : 'Gelernte Karten auch zeigen'}</button>}</div>
       <div className="bar"><i style={{ width: `${100 * i / steps.length}%` }} /></div>
       <section className={`panel ${quiz ? 'quiz' : ''}`} key={i}>
-        {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={!!(state.done[chapter.id] || state.seen?.[`${chapter.id}:${(peek ?? (step as { card: InfoCard }).card).title}`])} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} /> : quiz && (
+        {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={!!(state.done[chapter.id] || state.seen?.[`${chapter.id}:${(peek ?? (step as { card: InfoCard }).card).title}`])} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} open={open} /> : quiz && (
           <>
             <span className="badge">Kurz abgefragt</span>
             <QuestionCard q={quiz} chosen={picked} reveal={!!picked} onChoose={choose} learned={learned(state, quiz.id)} />
@@ -103,13 +103,14 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   )
 }
 
-function Lesson({ known, chapterId, card, zoom, showModel, go }: { known: boolean; go: Ctx['go']; chapterId: string; card: InfoCard; zoom: (bild: ReactNode) => void; showModel: Ctx['showModel'] }) {
+function Lesson({ known, chapterId, card, zoom, showModel, go, open }: { known: boolean; go: Ctx['go']; open: Ctx['open']; chapterId: string; card: InfoCard; zoom: (bild: ReactNode) => void; showModel: Ctx['showModel'] }) {
   return (
     <>
       {known && <Learned />}
       <Info card={card} zoom={zoom} />
       {card.model && <button onClick={() => showModel(card.model!)}>Im 3D-Modell ansehen</button>}
-      {card.trainer && <button onClick={() => go(card.trainer === 'qcodes' ? 'qcodes' : 'semi')}>{card.trainer === 'qcodes' ? 'Q-Gruppen-Trainer starten' : 'Halbkreisflug-Trainer starten'}</button>}
+      {card.trainer === 'wolken' ? <button onClick={() => open(CLOUD_QUIZ)}>Wolken-Trainer starten</button>
+        : card.trainer && <button onClick={() => go(card.trainer === 'qcodes' ? 'qcodes' : 'semi')}>{card.trainer === 'qcodes' ? 'Q-Gruppen-Trainer starten' : 'Halbkreisflug-Trainer starten'}</button>}
       <Fact id={`kap:${chapterId}:${card.title}`} item={card} what="Stichpunkte" />
       {card.text && <Fact id={`txt:${chapterId}:${card.title}`} item={{ q: card.title, a: card.text }} what="Erklärtext" />}
     </>

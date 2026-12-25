@@ -124,7 +124,8 @@
      "points": [
       "Wie viel Wasserdampf die Luft halten kann, hängt nur von der Temperatur ab. Warme Luft hält mehr.",
       "Relative Feuchte = vorhandene / maximal mögliche Feuchte.",
-      "Taupunkt: Temperatur, bei der die Luft gesättigt ist. Spread = Temperatur − Taupunkt."
+      "Taupunkt: Temperatur, bei der die Luft gesättigt ist.",
+      "Spread: Temperatur minus Taupunkt. Beispiel: 20 °C bei Taupunkt 10 °C ergibt 10 °C Spread."
      ],
      "fig": "feuchte",
      "text": "Luft kann nur eine begrenzte Menge Wasserdampf aufnehmen, und diese Menge hängt von der Temperatur ab: Warme Luft fasst mehr als kalte. Die relative Feuchte gibt an, wie viel vom möglichen Höchstwert tatsächlich vorhanden ist. Kühlt man die Luft ab, erreicht sie irgendwann die Sättigung. Diese Temperatur heißt Taupunkt. Den Abstand zwischen Temperatur und Taupunkt nennt man Spread."
@@ -137,16 +138,22 @@
     "card": {
      "title": "Adiabatische Vorgänge",
      "points": [
-      "Ein aufsteigendes Luftpaket dehnt sich aus und kühlt ab, ohne Wärme auszutauschen.",
-      "Trocken: 1 °C je 100 m.",
-      "Gesättigt: 0,5–0,6 °C je 100 m, weil Kondensation Wärme freisetzt. Im Bild: 20 → 14 °C auf 1000 m statt 20 → 10 °C."
+      "Nach oben sinkt der Luftdruck. Das Luftpaket dehnt sich aus, verbraucht dabei eigene Energie und kühlt ab.",
+      "Adiabatisch heißt: ohne Wärmeaustausch. Nicht die kältere Umgebung kühlt das Paket, sondern die Ausdehnung.",
+      "Ungesättigt (trockenadiabatisch): 1 °C je 100 m.",
+      "Am Taupunkt kondensiert Wasserdampf zu Wolkentröpfchen. Dabei wird Wärme frei, die das Paket selbst heizt.",
+      "Gesättigt (feuchtadiabatisch): im Mittel nur noch 0,6 °C je 100 m. In warmer Luft weniger, in sehr kalter fast 1 °C."
      ],
      "fig": "adiabat",
-     "text": "Steigt ein Luftpaket auf, dehnt es sich aus und kühlt dabei ab, ohne Wärme mit der Umgebung auszutauschen. Das nennt man adiabatisch. Solange die Luft ungesättigt ist, verliert sie 1 Grad je 100 Meter. Ist sie gesättigt, kondensiert Wasserdampf und setzt Wärme frei. Dann sind es nur noch 0,5 bis 0,6 Grad je 100 Meter. Das Bild stellt beide Fälle nebeneinander: Auf 1000 Metern kühlt trockene Luft von 20 auf 10 Grad ab, gesättigte nur auf 14 Grad."
+     "tip": "Die Kette: Druck sinkt → Ausdehnung → Abkühlung → Kondensation → Wärme bremst die Abkühlung.",
+     "text": "Folge im Bild einem Luftpaket vom Boden nach oben. Weil der Druck mit der Höhe sinkt, dehnt es sich aus. Dafür braucht es Energie, die es aus seinem eigenen Wärmevorrat nimmt: Es wird kälter, um 1 Grad je 100 Meter. Kalte Luft kann weniger Wasserdampf halten. In 500 Metern ist deshalb der Taupunkt erreicht, und eine Wolke entsteht. Beim Kondensieren wird die Wärme frei, die früher zum Verdunsten des Wassers nötig war. Sie bleibt im Paket und bremst die Abkühlung. In 1500 Metern hat es deshalb noch 9 Grad statt 5 Grad. Beim Absinken läuft es umgekehrt: Die Luft wird zusammengedrückt und erwärmt sich."
     }
    },
    {
     "quiz": "050-52"
+   },
+   {
+    "quiz": "L-met3-12"
    },
    {
     "quiz": "L-met3-6"
@@ -171,10 +178,10 @@
      "title": "Wolkenbildung",
      "points": [
       "Thermisch: erwärmte Luft steigt und kondensiert an der Basis (Cumulus).",
-      "Basis-Faustformel: Spread × 400 ft (≈ 125 m je °C)."
+      "Basis-Faustformel: Spread (Temperatur − Taupunkt) × 400 ft, also ≈ 125 m je °C."
      ],
      "fig": "thermik",
-     "text": "An sonnigen Tagen erwärmt sich Luft am Boden, steigt auf und kühlt ab. Dort, wo sie kondensiert, entsteht die Basis einer Cumuluswolke. Ihre Höhe kannst du schätzen: Nimm den Spread und multipliziere ihn mit 400 Fuß, das sind etwa 125 Meter je Grad."
+     "text": "An sonnigen Tagen erwärmt sich Luft am Boden, steigt auf und kühlt ab. Dort, wo sie kondensiert, entsteht die Basis einer Cumuluswolke. Ihre Höhe kannst du schätzen: Nimm den Spread, also Temperatur minus Taupunkt, und multipliziere ihn mit 400 Fuß, das sind etwa 125 Meter je Grad."
     }
    },
    {
@@ -201,6 +208,7 @@
       "Vertikal: Cu, Cb."
      ],
      "fig": "stockwerke",
+     "trainer": "wolken",
      "text": "Wolken teilt man nach ihrer Höhe ein. Hoch, in mittleren Breiten etwa zwischen 16 500 und 45 000 Fuß, also 5 bis 13 Kilometern, liegen Cirrus, Cirrocumulus und Cirrostratus, die überwiegend aus Eis bestehen. Im mittleren Stockwerk, etwa 6500 bis 23 000 Fuß oder 2 bis 7 Kilometer, findest du Altocumulus und Altostratus. Tief, bis 6500 Fuß oder 2 Kilometer, liegen Stratus und Stratocumulus. Der Nimbostratus gehört zum mittleren Stockwerk, reicht meist tief hinab und bringt Dauerregen. Cumulus und Cumulonimbus wachsen in die Höhe."
     }
    },
@@ -214,6 +222,7 @@
       "Bild antippen zum Vergrößern."
      ],
      "fig": "wolken-typen",
+     "trainer": "wolken",
      "text": "Es gibt zehn Wolkengattungen. Ihre Namen setzen sich aus wenigen Bausteinen zusammen: Cirro steht für hoch, Alto für mittelhoch, Stratus für Schicht, Cumulus für Haufen und Nimbus für Regen. Cirrostratus ist ein durchscheinender Schleier, der oft einen Halo um die Sonne erzeugt. Beim Altostratus sieht man die Sonne nur schwach, wie durch Mattglas, und es gibt keinen Halo. Cirrocumulus besteht aus sehr kleinen Körnern ohne Schatten, Altocumulus aus größeren Ballen mit Schatten. Lenticularis und Mamma sind keine eigenen Gattungen, sondern Sonderformen."
     }
    },
@@ -611,7 +620,7 @@
       "FG (Nebel, fog): Sicht unter 1 km, Wassertröpfchen.",
       "BR (feuchter Dunst, mist): Wassertröpfchen, Sicht 1 bis 5 km.",
       "HZ (trockener Dunst, haze): trockene Teilchen, Sicht 1 bis 5 km.",
-      "Ein kleiner Spread kündigt Nebel an."
+      "Liegt die Temperatur nahe am Taupunkt (kleiner Spread), droht Nebel."
      ],
      "text": "Von Nebel, FG, spricht man bei einer Sicht unter 1 Kilometer. BR ist feuchter Dunst aus Wassertröpfchen bei 1 bis 5 Kilometer Sicht. HZ ist trockener Dunst aus Staub oder anderen Teilchen. Liegen Temperatur und Taupunkt eng beisammen, musst du mit Nebel rechnen."
     }
