@@ -53,6 +53,7 @@ kbd { font:.8rem ui-monospace,monospace; color:var(--dim); border:1px solid var(
 .bar i { display:block; height:100%; background:var(--accent); }
 small, .disclaimer { color:var(--dim); }
 .disclaimer { font-size:.8rem; text-align:center; }
+.disclaimer a { color:inherit; }
 table { width:100%; border-collapse:collapse; } td, th { text-align:left; padding:6px 4px; border-bottom:1px solid var(--line); }
 .subject h2 { margin:24px 0 10px; font-size:1.1rem; }
 .tile img { width:100%; height:110px; object-fit:cover; border-radius:8px; background:#fff; }
