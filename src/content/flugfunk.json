@@ -516,8 +516,7 @@
   "s": "090",
   "t": "Technik",
   "q": "Welchen Frequenzbereich umfasst die UKW-Sprechfunkanlage?",
-  "a": "118,000 MHz bis 136,975 MHz.",
-  "en": "118.000 MHz to 136.975 MHz."
+  "a": "118,000 MHz bis 136,975 MHz."
  },
  {
   "id": "ff-66",
@@ -596,8 +595,7 @@
   "s": "090",
   "t": "Technik",
   "q": "Welchen Frequenzbereich umfasst der ADF-Empfänger?",
-  "a": "Etwa 190 kHz bis 1750 kHz.",
-  "en": "About 190 kHz to 1750 kHz."
+  "a": "Etwa 190 kHz bis 1750 kHz."
  },
  {
   "id": "ff-76",
@@ -772,24 +770,21 @@
   "s": "090",
   "t": "Technik",
   "q": "Welche Sendearten werden beim ungerichteten Funkfeuer (NDB) verwendet?",
-  "a": "A1A und A2A.",
-  "en": "A1A and A2A."
+  "a": "A1A und A2A."
  },
  {
   "id": "ff-98",
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich wird der UKW-Sprechfunkverkehr abgewickelt?",
-  "a": "118 bis 137 MHz.",
-  "en": "118 to 137 MHz."
+  "a": "118 bis 137 MHz."
  },
  {
   "id": "ff-99",
   "s": "090",
   "t": "Technik",
   "q": "Welcher Kanalabstand wird im UKW-Sprechfunkdienst verwendet?",
-  "a": "8,33 kHz.",
-  "en": "8.33 kHz."
+  "a": "8,33 kHz."
  },
  {
   "id": "ff-100",
@@ -852,8 +847,7 @@
   "s": "090",
   "t": "Technik",
   "q": "Welche Art der Einseitenbandaussendung wird im KW-Flugfunkdienst vorwiegend verwendet?",
-  "a": "J3E (USB).",
-  "en": "J3E (USB)."
+  "a": "J3E (USB)."
  },
  {
   "id": "ff-108",
@@ -876,8 +870,7 @@
   "s": "090",
   "t": "Technik",
   "q": "Welchen Frequenzbereich umfasst die VOR-Bordanlage?",
-  "a": "108,00 bis 117,95 MHz.",
-  "en": "108.00 to 117.95 MHz."
+  "a": "108,00 bis 117,95 MHz."
  },
  {
   "id": "ff-111",
@@ -964,8 +957,7 @@
   "s": "090",
   "t": "Technik",
   "q": "Auf welcher Frequenz werden Markierungsfunkfeuer betrieben?",
-  "a": "75 MHz.",
-  "en": "75 MHz."
+  "a": "75 MHz."
  },
  {
   "id": "ff-122",
@@ -988,8 +980,7 @@
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich werden DME betrieben?",
-  "a": "960 bis 1215 MHz.",
-  "en": "960 to 1215 MHz."
+  "a": "960 bis 1215 MHz."
  },
  {
   "id": "ff-125",
@@ -1164,40 +1155,35 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Der SSR-Code für Funkausfall lautet",
-  "a": "7600",
-  "en": "7600"
+  "a": "7600"
  },
  {
   "id": "ff-147",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Der SSR-Code für Notzustand lautet",
-  "a": "7700",
-  "en": "7700"
+  "a": "7700"
  },
  {
   "id": "ff-148",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Der SSR-Code für Entführung lautet",
-  "a": "7500",
-  "en": "7500"
+  "a": "7500"
  },
  {
   "id": "ff-149",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welchen SSR-Code können Sie nicht rasten?",
-  "a": "0000",
-  "en": "0000"
+  "a": "0000"
  },
  {
   "id": "ff-150",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "VFR-Flug ohne Codezuweisung",
-  "a": "Transpondercode 7000",
-  "en": "Transponder code 7000"
+  "a": "Transpondercode 7000"
  },
  {
   "id": "ff-151",
@@ -1220,8 +1206,7 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Nachstehende volle Rufzeichen österreichischer Luftfahrzeuge sind möglich",
-  "a": "OE-ABC, OE-DXY usw.",
-  "en": "OE-ABC, OE-DXY etc."
+  "a": "OE-ABC, OE-DXY usw."
  },
  {
   "id": "ff-154",
@@ -1268,8 +1253,7 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie werden „unverständlich“ und „verständlich“ in Ziffern ausgedrückt?",
-  "a": "1 und 5.",
-  "en": "1 and 5."
+  "a": "1 und 5."
  },
  {
   "id": "ff-160",
@@ -1316,8 +1300,7 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Correct und Negative bedeuten",
-  "a": "„Richtig“ und „Nein“.",
-  "en": "“CORRECT” and “NEGATIVE”."
+  "a": "„Richtig“ und „Nein“."
  },
  {
   "id": "ff-166",
@@ -1332,16 +1315,14 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Übermittelte Meldung aufheben",
-  "a": "„Ignorieren Sie“ (DISREGARD).",
-  "en": "“DISREGARD”."
+  "a": "„Ignorieren Sie“ (DISREGARD)."
  },
  {
   "id": "ff-168",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Widerruf einer Freigabe",
-  "a": "„Aufgehoben“ (CANCEL).",
-  "en": "“CANCEL”."
+  "a": "„Aufgehoben“ (CANCEL)."
  },
  {
   "id": "ff-169",
@@ -1436,8 +1417,7 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie werden Uhrzeiten übermittelt?",
-  "a": "In UTC.",
-  "en": "In UTC."
+  "a": "In UTC."
  },
  {
   "id": "ff-181",
@@ -1532,24 +1512,21 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Mit welcher Phrase wird eine Notmeldung eingeleitet?",
-  "a": "MAYDAY, MAYDAY, MAYDAY.",
-  "en": "MAYDAY, MAYDAY, MAYDAY."
+  "a": "MAYDAY, MAYDAY, MAYDAY."
  },
  {
   "id": "ff-193",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die UKW-Notfrequenz lautet",
-  "a": "121,500 MHz.",
-  "en": "121.500 MHz."
+  "a": "121,500 MHz."
  },
  {
   "id": "ff-194",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie lautet das Dringlichkeitszeichen?",
-  "a": "PAN PAN, PAN PAN, PAN PAN.",
-  "en": "PAN PAN, PAN PAN, PAN PAN."
+  "a": "PAN PAN, PAN PAN, PAN PAN."
  },
  {
   "id": "ff-195",
@@ -1588,8 +1565,7 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welche Peilwerte unterscheiden sich immer um 180°?",
-  "a": "QDM und QDR.",
-  "en": "QDM and QDR."
+  "a": "QDM und QDR."
  },
  {
   "id": "ff-200",
@@ -1628,8 +1604,7 @@
   "s": "090",
   "t": "EFZ",
   "q": "Was bedeutet ATIS?",
-  "a": "Automatic Terminal Information Service.",
-  "en": "Automatic Terminal Information Service."
+  "a": "Automatic Terminal Information Service."
  },
  {
   "id": "ff-205",
@@ -1676,8 +1651,7 @@
   "s": "090",
   "t": "EFZ",
   "q": "Die Verfahrenswörter CORRECT und NEGATIVE bedeuten:",
-  "a": "„Richtig“ und „Nein“.",
-  "en": "“CORRECT” and “NEGATIVE”."
+  "a": "„Richtig“ und „Nein“."
  },
  {
   "id": "ff-211",
@@ -1692,16 +1666,14 @@
   "s": "090",
   "t": "EFZ",
   "q": "Sie wollen eine übermittelte Meldung aufheben. Mit welchen Verfahrenswörtern tun Sie dies?",
-  "a": "„Ignorieren Sie“ (DISREGARD). Berichtigung (CORRECTION) nur, wenn ein Fehler durch die richtige Angabe ersetzt wird.",
-  "en": "“DISREGARD”. “CORRECTION” only when an error is replaced by the correct version."
+  "a": "„Ignorieren Sie“ (DISREGARD). Berichtigung (CORRECTION) nur, wenn ein Fehler durch die richtige Angabe ersetzt wird."
  },
  {
   "id": "ff-213",
   "s": "090",
   "t": "EFZ",
   "q": "Tower will eine Freigabe widerrufen. Welche Sprechgruppe soll verwendet werden?",
-  "a": "„Aufgehoben“ (CANCEL).",
-  "en": "“CANCEL”."
+  "a": "„Aufgehoben“ (CANCEL)."
  },
  {
   "id": "ff-214",
@@ -1716,16 +1688,14 @@
   "s": "090",
   "t": "EFZ",
   "q": "Wie lauten die richtigen Verfahrenswörter für „Ja“ und „Nein“?",
-  "a": "„Ja“ = Affirm, „Nein“ = Negative.",
-  "en": "“Yes” = AFFIRM, “No” = NEGATIVE."
+  "a": "„Ja“ = Affirm, „Nein“ = Negative."
  },
  {
   "id": "ff-216",
   "s": "090",
   "t": "EFZ",
   "q": "Wie lauten die richtigen Verfahrenswörter für „Verstanden“ und „Werde befolgen“?",
-  "a": "„Verstanden“ = Roger, „Werde befolgen“ = Wilco.",
-  "en": "“Understood” = ROGER, “Will comply” = WILCO."
+  "a": "„Verstanden“ = Roger, „Werde befolgen“ = Wilco."
  },
  {
   "id": "ff-217",
@@ -1740,8 +1710,7 @@
   "s": "090",
   "t": "EFZ",
   "q": "Bei Nichtverstehen des Rufzeichens der rufenden Station lautet die Phrase richtig:",
-  "a": "„Station calling, say again your callsign“.",
-  "en": "“STATION CALLING, SAY AGAIN YOUR CALL SIGN”."
+  "a": "„Station calling, say again your callsign“."
  },
  {
   "id": "ff-219",
@@ -1756,32 +1725,28 @@
   "s": "090",
   "t": "EFZ",
   "q": "Sie haben von einer Meldung nur die zweite Hälfte verstanden. Welche Phrase verwenden Sie?",
-  "a": "„Say again all before …“",
-  "en": "“SAY AGAIN ALL BEFORE …”"
+  "a": "„Say again all before …“"
  },
  {
   "id": "ff-221",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn bei der Überprüfung einer Wiederholung eine Unrichtigkeit festgestellt wird, hat die Phrase wie folgt zu lauten:",
-  "a": "„Negative, I say again …“",
-  "en": "“NEGATIVE, I SAY AGAIN …”"
+  "a": "„Negative, I say again …“"
  },
  {
   "id": "ff-222",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn der Pilot will, dass die Bodenfunkstelle das QNH wiederholt, hat die Phrase wie folgt zu lauten:",
-  "a": "„Say again QNH“.",
-  "en": "“SAY AGAIN QNH”."
+  "a": "„Say again QNH“."
  },
  {
   "id": "ff-223",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn der Pilot will, dass die Bodenfunkstelle einen zusammenhängenden Teil der Meldung wiederholt, hat die Phrase wie folgt zu lauten:",
-  "a": "„Say again all between … and …“",
-  "en": "“SAY AGAIN ALL BETWEEN … AND …”"
+  "a": "„Say again all between … and …“"
  },
  {
   "id": "ff-224",
@@ -1836,8 +1801,7 @@
   "s": "090",
   "t": "AFZ",
   "q": "Wie werden dreißigtausend Fuß in Flight Level und Altitude im Flugplan ausgedrückt?",
-  "a": "FL300 beziehungsweise A300.",
-  "en": "FL300 or A300 respectively."
+  "a": "FL300 beziehungsweise A300."
  },
  {
   "id": "ff-232",
@@ -1852,16 +1816,14 @@
   "s": "090",
   "t": "AFZ",
   "q": "Welchen Buchstaben haben Sie im Flugplan nach der Typenbezeichnung einzutragen, wenn die höchstzulässige Abflugmasse 135.000 kg beträgt?",
-  "a": "M (Medium).",
-  "en": "M (Medium)."
+  "a": "M (Medium)."
  },
  {
   "id": "ff-234",
   "s": "090",
   "t": "AFZ",
   "q": "Welchen Buchstaben haben Sie im Flugplan nach der Typenbezeichnung einzutragen, wenn die höchstzulässige Abflugmasse 136.999 kg beträgt?",
-  "a": "H (Heavy).",
-  "en": "H (Heavy)."
+  "a": "H (Heavy)."
  },
  {
   "id": "ff-235",
