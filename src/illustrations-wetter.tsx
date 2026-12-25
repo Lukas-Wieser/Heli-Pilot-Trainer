@@ -86,24 +86,22 @@ const feuchte = (
         <Label x={x + 75} y={i ? top - 14 : top - 32} a="middle" s={14}>fasst {String(m).replace('.', ',')} g</Label>{!i && <Label x={x + 75} y={top - 12} a="middle" s={15} b c={P.redDark}>gesättigt</Label>}
         <Label x={x + 75} y={324} a="middle" b s={20} c={c}>{t} °C</Label><Label x={x + 75} y={350} a="middle" s={16}>rel. Feuchte {rf}</Label></g>) })}
     <Pfeil from={[610, 372]} to={[70, 372]} c={P.blue} w={4} /><Label x={340} y={390} a="middle" s={14} b c={P.blue}>abkühlen: Bei 10 °C ist der Taupunkt erreicht</Label>
-    <Leiste y={400} h={30}>Bei 20 °C beträgt der Spread also 20 − 10 = 10 °C</Leiste>
+    <Leiste y={400} h={30}>Abstand zum Taupunkt: 20 °C − 10 °C = 10 °C, der „Spread“</Leiste>
   </Bild>
 )
 
 const Paket = ({ x, y, r, t, c }: { x: number; y: number; r: number; t: string; c: string }) => <g><circle cx={x} cy={y} r={r} fill={c} opacity="0.85" stroke={P.white} strokeWidth="2.5" /><Label x={x} y={y + 6} a="middle" b s={17} c={P.white}>{t}</Label></g>
 const adiabat = (
-  <Bild title="Trockenadiabatischer und feuchtadiabatischer Aufstieg über 1000 Meter" h={440}>
+  <Bild title="Ein Luftpaket steigt von 0 auf 1500 Meter: erst trockenadiabatisch, ab der Wolkenbasis feuchtadiabatisch" h={440}>
     <Himmel id="ad-h" h={400} /><path d="M0 372 C160 356 420 384 680 362 V400 H0 Z" fill="#6d8a55" />
-    <Label x={190} y={26} a="middle" b s={18}>trocken (ungesättigt)</Label><Label x={490} y={26} a="middle" b s={18}>feucht (gesättigt)</Label>
-    <path d="M340 14 V360" stroke={P.white} strokeWidth="2" strokeDasharray="6 6" />
-    {[0, 500, 1000].map((h, i) => <g key={h}><path d={`M66 ${330 - i * 120} H660`} stroke={K} strokeWidth="1" strokeDasharray="3 6" opacity="0.5" /><Label x={58} y={335 - i * 120} a="end" s={14}>{h} m</Label></g>)}
-    <Pfeil from={[180, 290]} to={[180, 146]} c={P.white} w={5} />
-    <Paket x={180} y={330} r={27} t="20°" c={P.red} /><Paket x={180} y={210} r={33} t="15°" c="#b8603f" /><Paket x={180} y={90} r={40} t="10°" c={P.blue} />
-    <Cu id="ad-c" x={480} y={270} w={200} h={222} dunkel="#8fa0aa" /><Pfeil from={[480, 290]} to={[480, 146]} c={P.white} w={5} />
-    <Paket x={480} y={330} r={27} t="20°" c={P.red} /><Paket x={480} y={210} r={33} t="17°" c="#c45238" /><Paket x={480} y={90} r={40} t="14°" c="#a8674c" />
-    <Label x={238} y={160} b c={P.blue} s={15}>−1 °C</Label><Label x={238} y={178} s={14}>je 100 m</Label>
-    <Label x={628} y={150} a="middle" b c={P.redDark} s={15}>−0,6 °C</Label><Label x={628} y={168} a="middle" s={14}>je 100 m</Label><Label x={628} y={204} a="middle" s={14}>Kondensation</Label><Label x={628} y={222} a="middle" s={14}>gibt Wärme ab</Label>
-    <Leiste y={400} h={40}>Das Luftpaket dehnt sich beim Aufsteigen aus und kühlt dabei ab</Leiste>
+    <Cu id="ad-c" x={205} y={250} w={220} h={214} dunkel="#8fa0aa" /><path d="M66 250 H400" stroke={P.blue} strokeWidth="2.5" strokeDasharray="9 6" />
+    {([[340, '0 m', '1013 hPa'], [250, '500 m', '955 hPa'], [160, '1000 m', '899 hPa'], [70, '1500 m', '845 hPa']] as const).map(([y, h, p]) => <g key={h}><path d={`M66 ${y} H400`} stroke={K} strokeWidth="1" strokeDasharray="3 6" opacity="0.5" /><Label x={60} y={y} a="end" s={14} b>{h}</Label><Label x={60} y={y + 16} a="end" s={12}>{p}</Label></g>)}
+    <Pfeil from={[205, 312]} to={[205, 98]} c={P.white} w={5} />
+    <Paket x={205} y={340} r={24} t="20°" c={P.red} /><Paket x={205} y={250} r={28} t="15°" c="#b8603f" /><Paket x={205} y={160} r={33} t="12°" c="#8d6a68" /><Paket x={205} y={70} r={38} t="9°" c={P.blue} />
+    <Label x={330} y={242} a="middle" s={14} b c={P.blue}>Wolkenbasis</Label><Label x={330} y={268} a="middle" s={13}>Taupunkt erreicht</Label>
+    <Kasten x={430} y={40} w={238} c={P.redDark} t="Darüber: −0,6 °C / 100 m" u={['Dampf kondensiert,', 'die Wärme bleibt im Paket.', 'Ohne sie: 5° statt 9°']} />
+    <Kasten x={430} y={262} w={238} c={P.blue} t="Darunter: −1 °C / 100 m" u={['weniger Druck,', 'Paket dehnt sich aus', 'und wird kälter']} />
+    <Leiste y={400} h={40}>Die Ausdehnung kühlt, die Kondensation bremst die Abkühlung</Leiste>
   </Bild>
 )
 

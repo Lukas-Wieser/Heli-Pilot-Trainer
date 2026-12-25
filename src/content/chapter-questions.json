@@ -78,6 +78,19 @@
   "e": "Latente Wärme."
  },
  {
+  "id": "L-met3-12",
+  "s": "050",
+  "t": "Feuchte, Temperatur und Wolken",
+  "q": "Warum kühlt ein aufsteigendes Luftpaket ab?",
+  "a": [
+   "Der Druck sinkt, es dehnt sich aus und verbraucht dabei eigene Energie",
+   "Es gibt seine Wärme an die kältere Umgebung ab",
+   "Beim Kondensieren wird ihm Wärme entzogen",
+   "Es entfernt sich vom warmen Boden und strahlt Wärme ins All ab"
+  ],
+  "e": "Adiabatisch: Abkühlung durch Ausdehnung, ohne Wärmeaustausch mit der Umgebung."
+ },
+ {
   "id": "L-met3-7",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
