@@ -4,6 +4,6 @@ export interface Subject { id: string; name: string; heli?: boolean }
 export interface Question { id: string; s: string; t: string; q: string; a: string[]; e: string; photo?: string }
 export interface Card { id: string; s: string; t: string; q: string; a: string }
 
-export interface InfoCard { title: string; points: string[]; text?: string; fig?: string; model?: 'vollgelenkig' | 'halbstarr' | 'lagerlos'; tip?: string; /** Knopf zum Trainer: true = Halbkreisflug */ trainer?: true | 'qcodes' }
+export interface InfoCard { title: string; points: string[]; text?: string; fig?: string; model?: 'vollgelenkig' | 'halbstarr' | 'lagerlos'; tip?: string; /** Knopf zum Trainer: true = Halbkreisflug */ trainer?: true | 'qcodes' | 'wolken' }
 export type Step = { card: InfoCard } | { quiz: string }
 export interface Chapter { id: string; s: string; title: string; intro: string; short?: boolean; shuffle?: boolean; steps: Step[] }

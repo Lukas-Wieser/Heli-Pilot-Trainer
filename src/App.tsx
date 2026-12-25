@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { version } from '../package.json'
 import { subjects, questions, cards, CLOUD_QUIZ } from './data'
 import { load, save, State } from './store'
+import { useBackNavigation } from './ui/useBackNavigation'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
 import { Cards } from './views/Cards'
@@ -16,15 +17,17 @@ import { Remote } from './remote/Remote'
 import { Voice } from './voice/Voice'
 import { Welcome, welcomeSeen } from './views/Welcome'
 import { Path } from './views/Path'
+import { Home } from './views/Home'
 import { ChapterView } from './views/Chapter'
 import { Models } from './views/Models'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Settings } from './views/Settings'
 
-const views = { learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
+const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
 // Gliederung des Menüs; Statistik und Einstellungen stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
+  ['', ['home']],
   ['Lernen', ['learn', 'models']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate', 'qcodes']],
@@ -36,13 +39,16 @@ export interface Ctx { state: State; update: (f: (s: State) => State) => void; s
 
 export default function App() {
   const [state, setState] = useState(load)
-  const [view, setView] = useState<View>('learn')
+  const [view, setView] = useState<View>('home')
   const [chapter, setChapter] = useState('')
   const [model, setModel] = useState<HeadType>()
   const [subject, setSubject] = useState('all')
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   useEffect(() => save(state), [state])
+  useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
+    setView(p.view); setChapter(p.chapter); setModel(p.model ?? undefined); setMenu(false)
+  }, []))
   useEffect(() => setMenu(false), [view])
   useEffect(() => {
     if (!menu) return
@@ -72,7 +78,7 @@ export default function App() {
     <>
       <header>
         <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
-        <button className="brand" onClick={() => ctx.go('learn')}>🚁 Pilot Trainer</button>
+        <button className="brand" onClick={() => ctx.go('home')}>🚁 Pilot Trainer</button>
         <span className="where">{view === 'chapter' ? '' : views[view]}</span>
         <Voice />
         <Remote state={state} view={view} chapter={chapter} />
@@ -80,7 +86,7 @@ export default function App() {
         {/* bleibt im DOM, damit Sprache und Fernsteuerung die Menüpunkte auch bei geschlossenem Menü finden */}
         <nav id="hauptmenue" className={menu ? 'open' : ''}>
           {groups.map(([title, items]) =>
-            <div key={title} role="group" aria-label={title || undefined}>
+            <div key={items[0]} role="group" aria-label={title || undefined}>
               {title && <span aria-hidden="true">{title}</span>}
               {items.filter(v => v !== 'translate' || texts.length).map(v =>
                 <button key={v} className={v === view ? 'active' : ''} onClick={() => { setMenu(false); ctx.go(v) }}>{views[v]}</button>)}
@@ -93,6 +99,7 @@ export default function App() {
             <option value="all">Alle Fächer</option>
             {subjects.map(s => <option key={s.id} value={s.id}>{s.id} {s.name}</option>)}
           </select>}
+        {view === 'home' && <Home {...ctx} />}
         {view === 'learn' && <Path {...ctx} />}
         {view === 'chapter' && <ChapterView key={chapter} {...ctx} />}
         {view === 'models' && <Models {...ctx} />}
@@ -108,7 +115,7 @@ export default function App() {
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
         {view === 'settings' && <Settings {...ctx} />}
-        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version}</p>
+        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a></p>
       </main>
       {welcome && <Welcome close={() => setWelcome(false)} />}
     </>
