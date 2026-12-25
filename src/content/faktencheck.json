@@ -486,6 +486,62 @@
   "wake": {
    "title": "Wikipedia, Wake turbulence",
    "url": "https://en.wikipedia.org/wiki/Wake_turbulence"
+  },
+  "wpfreedom": {
+   "title": "Wikipedia, Freedoms of the air",
+   "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air"
+  },
+  "wptokyo": {
+   "title": "Wikipedia, Tokyo Convention",
+   "url": "https://en.wikipedia.org/wiki/Tokyo_Convention"
+  },
+  "wphague": {
+   "title": "Wikipedia, Hague Hijacking Convention",
+   "url": "https://en.wikipedia.org/wiki/Hague_Hijacking_Convention"
+  },
+  "wpmtl71": {
+   "title": "Wikipedia, Montreal Convention 1971",
+   "url": "https://en.wikipedia.org/wiki/Convention_for_the_Suppression_of_Unlawful_Acts_against_the_Safety_of_Civil_Aviation"
+  },
+  "wpmtl99": {
+   "title": "Wikipedia, Montreal Convention 1999",
+   "url": "https://en.wikipedia.org/wiki/Montreal_Convention"
+  },
+  "easafcl": {
+   "title": "EASA, Part-FCL (Annex I)",
+   "url": "https://www.easa.europa.eu/en/downloads/23375/en"
+  },
+  "easamed": {
+   "title": "EASA, Part-MED (MED.A.020 bis A.045)",
+   "url": "https://www.easa.europa.eu/en/downloads/21274/en"
+  },
+  "easaatplh": {
+   "title": "EASA, FCL.510.H",
+   "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-aircrew-regulation-eu-no?page=18"
+  },
+  "fcl740h": {
+   "title": "FCL.740.H (aviation.bot)",
+   "url": "https://aviation.bot/EASA/Aircrew-Dec-2024/fcl740h-revalidation-of-type-ratings-helicopters"
+  },
+  "sera2000": {
+   "title": "SERA.2010 bis 3105",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012-pdf/PDF.pdf"
+  },
+  "sera4001": {
+   "title": "SERA.4001",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/01090_SERA4001_Submission_of_a_flight_plan.htm"
+  },
+  "serasignale": {
+   "title": "SERA Anlage 1, Signale",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03820_3._SIGNALS_FOR_AERODROME_TRAFFIC.htm"
+  },
+  "seraapp4": {
+   "title": "SERA Anlage 4, Luftraumklassen",
+   "url": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/04360_Appendix_4_ATS_Airspace_Class_and_Service.htm"
+  },
+  "aipenr14": {
+   "title": "AIP Austria ENR 1.4, Luftraumklassen",
+   "url": "https://eaip.austrocontrol.at/lo/261224/PART_2/LO_ENR_1_4_en.pdf"
   }
  },
  "checked": {
@@ -2298,6 +2354,341 @@
    "h": "b1e22e58",
    "src": "cg,rechnung",
    "date": "2026-12-24"
+  },
+  "kap:k1-intl:Chicago-Abkommen und ICAO": {
+   "h": "238fc9dd",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "txt:k1-intl:Chicago-Abkommen und ICAO": {
+   "h": "f5fc9fea",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "kap:k1-intl:Die 19 Anhänge (Annexes)": {
+   "h": "d1b7fe8a",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "txt:k1-intl:Die 19 Anhänge (Annexes)": {
+   "h": "fd2835a6",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "kap:k1-intl:Die Freiheiten der Luft": {
+   "h": "f3c2b353",
+   "src": "wpfreedom",
+   "date": "2026-12-25"
+  },
+  "txt:k1-intl:Die Freiheiten der Luft": {
+   "h": "d8ae4ac4",
+   "src": "wpfreedom",
+   "date": "2026-12-25"
+  },
+  "kap:k1-intl:Dokumente an Bord (internationale Flüge)": {
+   "h": "a178add8",
+   "src": "chicago,easafcl",
+   "date": "2026-12-25"
+  },
+  "txt:k1-intl:Dokumente an Bord (internationale Flüge)": {
+   "h": "fdfc7723",
+   "src": "chicago,easafcl",
+   "date": "2026-12-25"
+  },
+  "kap:k1-intl:Straftaten an Bord und Haftung": {
+   "h": "c31a6abb",
+   "src": "wptokyo,wphague,wpmtl71,wpmtl99",
+   "date": "2026-12-25"
+  },
+  "txt:k1-intl:Straftaten an Bord und Haftung": {
+   "h": "1aecb3ca",
+   "src": "wptokyo,wphague,wpmtl71,wpmtl99",
+   "date": "2026-12-25"
+  },
+  "kap:k1:CPL(H) und ATPL(H)": {
+   "h": "501c761f",
+   "src": "easafcl,easamed,caaatpl",
+   "date": "2026-12-25"
+  },
+  "txt:k1:CPL(H) und ATPL(H)": {
+   "h": "cc34ffdc",
+   "src": "easafcl,easamed,caaatpl",
+   "date": "2026-12-25"
+  },
+  "kap:k1:Voraussetzungen für die ATPL(H)": {
+   "h": "2b3220da",
+   "src": "easaatplh",
+   "date": "2026-12-25"
+  },
+  "txt:k1:Voraussetzungen für die ATPL(H)": {
+   "h": "f45eb1bc",
+   "src": "easaatplh",
+   "date": "2026-12-25"
+  },
+  "kap:k1:Fortlaufende Flugerfahrung und Verlängerung": {
+   "h": "f20f255b",
+   "src": "easafcl,fcl740h",
+   "date": "2026-12-25"
+  },
+  "txt:k1:Fortlaufende Flugerfahrung und Verlängerung": {
+   "h": "278fb933",
+   "src": "easafcl,fcl740h",
+   "date": "2026-12-25"
+  },
+  "kap:k1:Altersgrenzen und Sprache": {
+   "h": "bee53d7b",
+   "src": "easafcl",
+   "date": "2026-12-25"
+  },
+  "txt:k1:Altersgrenzen und Sprache": {
+   "h": "98deeffb",
+   "src": "easafcl",
+   "date": "2026-12-25"
+  },
+  "kap:k1:Medical: Gültigkeit und Tauglichkeit": {
+   "h": "1095c92d",
+   "src": "easamed",
+   "date": "2026-12-25"
+  },
+  "txt:k1:Medical: Gültigkeit und Tauglichkeit": {
+   "h": "1b626d03",
+   "src": "easamed",
+   "date": "2026-12-25"
+  },
+  "kap:k2:Verantwortung des Piloten": {
+   "h": "c0f52e82",
+   "src": "sera2000",
+   "date": "2026-12-25"
+  },
+  "txt:k2:Verantwortung des Piloten": {
+   "h": "0b406b20",
+   "src": "sera2000",
+   "date": "2026-12-25"
+  },
+  "kap:k2:Flugplan": {
+   "h": "fc86babb",
+   "src": "sera4001",
+   "date": "2026-12-25"
+  },
+  "txt:k2:Flugplan": {
+   "h": "d2c195ef",
+   "src": "sera4001",
+   "date": "2026-12-25"
+  },
+  "kap:k2:Lichtsignale vom Turm": {
+   "h": "b5811f9a",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "txt:k2:Lichtsignale vom Turm": {
+   "h": "7ef2998e",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "kap:k2:Bodensignale am Flugplatz": {
+   "h": "38626016",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "txt:k2:Bodensignale am Flugplatz": {
+   "h": "41c66cf4",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "kap:k2-raum:Luftraumklassen": {
+   "h": "529a247b",
+   "src": "seraapp4,aipenr14",
+   "date": "2026-12-25"
+  },
+  "txt:k2-raum:Luftraumklassen": {
+   "h": "f7247196",
+   "src": "seraapp4,aipenr14",
+   "date": "2026-12-25"
+  },
+  "kap:k2-raum:Wer wird wovon getrennt?": {
+   "h": "3217062d",
+   "src": "seraapp4",
+   "date": "2026-12-25"
+  },
+  "txt:k2-raum:Wer wird wovon getrennt?": {
+   "h": "2e8135c6",
+   "src": "seraapp4",
+   "date": "2026-12-25"
+  },
+  "kap:k2-raum:Sonder-VFR und Kontrollzone": {
+   "h": "0c602331",
+   "src": "aipenr12",
+   "date": "2026-12-25"
+  },
+  "txt:k2-raum:Sonder-VFR und Kontrollzone": {
+   "h": "03095bf5",
+   "src": "aipenr12",
+   "date": "2026-12-25"
+  },
+  "kap:k2-raum:Nacht-VFR": {
+   "h": "89141b62",
+   "src": "aipenr12",
+   "date": "2026-12-25"
+  },
+  "txt:k2-raum:Nacht-VFR": {
+   "h": "057c0fa6",
+   "src": "aipenr12",
+   "date": "2026-12-25"
+  },
+  "R-intl-1": {
+   "h": "4b0a6680",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "R-intl-2": {
+   "h": "732862c2",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "R-intl-3": {
+   "h": "50c30102",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "R-intl-6": {
+   "h": "d5343ddd",
+   "src": "chicago",
+   "date": "2026-12-25"
+  },
+  "R-intl-4": {
+   "h": "a809db3d",
+   "src": "wpfreedom",
+   "date": "2026-12-25"
+  },
+  "R-intl-5": {
+   "h": "3cebad24",
+   "src": "wpfreedom",
+   "date": "2026-12-25"
+  },
+  "R-intl-7": {
+   "h": "2e0bada4",
+   "src": "wptokyo",
+   "date": "2026-12-25"
+  },
+  "R-intl-8": {
+   "h": "595bcc5c",
+   "src": "wphague",
+   "date": "2026-12-25"
+  },
+  "R-intl-9": {
+   "h": "11a53b83",
+   "src": "wpmtl99",
+   "date": "2026-12-25"
+  },
+  "R-liz-1": {
+   "h": "b7de280b",
+   "src": "easafcl",
+   "date": "2026-12-25"
+  },
+  "R-liz-4": {
+   "h": "caa4eef8",
+   "src": "easafcl",
+   "date": "2026-12-25"
+  },
+  "R-liz-6": {
+   "h": "15cf29a5",
+   "src": "easafcl",
+   "date": "2026-12-25"
+  },
+  "R-liz-7": {
+   "h": "9f66f629",
+   "src": "easafcl",
+   "date": "2026-12-25"
+  },
+  "R-liz-2": {
+   "h": "e5968efa",
+   "src": "easaatplh",
+   "date": "2026-12-25"
+  },
+  "R-liz-3": {
+   "h": "cc91dcea",
+   "src": "easaatplh",
+   "date": "2026-12-25"
+  },
+  "R-liz-5": {
+   "h": "cbe33f2d",
+   "src": "fcl740h",
+   "date": "2026-12-25"
+  },
+  "R-liz-8": {
+   "h": "4c2e798e",
+   "src": "easamed",
+   "date": "2026-12-25"
+  },
+  "R-liz-9": {
+   "h": "b82981a4",
+   "src": "easamed",
+   "date": "2026-12-25"
+  },
+  "R-reg-1": {
+   "h": "e76c9b0e",
+   "src": "sera2000",
+   "date": "2026-12-25"
+  },
+  "R-reg-2": {
+   "h": "ebd9ff16",
+   "src": "sera4001",
+   "date": "2026-12-25"
+  },
+  "R-reg-3": {
+   "h": "3388a96c",
+   "src": "sera4001",
+   "date": "2026-12-25"
+  },
+  "R-reg-4": {
+   "h": "30651f70",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "R-reg-5": {
+   "h": "841e49d7",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "R-reg-6": {
+   "h": "87355faa",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "R-reg-7": {
+   "h": "0755a03c",
+   "src": "serasignale",
+   "date": "2026-12-25"
+  },
+  "R-raum-1": {
+   "h": "0096cf08",
+   "src": "aipenr14",
+   "date": "2026-12-25"
+  },
+  "R-raum-2": {
+   "h": "ce9e0ec0",
+   "src": "aipenr14",
+   "date": "2026-12-25"
+  },
+  "R-raum-3": {
+   "h": "5f01697f",
+   "src": "seraapp4",
+   "date": "2026-12-25"
+  },
+  "R-raum-4": {
+   "h": "c2e4e846",
+   "src": "aipenr12",
+   "date": "2026-12-25"
+  },
+  "R-raum-5": {
+   "h": "279594f9",
+   "src": "aipenr12",
+   "date": "2026-12-25"
+  },
+  "R-raum-6": {
+   "h": "cb70af5b",
+   "src": "aipenr12",
+   "date": "2026-12-25"
   }
  }
 }

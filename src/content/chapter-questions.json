@@ -1268,5 +1268,408 @@
    "Experience"
   ],
   "e": "Gemeint ist Druck von außen, zum Beispiel wartende Personen oder Termine."
+ },
+ {
+  "id": "R-intl-1",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Welcher ICAO-Annex behandelt die Lizenzen des Luftfahrtpersonals?",
+  "a": [
+   "Annex 1",
+   "Annex 2",
+   "Annex 6",
+   "Annex 11"
+  ],
+  "e": "Annex 1 ist Personal Licensing."
+ },
+ {
+  "id": "R-intl-2",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Womit befasst sich Annex 13?",
+  "a": [
+   "Untersuchung von Flugunfällen und Störungen",
+   "Suche und Rettung",
+   "Flugplätze",
+   "Schutz vor Anschlägen"
+  ],
+  "e": "Annex 13: Aircraft Accident and Incident Investigation."
+ },
+ {
+  "id": "R-intl-3",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "In welchem Annex stehen die Vorgaben für Flugplätze?",
+  "a": [
+   "Annex 14",
+   "Annex 11",
+   "Annex 15",
+   "Annex 8"
+  ],
+  "e": "Annex 14 heißt Aerodromes."
+ },
+ {
+  "id": "R-intl-4",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Ein österreichischer Betreiber landet auf dem Weg ins Ausland nur zum Tanken in einem Drittstaat. Welche Freiheit ist das?",
+  "a": [
+   "Die 2. Freiheit",
+   "Die 1. Freiheit",
+   "Die 3. Freiheit",
+   "Die 5. Freiheit"
+  ],
+  "e": "Technische Landung ohne gewerblichen Verkehr."
+ },
+ {
+  "id": "R-intl-5",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Was bedeutet Kabotage?",
+  "a": [
+   "Beförderung zwischen zwei Orten eines Staates durch ein ausländisches Luftfahrzeug",
+   "Überflug eines Staates ohne Landung",
+   "Technische Landung zum Tanken",
+   "Beförderung vom Heimatstaat ins Ausland"
+  ],
+  "e": "Kabotage ist Inlandsverkehr durch ausländische Betreiber."
+ },
+ {
+  "id": "R-intl-6",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Welches Dokument gehört nach dem Chicago-Abkommen bei internationalen Flügen an Bord?",
+  "a": [
+   "Das Lufttüchtigkeitszeugnis",
+   "Der Kaufvertrag des Luftfahrzeugs",
+   "Die Baupläne",
+   "Die Betriebsgenehmigung des Flugplatzes"
+  ],
+  "e": "Artikel 29 nennt unter anderem Eintragungsschein und Lufttüchtigkeitszeugnis."
+ },
+ {
+  "id": "R-intl-7",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Welches Abkommen gibt dem Kommandanten Befugnisse gegen Straftäter an Bord?",
+  "a": [
+   "Abkommen von Tokio (1963)",
+   "Abkommen von Chicago (1944)",
+   "Warschauer Abkommen (1929)",
+   "Montrealer Übereinkommen (1999)"
+  ],
+  "e": "Das Tokioter Abkommen regelt Straftaten an Bord."
+ },
+ {
+  "id": "R-intl-8",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Wogegen richtet sich das Haager Abkommen von 1970?",
+  "a": [
+   "Gegen die widerrechtliche Inbesitznahme von Luftfahrzeugen",
+   "Gegen Lärm an Flughäfen",
+   "Gegen Schäden durch Überschallflug",
+   "Gegen Verspätungen im Linienverkehr"
+  ],
+  "e": "Den Haag 1970: Entführungen."
+ },
+ {
+  "id": "R-intl-9",
+  "s": "010",
+  "t": "Internationales Luftrecht",
+  "q": "Was regelt das Montrealer Übereinkommen von 1999?",
+  "a": [
+   "Die Haftung des Luftfrachtführers",
+   "Die Flugzeugentführung",
+   "Die Lizenzierung der Piloten",
+   "Die Luftraumklassen"
+  ],
+  "e": "Es löst im Kern das Warschauer System ab."
+ },
+ {
+  "id": "R-liz-1",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Du hast eine CPL(H). Wann darfst du im gewerblichen Luftverkehr PIC sein?",
+  "a": [
+   "Auf Ein-Piloten-Luftfahrzeugen",
+   "Auf jedem Luftfahrzeug",
+   "Nie",
+   "Nur bei Nacht"
+  ],
+  "e": "FCL.305: PIC in CAT nur auf single-pilot aircraft."
+ },
+ {
+  "id": "R-liz-2",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Wie viele Flugstunden auf Hubschraubern verlangt die ATPL(H) mindestens?",
+  "a": [
+   "1000 Stunden",
+   "500 Stunden",
+   "1500 Stunden",
+   "750 Stunden"
+  ],
+  "e": "FCL.510.H: 1000 Stunden, davon 350 im Zweipilotenbetrieb."
+ },
+ {
+  "id": "R-liz-3",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Wie viele Nachtflugstunden verlangt die ATPL(H) als PIC oder Copilot?",
+  "a": [
+   "100 Stunden",
+   "30 Stunden",
+   "50 Stunden",
+   "200 Stunden"
+  ],
+  "e": "FCL.510.H(c): 100 Stunden Nacht."
+ },
+ {
+  "id": "R-liz-4",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Du willst Fluggäste mitnehmen. Was brauchst du an fortlaufender Erfahrung?",
+  "a": [
+   "3 Starts, Anflüge und Landungen in den letzten 90 Tagen",
+   "1 Landung in den letzten 30 Tagen",
+   "5 Flugstunden in den letzten 90 Tagen",
+   "3 Landungen in den letzten 6 Monaten"
+  ],
+  "e": "FCL.060."
+ },
+ {
+  "id": "R-liz-5",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Wie viel Flugzeit auf dem Muster verlangt die Verlängerung eines Hubschrauber-Type-Ratings mit Proficiency Check mindestens?",
+  "a": [
+   "2 Stunden",
+   "6 Stunden",
+   "10 Stunden",
+   "12 Stunden"
+  ],
+  "e": "FCL.740.H(a)(1): 2 Stunden und Check in den letzten 3 Monaten."
+ },
+ {
+  "id": "R-liz-6",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Ein 62-jähriger Pilot fliegt gewerblich. Was gilt?",
+  "a": [
+   "Nur in einer Mehrpiloten-Besatzung",
+   "Keine Einschränkung",
+   "Gar nicht mehr erlaubt",
+   "Nur bei Tag"
+  ],
+  "e": "FCL.065: ab 60 nur multi-pilot, ab 65 nicht mehr."
+ },
+ {
+  "id": "R-liz-7",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Wie lange gilt ein Sprachkompetenz-Eintrag mit Level 4?",
+  "a": [
+   "4 Jahre",
+   "2 Jahre",
+   "6 Jahre",
+   "Unbegrenzt"
+  ],
+  "e": "FCL.055: Level 4 vier Jahre, Level 5 sechs Jahre."
+ },
+ {
+  "id": "R-liz-8",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Wie lange gilt ein Medical Klasse 1 im Regelfall?",
+  "a": [
+   "12 Monate",
+   "6 Monate",
+   "24 Monate",
+   "60 Monate"
+  ],
+  "e": "MED.A.045."
+ },
+ {
+  "id": "R-liz-9",
+  "s": "010",
+  "t": "Lizenzen und Medical",
+  "q": "Ein 45-jähriger Pilot fliegt gewerblich allein im Cockpit mit Fluggästen. Wie lange gilt sein Medical Klasse 1?",
+  "a": [
+   "6 Monate",
+   "12 Monate",
+   "24 Monate",
+   "3 Monate"
+  ],
+  "e": "Ab 40 im single-pilot CAT mit Fluggästen: 6 Monate."
+ },
+ {
+  "id": "R-reg-1",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Wann darf der PIC von den Luftverkehrsregeln abweichen?",
+  "a": [
+   "Wenn es aus Sicherheitsgründen unbedingt nötig ist",
+   "Wenn er unter Zeitdruck steht",
+   "Wenn der Betreiber es wünscht",
+   "Nie"
+  ],
+  "e": "SERA.2010(a)."
+ },
+ {
+  "id": "R-reg-2",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Wie früh muss der Flugplan für einen Flug ins Ausland vor dem Abflug spätestens aufgegeben werden?",
+  "a": [
+   "60 Minuten vorher",
+   "30 Minuten vorher",
+   "10 Minuten vorher",
+   "3 Stunden vorher"
+  ],
+  "e": "SERA.4001(d)."
+ },
+ {
+  "id": "R-reg-3",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Für welchen Flug ist ein Flugplan vorgeschrieben?",
+  "a": [
+   "Nachtflug, der die Umgebung des Flugplatzes verlässt",
+   "Platzrunde bei Tag an einem unkontrollierten Platz",
+   "Jeder VFR-Flug bei Tag im Luftraum G",
+   "Schwebeflug am Vorfeld bei Tag"
+  ],
+  "e": "SERA.4001(b)."
+ },
+ {
+  "id": "R-reg-4",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Du bist im Anflug und siehst eine Folge roter Blitze vom Turm. Was bedeutet das?",
+  "a": [
+   "Flugplatz unsicher, nicht landen",
+   "Landung frei",
+   "Weiterkreisen und Vorflug gewähren",
+   "Zur Landung zurückkehren"
+  ],
+  "e": "Blinkrot im Flug: aerodrome unsafe, do not land."
+ },
+ {
+  "id": "R-reg-5",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Du stehst am Boden und siehst dauerndes grünes Licht. Was bedeutet das?",
+  "a": [
+   "Start frei",
+   "Rollen frei",
+   "Zurück zum Ausgangspunkt",
+   "Halt"
+  ],
+  "e": "Grün dauernd am Boden: cleared for take-off."
+ },
+ {
+  "id": "R-reg-6",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Was bedeutet ein waagrechtes rotes Quadrat mit zwei gelben Diagonalen?",
+  "a": [
+   "Landen verboten",
+   "Besondere Vorsicht beim Anflug",
+   "Segelflugbetrieb",
+   "Nur auf Pisten landen"
+  ],
+  "e": "Zwei Diagonalen: Landeverbot."
+ },
+ {
+  "id": "R-reg-7",
+  "s": "010",
+  "t": "Luftverkehrsregeln",
+  "q": "Was zeigt ein weißes Doppelkreuz in der Signalfläche an?",
+  "a": [
+   "Segelflugbetrieb",
+   "Fallschirmsprungbetrieb",
+   "Gesperrter Flugplatz",
+   "Rechtsplatzrunde"
+  ],
+  "e": "Double white cross: glider flights in progress."
+ },
+ {
+  "id": "R-raum-1",
+  "s": "010",
+  "t": "Lufträume",
+  "q": "In welchen Luftraumklassen braucht ein VFR-Flug in Österreich eine Freigabe?",
+  "a": [
+   "In C und D",
+   "In E und G",
+   "Nur in G",
+   "In keiner"
+  ],
+  "e": "C und D sind für VFR freigabepflichtig."
+ },
+ {
+  "id": "R-raum-2",
+  "s": "010",
+  "t": "Lufträume",
+  "q": "Welche Luftraumklassen gibt es in Österreich?",
+  "a": [
+   "C, D, E und G",
+   "A, C, E und G",
+   "B, C, D und F",
+   "Alle von A bis G"
+  ],
+  "e": "AIP Austria ENR 1.4."
+ },
+ {
+  "id": "R-raum-3",
+  "s": "010",
+  "t": "Lufträume",
+  "q": "VFR-Flug im Luftraum D: Von wem wirst du gestaffelt?",
+  "a": [
+   "Von niemandem, du erhältst nur Verkehrsinformation",
+   "Von IFR-Flügen",
+   "Von IFR- und VFR-Flügen",
+   "Nur von anderen VFR-Flügen"
+  ],
+  "e": "In D keine Staffelung für VFR."
+ },
+ {
+  "id": "R-raum-4",
+  "s": "010",
+  "t": "Lufträume",
+  "q": "Welche Mindestflugsicht gilt für einen Hubschrauber bei Sonder-VFR?",
+  "a": [
+   "800 m",
+   "1500 m",
+   "3 km",
+   "5 km"
+  ],
+  "e": "SERA.5010: Hubschrauber 800 m."
+ },
+ {
+  "id": "R-raum-5",
+  "s": "010",
+  "t": "Lufträume",
+  "q": "Ab welchen Werten darfst du in der Kontrollzone ohne besondere Freigabe nicht mehr nach VFR starten oder landen?",
+  "a": [
+   "Wolkenuntergrenze unter 1500 ft oder Bodensicht unter 5 km",
+   "Wolkenuntergrenze unter 3000 ft oder Sicht unter 8 km",
+   "Wolkenuntergrenze unter 600 ft oder Sicht unter 1500 m",
+   "Nur bei Nebel"
+  ],
+  "e": "SERA.5005(b)."
+ },
+ {
+  "id": "R-raum-6",
+  "s": "010",
+  "t": "Lufträume",
+  "q": "Nacht-VFR im Gebirge: Welche Mindesthöhe gilt über dem höchsten Hindernis im Umkreis von 8 km?",
+  "a": [
+   "2000 ft",
+   "1000 ft",
+   "500 ft",
+   "3000 ft"
+  ],
+  "e": "SERA.5005(c): 600 m (2000 ft) in hohem Gelände."
  }
 ]

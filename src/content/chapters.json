@@ -915,27 +915,128 @@
   ]
  },
  {
-  "id": "k1",
+  "id": "k1-intl",
   "s": "010",
-  "title": "Grundlagen und Lizenzen",
-  "short": true,
-  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "title": "Internationales Luftrecht",
+  "intro": "Chicago, ICAO und die Abkommen, auf denen alles aufbaut.",
   "steps": [
    {
     "card": {
-     "title": "Grundlagen und Lizenzen",
-     "fig": "lizenz",
+     "title": "Chicago-Abkommen und ICAO",
+     "fig": "icao",
      "points": [
-      "Die ICAO wurde durch das Abkommen von Chicago (1944) geschaffen. Ihre Anhänge (Annexes) enthalten Standards und Empfehlungen.",
-      "In der EU regelt VO (EU) 1178/2011 (Part-FCL, Part-MED) die Lizenzen. Die Luftverkehrsregeln stehen in SERA, VO (EU) 923/2012.",
-      "CPL(H): Mindestalter 18, Medical Klasse 1. ATPL(H): Mindestalter 21.",
-      "Hubschrauber brauchen für jedes Muster ein eigenes Type Rating."
+      "Abkommen über die internationale Zivilluftfahrt: unterzeichnet am 7. Dezember 1944 in Chicago, in Kraft seit 4. April 1947.",
+      "Artikel 1: Jeder Staat hat die volle und ausschließliche Hoheit über den Luftraum über seinem Gebiet.",
+      "Die ICAO (International Civil Aviation Organization) ist eine Sonderorganisation der Vereinten Nationen.",
+      "Die ICAO erlässt Standards und Empfehlungen (SARPs) in den Anhängen (Annexes). Verbindlich werden sie über das Recht der Staaten und der EU."
      ],
-     "text": "Grundlage der internationalen Zivilluftfahrtorganisation ICAO ist das Abkommen von Chicago aus dem Jahr 1944. Ihre Anhänge enthalten Standards und Empfehlungen. In der EU regelt die Verordnung 1178/2011 die Lizenzen und die Flugmedizin, die Luftverkehrsregeln stehen in SERA, Verordnung 923/2012. Für die CPL H musst du mindestens 18 Jahre alt sein und brauchst ein Medical der Klasse 1, für die ATPL H gilt das Mindestalter 21. Jedes Hubschraubermuster verlangt ein eigenes Type Rating."
+     "text": "Das Fundament der zivilen Luftfahrt ist das Abkommen von Chicago. Es wurde am 7. Dezember 1944 unterzeichnet und trat am 4. April 1947 in Kraft. Gleich der erste Artikel hält fest: Jeder Staat hat die volle und ausschließliche Hoheit über den Luftraum über seinem Gebiet. Mit dem Abkommen entstand die ICAO, eine Sonderorganisation der Vereinten Nationen. Sie legt in den Anhängen Standards und Empfehlungen fest, die die Staaten in ihr Recht übernehmen."
     }
    },
    {
     "quiz": "010-1"
+   },
+   {
+    "card": {
+     "title": "Die 19 Anhänge (Annexes)",
+     "fig": "annexes",
+     "points": [
+      "Personal und Regeln: 1 Personal Licensing, 2 Rules of the Air, 3 Wetterdienst, 4 Karten, 5 Maßeinheiten.",
+      "Betrieb und Gerät: 6 Operation of Aircraft, 7 Kennzeichen, 8 Lufttüchtigkeit (Airworthiness), 9 Facilitation, 10 Fernmeldewesen.",
+      "Dienste: 11 Air Traffic Services, 12 Search and Rescue, 13 Unfalluntersuchung, 14 Aerodromes, 15 Aeronautical Information Services.",
+      "Schutz und Sicherheit: 16 Umweltschutz, 17 Security, 18 gefährliche Güter, 19 Safety Management."
+     ],
+     "text": "Die ICAO hat 19 Anhänge. Für die Prüfung solltest du vor allem diese sicher zuordnen können: Anhang 1 regelt die Lizenzen, Anhang 2 die Luftverkehrsregeln, Anhang 6 den Betrieb, Anhang 7 die Kennzeichen, Anhang 8 die Lufttüchtigkeit. Anhang 11 behandelt die Flugverkehrsdienste, 12 Suche und Rettung, 13 die Unfalluntersuchung, 14 die Flugplätze, 15 die Flugberatung, 17 die Sicherheit vor Anschlägen und 18 die gefährlichen Güter."
+    }
+   },
+   {
+    "quiz": "R-intl-1"
+   },
+   {
+    "quiz": "R-intl-2"
+   },
+   {
+    "quiz": "R-intl-3"
+   },
+   {
+    "card": {
+     "title": "Die Freiheiten der Luft",
+     "fig": "freiheiten",
+     "points": [
+      "1. Freiheit: einen fremden Staat überfliegen, ohne zu landen.",
+      "2. Freiheit: technische Landung, z. B. zum Tanken, ohne Fluggäste oder Fracht aufzunehmen oder abzusetzen.",
+      "3. und 4. Freiheit: vom Heimatstaat in den fremden Staat befördern (3.) und zurück (4.).",
+      "5. Freiheit: zwischen zwei fremden Staaten befördern, auf einer Verbindung mit dem Heimatstaat.",
+      "Kabotage: Beförderung zwischen zwei Orten desselben Staates durch ein ausländisches Luftfahrzeug."
+     ],
+     "text": "Welche Rechte eine Fluggesellschaft im Ausland hat, beschreibt man mit den Freiheiten der Luft. Die erste ist das Überfliegen ohne Landung, die zweite die technische Landung, etwa zum Tanken. Diese beiden heißen Transitrechte. Die dritte und vierte erlauben die Beförderung vom Heimatstaat hinaus und wieder zurück. Die fünfte erlaubt die Beförderung zwischen zwei fremden Staaten auf einer Verbindung mit dem Heimatstaat. Befördert ein ausländisches Luftfahrzeug zwischen zwei Orten desselben Staates, nennt man das Kabotage."
+    }
+   },
+   {
+    "quiz": "R-intl-4"
+   },
+   {
+    "quiz": "R-intl-5"
+   },
+   {
+    "card": {
+     "title": "Dokumente an Bord (internationale Flüge)",
+     "fig": "dokumente",
+     "points": [
+      "Nach Artikel 29: Eintragungsschein (certificate of registration) und Lufttüchtigkeitszeugnis (certificate of airworthiness).",
+      "Lizenzen der Besatzung, Bordbuch (journey log book) und Funklizenz, wenn Funk eingebaut ist.",
+      "Bei Fluggästen: Liste der Namen mit Abflug- und Zielort. Bei Fracht: Frachtmanifest.",
+      "Für dich als Pilot: gültige Lizenz, gültiges Medical und ein Lichtbildausweis (FCL.045)."
+     ],
+     "text": "Für internationale Flüge zählt Artikel 29 des Chicago-Abkommens auf, was mitzuführen ist: der Eintragungsschein, das Lufttüchtigkeitszeugnis, die Lizenzen der Besatzung, das Bordbuch und bei eingebautem Funkgerät die Funklizenz. Dazu kommen bei Fluggästen eine Namensliste mit Abflug- und Zielort und bei Fracht das Frachtmanifest. Du selbst hast beim Fliegen immer Lizenz, Medical und einen Lichtbildausweis dabei."
+    }
+   },
+   {
+    "quiz": "R-intl-6"
+   },
+   {
+    "card": {
+     "title": "Straftaten an Bord und Haftung",
+     "fig": "abkommen",
+     "points": [
+      "Tokio 1963: Straftaten an Bord. Der Kommandant darf störende oder gefährliche Personen festhalten und von Bord bringen.",
+      "Den Haag 1970: Flugzeugentführung (unlawful seizure). Grundsatz: ausliefern oder selbst verfolgen.",
+      "Montreal 1971: Sabotage und andere Anschläge gegen die Sicherheit der Zivilluftfahrt.",
+      "Haftung: Warschauer Abkommen (1929), abgelöst durch das Montrealer Übereinkommen (1999) mit zweistufiger Haftung."
+     ],
+     "text": "Drei Abkommen befassen sich mit Straftaten. Das Abkommen von Tokio aus 1963 gilt für Straftaten an Bord und gibt dem Kommandanten das Recht, gefährliche Personen festzuhalten und von Bord zu bringen. Den Haag 1970 richtet sich gegen Flugzeugentführungen, Montreal 1971 gegen Sabotage und andere Anschläge. Bei beiden gilt: ausliefern oder selbst strafrechtlich verfolgen. Die Haftung gegenüber Fluggästen regelte zuerst das Warschauer Abkommen von 1929, heute das Montrealer Übereinkommen von 1999."
+    }
+   },
+   {
+    "quiz": "R-intl-7"
+   },
+   {
+    "quiz": "R-intl-8"
+   },
+   {
+    "quiz": "R-intl-9"
+   }
+  ]
+ },
+ {
+  "id": "k1",
+  "s": "010",
+  "title": "Lizenzen und Medical",
+  "intro": "Was du mit CPL(H) und ATPL(H) darfst und was du dafür und danach brauchst.",
+  "steps": [
+   {
+    "card": {
+     "title": "CPL(H) und ATPL(H)",
+     "fig": "lizenz",
+     "points": [
+      "In der EU regelt VO (EU) 1178/2011 die Lizenzen (Annex I, Part-FCL) und die Flugmedizin (Annex IV, Part-MED).",
+      "CPL(H): Mindestalter 18, Medical Klasse 1. Rechte: alle LAPL- und PPL-Rechte, PIC oder Copilot außerhalb des gewerblichen Luftverkehrs.",
+      "CPL(H) im gewerblichen Luftverkehr: PIC nur auf Ein-Piloten-Luftfahrzeugen, sonst Copilot.",
+      "ATPL(H): Mindestalter 21. Zusätzlich PIC im gewerblichen Luftverkehr.",
+      "Hubschrauber brauchen für jedes Muster ein eigenes Type Rating."
+     ],
+     "text": "In der EU stehen die Lizenzregeln in der Verordnung 1178/2011: Part-FCL für die Lizenzen, Part-MED für die Flugmedizin. Die CPL H gibt es ab 18 Jahren mit einem Medical der Klasse 1. Mit ihr darfst du alles, was ein Privatpilot darf, und außerhalb des gewerblichen Verkehrs als verantwortlicher Pilot oder Copilot fliegen. Im gewerblichen Luftverkehr bist du verantwortlicher Pilot nur auf Ein-Piloten-Hubschraubern, sonst Copilot. Die ATPL H ab 21 Jahren erlaubt zusätzlich, im gewerblichen Verkehr Kommandant zu sein."
+    }
    },
    {
     "quiz": "010-2"
@@ -947,7 +1048,84 @@
     "quiz": "010-4"
    },
    {
-    "quiz": "010-5"
+    "quiz": "R-liz-1"
+   },
+   {
+    "card": {
+     "title": "Voraussetzungen für die ATPL(H)",
+     "fig": "atplh",
+     "points": [
+      "Du musst bereits eine CPL(H) haben. Mindestens 1000 Flugstunden auf Hubschraubern, davon 350 im Zweipilotenbetrieb.",
+      "PIC: z. B. 250 Stunden, oder 100 Stunden PIC plus 150 Stunden PIC unter Aufsicht.",
+      "200 Stunden Überland (davon 100 als PIC oder PIC unter Aufsicht), 30 Stunden Instrumentenzeit, 100 Stunden Nacht.",
+      "Flächenflugzeug-Zeit zählt bis zur Hälfte. Alles muss vor der praktischen Prüfung erfüllt sein."
+     ],
+     "text": "Für die ATPL H brauchst du eine CPL H und mindestens 1000 Stunden auf Hubschraubern. Darin müssen 350 Stunden im Zweipilotenbetrieb stecken, 250 Stunden als verantwortlicher Pilot oder eine anerkannte Kombination mit Zeit unter Aufsicht, 200 Stunden Überlandflug, 30 Stunden Instrumentenzeit und 100 Stunden bei Nacht. Flugzeit auf Flächenflugzeugen wird bis zur Hälfte angerechnet. Die Erfahrung muss vor der praktischen Prüfung vorliegen."
+    }
+   },
+   {
+    "quiz": "R-liz-2"
+   },
+   {
+    "quiz": "R-liz-3"
+   },
+   {
+    "card": {
+     "title": "Fortlaufende Flugerfahrung und Verlängerung",
+     "fig": "recency",
+     "points": [
+      "Mit Fluggästen oder im gewerblichen Verkehr: 3 Starts, Anflüge und Landungen in den letzten 90 Tagen auf demselben Muster oder FSTD.",
+      "Bei Nacht als PIC: mindestens 1 davon bei Nacht, außer du hast ein IR.",
+      "Type Rating Hubschrauber verlängern: 2 Stunden auf dem Muster und ein Proficiency Check in den 3 Monaten vor Ablauf.",
+      "Deine Flugzeiten führst du im Flugbuch und legst es auf Verlangen vor."
+     ],
+     "text": "Um Fluggäste mitzunehmen oder gewerblich zu fliegen, brauchst du in den letzten 90 Tagen drei Starts, Anflüge und Landungen. Für Nachtflüge als verantwortlicher Pilot muss mindestens eine davon bei Nacht gewesen sein, außer du hast eine Instrumentenflugberechtigung. Ein Hubschrauber-Musterrecht verlängerst du mit mindestens zwei Stunden auf dem Muster und einer Befähigungsüberprüfung innerhalb der drei Monate vor Ablauf."
+    }
+   },
+   {
+    "quiz": "R-liz-4"
+   },
+   {
+    "quiz": "R-liz-5"
+   },
+   {
+    "card": {
+     "title": "Altersgrenzen und Sprache",
+     "fig": "alter",
+     "points": [
+      "Gewerblicher Luftverkehr von 60 bis 64: nur noch in einer Mehrpiloten-Besatzung.",
+      "Ab 65: kein Einsatz als Pilot im gewerblichen Luftverkehr.",
+      "Sprachkompetenz (Englisch, language proficiency) mindestens Level 4 (operational).",
+      "Neu bewertet wird Level 4 alle 4 Jahre, Level 5 alle 6 Jahre, Level 6 gar nicht."
+     ],
+     "text": "Im gewerblichen Luftverkehr darfst du ab 60 nur noch in einer Besatzung mit mehreren Piloten fliegen und ab 65 gar nicht mehr. Für den Funk in Englisch brauchst du mindestens Level 4 der Sprachkompetenz. Level 4 wird alle vier Jahre neu bewertet, Level 5 alle sechs Jahre, mit Level 6 ist keine neue Bewertung nötig."
+    }
+   },
+   {
+    "quiz": "R-liz-6"
+   },
+   {
+    "quiz": "R-liz-7"
+   },
+   {
+    "card": {
+     "title": "Medical: Gültigkeit und Tauglichkeit",
+     "fig": "medical",
+     "points": [
+      "Klasse 1: 12 Monate.",
+      "Nur 6 Monate: ab 40 im gewerblichen Ein-Piloten-Betrieb mit Fluggästen, und generell ab 60.",
+      "Klasse 2 (PPL): 60 Monate unter 40, 24 Monate von 40 bis 49, 12 Monate ab 50.",
+      "Nicht fliegen, wenn du weißt, dass deine Tauglichkeit gemindert ist, oder Medikamente bzw. Behandlung sie beeinträchtigen können.",
+      "Flugmediziner (AME) fragen u. a. nach Operation, neuer Dauermedikation, ernster Verletzung oder Krankheit, Spitalsaufnahme, Schwangerschaft, erstmaliger Sehhilfe."
+     ],
+     "text": "Das Medical der Klasse 1 gilt 12 Monate. Auf 6 Monate verkürzt es sich, wenn du ab 40 gewerblich als einziger Pilot Fluggäste beförderst, und generell ab 60. Unabhängig von der Gültigkeit darfst du nicht fliegen, wenn deine Tauglichkeit gemindert ist. Nach Operationen, bei neuer Dauermedikation, nach ernsten Verletzungen oder Krankheiten, nach einem Spitalsaufenthalt, bei Schwangerschaft oder wenn du erstmals eine Brille brauchst, holst du vor dem nächsten Flug flugmedizinischen Rat ein."
+    }
+   },
+   {
+    "quiz": "R-liz-8"
+   },
+   {
+    "quiz": "R-liz-9"
    }
   ]
  },
@@ -955,9 +1133,28 @@
   "id": "k2",
   "s": "010",
   "title": "Luftverkehrsregeln",
-  "short": true,
-  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "intro": "Verantwortung, Ausweichen, Mindestwerte, Flugplan und Signale.",
   "steps": [
+   {
+    "card": {
+     "title": "Verantwortung des Piloten",
+     "fig": "pic",
+     "points": [
+      "Die Luftverkehrsregeln stehen in SERA, VO (EU) 923/2012.",
+      "Der PIC (pilot-in-command) ist für den Betrieb verantwortlich, auch wenn er nicht selbst steuert. Abweichen darf er nur, wenn es aus Sicherheitsgründen unbedingt nötig ist.",
+      "Er hat die letzte Entscheidung über das Luftfahrzeug (final authority).",
+      "Vor dem Flug alle Informationen einholen. Abseits des Platzes und bei IFR: Wetter, Kraftstoff und eine Ausweichmöglichkeit.",
+      "Kein fahrlässiges oder rücksichtsloses Fliegen, das Leben oder Eigentum gefährdet."
+     ],
+     "text": "Die europäischen Luftverkehrsregeln heißen SERA. Der verantwortliche Pilot haftet dafür, dass sie eingehalten werden, auch wenn gerade jemand anderer steuert. Er darf davon nur abweichen, wenn es für die Sicherheit unbedingt nötig ist, und er hat das letzte Wort über das Luftfahrzeug. Vor jedem Flug muss er sich mit allen wichtigen Informationen vertraut machen. Für Flüge abseits des Flugplatzes gehören dazu Wettermeldungen und Vorhersagen, der Kraftstoffbedarf und ein Plan für den Fall, dass der Flug nicht wie geplant beendet werden kann."
+    }
+   },
+   {
+    "quiz": "010-5"
+   },
+   {
+    "quiz": "R-reg-1"
+   },
    {
     "card": {
      "title": "Luftverkehrsregeln",
@@ -1001,6 +1198,144 @@
    },
    {
     "quiz": "P-k2-1"
+   },
+   {
+    "card": {
+     "title": "Flugplan",
+     "fig": "flugplan",
+     "points": [
+      "Pflicht u. a. bei: Flugverkehrskontrolle (ATC service), Flügen über Staatsgrenzen (sofern die Staaten nichts anderes vorschreiben), Nachtflügen, die die Platzumgebung verlassen, IFR im Beratungsluftraum.",
+      "Außerdem in Gebieten oder auf Strecken, die die Behörde dafür festlegt.",
+      "Aufgabe vor dem Abflug mindestens 60 Minuten vorher (internationale Flüge und Flüge mit ATC oder Beratungsdienst); für nationale VFR-Flüge kann die Behörde kürzer festlegen.",
+      "Im Flug aufgegeben: Er muss mindestens 10 Minuten vor Erreichen des Einflugpunkts beim ATS vorliegen."
+     ],
+     "text": "Einen Flugplan brauchst du unter anderem für jeden Flug mit Flugverkehrskontrolle, beim Überfliegen von Staatsgrenzen, sofern die Staaten nichts anderes vorschreiben, und bei Nachtflügen, die die Umgebung des Flugplatzes verlassen. Vor dem Abflug gibst du ihn mindestens 60 Minuten vorher auf, für nationale Sichtflüge kann eine kürzere Frist gelten. Gibst du ihn im Flug auf, muss er mindestens 10 Minuten vor Erreichen des Einflugpunkts vorliegen."
+    }
+   },
+   {
+    "quiz": "R-reg-2"
+   },
+   {
+    "quiz": "R-reg-3"
+   },
+   {
+    "card": {
+     "title": "Lichtsignale vom Turm",
+     "fig": "lichtsignale",
+     "points": [
+      "Grün dauernd: im Flug „Landung frei“ (cleared to land), am Boden „Start frei“ (cleared for take-off).",
+      "Grün blinkend: im Flug zur Landung zurückkehren, am Boden „Rollen frei“ (cleared to taxi).",
+      "Rot dauernd: im Flug Vorflug gewähren und weiterkreisen, am Boden Halt (stop).",
+      "Rot blinkend: im Flug Platz unsicher, nicht landen; am Boden die benutzte Landefläche verlassen.",
+      "Weiß blinkend: im Flug hier landen und zum Vorfeld; am Boden zurück zum Ausgangspunkt. Rote Leuchtkugel: vorerst nicht landen."
+     ],
+     "text": "Bei Funkausfall gibt der Turm Lichtsignale. Dauergrün heißt in der Luft Landung frei und am Boden Start frei. Blinkgrün heißt in der Luft zur Landung zurückkehren und am Boden Rollen frei. Dauerrot heißt in der Luft Vorflug gewähren und weiterkreisen, am Boden Halt. Blinkrot heißt in der Luft, der Platz ist unsicher, nicht landen, und am Boden die benutzte Landefläche räumen. Weißes Blinken heißt in der Luft, hier landen und zum Vorfeld rollen, am Boden zum Ausgangspunkt zurückkehren."
+    }
+   },
+   {
+    "quiz": "R-reg-4"
+   },
+   {
+    "quiz": "R-reg-5"
+   },
+   {
+    "card": {
+     "title": "Bodensignale am Flugplatz",
+     "fig": "bodensignale",
+     "points": [
+      "Rotes Quadrat mit zwei gelben Diagonalen: Landeverbot, voraussichtlich länger. Mit einer Diagonale: besondere Vorsicht bei Anflug und Landung.",
+      "Weiße Hantel: Starten, Landen und Rollen nur auf Pisten und Rollwegen. Mit schwarzen Balken: nur Start und Landung auf Pisten.",
+      "Weißes oder oranges Lande-T: zeigt die Start- und Landerichtung.",
+      "Weißes Doppelkreuz: Segelflugbetrieb. Schwarzes C auf Gelb: Meldestelle der Flugverkehrsdienste (ATS reporting office).",
+      "Abgewinkelter Pfeil nach rechts: vor der Landung und nach dem Start Rechtskurven."
+     ],
+     "text": "Die Signalfläche zeigt dir ohne Funk, was am Platz gilt. Ein rotes Quadrat mit zwei gelben Diagonalen bedeutet Landeverbot, mit nur einer Diagonale besondere Vorsicht. Die weiße Hantel heißt, nur auf Pisten und Rollwegen starten, landen und rollen. Hat die Hantel schwarze Balken, gilt das nur für Start und Landung. Das Lande-T zeigt die Landerichtung, das Doppelkreuz warnt vor Segelflugbetrieb, und das schwarze C auf gelbem Grund markiert die Meldestelle."
+    }
+   },
+   {
+    "quiz": "R-reg-6"
+   },
+   {
+    "quiz": "R-reg-7"
+   }
+  ]
+ },
+ {
+  "id": "k2-raum",
+  "s": "010",
+  "title": "Lufträume",
+  "intro": "Klassen, Staffelung, Sonder-VFR und Nacht-VFR.",
+  "steps": [
+   {
+    "card": {
+     "title": "Luftraumklassen",
+     "fig": "klassen",
+     "points": [
+      "A: nur IFR. B bis E: IFR und VFR mit Flugverkehrskontrolle für IFR. F und G: keine Kontrolle, nur Informations- bzw. Beratungsdienst.",
+      "VFR braucht in B, C und D eine Freigabe (clearance) und dauernde Funkverbindung.",
+      "VFR in E, F und G: keine Freigabe, Funk grundsätzlich nicht vorgeschrieben (Ausnahme RMZ).",
+      "Unter 10 000 ft höchstens 250 kt IAS in den Klassen C (für VFR), D, E, F und G.",
+      "In Österreich (FIR Wien) gibt es die Klassen C, D, E und G."
+     ],
+     "text": "Die ICAO unterteilt den Luftraum in die Klassen A bis G. In A fliegt man nur nach Instrumentenflugregeln. Für Sichtflüge in B, C und D brauchst du eine Freigabe und dauernde Funkverbindung. In E, F und G brauchst du als VFR-Pilot keine Freigabe, und Funk ist nur in einer Radio Mandatory Zone vorgeschrieben. Unter 10000 Fuß gilt meist eine Höchstgeschwindigkeit von 250 Knoten. In Österreich verwendet man die Klassen C, D, E und G."
+    }
+   },
+   {
+    "quiz": "R-raum-1"
+   },
+   {
+    "quiz": "R-raum-2"
+   },
+   {
+    "card": {
+     "title": "Wer wird wovon getrennt?",
+     "fig": "staffelung",
+     "points": [
+      "C: IFR wird von IFR und VFR gestaffelt. VFR wird von IFR gestaffelt und bekommt Verkehrsinformation über VFR.",
+      "D: IFR wird nur von IFR gestaffelt. VFR wird nicht gestaffelt, nur informiert.",
+      "E: IFR wird von IFR gestaffelt. VFR bekommt Verkehrsinformation, soweit möglich.",
+      "G: keine Staffelung. Fluginformationsdienst auf Anfrage."
+     ],
+     "text": "Staffelung heißt, die Flugsicherung sorgt für Abstand. In Klasse C werden Sichtflüge von Instrumentenflügen getrennt, untereinander erhalten sie nur Verkehrsinformationen. In D werden nur Instrumentenflüge untereinander getrennt. Du als VFR-Pilot wirst dort über anderen Verkehr informiert, ausweichen musst du selbst. In E gibt es Verkehrsinformationen nur, soweit es möglich ist, und in G nur Fluginformationsdienst auf Anfrage."
+    }
+   },
+   {
+    "quiz": "R-raum-3"
+   },
+   {
+    "card": {
+     "title": "Sonder-VFR und Kontrollzone",
+     "fig": "svfr",
+     "points": [
+      "In der Kontrollzone ohne Freigabe nicht starten, landen oder in die Platzrunde einfliegen, wenn die Wolkenuntergrenze unter 1500 ft oder die Bodensicht unter 5 km liegt.",
+      "Sonder-VFR (SVFR) nur mit Freigabe und grundsätzlich bei Tag: frei von Wolken mit Erdsicht, höchstens 140 kt IAS.",
+      "Flugsicht mindestens 1500 m, für Hubschrauber 800 m.",
+      "Keine SVFR-Freigabe für Start, Landung oder Platzrunde bei Bodensicht unter 1500 m (Hubschrauber 800 m) oder Wolkenuntergrenze unter 600 ft. Ausnahmen gibt es für Rettungsflüge."
+     ],
+     "text": "In einer Kontrollzone ist normales VFR eingeschränkt, wenn die Wolkenuntergrenze unter 1500 Fuß oder die Bodensicht unter 5 Kilometern liegt. Dann kannst du Sonder-VFR beantragen. Dafür brauchst du eine Freigabe, musst frei von Wolken bleiben, die Erde sehen und darfst höchstens 140 Knoten fliegen. Als Hubschrauber genügen dir 800 Meter Flugsicht, andere brauchen 1500 Meter. Unter 600 Fuß Wolkenuntergrenze gibt es keine Freigabe für Start oder Landung, außer für Rettungsflüge unter besonderen Bedingungen."
+    }
+   },
+   {
+    "quiz": "R-raum-4"
+   },
+   {
+    "quiz": "R-raum-5"
+   },
+   {
+    "card": {
+     "title": "Nacht-VFR",
+     "fig": "nacht",
+     "points": [
+      "Flugplan nötig, wenn der Flug die Umgebung des Flugplatzes verlässt. Funkverbindung halten, wo ein ATS-Kanal verfügbar ist.",
+      "Wolkenuntergrenze mindestens 1500 ft. Die verringerten Sichtwerte für Tagflüge gelten nicht.",
+      "Bis 3000 ft AMSL bzw. 1000 ft über Grund: dauernde Sicht zur Erde.",
+      "Mindesthöhe: 1000 ft über dem höchsten Hindernis im Umkreis von 8 km, in hohem oder gebirgigem Gelände 2000 ft (außer Start und Landung oder mit Genehmigung)."
+     ],
+     "text": "Beim Sichtflug bei Nacht brauchst du einen Flugplan, sobald du die Platzumgebung verlässt. Die Wolkenuntergrenze muss mindestens 1500 Fuß betragen, und in niedrigen Höhen musst du die Erde dauernd sehen. Außer bei Start und Landung hältst du mindestens 1000 Fuß über dem höchsten Hindernis im Umkreis von 8 Kilometern, im Gebirge 2000 Fuß."
+    }
+   },
+   {
+    "quiz": "R-raum-6"
    }
   ]
  },
