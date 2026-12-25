@@ -4,1721 +4,1967 @@
   "s": "090",
   "t": "Recht",
   "q": "Durch wen wird das Fernmeldehoheitsrecht in Österreich ausgeübt?",
-  "a": "Durch den Bund."
+  "a": "Durch den Bund.",
+  "en": "By the Federal Government."
  },
  {
   "id": "ff-2",
   "s": "090",
   "t": "Recht",
   "q": "Dürfen Funkanlagen auf österreichischen Luftfahrzeugen ohne Bewilligung errichtet und betrieben werden?",
-  "a": "Nein, Funkanlagen dürfen nur mit entsprechender fernmeldebehördlicher Bewilligung errichtet und betrieben werden."
+  "a": "Nein, Funkanlagen dürfen nur mit entsprechender fernmeldebehördlicher Bewilligung errichtet und betrieben werden.",
+  "en": "No, radio installations may only be set up and operated with the appropriate licence from the telecommunications authority."
  },
  {
   "id": "ff-3",
   "s": "090",
   "t": "Recht",
   "q": "Welche Telekommunikationseinrichtungen unterliegen der fernmeldebehördlichen Aufsicht?",
-  "a": "Alle Telekommunikations- und Funkanlagen."
+  "a": "Alle Telekommunikations- und Funkanlagen.",
+  "en": "All telecommunications and radio installations."
  },
  {
   "id": "ff-4",
   "s": "090",
   "t": "Recht",
   "q": "Kann der Bund die Einstellung des Betriebes einer Funkanlage anordnen?",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-5",
   "s": "090",
   "t": "Recht",
   "q": "Welche österreichische Rechtsvorschrift regelt die Pflicht zur Geheimhaltung für Funkanlagen?",
-  "a": "Das Telekommunikationsgesetz (TKG)."
+  "a": "Das Telekommunikationsgesetz (TKG).",
+  "en": "The Telecommunications Act (TKG)."
  },
  {
   "id": "ff-6",
   "s": "090",
   "t": "Recht",
   "q": "Sie empfangen durch Zufall den Polizeifunk. Wozu sind Sie verpflichtet?",
-  "a": "Zur Geheimhaltung; der Inhalt darf weder verwertet noch weitergegeben werden."
+  "a": "Zur Geheimhaltung; der Inhalt darf weder verwertet noch weitergegeben werden.",
+  "en": "To maintain secrecy; the content must neither be used nor passed on."
  },
  {
   "id": "ff-7",
   "s": "090",
   "t": "Recht",
   "q": "Welche Maßnahme trifft die Fernmeldebehörde, wenn Sie eine Funkanlage unbefugt in Betrieb nehmen?",
-  "a": "Sie kann die Außerbetriebnahme der Funkanlage anordnen."
+  "a": "Sie kann die Außerbetriebnahme der Funkanlage anordnen.",
+  "en": "It can order the radio installation to be taken out of operation."
  },
  {
   "id": "ff-8",
   "s": "090",
   "t": "Recht",
   "q": "Wann kann eine Funkanlage zugunsten des Bundes für verfallen erklärt werden?",
-  "a": "Wenn sie unbefugt errichtet oder betrieben wurde."
+  "a": "Wenn sie unbefugt errichtet oder betrieben wurde.",
+  "en": "If it was set up or operated without authorisation."
  },
  {
   "id": "ff-9",
   "s": "090",
   "t": "Recht",
   "q": "Eine Funkanlage stört eine andere. Welche Möglichkeiten hat die Fernmeldebehörde?",
-  "a": "Sie kann Auflagen erteilen, Änderungen verlangen oder den Betrieb untersagen."
+  "a": "Sie kann Auflagen erteilen, Änderungen verlangen oder den Betrieb untersagen.",
+  "en": "It can impose conditions, require modifications or prohibit operation."
  },
  {
   "id": "ff-10",
   "s": "090",
   "t": "Recht",
   "q": "Welche Befugnisse haben die Organe der Fernmeldebehörde aufgrund ihres Aufsichtsrechtes?",
-  "a": "Sie dürfen Funkanlagen kontrollieren, prüfen und besichtigen."
+  "a": "Sie dürfen Funkanlagen kontrollieren, prüfen und besichtigen.",
+  "en": "They may check, test and inspect radio installations."
  },
  {
   "id": "ff-11",
   "s": "090",
   "t": "Recht",
   "q": "Wer führt das Strafverfahren bei einem Verstoß gegen das Telekommunikationsgesetz durch?",
-  "a": "Die zuständige Verwaltungsbehörde."
+  "a": "Die zuständige Verwaltungsbehörde.",
+  "en": "The competent administrative authority."
  },
  {
   "id": "ff-12",
   "s": "090",
   "t": "Recht",
   "q": "In welchem Fall verstoßen Sie gegen das Telekommunikationsgesetz?",
-  "a": "Wenn eine Funkanlage ohne die erforderliche Bewilligung betrieben wird."
+  "a": "Wenn eine Funkanlage ohne die erforderliche Bewilligung betrieben wird.",
+  "en": "If a radio installation is operated without the required licence."
  },
  {
   "id": "ff-13",
   "s": "090",
   "t": "Recht",
   "q": "Von wem wird eine Verletzung der Geheimhaltungspflicht bestraft?",
-  "a": "Von der zuständigen Verwaltungsbehörde."
+  "a": "Von der zuständigen Verwaltungsbehörde.",
+  "en": "By the competent administrative authority."
  },
  {
   "id": "ff-14",
   "s": "090",
   "t": "Recht",
   "q": "In welchem Fall verstoßen Sie gegen die Geheimhaltungspflicht?",
-  "a": "Wenn Sie den Inhalt empfangener Nachrichten weitergeben oder verwerten."
+  "a": "Wenn Sie den Inhalt empfangener Nachrichten weitergeben oder verwerten.",
+  "en": "If you pass on or use the content of messages you have received."
  },
  {
   "id": "ff-15",
   "s": "090",
   "t": "Recht",
   "q": "Rechtsgrundlage für das Errichten und Betreiben von Funkanlagen in Österreich?",
-  "a": "Das Telekommunikationsgesetz."
+  "a": "Das Telekommunikationsgesetz.",
+  "en": "The Telecommunications Act."
  },
  {
   "id": "ff-16",
   "s": "090",
   "t": "Recht",
   "q": "Wer ist für die Erteilung einer Betriebsbewilligung für eine Luftfahrzeugfunkstelle zuständig?",
-  "a": "Die Fernmeldebehörde."
+  "a": "Die Fernmeldebehörde.",
+  "en": "The telecommunications authority."
  },
  {
   "id": "ff-17",
   "s": "090",
   "t": "Recht",
   "q": "Wann kann ein Bewilligungsantrag für eine Luftfahrzeugfunkstelle abgelehnt werden?",
-  "a": "Wenn gesetzliche Voraussetzungen nicht erfüllt sind oder Störungen zu erwarten sind."
+  "a": "Wenn gesetzliche Voraussetzungen nicht erfüllt sind oder Störungen zu erwarten sind.",
+  "en": "If legal requirements are not met or interference is to be expected."
  },
  {
   "id": "ff-18",
   "s": "090",
   "t": "Recht",
   "q": "Es soll der Standort einer ortsfesten Funkanlage geändert werden. Was ist zu tun?",
-  "a": "Eine Änderung der Bewilligung beantragen."
+  "a": "Eine Änderung der Bewilligung beantragen.",
+  "en": "Apply for an amendment of the licence."
  },
  {
   "id": "ff-19",
   "s": "090",
   "t": "Recht",
   "q": "In welchem Fall bedarf es einer Abänderung der fernmeldebehördlichen Bewilligung?",
-  "a": "Bei jeder wesentlichen Änderung der Funkanlage."
+  "a": "Bei jeder wesentlichen Änderung der Funkanlage.",
+  "en": "For every substantial modification of the radio installation."
  },
  {
   "id": "ff-20",
   "s": "090",
   "t": "Recht",
   "q": "Sie tauschen Ihre bisherige Funkanlage gegen eine moderne aus. Was ist zu tun?",
-  "a": "Die Änderung ist der Behörde anzuzeigen bzw. bewilligen zu lassen."
+  "a": "Die Änderung ist der Behörde anzuzeigen bzw. bewilligen zu lassen.",
+  "en": "The modification must be notified to the authority or approved by it."
  },
  {
   "id": "ff-21",
   "s": "090",
   "t": "Recht",
   "q": "Wann kann die Fernmeldebehörde die Bewilligung für eine Funkanlage widerrufen?",
-  "a": "Bei Wegfall der Voraussetzungen oder missbräuchlicher Verwendung."
+  "a": "Bei Wegfall der Voraussetzungen oder missbräuchlicher Verwendung.",
+  "en": "If the requirements no longer apply or in case of misuse."
  },
  {
   "id": "ff-22",
   "s": "090",
   "t": "Recht",
   "q": "Innerhalb welcher Frist vom Tage der Bewilligungserteilung an ist eine Funkanlage in Betrieb zu nehmen?",
-  "a": "Innerhalb eines Jahres."
+  "a": "Innerhalb eines Jahres.",
+  "en": "Within one year."
  },
  {
   "id": "ff-23",
   "s": "090",
   "t": "Recht",
   "q": "Was versteht man unter „missbräuchlicher Verwendung“ einer Funkanlage?",
-  "a": "Die Verwendung entgegen den gesetzlichen Vorschriften oder dem Bewilligungszweck."
+  "a": "Die Verwendung entgegen den gesetzlichen Vorschriften oder dem Bewilligungszweck.",
+  "en": "Use contrary to the legal provisions or the purpose of the licence."
  },
  {
   "id": "ff-24",
   "s": "090",
   "t": "Recht",
   "q": "Welche Folgen hat die missbräuchliche Verwendung einer Funkanlage?",
-  "a": "Verwaltungsstrafe und gegebenenfalls Entzug der Bewilligung."
+  "a": "Verwaltungsstrafe und gegebenenfalls Entzug der Bewilligung.",
+  "en": "An administrative penalty and, where appropriate, withdrawal of the licence."
  },
  {
   "id": "ff-25",
   "s": "090",
   "t": "Recht",
   "q": "Welche Meldungen dürfen Sie mit Ihrer Luftfahrzeugfunkstelle übermitteln?",
-  "a": "Nur Meldungen, die den Flugfunkdienst betreffen."
+  "a": "Nur Meldungen, die den Flugfunkdienst betreffen.",
+  "en": "Only messages relating to the aeronautical mobile service."
  },
  {
   "id": "ff-26",
   "s": "090",
   "t": "Recht",
   "q": "Auf welcher Frequenz darf eine bewilligte Funkanlage betrieben werden?",
-  "a": "Nur auf den in der Bewilligung festgelegten Frequenzen."
+  "a": "Nur auf den in der Bewilligung festgelegten Frequenzen.",
+  "en": "Only on the frequencies specified in the licence."
  },
  {
   "id": "ff-27",
   "s": "090",
   "t": "Recht",
   "q": "Welches Rufzeichen ist von einer Luftfahrzeugfunkstelle zu verwenden?",
-  "a": "Das in der Bewilligungsurkunde festgelegte Rufzeichen."
+  "a": "Das in der Bewilligungsurkunde festgelegte Rufzeichen.",
+  "en": "The call sign specified in the licence document."
  },
  {
   "id": "ff-28",
   "s": "090",
   "t": "Recht",
   "q": "Wer stellt Funker-Zeugnisse aus?",
-  "a": "Die Fernmeldebehörde."
+  "a": "Die Fernmeldebehörde.",
+  "en": "The telecommunications authority."
  },
  {
   "id": "ff-29",
   "s": "090",
   "t": "Recht",
   "q": "An welche Behörde wenden Sie sich in Angelegenheiten betreffend Funker-Zeugnisse?",
-  "a": "An die Fernmeldebehörde."
+  "a": "An die Fernmeldebehörde.",
+  "en": "To the telecommunications authority."
  },
  {
   "id": "ff-30",
   "s": "090",
   "t": "Recht",
   "q": "Was ist die rechtliche Grundlage für die Ausübung des Funkdienstes bei österreichischen Luftfahrzeugfunkstellen?",
-  "a": "Das Funker-Zeugnisgesetz."
+  "a": "Das Funker-Zeugnisgesetz.",
+  "en": "The Radio Operator's Certificate Act (Funker-Zeugnisgesetz)."
  },
  {
   "id": "ff-31",
   "s": "090",
   "t": "Recht",
   "q": "Ein BFZ berechtigt zur Ausübung des Sprechfunkdienstes in deutscher Sprache innerhalb Österreichs.",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-32",
   "s": "090",
   "t": "Recht",
   "q": "Für das Bedienen einer Luftfahrzeugfunkstelle innerhalb Österreichs braucht man mindestens",
-  "a": "Ein BFZ."
+  "a": "Ein BFZ.",
+  "en": "A BFZ (restricted radiotelephony certificate, German language)."
  },
  {
   "id": "ff-33",
   "s": "090",
   "t": "Recht",
   "q": "Dürfen Sie mit einem BFZ eine österreichische Bodenfunkstelle bedienen?",
-  "a": "Ja, wenn die Bedienung nur im Betätigen einfacher Umschaltvorrichtungen besteht (§ 5 FZG)."
+  "a": "Ja, wenn die Bedienung nur im Betätigen einfacher Umschaltvorrichtungen besteht (§ 5 FZG).",
+  "en": "Yes, if operation consists only of using simple switching devices (§ 5 FZG)."
  },
  {
   "id": "ff-34",
   "s": "090",
   "t": "Recht",
   "q": "Welche Funkstellen dürfen Sie mit einem EFZ bedienen?",
-  "a": "Luftfahrzeug- und Bodenfunkstellen im beweglichen Flugfunkdienst, wenn die Bedienung nur einfache Umschaltvorrichtungen erfordert."
+  "a": "Luftfahrzeug- und Bodenfunkstellen im beweglichen Flugfunkdienst, wenn die Bedienung nur einfache Umschaltvorrichtungen erfordert.",
+  "en": "Aircraft stations and aeronautical stations in the aeronautical mobile service, if operation requires only simple switching devices."
  },
  {
   "id": "ff-35",
   "s": "090",
   "t": "Recht",
   "q": "Ein EFZ verleiht gegenüber einem BFZ nachstehende zusätzliche Berechtigung:",
-  "a": "Durchführung des Flugfunks in englischer Sprache."
+  "a": "Durchführung des Flugfunks in englischer Sprache.",
+  "en": "Conducting radiotelephony in English."
  },
  {
   "id": "ff-36",
   "s": "090",
   "t": "Recht",
   "q": "Zum Bedienen einer Bodenfunkstelle in Österreich benötigen Sie zumindest",
-  "a": "Ein BFZ, wenn nur einfache Umschaltvorrichtungen zu bedienen sind (Sprache laut Zeugnis); ohne diese Einschränkung ein AFZ."
+  "a": "Ein BFZ, wenn nur einfache Umschaltvorrichtungen zu bedienen sind (Sprache laut Zeugnis); ohne diese Einschränkung ein AFZ.",
+  "en": "A BFZ if only simple switching devices are to be operated (language according to the certificate); without this restriction an AFZ."
  },
  {
   "id": "ff-37",
   "s": "090",
   "t": "Recht",
   "q": "Ein AFZ verleiht gegenüber einem EFZ nachstehende zusätzliche Berechtigung:",
-  "a": "Die Bedienung ohne Beschränkung auf einfache Umschaltvorrichtungen, auch von Luftfahrzeugerdfunkstellen."
+  "a": "Die Bedienung ohne Beschränkung auf einfache Umschaltvorrichtungen, auch von Luftfahrzeugerdfunkstellen.",
+  "en": "Operation without restriction to simple switching devices, including aircraft earth stations."
  },
  {
   "id": "ff-38",
   "s": "090",
   "t": "Recht",
   "q": "Was ist eine Luftfahrzeugfunkstelle?",
-  "a": "Eine Funkstelle an Bord eines Luftfahrzeuges."
+  "a": "Eine Funkstelle an Bord eines Luftfahrzeuges.",
+  "en": "A radio station on board an aircraft."
  },
  {
   "id": "ff-39",
   "s": "090",
   "t": "Recht",
   "q": "Was ist eine Bodenfunkstelle?",
-  "a": "Eine ortsfeste Funkstelle des Flugfunkdienstes."
+  "a": "Eine ortsfeste Funkstelle des Flugfunkdienstes.",
+  "en": "A fixed (land) radio station of the aeronautical service."
  },
  {
   "id": "ff-40",
   "s": "090",
   "t": "Recht",
   "q": "Ein beweglicher Flugfunkdienst ist ein Funkdienst zwischen",
-  "a": "Luftfahrzeugfunkstellen und Bodenfunkstellen bzw. Luftfahrzeugfunkstellen untereinander."
+  "a": "Luftfahrzeugfunkstellen und Bodenfunkstellen bzw. Luftfahrzeugfunkstellen untereinander.",
+  "en": "Aircraft stations and aeronautical stations, or between aircraft stations."
  },
  {
   "id": "ff-41",
   "s": "090",
   "t": "Recht",
   "q": "Ein Binnenflugfunkdienst ist ein Funkdienst zwischen",
-  "a": "Funkstellen innerhalb Österreichs in deutscher Sprache."
+  "a": "Funkstellen innerhalb Österreichs in deutscher Sprache.",
+  "en": "Radio stations within Austria in the German language."
  },
  {
   "id": "ff-42",
   "s": "090",
   "t": "Recht",
   "q": "Dürfen Sie eine österreichische Luftfahrzeugfunkstelle auch ohne Funker-Zeugnis bedienen?",
-  "a": "Nur in gesetzlich vorgesehenen Ausnahmefällen."
+  "a": "Nur in gesetzlich vorgesehenen Ausnahmefällen.",
+  "en": "Only in exceptional cases provided for by law."
  },
  {
   "id": "ff-43",
   "s": "090",
   "t": "Recht",
   "q": "Benötigen Sie zum Bedienen einer österreichischen Luftfahrzeugfunkstelle auf Frequenzen über 30 MHz ein Funker-Zeugnis?",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-44",
   "s": "090",
   "t": "Recht",
   "q": "Darf ein Fluggast Sprechfunkverkehr im Flugfunkdienst durchführen?",
-  "a": "Nein."
+  "a": "Nein.",
+  "en": "No."
  },
  {
   "id": "ff-45",
   "s": "090",
   "t": "Recht",
   "q": "Wer darf grundsätzlich eine österreichische Luftfahrzeugfunkstelle bedienen?",
-  "a": "Personen mit gültigem Funker-Zeugnis."
+  "a": "Personen mit gültigem Funker-Zeugnis.",
+  "en": "Persons holding a valid radio operator's certificate."
  },
  {
   "id": "ff-46",
   "s": "090",
   "t": "Recht",
   "q": "Ihr Funkverkehr führt wiederholt zu Beanstandungen. Was geschieht?",
-  "a": "Die Behörde kann Überprüfungsmaßnahmen einleiten und die Berechtigung entziehen."
+  "a": "Die Behörde kann Überprüfungsmaßnahmen einleiten und die Berechtigung entziehen.",
+  "en": "The authority can initiate checks and withdraw the authorisation."
  },
  {
   "id": "ff-47",
   "s": "090",
   "t": "Recht",
   "q": "Welche Maßnahmen trifft die Fernmeldebehörde, wenn Sie wegen Notzeichenmissbrauchs rechtskräftig bestraft worden sind?",
-  "a": "Das Funker-Zeugnis kann entzogen werden."
+  "a": "Das Funker-Zeugnis kann entzogen werden.",
+  "en": "The radio operator's certificate can be withdrawn."
  },
  {
   "id": "ff-48",
   "s": "090",
   "t": "Recht",
   "q": "Können Sie ein Duplikat Ihres Funker-Zeugnisses beantragen?",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-49",
   "s": "090",
   "t": "Recht",
   "q": "Wer stellt aufgrund einer polizeilichen Verlustmeldung ein Duplikat Ihres Funker-Zeugnisses aus?",
-  "a": "Die ausstellende Fernmeldebehörde."
+  "a": "Die ausstellende Fernmeldebehörde.",
+  "en": "The issuing telecommunications authority."
  },
  {
   "id": "ff-50",
   "s": "090",
   "t": "Recht",
   "q": "Ihr Funker-Zeugnis wurde entzogen. Was müssen Sie tun?",
-  "a": "Das Zeugnis unverzüglich abliefern."
+  "a": "Das Zeugnis unverzüglich abliefern.",
+  "en": "Surrender the certificate without delay."
  },
  {
   "id": "ff-51",
   "s": "090",
   "t": "Recht",
   "q": "Sie weisen das Funker-Zeugnis bei einer fernmeldebehördlichen Kontrolle nicht vor. Was passiert?",
-  "a": "Es kann eine Verwaltungsstrafe verhängt werden."
+  "a": "Es kann eine Verwaltungsstrafe verhängt werden.",
+  "en": "An administrative penalty can be imposed."
  },
  {
   "id": "ff-52",
   "s": "090",
   "t": "Recht",
   "q": "Wie weisen Sie die Berechtigung zur Ausübung des Sprechfunkdienstes nach?",
-  "a": "Durch Vorlage des Funker-Zeugnisses."
+  "a": "Durch Vorlage des Funker-Zeugnisses.",
+  "en": "By presenting the radio operator's certificate."
  },
  {
   "id": "ff-53",
   "s": "090",
   "t": "Recht",
   "q": "Welche Urkunden haben Sie als Funker bei einer fernmeldebehördlichen Kontrolle der Luftfahrzeugfunkstelle vorzuweisen?",
-  "a": "Funker-Zeugnis und Bewilligungsurkunde der Funkstelle."
+  "a": "Funker-Zeugnis und Bewilligungsurkunde der Funkstelle.",
+  "en": "The radio operator's certificate and the radio station licence."
  },
  {
   "id": "ff-54",
   "s": "090",
   "t": "Recht",
   "q": "Welche internationale Organisation erlässt Regelungen für den weltweiten Funkverkehr?",
-  "a": "Die Internationale Fernmeldeunion (ITU)."
+  "a": "Die Internationale Fernmeldeunion (ITU).",
+  "en": "The International Telecommunication Union (ITU)."
  },
  {
   "id": "ff-55",
   "s": "090",
   "t": "Recht",
   "q": "(A) Welche Unterlagen haben Sie bei einer Kontrolle einer österreichischen Luftfahrzeugfunkstelle im Ausland vorzulegen?",
-  "a": "Das Funker-Zeugnis und die Bewilligungsurkunde der Luftfahrzeugfunkstelle."
+  "a": "Das Funker-Zeugnis und die Bewilligungsurkunde der Luftfahrzeugfunkstelle.",
+  "en": "The radio operator's certificate and the aircraft station licence."
  },
  {
   "id": "ff-56",
   "s": "090",
   "t": "Recht",
   "q": "(A) Wenn bei einer Überprüfung der Luftfahrzeugfunkstelle im Ausland keine Bewilligungsurkunde vorgezeigt wird, kann die ausländische Behörde",
-  "a": "Die weitere Benutzung der Luftfahrzeugfunkstelle untersagen."
+  "a": "Die weitere Benutzung der Luftfahrzeugfunkstelle untersagen.",
+  "en": "Prohibit further use of the aircraft station."
  },
  {
   "id": "ff-57",
   "s": "090",
   "t": "Technik",
   "q": "Warum wird die Betriebsart „Wechselsprechen“ im UKW-Flugfunkdienst verwendet?",
-  "a": "Weil Sender und Empfänger auf derselben Frequenz arbeiten und daher nicht gleichzeitig gesendet und empfangen werden kann."
+  "a": "Weil Sender und Empfänger auf derselben Frequenz arbeiten und daher nicht gleichzeitig gesendet und empfangen werden kann.",
+  "en": "Because transmitter and receiver work on the same frequency, so it is not possible to transmit and receive at the same time."
  },
  {
   "id": "ff-58",
   "s": "090",
   "t": "Technik",
   "q": "Warum ist nach dem Einschalten der Sprechfunkanlage die eingestellte Frequenz vor einer Aussendung kurz zu beobachten?",
-  "a": "Um festzustellen, ob die Frequenz bereits belegt ist."
+  "a": "Um festzustellen, ob die Frequenz bereits belegt ist.",
+  "en": "To check whether the frequency is already in use."
  },
  {
   "id": "ff-59",
   "s": "090",
   "t": "Technik",
   "q": "Was wird mit dem TEST-Knopf bei der VHF-Sprechfunkanlage abgestimmt oder geprüft?",
-  "a": "Die Funktionsfähigkeit der Anlage."
+  "a": "Die Funktionsfähigkeit der Anlage.",
+  "en": "The serviceability of the equipment."
  },
  {
   "id": "ff-60",
   "s": "090",
   "t": "Technik",
   "q": "Wozu dienen Antennen?",
-  "a": "Zum Abstrahlen und Empfangen elektromagnetischer Wellen."
+  "a": "Zum Abstrahlen und Empfangen elektromagnetischer Wellen.",
+  "en": "To radiate and receive electromagnetic waves."
  },
  {
   "id": "ff-61",
   "s": "090",
   "t": "Technik",
   "q": "Was bewirkt zu leises Sprechen beim Funkverkehr?",
-  "a": "Schlechte Verständlichkeit der Aussendung."
+  "a": "Schlechte Verständlichkeit der Aussendung.",
+  "en": "Poor readability of the transmission."
  },
  {
   "id": "ff-62",
   "s": "090",
   "t": "Technik",
   "q": "Was wird mit dem TEST-Knopf beim ADF-Empfänger abgestimmt oder überprüft?",
-  "a": "Die Funktion der Richtungsanzeige und des Empfängers."
+  "a": "Die Funktion der Richtungsanzeige und des Empfängers.",
+  "en": "The function of the direction indicator and the receiver."
  },
  {
   "id": "ff-63",
   "s": "090",
   "t": "Technik",
   "q": "Warum sind die Funkgeräte erst nach dem Anlassen der Triebwerke einzuschalten?",
-  "a": "Um Spannungsspitzen und mögliche Beschädigungen zu vermeiden."
+  "a": "Um Spannungsspitzen und mögliche Beschädigungen zu vermeiden.",
+  "en": "To avoid voltage spikes and possible damage."
  },
  {
   "id": "ff-64",
   "s": "090",
   "t": "Technik",
   "q": "Wie erfolgt die Stromversorgung von Funkgeräten in Luftfahrzeugen?",
-  "a": "Über das Bordnetz des Luftfahrzeuges."
+  "a": "Über das Bordnetz des Luftfahrzeuges.",
+  "en": "From the aircraft's electrical system."
  },
  {
   "id": "ff-65",
   "s": "090",
   "t": "Technik",
   "q": "Welchen Frequenzbereich umfasst die UKW-Sprechfunkanlage?",
-  "a": "118,000 MHz bis 136,975 MHz."
+  "a": "118,000 MHz bis 136,975 MHz.",
+  "en": "118.000 MHz to 136.975 MHz."
  },
  {
   "id": "ff-66",
   "s": "090",
   "t": "Technik",
   "q": "Was bewirkt die Betätigung der Mikrophontaste?",
-  "a": "Der Sender wird eingeschaltet."
+  "a": "Der Sender wird eingeschaltet.",
+  "en": "The transmitter is switched on."
  },
  {
   "id": "ff-67",
   "s": "090",
   "t": "Technik",
   "q": "Was bewirkt die Nahbesprechung des Mikrophons auf die Aussendung?",
-  "a": "Übersteuerung und verzerrte Aussendung."
+  "a": "Übersteuerung und verzerrte Aussendung.",
+  "en": "Over-modulation and a distorted transmission."
  },
  {
   "id": "ff-68",
   "s": "090",
   "t": "Technik",
   "q": "Welche Einrichtung wird für die Rauschunterdrückung verwendet?",
-  "a": "Die Squelch-Schaltung."
+  "a": "Die Squelch-Schaltung.",
+  "en": "The squelch circuit."
  },
  {
   "id": "ff-69",
   "s": "090",
   "t": "Technik",
   "q": "Mit welcher Bordfunkanlage wird die Richtungsbestimmung zu einem Langwellen-Funkfeuer durchgeführt?",
-  "a": "Mit dem ADF (Automatic Direction Finder)."
+  "a": "Mit dem ADF (Automatic Direction Finder).",
+  "en": "With the ADF (Automatic Direction Finder)."
  },
  {
   "id": "ff-70",
   "s": "090",
   "t": "Technik",
   "q": "Welche Kennung hat ein ungerichtetes Funkfeuer (NDB)?",
-  "a": "Eine Morsekennung aus ein bis drei Buchstaben, meist zwei oder drei."
+  "a": "Eine Morsekennung aus ein bis drei Buchstaben, meist zwei oder drei.",
+  "en": "A Morse identification of one to three letters, usually two or three."
  },
  {
   "id": "ff-71",
   "s": "090",
   "t": "Technik",
   "q": "Welche Aufgaben haben Schwingquarze in Funkgeräten?",
-  "a": "Sie erzeugen bzw. stabilisieren präzise Frequenzen."
+  "a": "Sie erzeugen bzw. stabilisieren präzise Frequenzen.",
+  "en": "They generate or stabilise precise frequencies."
  },
  {
   "id": "ff-72",
   "s": "090",
   "t": "Technik",
   "q": "Wofür dient die automatische Verstärkungsregelung beim Sprechfunkempfänger?",
-  "a": "Zum Ausgleich unterschiedlicher Empfangsfeldstärken."
+  "a": "Zum Ausgleich unterschiedlicher Empfangsfeldstärken.",
+  "en": "To compensate for differing received signal strengths."
  },
  {
   "id": "ff-73",
   "s": "090",
   "t": "Technik",
   "q": "Welche Aufgabe hat das Antennenfilter?",
-  "a": "Es unterdrückt unerwünschte Frequenzen und Störungen."
+  "a": "Es unterdrückt unerwünschte Frequenzen und Störungen.",
+  "en": "It suppresses unwanted frequencies and interference."
  },
  {
   "id": "ff-74",
   "s": "090",
   "t": "Technik",
   "q": "Welche Sender können mit dem ADF-Empfänger empfangen werden?",
-  "a": "NDBs und andere Lang- bzw. Mittelwellensender."
+  "a": "NDBs und andere Lang- bzw. Mittelwellensender.",
+  "en": "NDBs and other long- or medium-wave transmitters."
  },
  {
   "id": "ff-75",
   "s": "090",
   "t": "Technik",
   "q": "Welchen Frequenzbereich umfasst der ADF-Empfänger?",
-  "a": "Etwa 190 kHz bis 1750 kHz."
+  "a": "Etwa 190 kHz bis 1750 kHz.",
+  "en": "About 190 kHz to 1750 kHz."
  },
  {
   "id": "ff-76",
   "s": "090",
   "t": "Technik",
   "q": "Wie wird vom ADF-Empfänger die Richtung zum Funkfeuer ermittelt?",
-  "a": "Durch Vergleich der Signale aus Richtantenne und Rundstrahlantenne."
+  "a": "Durch Vergleich der Signale aus Richtantenne und Rundstrahlantenne.",
+  "en": "By comparing the signals from the directional (loop) antenna and the omnidirectional (sense) antenna."
  },
  {
   "id": "ff-77",
   "s": "090",
   "t": "Technik",
   "q": "Was kann mit einem ADF-Empfänger mit Hilfe des BFO empfangen werden?",
-  "a": "Ungemodulierte Telegrafiesignale (CW)."
+  "a": "Ungemodulierte Telegrafiesignale (CW).",
+  "en": "Unmodulated telegraphy signals (CW)."
  },
  {
   "id": "ff-78",
   "s": "090",
   "t": "Technik",
   "q": "Welche Funkfrequenzen breiten sich quasioptisch aus?",
-  "a": "UKW- und höhere Frequenzen."
+  "a": "UKW- und höhere Frequenzen.",
+  "en": "VHF and higher frequencies."
  },
  {
   "id": "ff-79",
   "s": "090",
   "t": "Technik",
   "q": "Wovon ist die Reichweite einer UKW-Funkverbindung abhängig?",
-  "a": "Vor allem von der Antennenhöhe."
+  "a": "Vor allem von der Antennenhöhe.",
+  "en": "Mainly on antenna height."
  },
  {
   "id": "ff-80",
   "s": "090",
   "t": "Technik",
   "q": "Wovon ist die Reichweite einer UKW-Funkverbindung abhängig?",
-  "a": "Von Antennenhöhe, Gelände und Sendeleistung."
+  "a": "Von Antennenhöhe, Gelände und Sendeleistung.",
+  "en": "On antenna height, terrain and transmitting power."
  },
  {
   "id": "ff-81",
   "s": "090",
   "t": "Technik",
   "q": "Wovon ist die Reichweite eines ungerichteten Funkfeuers hauptsächlich abhängig?",
-  "a": "Von der Bodenleitfähigkeit und der Sendeleistung."
+  "a": "Von der Bodenleitfähigkeit und der Sendeleistung.",
+  "en": "On ground conductivity and transmitting power."
  },
  {
   "id": "ff-82",
   "s": "090",
   "t": "Technik",
   "q": "In welchen Frequenzbereichen treten Raum- und Bodenwellen auf?",
-  "a": "Im Lang-, Mittel- und Kurzwellenbereich."
+  "a": "Im Lang-, Mittel- und Kurzwellenbereich.",
+  "en": "In the long-, medium- and short-wave bands (LF, MF, HF)."
  },
  {
   "id": "ff-83",
   "s": "090",
   "t": "Technik",
   "q": "Welche Störungen beeinflussen die Anzeige des ADF-Empfängers?",
-  "a": "Gewitter, Küsteneffekt, Berge und Reflexionen."
+  "a": "Gewitter, Küsteneffekt, Berge und Reflexionen.",
+  "en": "Thunderstorms, coastal effect, mountains and reflections."
  },
  {
   "id": "ff-84",
   "s": "090",
   "t": "Technik",
   "q": "Was ist die Ursache, wenn die Anzeige am ADF-Empfänger pendelt?",
-  "a": "Schwankende oder gestörte Empfangsbedingungen."
+  "a": "Schwankende oder gestörte Empfangsbedingungen.",
+  "en": "Fluctuating or disturbed reception conditions."
  },
  {
   "id": "ff-85",
   "s": "090",
   "t": "Technik",
   "q": "Was ist die Störursache, wenn beim Empfang ein Pfeifen oder Heulen auftritt?",
-  "a": "Überlagerung mit einer anderen Aussendung."
+  "a": "Überlagerung mit einer anderen Aussendung.",
+  "en": "Interference from another transmission."
  },
  {
   "id": "ff-86",
   "s": "090",
   "t": "Technik",
   "q": "Welche Störungen verursachen beim Empfang ein Krachen und Prasseln?",
-  "a": "Atmosphärische Störungen, insbesondere Gewitter."
+  "a": "Atmosphärische Störungen, insbesondere Gewitter.",
+  "en": "Atmospheric interference, especially thunderstorms."
  },
  {
   "id": "ff-87",
   "s": "090",
   "t": "Technik",
   "q": "Welche Störungen können durch Sende- und Empfangsanlagen verursacht werden?",
-  "a": "Funkstörungen und gegenseitige Beeinflussungen."
+  "a": "Funkstörungen und gegenseitige Beeinflussungen.",
+  "en": "Radio interference and mutual interaction."
  },
  {
   "id": "ff-88",
   "s": "090",
   "t": "Technik",
   "q": "Wodurch kann der verzerrte Empfang von Rundfunkaussendungen im UKW-Sprechfunkgerät verursacht werden?",
-  "a": "Durch Übersteuerung des Empfängers."
+  "a": "Durch Übersteuerung des Empfängers.",
+  "en": "By overloading of the receiver."
  },
  {
   "id": "ff-89",
   "s": "090",
   "t": "Technik",
   "q": "Was versteht man unter dem „Funkwetter“?",
-  "a": "Die Ausbreitungsbedingungen elektromagnetischer Wellen in der Atmosphäre."
+  "a": "Die Ausbreitungsbedingungen elektromagnetischer Wellen in der Atmosphäre.",
+  "en": "The propagation conditions of electromagnetic waves in the atmosphere."
  },
  {
   "id": "ff-90",
   "s": "090",
   "t": "Technik",
   "q": "Welche Funkfrequenzen überbrücken große Entfernungen nach Reflexion an der Ionosphäre?",
-  "a": "Kurzwellenfrequenzen."
+  "a": "Kurzwellenfrequenzen.",
+  "en": "Short-wave (HF) frequencies."
  },
  {
   "id": "ff-91",
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich entsteht zwischen Boden- und Raumwelle eine „Tote Zone“?",
-  "a": "Im Kurzwellenbereich."
+  "a": "Im Kurzwellenbereich.",
+  "en": "In the short-wave (HF) band."
  },
  {
   "id": "ff-92",
   "s": "090",
   "t": "Technik",
   "q": "Wodurch entstehen Schwunderscheinungen?",
-  "a": "Durch Überlagerung mehrerer Ausbreitungswege."
+  "a": "Durch Überlagerung mehrerer Ausbreitungswege.",
+  "en": "By superposition of several propagation paths."
  },
  {
   "id": "ff-93",
   "s": "090",
   "t": "Technik",
   "q": "Welche Maßnahmen gibt es gegen Schwunderscheinungen?",
-  "a": "Frequenzwechsel oder Verwendung einer anderen Antenne."
+  "a": "Frequenzwechsel oder Verwendung einer anderen Antenne.",
+  "en": "Changing frequency or using a different antenna."
  },
  {
   "id": "ff-94",
   "s": "090",
   "t": "Technik",
   "q": "Warum werden Funkaussendungen bezeichnet?",
-  "a": "Zur eindeutigen Identifizierung der Aussendung."
+  "a": "Zur eindeutigen Identifizierung der Aussendung.",
+  "en": "To identify the transmission unambiguously."
  },
  {
   "id": "ff-95",
   "s": "090",
   "t": "Technik",
   "q": "Welche Sendeart wird im UKW-Sprechfunk verwendet?",
-  "a": "Amplitudenmodulation (A3E)."
+  "a": "Amplitudenmodulation (A3E).",
+  "en": "Amplitude modulation (A3E)."
  },
  {
   "id": "ff-96",
   "s": "090",
   "t": "Technik",
   "q": "Wie wird die Sendeleistung von UKW-Sprechfunkanlagen angegeben?",
-  "a": "In Watt."
+  "a": "In Watt.",
+  "en": "In watts."
  },
  {
   "id": "ff-97",
   "s": "090",
   "t": "Technik",
   "q": "Welche Sendearten werden beim ungerichteten Funkfeuer (NDB) verwendet?",
-  "a": "A1A und A2A."
+  "a": "A1A und A2A.",
+  "en": "A1A and A2A."
  },
  {
   "id": "ff-98",
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich wird der UKW-Sprechfunkverkehr abgewickelt?",
-  "a": "118 bis 137 MHz."
+  "a": "118 bis 137 MHz.",
+  "en": "118 to 137 MHz."
  },
  {
   "id": "ff-99",
   "s": "090",
   "t": "Technik",
   "q": "Welcher Kanalabstand wird im UKW-Sprechfunkdienst verwendet?",
-  "a": "8,33 kHz."
+  "a": "8,33 kHz.",
+  "en": "8.33 kHz."
  },
  {
   "id": "ff-100",
   "s": "090",
   "t": "Technik",
   "q": "Was versteht man unter Modulation?",
-  "a": "Das Aufprägen von Informationen auf eine Trägerwelle."
+  "a": "Das Aufprägen von Informationen auf eine Trägerwelle.",
+  "en": "Impressing information onto a carrier wave."
  },
  {
   "id": "ff-101",
   "s": "090",
   "t": "Technik",
   "q": "Was versteht man unter dem Modulationsgrad?",
-  "a": "Das Maß der Stärke der Modulation."
+  "a": "Das Maß der Stärke der Modulation.",
+  "en": "The measure of the depth of modulation."
  },
  {
   "id": "ff-102",
   "s": "090",
   "t": "Technik",
   "q": "Was versteht man unter Frequenztoleranz?",
-  "a": "Die zulässige Abweichung von der Sollfrequenz."
+  "a": "Die zulässige Abweichung von der Sollfrequenz.",
+  "en": "The permissible deviation from the assigned frequency."
  },
  {
   "id": "ff-103",
   "s": "090",
   "t": "Technik",
   "q": "Was könnte die Ursache sein, wenn eine Aussendung auch auf anderen Frequenzen hörbar ist?",
-  "a": "Mangelhafte Senderabstimmung oder Oberwellenaussendungen."
+  "a": "Mangelhafte Senderabstimmung oder Oberwellenaussendungen.",
+  "en": "Faulty transmitter tuning or harmonic emissions."
  },
  {
   "id": "ff-104",
   "s": "090",
   "t": "Technik",
   "q": "Was versteht man unter einer schädlichen Störung?",
-  "a": "Eine Störung, die einen Funkdienst ernsthaft beeinträchtigt."
+  "a": "Eine Störung, die einen Funkdienst ernsthaft beeinträchtigt.",
+  "en": "Interference which seriously degrades a radio service."
  },
  {
   "id": "ff-105",
   "s": "090",
   "t": "Technik",
   "q": "Was versteht man unter einer Einseitenbandaussendung?",
-  "a": "Eine Aussendung mit nur einem Seitenband."
+  "a": "Eine Aussendung mit nur einem Seitenband.",
+  "en": "A transmission using only one sideband."
  },
  {
   "id": "ff-106",
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich werden im Flugfunkdienst hauptsächlich Einseitenbandaussendungen verwendet?",
-  "a": "Im Kurzwellenbereich (HF)."
+  "a": "Im Kurzwellenbereich (HF).",
+  "en": "In the short-wave (HF) band."
  },
  {
   "id": "ff-107",
   "s": "090",
   "t": "Technik",
   "q": "Welche Art der Einseitenbandaussendung wird im KW-Flugfunkdienst vorwiegend verwendet?",
-  "a": "J3E (USB)."
+  "a": "J3E (USB).",
+  "en": "J3E (USB)."
  },
  {
   "id": "ff-108",
   "s": "090",
   "t": "Technik",
   "q": "Welche Sendeart wird bei Radaranlagen verwendet?",
-  "a": "Impulsaussendung."
+  "a": "Impulsaussendung.",
+  "en": "Pulse emission."
  },
  {
   "id": "ff-109",
   "s": "090",
   "t": "Technik",
   "q": "Was kann mit Hilfe der Funknavigation ermittelt werden?",
-  "a": "Richtung, Position und Entfernung."
+  "a": "Richtung, Position und Entfernung.",
+  "en": "Direction, position and distance."
  },
  {
   "id": "ff-110",
   "s": "090",
   "t": "Technik",
   "q": "Welchen Frequenzbereich umfasst die VOR-Bordanlage?",
-  "a": "108,00 bis 117,95 MHz."
+  "a": "108,00 bis 117,95 MHz.",
+  "en": "108.00 to 117.95 MHz."
  },
  {
   "id": "ff-111",
   "s": "090",
   "t": "Technik",
   "q": "Was kann mit der VOR-Bordanlage empfangen oder ermittelt werden?",
-  "a": "Die Peilung bzw. Radial zur VOR-Station."
+  "a": "Die Peilung bzw. Radial zur VOR-Station.",
+  "en": "The bearing or radial to the VOR station."
  },
  {
   "id": "ff-112",
   "s": "090",
   "t": "Technik",
   "q": "Wodurch kann die Anzeige der VOR-Bordanlage beeinflusst werden?",
-  "a": "Abschattungen und Reflexionen."
+  "a": "Abschattungen und Reflexionen.",
+  "en": "Shadowing and reflections."
  },
  {
   "id": "ff-113",
   "s": "090",
   "t": "Technik",
   "q": "Welche Kennung sendet die VOR-Bodenanlage aus?",
-  "a": "Eine Morsekennung mit drei Buchstaben."
+  "a": "Eine Morsekennung mit drei Buchstaben.",
+  "en": "A three-letter Morse identification."
  },
  {
   "id": "ff-114",
   "s": "090",
   "t": "Technik",
   "q": "Wann wechselt die Anzeige von TO auf FROM?",
-  "a": "Beim Überfliegen der Station."
+  "a": "Beim Überfliegen der Station.",
+  "en": "When passing over the station."
  },
  {
   "id": "ff-115",
   "s": "090",
   "t": "Technik",
   "q": "Was wird beim Überflug der VOR-Bodenanlage angezeigt?",
-  "a": "Unsichere bzw. wechselnde Anzeige."
+  "a": "Unsichere bzw. wechselnde Anzeige.",
+  "en": "An unreliable or fluctuating indication."
  },
  {
   "id": "ff-116",
   "s": "090",
   "t": "Technik",
   "q": "Was ist der „Cone of Silence“?",
-  "a": "Der Empfangsbereich senkrecht über einer VOR-Station mit unzuverlässiger Anzeige."
+  "a": "Der Empfangsbereich senkrecht über einer VOR-Station mit unzuverlässiger Anzeige.",
+  "en": "The area vertically above a VOR station where the indication is unreliable."
  },
  {
   "id": "ff-117",
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich werden ILS-Anlagen betrieben?",
-  "a": "Landekurs: 108,10 bis 111,95 MHz; Gleitweg: 329 bis 335 MHz."
+  "a": "Landekurs: 108,10 bis 111,95 MHz; Gleitweg: 329 bis 335 MHz.",
+  "en": "Localizer: 108.10 to 111.95 MHz; glide path: 329 to 335 MHz."
  },
  {
   "id": "ff-118",
   "s": "090",
   "t": "Technik",
   "q": "Welche Informationen liefert das Instrumentenlandesystem?",
-  "a": "Seiten- und Höhenführung zum Aufsetzen."
+  "a": "Seiten- und Höhenführung zum Aufsetzen.",
+  "en": "Lateral and vertical guidance to touchdown."
  },
  {
   "id": "ff-119",
   "s": "090",
   "t": "Technik",
   "q": "Welche Kennung sendet der ILS-Landekurssender regelmäßig aus?",
-  "a": "Eine Morsekennung mit drei Buchstaben, beginnend mit „I“."
+  "a": "Eine Morsekennung mit drei Buchstaben, beginnend mit „I“.",
+  "en": "A three-letter Morse identification beginning with “I”."
  },
  {
   "id": "ff-120",
   "s": "090",
   "t": "Technik",
   "q": "Was wird mit dem Kreuzzeiger-Instrument angezeigt?",
-  "a": "Abweichungen vom Landekurs und Gleitweg."
+  "a": "Abweichungen vom Landekurs und Gleitweg.",
+  "en": "Deviations from the localizer and glide path."
  },
  {
   "id": "ff-121",
   "s": "090",
   "t": "Technik",
   "q": "Auf welcher Frequenz werden Markierungsfunkfeuer betrieben?",
-  "a": "75 MHz."
+  "a": "75 MHz.",
+  "en": "75 MHz."
  },
  {
   "id": "ff-122",
   "s": "090",
   "t": "Technik",
   "q": "Was wird mit Markierungsfunkfeuern gekennzeichnet?",
-  "a": "Bestimmte Punkte im Anflugverfahren."
+  "a": "Bestimmte Punkte im Anflugverfahren.",
+  "en": "Specific points in the approach procedure."
  },
  {
   "id": "ff-123",
   "s": "090",
   "t": "Technik",
   "q": "Was wird von der Marker-Bordanlage angezeigt?",
-  "a": "Das Überfliegen eines Markers."
+  "a": "Das Überfliegen eines Markers.",
+  "en": "Passing over a marker."
  },
  {
   "id": "ff-124",
   "s": "090",
   "t": "Technik",
   "q": "In welchem Frequenzbereich werden DME betrieben?",
-  "a": "960 bis 1215 MHz."
+  "a": "960 bis 1215 MHz.",
+  "en": "960 to 1215 MHz."
  },
  {
   "id": "ff-125",
   "s": "090",
   "t": "Technik",
   "q": "Welche Information wird vom DME geliefert?",
-  "a": "Schrägentfernung zur Bodenstation."
+  "a": "Schrägentfernung zur Bodenstation.",
+  "en": "Slant range to the ground station."
  },
  {
   "id": "ff-126",
   "s": "090",
   "t": "Technik",
   "q": "Wann ist eine DME-Anzeige brauchbar?",
-  "a": "Wenn eine direkte Funkverbindung zur Station besteht."
+  "a": "Wenn eine direkte Funkverbindung zur Station besteht.",
+  "en": "When there is a direct radio line of sight to the station."
  },
  {
   "id": "ff-127",
   "s": "090",
   "t": "Technik",
   "q": "Welche Aufgaben haben Radaranlagen?",
-  "a": "Ortung und Überwachung von Luftfahrzeugen."
+  "a": "Ortung und Überwachung von Luftfahrzeugen.",
+  "en": "Detection and monitoring of aircraft."
  },
  {
   "id": "ff-128",
   "s": "090",
   "t": "Technik",
   "q": "Welche Vorteile haben Primärradaranlagen (SRE)?",
-  "a": "Sie benötigen keinen Transponder an Bord."
+  "a": "Sie benötigen keinen Transponder an Bord.",
+  "en": "They require no transponder on board."
  },
  {
   "id": "ff-129",
   "s": "090",
   "t": "Technik",
   "q": "Welche Vorteile haben Sekundärradaranlagen (SSR)?",
-  "a": "Zusätzlich Identifikation und Höheninformation."
+  "a": "Zusätzlich Identifikation und Höheninformation.",
+  "en": "Additionally identification and altitude information."
  },
  {
   "id": "ff-130",
   "s": "090",
   "t": "Technik",
   "q": "Wodurch wird eine Aussendung des SSR-Transponders ausgelöst?",
-  "a": "Durch eine Abfrage des Bodenradars."
+  "a": "Durch eine Abfrage des Bodenradars.",
+  "en": "By an interrogation from the ground radar."
  },
  {
   "id": "ff-131",
   "s": "090",
   "t": "Technik",
   "q": "Was wird durch das Aufleuchten der REPLY-Lampe angezeigt?",
-  "a": "Dass der Transponder auf eine Radarabfrage antwortet."
+  "a": "Dass der Transponder auf eine Radarabfrage antwortet.",
+  "en": "That the transponder is replying to a radar interrogation."
  },
  {
   "id": "ff-132",
   "s": "090",
   "t": "Technik",
   "q": "Welche Aussendungen werden von VHF-Peilanlagen erfasst?",
-  "a": "UKW-Sprechfunkaussendungen von Luftfahrzeugen."
+  "a": "UKW-Sprechfunkaussendungen von Luftfahrzeugen.",
+  "en": "VHF radiotelephony transmissions from aircraft."
  },
  {
   "id": "ff-133",
   "s": "090",
   "t": "Technik",
   "q": "Welche Aufgabe hat der VHF-Peiler?",
-  "a": "Ermittlung der Richtung einer UKW-Aussendung."
+  "a": "Ermittlung der Richtung einer UKW-Aussendung.",
+  "en": "Determining the direction of a VHF transmission."
  },
  {
   "id": "ff-134",
   "s": "090",
   "t": "Technik",
   "q": "Welche Aufgabe hat der Funkhöhenmesser?",
-  "a": "Messung der tatsächlichen Höhe über Grund."
+  "a": "Messung der tatsächlichen Höhe über Grund.",
+  "en": "Measuring the actual height above ground."
  },
  {
   "id": "ff-135",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Was ist ein SNOWTAM?",
-  "a": "Eine besondere NOTAM-Meldung über das Vorhandensein oder die Beseitigung von Schnee, Eis oder Schneematsch auf Bewegungsflächen eines Flugplatzes."
+  "a": "Eine besondere NOTAM-Meldung über das Vorhandensein oder die Beseitigung von Schnee, Eis oder Schneematsch auf Bewegungsflächen eines Flugplatzes.",
+  "en": "A special NOTAM reporting the presence or removal of snow, ice or slush on the movement area of an aerodrome."
  },
  {
   "id": "ff-136",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Was wird bei einer Funkpeilung ermittelt?",
-  "a": "Die Richtung einer Funkstelle."
+  "a": "Die Richtung einer Funkstelle.",
+  "en": "The direction of a radio station."
  },
  {
   "id": "ff-137",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welche Sprachen sind im Normalfall im Funksprechverkehr für Flugsicherungszwecke anzuwenden?",
-  "a": "Deutsch oder Englisch."
+  "a": "Deutsch oder Englisch.",
+  "en": "German or English."
  },
  {
   "id": "ff-138",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Woraus ist die Ortskennung eines österreichischen Flughafens ersichtlich?",
-  "a": "Aus der AIP Österreich."
+  "a": "Aus der AIP Österreich.",
+  "en": "From the AIP Austria."
  },
  {
   "id": "ff-139",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Eine Positionsmeldung gehört zum Begriff",
-  "a": "Flugsicherheitsmeldung."
+  "a": "Flugsicherheitsmeldung.",
+  "en": "Flight safety message."
  },
  {
   "id": "ff-140",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Eine Meldung über Betrieb oder Wartung von Einrichtungen, die für die Sicherheit oder Regelmäßigkeit des Flugbetriebes wichtig sind, gehört zum Begriff",
-  "a": "Flugbetriebsmeldung."
+  "a": "Flugbetriebsmeldung.",
+  "en": "Flight regularity message."
  },
  {
   "id": "ff-141",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welche Vorrangfolge ist richtig?",
-  "a": "Notverkehr, Dringlichkeitsverkehr, Peilverkehr, Flugsicherheitsmeldungen, sonstiger Verkehr."
+  "a": "Notverkehr, Dringlichkeitsverkehr, Peilverkehr, Flugsicherheitsmeldungen, sonstiger Verkehr.",
+  "en": "Distress traffic, urgency traffic, direction-finding communications, flight safety messages, other traffic."
  },
  {
   "id": "ff-142",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wo können Sie als Pilot in NOTAMs Einsicht nehmen?",
-  "a": "Beim AIS bzw. über die Flugvorbereitungsunterlagen."
+  "a": "Beim AIS bzw. über die Flugvorbereitungsunterlagen.",
+  "en": "At the AIS or in the pre-flight information documents."
  },
  {
   "id": "ff-143",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welche Sprache ist bei österreichischen Flugplatzkontrollstellen zulässig?",
-  "a": "Deutsch und Englisch."
+  "a": "Deutsch und Englisch.",
+  "en": "German and English."
  },
  {
   "id": "ff-144",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Bei Empfängerausfall muss der Pilot",
-  "a": "Den Flug unter Beachtung der Sichtzeichen und geltenden Verfahren fortsetzen."
+  "a": "Den Flug unter Beachtung der Sichtzeichen und geltenden Verfahren fortsetzen.",
+  "en": "Continue the flight observing visual signals and applicable procedures."
  },
  {
   "id": "ff-145",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "VFR-Anflug auf kontrollierten Flugplatz, Funkausfall vor Freigabe zum Einflug in die CTR. Was tun?",
-  "a": "Nicht in die CTR einfliegen und außerhalb der CTR bleiben."
+  "a": "Nicht in die CTR einfliegen und außerhalb der CTR bleiben.",
+  "en": "Do not enter the CTR and remain outside it."
  },
  {
   "id": "ff-146",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Der SSR-Code für Funkausfall lautet",
-  "a": "7600"
+  "a": "7600",
+  "en": "7600"
  },
  {
   "id": "ff-147",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Der SSR-Code für Notzustand lautet",
-  "a": "7700"
+  "a": "7700",
+  "en": "7700"
  },
  {
   "id": "ff-148",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Der SSR-Code für Entführung lautet",
-  "a": "7500"
+  "a": "7500",
+  "en": "7500"
  },
  {
   "id": "ff-149",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welchen SSR-Code können Sie nicht rasten?",
-  "a": "0000"
+  "a": "0000",
+  "en": "0000"
  },
  {
   "id": "ff-150",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "VFR-Flug ohne Codezuweisung",
-  "a": "Transpondercode 7000"
+  "a": "Transpondercode 7000",
+  "en": "Transponder code 7000"
  },
  {
   "id": "ff-151",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die ersten Meldungsteile einer Positionsmeldung lauten",
-  "a": "Positionsbezeichnung, Zeit, Flughöhe."
+  "a": "Positionsbezeichnung, Zeit, Flughöhe.",
+  "en": "Position, time, level."
  },
  {
   "id": "ff-152",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Positionen sind bei Sichtflügen anzugeben",
-  "a": "Durch markante geografische Punkte oder Meldepunkte."
+  "a": "Durch markante geografische Punkte oder Meldepunkte.",
+  "en": "By prominent geographical points or reporting points."
  },
  {
   "id": "ff-153",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Nachstehende volle Rufzeichen österreichischer Luftfahrzeuge sind möglich",
-  "a": "OE-ABC, OE-DXY usw."
+  "a": "OE-ABC, OE-DXY usw.",
+  "en": "OE-ABC, OE-DXY etc."
  },
  {
   "id": "ff-154",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Nachstehende abgekürzte Rufzeichen österreichischer Luftfahrzeuge sind möglich",
-  "a": "O-BC, O-XY usw. (nach Freigabe durch die Bodenstelle)."
+  "a": "O-BC, O-XY usw. (nach Freigabe durch die Bodenstelle).",
+  "en": "O-BC, O-XY etc. (after the aeronautical station has used it)."
  },
  {
   "id": "ff-155",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Darf beim Erstanruf ein abgekürztes Rufzeichen verwendet werden?",
-  "a": "Nein."
+  "a": "Nein.",
+  "en": "No."
  },
  {
   "id": "ff-156",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Richtige Rufzeichen für Bodenfunkstellen",
-  "a": "Beispielsweise Wien Tower, Graz Tower, Wien Information usw."
+  "a": "Beispielsweise Wien Tower, Graz Tower, Wien Information usw.",
+  "en": "For example Wien Tower, Graz Tower, Wien Information etc."
  },
  {
   "id": "ff-157",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die ersten drei Meldungsteile eines Funktests lauten",
-  "a": "Angerufene Stelle, eigenes Rufzeichen, „Funktest“."
+  "a": "Angerufene Stelle, eigenes Rufzeichen, „Funktest“.",
+  "en": "Station called, own call sign, “RADIO CHECK”."
  },
  {
   "id": "ff-158",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Was bedeuten die Verständlichkeitsziffern?",
-  "a": "1 = unverständlich bis 5 = vollkommen verständlich."
+  "a": "1 = unverständlich bis 5 = vollkommen verständlich.",
+  "en": "Readability: 1 = unreadable to 5 = perfectly readable."
  },
  {
   "id": "ff-159",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie werden „unverständlich“ und „verständlich“ in Ziffern ausgedrückt?",
-  "a": "1 und 5."
+  "a": "1 und 5.",
+  "en": "1 and 5."
  },
  {
   "id": "ff-160",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die Zahl 9615 wird ausgesprochen als",
-  "a": "„Neun sechs eins fünf“."
+  "a": "„Neun sechs eins fünf“.",
+  "en": "“NINE SIX ONE FIVE” (pronounced NIN-er SIX WUN FIFE)."
  },
  {
   "id": "ff-161",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die Zahl 200,15 wird ausgesprochen als",
-  "a": "„Zwo Null Null Dezimal Eins Fünf“."
+  "a": "„Zwo Null Null Dezimal Eins Fünf“.",
+  "en": "“TWO ZERO ZERO DECIMAL ONE FIVE”."
  },
  {
   "id": "ff-162",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die Frequenz 132,050 wird ausgesprochen als",
-  "a": "„Eins Drei Zwei Dezimal Null Fünf Null“."
+  "a": "„Eins Drei Zwei Dezimal Null Fünf Null“.",
+  "en": "“ONE THREE TWO DECIMAL ZERO FIVE ZERO”."
  },
  {
   "id": "ff-163",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Empfangsbestätigung bei Blindübermittlung und Senderausfall?",
-  "a": "„Quittieren durch Zeichen“."
+  "a": "„Quittieren durch Zeichen“.",
+  "en": "“ACKNOWLEDGE” (by signals)."
  },
  {
   "id": "ff-164",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Tower fragt, ob Sie abflugbereit sind.",
-  "a": "„Bereit“."
+  "a": "„Bereit“.",
+  "en": "“READY”."
  },
  {
   "id": "ff-165",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Correct und Negative bedeuten",
-  "a": "„Richtig“ und „Nein“."
+  "a": "„Richtig“ und „Nein“.",
+  "en": "“CORRECT” and “NEGATIVE”."
  },
  {
   "id": "ff-166",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Genehmigung einer Rechtskurve nach dem Start",
-  "a": "„Genehmigt“."
+  "a": "„Genehmigt“.",
+  "en": "“APPROVED”."
  },
  {
   "id": "ff-167",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Übermittelte Meldung aufheben",
-  "a": "„Ignorieren Sie“ (DISREGARD)."
+  "a": "„Ignorieren Sie“ (DISREGARD).",
+  "en": "“DISREGARD”."
  },
  {
   "id": "ff-168",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Widerruf einer Freigabe",
-  "a": "„Aufgehoben“ (CANCEL)."
+  "a": "„Aufgehoben“ (CANCEL).",
+  "en": "“CANCEL”."
  },
  {
   "id": "ff-169",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Rechtskurve bestätigen lassen",
-  "a": "„Bestätigen Rechtskurve nach dem Abheben“."
+  "a": "„Bestätigen Rechtskurve nach dem Abheben“.",
+  "en": "“CONFIRM RIGHT TURN AFTER DEPARTURE”."
  },
  {
   "id": "ff-170",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Was ist zur Gänze zurückzulesen?",
-  "a": "Freigaben, Start- und Landeanweisungen, Pisten, Höhen, QNH, SSR-Codes und sicherheitsrelevante Anweisungen."
+  "a": "Freigaben, Start- und Landeanweisungen, Pisten, Höhen, QNH, SSR-Codes und sicherheitsrelevante Anweisungen.",
+  "en": "Clearances, take-off and landing instructions, runways, altitudes, QNH, SSR codes and safety-related instructions."
  },
  {
   "id": "ff-171",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Berichtigungen haben wie folgt zu geschehen",
-  "a": "Mit dem Verfahrenswort „Berichtigung“."
+  "a": "Mit dem Verfahrenswort „Berichtigung“.",
+  "en": "With the word “CORRECTION”."
  },
  {
   "id": "ff-172",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Nur zweite Hälfte einer Meldung verstanden",
-  "a": "„Wiederholen Sie alles vor …“"
+  "a": "„Wiederholen Sie alles vor …“",
+  "en": "“SAY AGAIN ALL BEFORE …”"
  },
  {
   "id": "ff-173",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Fehler in einer Wiederholung festgestellt",
-  "a": "„Negativ, ich wiederhole ...“."
+  "a": "„Negativ, ich wiederhole ...“.",
+  "en": "“NEGATIVE, I SAY AGAIN …”"
  },
  {
   "id": "ff-174",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "QNH wiederholen lassen",
-  "a": "„Wiederholen QNH“."
+  "a": "„Wiederholen QNH“.",
+  "en": "“SAY AGAIN QNH”."
  },
  {
   "id": "ff-175",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Zusammenhängenden Teil wiederholen lassen",
-  "a": "„Wiederholen alles zwischen ... und ...“."
+  "a": "„Wiederholen alles zwischen ... und ...“.",
+  "en": "“SAY AGAIN ALL BETWEEN … AND …”."
  },
  {
   "id": "ff-176",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Einflugfreigabe in die Kontrollzone",
-  "a": "„Einflug in die Kontrollzone genehmigt“."
+  "a": "„Einflug in die Kontrollzone genehmigt“.",
+  "en": "“CLEARED TO ENTER CONTROL ZONE”."
  },
  {
   "id": "ff-177",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Vollständig bedeckt / Wolkendecke geschlossen bedeutet",
-  "a": "8 Oktas."
+  "a": "8 Oktas.",
+  "en": "8 oktas (“OVERCAST”)."
  },
  {
   "id": "ff-178",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Mittel bewölkt bedeutet",
-  "a": "5 bis 7 Oktas."
+  "a": "5 bis 7 Oktas.",
+  "en": "5 to 7 oktas (“BROKEN”)."
  },
  {
   "id": "ff-179",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wolkenhöhe bezieht sich auf",
-  "a": "Flugplatzniveau (AGL)."
+  "a": "Flugplatzniveau (AGL).",
+  "en": "Aerodrome level (AGL)."
  },
  {
   "id": "ff-180",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie werden Uhrzeiten übermittelt?",
-  "a": "In UTC."
+  "a": "In UTC.",
+  "en": "In UTC."
  },
  {
   "id": "ff-181",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Was wird buchstabiert?",
-  "a": "Rufzeichen, Kennungen und Angaben, die missverstanden werden könnten."
+  "a": "Rufzeichen, Kennungen und Angaben, die missverstanden werden könnten.",
+  "en": "Call signs, identifiers and items which could be misunderstood."
  },
  {
   "id": "ff-182",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wer hat Anspruch auf Fluginformationsdienst?",
-  "a": "Jeder Luftverkehrsteilnehmer."
+  "a": "Jeder Luftverkehrsteilnehmer.",
+  "en": "Every airspace user."
  },
  {
   "id": "ff-183",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Worauf hat ein Sichtflug keinen Anspruch?",
-  "a": "Auf Flugverkehrskontrolle."
+  "a": "Auf Flugverkehrskontrolle.",
+  "en": "Air traffic control service."
  },
  {
   "id": "ff-184",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wann darf Hörbereitschaft unterbrochen werden?",
-  "a": "Nur mit Zustimmung der zuständigen Funkstelle."
+  "a": "Nur mit Zustimmung der zuständigen Funkstelle.",
+  "en": "Only with the approval of the responsible station."
  },
  {
   "id": "ff-185",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie wird die Frequenz von FIC verlassen?",
-  "a": "Mit Abmeldung."
+  "a": "Mit Abmeldung.",
+  "en": "By signing off (reporting that you are leaving the frequency)."
  },
  {
   "id": "ff-186",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Mindestanforderung für Radarunterstützung?",
-  "a": "Betriebsbereiter Transponder."
+  "a": "Betriebsbereiter Transponder.",
+  "en": "A serviceable transponder."
  },
  {
   "id": "ff-187",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welche Angabe zuerst?",
-  "a": "Die aktuelle Position."
+  "a": "Die aktuelle Position.",
+  "en": "The present position."
  },
  {
   "id": "ff-188",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Darf vor dem Abflug auf einem kontrollierten Flugplatz ein Flugplan per Funk aufgegeben werden?",
-  "a": "Nein."
+  "a": "Nein.",
+  "en": "No."
  },
  {
   "id": "ff-189",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Darf ein Pilot seinen Flugplan im Sprechfunkweg an FIC übermitteln?",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-190",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Beginn einer Flugplanaufgabe über Funk?",
-  "a": "„Ich habe einen Flugplan“."
+  "a": "„Ich habe einen Flugplan“.",
+  "en": "“I HAVE A FLIGHT PLAN”."
  },
  {
   "id": "ff-191",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Auf welcher Frequenz wird normalerweise eine Notmeldung abgesetzt, wenn Verbindung mit einer Bodenstelle besteht?",
-  "a": "Auf der gerade benutzten Frequenz."
+  "a": "Auf der gerade benutzten Frequenz.",
+  "en": "On the frequency currently in use."
  },
  {
   "id": "ff-192",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Mit welcher Phrase wird eine Notmeldung eingeleitet?",
-  "a": "MAYDAY, MAYDAY, MAYDAY."
+  "a": "MAYDAY, MAYDAY, MAYDAY.",
+  "en": "MAYDAY, MAYDAY, MAYDAY."
  },
  {
   "id": "ff-193",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Die UKW-Notfrequenz lautet",
-  "a": "121,500 MHz."
+  "a": "121,500 MHz.",
+  "en": "121.500 MHz."
  },
  {
   "id": "ff-194",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wie lautet das Dringlichkeitszeichen?",
-  "a": "PAN PAN, PAN PAN, PAN PAN."
+  "a": "PAN PAN, PAN PAN, PAN PAN.",
+  "en": "PAN PAN, PAN PAN, PAN PAN."
  },
  {
   "id": "ff-195",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "QDR bedeutet",
-  "a": "Missweisende Peilung von der Station."
+  "a": "Missweisende Peilung von der Station.",
+  "en": "Magnetic bearing from the station."
  },
  {
   "id": "ff-196",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "QDM bedeutet",
-  "a": "Missweisender Steuerkurs zur Station (bei Windstille)."
+  "a": "Missweisender Steuerkurs zur Station (bei Windstille).",
+  "en": "Magnetic heading to the station (in still air)."
  },
  {
   "id": "ff-197",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "QTE 160°, Peilklasse B bedeutet",
-  "a": "Rechtweisende Peilung 160° mit Genauigkeit der Klasse B."
+  "a": "Rechtweisende Peilung 160° mit Genauigkeit der Klasse B.",
+  "en": "True bearing 160° from the station with class B accuracy."
  },
  {
   "id": "ff-198",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "QDM 270°, Peilklasse A bedeutet",
-  "a": "Missweisender Steuerkurs 270° zur Station (bei Windstille) mit Genauigkeit der Klasse A."
+  "a": "Missweisender Steuerkurs 270° zur Station (bei Windstille) mit Genauigkeit der Klasse A.",
+  "en": "Magnetic heading 270° to the station (in still air) with class A accuracy."
  },
  {
   "id": "ff-199",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Welche Peilwerte unterscheiden sich immer um 180°?",
-  "a": "QDM und QDR."
+  "a": "QDM und QDR.",
+  "en": "QDM and QDR."
  },
  {
   "id": "ff-200",
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "QDM springt plötzlich um etwa 180°",
-  "a": "Sie haben die Peilstation überflogen."
+  "a": "Sie haben die Peilstation überflogen.",
+  "en": "You have passed over the direction-finding station."
  },
  {
   "id": "ff-201",
   "s": "090",
   "t": "EFZ",
   "q": "Welche Aufgaben hat die Flugverkehrsdienststelle mit dem Rufzeichen DELIVERY?",
-  "a": "Erteilung von Streckenfreigaben und flugbetrieblichen Informationen vor dem Rollen."
+  "a": "Erteilung von Streckenfreigaben und flugbetrieblichen Informationen vor dem Rollen.",
+  "en": "Issuing en-route clearances and operational information before taxiing."
  },
  {
   "id": "ff-202",
   "s": "090",
   "t": "EFZ",
   "q": "Welche Aufgaben hat die Flugverkehrskontrollstelle mit dem Namen ARRIVAL?",
-  "a": "Anflugkontrolle und Staffelung ankommender Luftfahrzeuge."
+  "a": "Anflugkontrolle und Staffelung ankommender Luftfahrzeuge.",
+  "en": "Approach control and separation of arriving aircraft."
  },
  {
   "id": "ff-203",
   "s": "090",
   "t": "EFZ",
   "q": "Welche Aufgaben hat die Flugverkehrskontrollstelle mit dem Namen DEPARTURE?",
-  "a": "Abflugkontrolle und Staffelung abfliegender Luftfahrzeuge."
+  "a": "Abflugkontrolle und Staffelung abfliegender Luftfahrzeuge.",
+  "en": "Departure control and separation of departing aircraft."
  },
  {
   "id": "ff-204",
   "s": "090",
   "t": "EFZ",
   "q": "Was bedeutet ATIS?",
-  "a": "Automatic Terminal Information Service."
+  "a": "Automatic Terminal Information Service.",
+  "en": "Automatic Terminal Information Service."
  },
  {
   "id": "ff-205",
   "s": "090",
   "t": "EFZ",
   "q": "Wie bestätigen Sie den Empfang von ATIS?",
-  "a": "Durch Angabe des Kennbuchstabens der empfangenen ATIS-Information."
+  "a": "Durch Angabe des Kennbuchstabens der empfangenen ATIS-Information.",
+  "en": "By stating the code letter of the ATIS information received."
  },
  {
   "id": "ff-206",
   "s": "090",
   "t": "EFZ",
   "q": "Was beinhaltet ATIS?",
-  "a": "Wetterinformationen, aktive Piste, Betriebsinformationen und sonstige wichtige Hinweise."
+  "a": "Wetterinformationen, aktive Piste, Betriebsinformationen und sonstige wichtige Hinweise.",
+  "en": "Weather information, runway in use, operational information and other important notices."
  },
  {
   "id": "ff-207",
   "s": "090",
   "t": "EFZ",
   "q": "Wo hören Sie bei einem Abflug ATIS ab?",
-  "a": "Auf der veröffentlichten ATIS-Frequenz des Flugplatzes vor dem Erstkontakt mit ATC."
+  "a": "Auf der veröffentlichten ATIS-Frequenz des Flugplatzes vor dem Erstkontakt mit ATC.",
+  "en": "On the published ATIS frequency of the aerodrome, before initial contact with ATC."
  },
  {
   "id": "ff-208",
   "s": "090",
   "t": "EFZ",
   "q": "Sie haben Senderausfall und erhalten die Landefreigabe als Blindübermittlung bei Tag. Mit welcher Verfahrenssprechgruppe wird der Tower eine Empfangsbestätigung verlangen?",
-  "a": "„Quittieren durch Zeichen“."
+  "a": "„Quittieren durch Zeichen“.",
+  "en": "“ACKNOWLEDGE” (by signals)."
  },
  {
   "id": "ff-209",
   "s": "090",
   "t": "EFZ",
   "q": "Tower fragt, ob Sie abflugbereit sind. Sie sind es. Mit welchem Verfahrenswort antworten Sie?",
-  "a": "„Bereit“."
+  "a": "„Bereit“.",
+  "en": "“READY”."
  },
  {
   "id": "ff-210",
   "s": "090",
   "t": "EFZ",
   "q": "Die Verfahrenswörter CORRECT und NEGATIVE bedeuten:",
-  "a": "„Richtig“ und „Nein“."
+  "a": "„Richtig“ und „Nein“.",
+  "en": "“CORRECT” and “NEGATIVE”."
  },
  {
   "id": "ff-211",
   "s": "090",
   "t": "EFZ",
   "q": "Sie verlangen von Tower eine Rechtskurve nach dem Abheben. Mit welchem Verfahrenswort wird Tower dies genehmigen?",
-  "a": "„Genehmigt“."
+  "a": "„Genehmigt“.",
+  "en": "“APPROVED”."
  },
  {
   "id": "ff-212",
   "s": "090",
   "t": "EFZ",
   "q": "Sie wollen eine übermittelte Meldung aufheben. Mit welchen Verfahrenswörtern tun Sie dies?",
-  "a": "„Ignorieren Sie“ (DISREGARD). Berichtigung (CORRECTION) nur, wenn ein Fehler durch die richtige Angabe ersetzt wird."
+  "a": "„Ignorieren Sie“ (DISREGARD). Berichtigung (CORRECTION) nur, wenn ein Fehler durch die richtige Angabe ersetzt wird.",
+  "en": "“DISREGARD”. “CORRECTION” only when an error is replaced by the correct version."
  },
  {
   "id": "ff-213",
   "s": "090",
   "t": "EFZ",
   "q": "Tower will eine Freigabe widerrufen. Welche Sprechgruppe soll verwendet werden?",
-  "a": "„Aufgehoben“ (CANCEL)."
+  "a": "„Aufgehoben“ (CANCEL).",
+  "en": "“CANCEL”."
  },
  {
   "id": "ff-214",
   "s": "090",
   "t": "EFZ",
   "q": "Sie erwarten eine Linkskurve nach dem Abheben, werden aber zu einer Rechtskurve angewiesen. Mit welcher Sprechgruppe können Sie die Rechtskurve bestätigen lassen?",
-  "a": "„Bestätigen Rechtskurve nach dem Abheben“."
+  "a": "„Bestätigen Rechtskurve nach dem Abheben“.",
+  "en": "“CONFIRM RIGHT TURN AFTER DEPARTURE”."
  },
  {
   "id": "ff-215",
   "s": "090",
   "t": "EFZ",
   "q": "Wie lauten die richtigen Verfahrenswörter für „Ja“ und „Nein“?",
-  "a": "„Ja“ = Affirm, „Nein“ = Negative."
+  "a": "„Ja“ = Affirm, „Nein“ = Negative.",
+  "en": "“Yes” = AFFIRM, “No” = NEGATIVE."
  },
  {
   "id": "ff-216",
   "s": "090",
   "t": "EFZ",
   "q": "Wie lauten die richtigen Verfahrenswörter für „Verstanden“ und „Werde befolgen“?",
-  "a": "„Verstanden“ = Roger, „Werde befolgen“ = Wilco."
+  "a": "„Verstanden“ = Roger, „Werde befolgen“ = Wilco.",
+  "en": "“Understood” = ROGER, “Will comply” = WILCO."
  },
  {
   "id": "ff-217",
   "s": "090",
   "t": "EFZ",
   "q": "Ein Einleitungsanruf lautet richtig:",
-  "a": "Rufzeichen der angerufenen Stelle, Rufzeichen der rufenden Stelle.\nBeispiel:„Wien Tower, OE-ABC“."
+  "a": "Rufzeichen der angerufenen Stelle, Rufzeichen der rufenden Stelle.\nBeispiel:„Wien Tower, OE-ABC“.",
+  "en": "Call sign of the station called, call sign of the calling station. Example: “Wien Tower, OE-ABC”."
  },
  {
   "id": "ff-218",
   "s": "090",
   "t": "EFZ",
   "q": "Bei Nichtverstehen des Rufzeichens der rufenden Station lautet die Phrase richtig:",
-  "a": "„Station calling, say again your callsign“."
+  "a": "„Station calling, say again your callsign“.",
+  "en": "“STATION CALLING, SAY AGAIN YOUR CALL SIGN”."
  },
  {
   "id": "ff-219",
   "s": "090",
   "t": "EFZ",
   "q": "Berichtigungen haben wie folgt zu geschehen:",
-  "a": "Mit dem Verfahrenswort „Correction“, anschließend die richtige Angabe."
+  "a": "Mit dem Verfahrenswort „Correction“, anschließend die richtige Angabe.",
+  "en": "With the word “CORRECTION”, followed by the correct version."
  },
  {
   "id": "ff-220",
   "s": "090",
   "t": "EFZ",
   "q": "Sie haben von einer Meldung nur die zweite Hälfte verstanden. Welche Phrase verwenden Sie?",
-  "a": "„Say again all before …“"
+  "a": "„Say again all before …“",
+  "en": "“SAY AGAIN ALL BEFORE …”"
  },
  {
   "id": "ff-221",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn bei der Überprüfung einer Wiederholung eine Unrichtigkeit festgestellt wird, hat die Phrase wie folgt zu lauten:",
-  "a": "„Negative, I say again …“"
+  "a": "„Negative, I say again …“",
+  "en": "“NEGATIVE, I SAY AGAIN …”"
  },
  {
   "id": "ff-222",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn der Pilot will, dass die Bodenfunkstelle das QNH wiederholt, hat die Phrase wie folgt zu lauten:",
-  "a": "„Say again QNH“."
+  "a": "„Say again QNH“.",
+  "en": "“SAY AGAIN QNH”."
  },
  {
   "id": "ff-223",
   "s": "090",
   "t": "EFZ",
   "q": "Wenn der Pilot will, dass die Bodenfunkstelle einen zusammenhängenden Teil der Meldung wiederholt, hat die Phrase wie folgt zu lauten:",
-  "a": "„Say again all between … and …“"
+  "a": "„Say again all between … and …“",
+  "en": "“SAY AGAIN ALL BETWEEN … AND …”"
  },
  {
   "id": "ff-224",
   "s": "090",
   "t": "EFZ",
   "q": "Aus welchen Teilen besteht das Integrated Aeronautical Information Package (IAIP)?",
-  "a": "AIP, AIP Supplements, AIC und NOTAM."
+  "a": "AIP, AIP Supplements, AIC und NOTAM.",
+  "en": "AIP, AIP Supplements, AIC and NOTAM."
  },
  {
   "id": "ff-226",
   "s": "090",
   "t": "EFZ",
   "q": "Die Kennung eines UKW-Drehfunkfeuers (VOR) besteht in der Regel aus:",
-  "a": "Drei Buchstaben in Morsecode."
+  "a": "Drei Buchstaben in Morsecode.",
+  "en": "Three letters in Morse code."
  },
  {
   "id": "ff-227",
   "s": "090",
   "t": "AFZ",
   "q": "Wie lauten die richtigen Buchstaben für Flugregeln und Art des Fluges im Flugplan?",
-  "a": "I = IFR, V = VFR, Y = IFR zuerst dann VFR, Z = VFR zuerst dann IFR."
+  "a": "I = IFR, V = VFR, Y = IFR zuerst dann VFR, Z = VFR zuerst dann IFR.",
+  "en": "I = IFR, V = VFR, Y = IFR first, then VFR, Z = VFR first, then IFR."
  },
  {
   "id": "ff-228",
   "s": "090",
   "t": "AFZ",
   "q": "Wie lauten die richtigen Buchstaben für Flugregeln und Art des Fluges im Flugplan?",
-  "a": "S = Linienflug, N = Nichtlinienflug, G = Allgemeine Luftfahrt, M = Militärflug, X = andere Flugarten."
+  "a": "S = Linienflug, N = Nichtlinienflug, G = Allgemeine Luftfahrt, M = Militärflug, X = andere Flugarten.",
+  "en": "S = scheduled air service, N = non-scheduled air transport, G = general aviation, M = military, X = other types of flight."
  },
  {
   "id": "ff-229",
   "s": "090",
   "t": "AFZ",
   "q": "Welche Eintragung des Abflugplatzes und der Abblockzeit im Flugplan ist richtig?",
-  "a": "ICAO-Ortskennung des Flugplatzes und die voraussichtliche Abblockzeit in UTC (vierstellig).\nBeispiel: LOWW 0930"
+  "a": "ICAO-Ortskennung des Flugplatzes und die voraussichtliche Abblockzeit in UTC (vierstellig).\nBeispiel: LOWW 0930",
+  "en": "ICAO location indicator of the aerodrome and the estimated off-block time in UTC (four digits). Example: LOWW 0930"
  },
  {
   "id": "ff-230",
   "s": "090",
   "t": "AFZ",
   "q": "Welche Geschwindigkeits- und Reiseflughöheneintragung (in Flugfläche) im Flugplan ist richtig?",
-  "a": "Geschwindigkeit gefolgt von Flughöhenangabe.\nBeispiel: N0120 F100"
+  "a": "Geschwindigkeit gefolgt von Flughöhenangabe.\nBeispiel: N0120 F100",
+  "en": "Speed followed by the level. Example: N0120 F100"
  },
  {
   "id": "ff-231",
   "s": "090",
   "t": "AFZ",
   "q": "Wie werden dreißigtausend Fuß in Flight Level und Altitude im Flugplan ausgedrückt?",
-  "a": "FL300 beziehungsweise A300."
+  "a": "FL300 beziehungsweise A300.",
+  "en": "FL300 or A300 respectively."
  },
  {
   "id": "ff-232",
   "s": "090",
   "t": "AFZ",
   "q": "Wie wird TAS (True Airspeed) in Knoten und in Mach im Flugplan eingetragen?",
-  "a": "In Knoten mit „N“ und vier Ziffern, in Mach mit „M“ und drei Ziffern.\nBeispiele:N0120 = 120 ktM082 = Mach 0,82"
+  "a": "In Knoten mit „N“ und vier Ziffern, in Mach mit „M“ und drei Ziffern.\nBeispiele:N0120 = 120 ktM082 = Mach 0,82",
+  "en": "In knots with “N” and four digits, as Mach number with “M” and three digits. Examples: N0120 = 120 kt, M082 = Mach 0.82"
  },
  {
   "id": "ff-233",
   "s": "090",
   "t": "AFZ",
   "q": "Welchen Buchstaben haben Sie im Flugplan nach der Typenbezeichnung einzutragen, wenn die höchstzulässige Abflugmasse 135.000 kg beträgt?",
-  "a": "M (Medium)."
+  "a": "M (Medium).",
+  "en": "M (Medium)."
  },
  {
   "id": "ff-234",
   "s": "090",
   "t": "AFZ",
   "q": "Welchen Buchstaben haben Sie im Flugplan nach der Typenbezeichnung einzutragen, wenn die höchstzulässige Abflugmasse 136.999 kg beträgt?",
-  "a": "H (Heavy)."
+  "a": "H (Heavy).",
+  "en": "H (Heavy)."
  },
  {
   "id": "ff-235",
   "s": "090",
   "t": "AFZ",
   "q": "Wie lautet die Phrase für den Übergang vom Instrumentenflug zum Sichtflug und welcher Zeitparameter ist zu beachten?",
-  "a": "„Cancelling IFR“; der Zeitpunkt des Übergangs ist anzugeben."
+  "a": "„Cancelling IFR“; der Zeitpunkt des Übergangs ist anzugeben.",
+  "en": "“CANCELLING IFR”; the time of the change must be stated."
  },
  {
   "id": "ff-236",
   "s": "090",
   "t": "AFZ",
   "q": "Mit welcher Phrase und spätestens wann hat ein Sichtflug eine Freigabe für einen Instrumentenflug einzuholen?",
-  "a": "„Request IFR clearance“; vor dem Einflug in Wetterbedingungen, die IFR erfordern."
+  "a": "„Request IFR clearance“; vor dem Einflug in Wetterbedingungen, die IFR erfordern.",
+  "en": "“REQUEST IFR CLEARANCE”; before entering weather conditions that require IFR."
  },
  {
   "id": "ff-237",
   "s": "090",
   "t": "AFZ",
   "q": "In welcher Reihenfolge wird eine Streckenfreigabe für einen IFR-Flug erteilt?",
-  "a": "Rufzeichen, Streckenfreigabe, Abflugverfahren, Reiseflughöhe, Transpondercode und weitere Anweisungen."
+  "a": "Rufzeichen, Streckenfreigabe, Abflugverfahren, Reiseflughöhe, Transpondercode und weitere Anweisungen.",
+  "en": "Call sign, clearance limit and route, departure procedure, cruising level, transponder code and further instructions."
  },
  {
   "id": "ff-238",
   "s": "090",
   "t": "AFZ",
   "q": "Was bedeutet „Clearance expires at 25“?",
-  "a": "Die Freigabe ist nur bis Minute 25 gültig."
+  "a": "Die Freigabe ist nur bis Minute 25 gültig.",
+  "en": "The clearance is only valid until minute 25."
  },
  {
   "id": "ff-239",
   "s": "090",
   "t": "AFZ",
   "q": "Wie sind Strecken- und Startfreigaben zu übermitteln?",
-  "a": "Langsam, deutlich und vollständig; sie müssen vom Piloten vollständig zurückgelesen werden."
+  "a": "Langsam, deutlich und vollständig; sie müssen vom Piloten vollständig zurückgelesen werden.",
+  "en": "Slowly, clearly and completely; the pilot must read them back in full."
  },
  {
   "id": "ff-240",
   "s": "090",
   "t": "AFZ",
   "q": "Dürfen Flugverkehrskontrollstellen Flugbetriebsmeldungen behandeln?",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-241",
   "s": "090",
   "t": "AFZ",
   "q": "Blindübermittlung bedeutet",
-  "a": "Eine Aussendung an eine Station, von der keine Empfangsbestätigung erwartet werden kann."
+  "a": "Eine Aussendung an eine Station, von der keine Empfangsbestätigung erwartet werden kann.",
+  "en": "A transmission to a station from which no acknowledgement can be expected."
  },
  {
   "id": "ff-242",
   "s": "090",
   "t": "AFZ",
   "q": "Wenn notwendig, dürfen Blindübermittlungen durchgeführt werden",
-  "a": "Ja."
+  "a": "Ja.",
+  "en": "Yes."
  },
  {
   "id": "ff-243",
   "s": "090",
   "t": "AFZ",
   "q": "Ihr Zielflugplatz hat keine ICAO-Ortskennung. Was tragen Sie im Flugplan ein?",
-  "a": "ZZZZ und den Flugplatznamen im Feld „Other Information“."
+  "a": "ZZZZ und den Flugplatznamen im Feld „Other Information“.",
+  "en": "ZZZZ and the name of the aerodrome under “Other Information”."
  },
  {
   "id": "ff-244",
   "s": "090",
   "t": "AFZ",
   "q": "Wie bestätigt eine Bodenfunkstelle den Empfang einer Meldung von einer Luftfahrzeugfunkstelle?",
-  "a": "Durch ihr Rufzeichen oder durch die Wiederholung wesentlicher Teile der Meldung."
+  "a": "Durch ihr Rufzeichen oder durch die Wiederholung wesentlicher Teile der Meldung.",
+  "en": "By its call sign or by repeating essential parts of the message."
  },
  {
   "id": "ff-245",
   "s": "090",
   "t": "AFZ",
   "q": "Sie wollen vom Sichtflug zum Instrumentenflug übergehen. Wie werden die Flugregeln im Flugplan eingetragen?",
-  "a": "Z.  (VFR zuerst, später IFR)"
+  "a": "Z.  (VFR zuerst, später IFR)",
+  "en": "Z (VFR first, later IFR)"
  },
  {
   "id": "ff-246",
   "s": "090",
   "t": "AFZ",
   "q": "Sie wollen vom Instrumentenflug zum Sichtflug übergehen. Wie werden die Flugregeln im Flugplan eingetragen?",
-  "a": "Y.  (IFR zuerst, später VFR)"
+  "a": "Y.  (IFR zuerst, später VFR)",
+  "en": "Y (IFR first, later VFR)"
  },
  {
   "id": "ff-247",
   "s": "090",
   "t": "AFZ",
   "q": "Wann ist dem Rufzeichen das Wort „HEAVY“ anzufügen?",
-  "a": "Bei Luftfahrzeugen der Wirbelschleppenkategorie Heavy mit einer höchstzulässigen Startmasse von 136.000 kg oder mehr."
+  "a": "Bei Luftfahrzeugen der Wirbelschleppenkategorie Heavy mit einer höchstzulässigen Startmasse von 136.000 kg oder mehr.",
+  "en": "For aircraft of the Heavy wake turbulence category with a maximum take-off mass of 136,000 kg or more."
  }
 ]

@@ -27,6 +27,12 @@ describe('store', () => {
   })
 })
 
+describe('Flugfunk', () => {
+  it('jede Antwort hat eine englische Fassung', () => {
+    expect(cards.filter(c => !c.en?.trim()).map(c => c.id)).toEqual([])
+  })
+})
+
 describe('Schwächen', () => {
   it('nur falsch beantwortete, bis sie wieder sitzen; häufigste zuerst', () => {
     let s = answer(answer(answer(s0, 'a', false, 0), 'b', false, 0), 'b', false, 0)
