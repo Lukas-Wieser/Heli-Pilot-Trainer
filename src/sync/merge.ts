@@ -25,7 +25,6 @@ export function replaced(s: State, now: number): State {
     progress: all(s.progress, p => ({ ...p, at })),
     exams: s.exams.map(e => ({ ...e, date: Math.max(e.date, at) })),
     done: all(s.done, () => at),
-    seen: all(s.seen, () => at),
     logAt: Object.fromEntries(LOGS.flatMap(n => Object.keys(s[n] ?? {}).map(k => [`${n}:${k}`, at]))),
   }
 }
@@ -41,7 +40,6 @@ function since(s: State, reset: number): State {
     progress: keep(s.progress, p => p.at ?? 0),
     exams: s.exams.filter(e => e.date > reset),
     done: keep(s.done, t => t),
-    seen: keep(s.seen, t => t),
     calc: log('calc'), semi: log('semi'), qlog: log('qlog'), pattern: log('pattern') as State['pattern'],
     logAt: keep(s.logAt, t => t),
   }
@@ -75,7 +73,6 @@ export function merge(local: State, remote: State): State {
     progress: union(a.progress, b.progress, newer),
     exams: [...exams.values()].sort((x, y) => x.date - y.date),
     done: union(a.done, b.done, latest),
-    seen: union(a.seen, b.seen, latest),
     calc: log('calc'), semi: log('semi'), qlog: log('qlog'), pattern: log('pattern') as State['pattern'],
     logAt,
   }

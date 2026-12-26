@@ -4,7 +4,7 @@ import type { Ctx } from '../App'
 import { chapters, pathChapters, questions, subjectName, CLOUD_QUIZ } from '../data'
 import { illustrations } from '../illustrations'
 import { Bildnachweis } from '../illustrations-wolken'
-import { answer, learned, shuffle, withOptions } from '../store'
+import { answer, cardLearned, learned, shuffle, withOptions } from '../store'
 import { Fact } from '../facts'
 import type { InfoCard, Step } from '../types'
 import { Peilscheibe } from './Peilscheibe'
@@ -20,7 +20,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   // Gelernte Karten und richtig beantwortete Fragen nicht nochmal; ist nichts offen, alles zur Wiederholung
   const [open_] = useState(() => {
     const rest = chapter.steps.filter(x => 'card' in x
-      ? !state.done[chapter.id] && !state.seen?.[`${chapter.id}:${x.card.title}`]
+      ? !cardLearned(state, chapter.steps, x.card.title)
       : !state.progress[x.quiz]?.box)
     const start = rest.length ? rest : chapter.steps
     return chapter.shuffle ? shuffle(start) : start
@@ -42,7 +42,6 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   const move = (n: number) => { setI(n); window.scrollTo(0, 0) }
   const forward = () => {
     if (peek) return setPeek(undefined)
-    if (step && 'card' in step) update(s => ({ ...s, seen: { ...s.seen, [`${chapter.id}:${step.card.title}`]: Date.now() } }))
     // Mit übersprungenen Fragen gilt das Kapitel noch nicht als geschafft
     if (i === steps.length - 1 && !skipped) update(s => ({ ...s, done: { ...s.done, [chapter.id]: Date.now() } }))
     move(i + 1)
@@ -89,7 +88,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
       <div className="meta">{trainer ? <Rules of="clouds" /> : <button onClick={() => go('learn')}>← Lernpfad</button>}<span>{subjectName(chapter.s)} · {en(chapter.title)}</span>{!all && <button onClick={showAll}>{chapter.shuffle ? 'Alle Fragen zeigen' : 'Gelernte Karten auch zeigen'}</button>}</div>
       <div className="bar"><i style={{ width: `${100 * i / steps.length}%` }} /></div>
       <section className={`panel ${quiz ? 'quiz' : ''}`} key={i}>
-        {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={!!(state.done[chapter.id] || state.seen?.[`${chapter.id}:${(peek ?? (step as { card: InfoCard }).card).title}`])} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} open={open} /> : quiz && (
+        {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={cardLearned(state, chapter.steps, (peek ?? (step as { card: InfoCard }).card).title)} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} open={open} /> : quiz && (
           <>
             <span className="badge">Kurz abgefragt</span>
             <QuestionCard q={quiz} chosen={picked} reveal={!!picked} onChoose={choose} learned={learned(state, quiz.id)} />

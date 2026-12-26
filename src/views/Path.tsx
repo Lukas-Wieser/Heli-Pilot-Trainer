@@ -2,7 +2,7 @@ import { en } from '../en'
 import type { Ctx } from '../App'
 import { pathChapters as chapters, questions, subjects } from '../data'
 import { illustrations } from '../illustrations'
-import { learned, weakest } from '../store'
+import { cardLearned, learned, weakest } from '../store'
 
 const featured = ['050', '082']
 
@@ -28,7 +28,7 @@ export function Path({ state, open, go }: Ctx) {
               const fig = c.steps.flatMap(x => 'card' in x && x.card.fig ? [x.card.fig] : [])[0]
               const quizzes = c.steps.filter(x => 'quiz' in x).length
               const known = c.steps.filter(x => 'card' in x
-                ? state.done[c.id] || state.seen?.[`${c.id}:${x.card.title}`]
+                ? cardLearned(state, c.steps, x.card.title)
                 : learned(state, x.quiz)).length
               return (
                 <button key={c.id} className={`tile ${state.done[c.id] ? 'done' : ''}`} onClick={() => open(c.id)}>
