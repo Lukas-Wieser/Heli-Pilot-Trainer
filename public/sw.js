@@ -2,7 +2,7 @@
 // Hintergrund geholt und gilt ab dem nächsten Start.
 const APP = 'pilot-app'
 const CDN = 'pilot-cdn' // onnxruntime für die lokale Stimme, feste Version in der Adresse
-const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png',
+const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'logo.svg',
   'datenschutz.html', 'nutzungsbedingungen.html', 'rechtliches.css']
 
 self.addEventListener('install', e => {

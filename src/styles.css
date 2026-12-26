@@ -46,6 +46,11 @@ kbd { font:.8rem ui-monospace,monospace; color:var(--dim); border:1px solid var(
 .learned { display:inline-block; color:var(--good); border:1px solid var(--good); border-radius:999px; padding:1px 10px; font:.8rem ui-monospace,monospace; }
 .hero { display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
 .hero h1 { margin:0; }
+.herotext { flex:1 1 300px; }
+.hero img { width:280px; max-width:100%; border-radius:12px; margin:0 auto; }
+:root[data-theme=light] .hero img { background:#131d30; padding:12px; box-sizing:border-box; }
+.brand img { width:28px; height:28px; border-radius:7px; vertical-align:middle; margin:-4px 8px 0 0; }
+.welcome .kompass { display:block; width:180px; height:180px; border-radius:50%; margin:0 auto 12px; }
 
 
 

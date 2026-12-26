@@ -80,6 +80,7 @@ Der Code und die eigenen Grafiken stehen unter der [GNU Affero General Public Li
 
 Davon ausgenommen:
 
+- Die Bilder auf der Startseite (`src/assets/start-buch.webp`) und im Willkommensfenster (`src/assets/kompass.webp`) sind KI-generiert.
 - Wolkenfotos von Wikimedia Commons: CC BY-SA, siehe Bildnachweis oben.
 - Zweites Foto je Wolkengattung im Wolkenquiz: [NOAA JetStream](https://www.noaa.gov/jetstream/clouds/ten-basic-clouds), [gemeinfrei](https://www.weather.gov/disclaimer).
 - Fragen der Flugfunk-Karten: aus den Fragenkatalogen des Fernmeldebüros.

@@ -25,6 +25,7 @@ import { Models } from './views/Models'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Settings } from './views/Settings'
+import logo from '../public/logo.svg?inline'
 
 const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
 // Gliederung des Menüs; Statistik und Einstellungen stehen ohne Überschrift abgesetzt am Ende
@@ -82,7 +83,7 @@ export default function App() {
     <>
       <header>
         <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
-        <button className="brand" onClick={() => ctx.go('home')}>🚁 Pilot Trainer</button>
+        <button className="brand" onClick={() => ctx.go('home')}><img src={logo} alt="" />Pilot Trainer</button>
         <span className="where">{view === 'chapter' ? '' : views[view]}</span>
         {sync.enabled && sync.needsLogin && <button title="Mit Google Drive synchronisieren" onClick={sync.now}>Synchronisieren</button>}
         <Voice />

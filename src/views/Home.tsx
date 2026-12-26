@@ -4,6 +4,7 @@ import { cards, cloud, pathChapters, questions } from '../data'
 import { illustrations } from '../illustrations'
 import { weakest } from '../store'
 import { texts } from '../translate/translate'
+import buch from '../assets/start-buch.webp'
 
 type Tile = [View, string, string, string]
 const groups: [string, Tile[]][] = [
@@ -43,12 +44,13 @@ export function Home({ state, go, open }: Ctx) {
   return (
     <div className="start">
       <section className="hero">
-        <div>
+        <div className="herotext">
           <h1>Pilot Trainer</h1>
           <p>Lern-App für die Hubschrauber-Theorie. Womit willst du anfangen?</p>
           {next && <button className="primary" onClick={() => open(next.id)}>Weiterlernen: {en(next.title)}</button>}
           {weak > 0 && <button onClick={() => go('weak')}>{weak} Schwachstellen üben</button>}
         </div>
+        <img src={buch} alt="" />
       </section>
       {groups.map(([title, tiles]) => (
         <section key={title} className="subject">
