@@ -126,6 +126,14 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .welcome h2 { font-size:1.2rem; margin:20px 0 8px; }
 .welcome ol, .welcome ul { margin:0; padding-left:22px; }
 .welcome li + li { margin-top:8px; }
+.about { margin-bottom:16px; }
+.about .warn { border-left:4px solid var(--accent); padding-left:12px; }
+.about dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 16px; margin:16px 0 0; }
+.about dt { font-weight:700; }
+.about dd { margin:0; overflow-wrap:anywhere; }
+.about h3 { margin:20px 0 8px; font-size:1.05rem; }
+.about h3 small { font-weight:400; margin-left:8px; }
+.about ul { margin:0; padding-left:22px; }
 .welcome .warn { border-left:4px solid var(--accent); padding-left:12px; margin-bottom:0; }
 .welcome .bye { font-weight:700; margin:20px 0 0; }
 .welcome .google { display:flex; align-items:center; gap:10px; margin:0 auto; }

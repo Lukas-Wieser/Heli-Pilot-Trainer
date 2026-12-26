@@ -1,18 +1,43 @@
-// Versionshinweise für das Fenster „Neu in der App“, neueste zuerst.
-// Vor jedem Merge auf main einen Eintrag mit der nächsten id ergänzen: nur kurz, was Nutzer merken.
-// Die id ist fortlaufend, weil die Versionsnummer erst beim Merge vergeben wird.
+// Versionsverlauf, neueste zuerst: Fenster „Neu in der App“ und Seite „Über“.
+// Vor jedem Merge auf main oben einen Eintrag ergänzen: nur kurz, was Nutzer merken.
+// id fortlaufend; version ist die, die der Merge vergibt (Version auf main, letzte Stelle + 1).
 export const news = [
-  { id: 1, items: [
-    'Nach einem Update zeigt dieses Fenster, was neu ist.',
+  { id: 7, version: '0.1.6', date: '26.12.2026', items: [
+    'Nach einem Update zeigt ein Fenster, was neu ist.',
+    'Neue Seite „Über“ mit Versionsverlauf.',
     'Handy: Mit Wischen nach links oder rechts blätterst du weiter und zurück.',
     'Im Willkommensfenster kannst du dich direkt mit deinem Google-Konto anmelden.',
-    'Die natürliche Vorlesestimme macht weniger Pausen zwischen den Sätzen.',
+    'Natürliche Vorlesestimme: weniger Pausen, Sätze überlappen sich nicht mehr.',
+  ] },
+  { id: 6, version: '0.1.5', date: '26.12.2026', items: [
+    'Lernstand optional mit Google Drive synchronisieren.',
+    'Lernkarten gelten erst als gelernt, wenn ihre Fragen richtig beantwortet sind.',
+    'Fragen im Lernpfad lassen sich überspringen.',
+    'Karten und Fragen haben feste Nummern, damit man Fehler genau melden kann.',
+    'Sprachmodus liest die Antworten nicht mehr vor (umschaltbar).',
+    'Neues Logo, Datenschutzerklärung und Nutzungsbedingungen.',
+  ] },
+  { id: 5, version: '0.1.4', date: '25.12.2026', items: ['Lizenzhinweise der enthaltenen Komponenten ergänzt.'] },
+  { id: 4, version: '0.1.3', date: '25.12.2026', items: [
+    'Helle Darstellung, umschaltbar in den Einstellungen.',
+    'Flugfunk: deutsche Sprechgruppe oben, englische darunter.',
+    'Lizenz auf AGPL-3.0 umgestellt.',
+  ] },
+  { id: 3, version: '0.1.2', date: '25.12.2026', items: ['Flugfunk: englische Fassung zu jeder Antwort.'] },
+  { id: 2, version: '0.1.1', date: '25.12.2026', items: [
+    'Luftrecht vertieft, Wetterkarten zur Adiabatik neu erklärt.',
+    'Startseite mit Übersicht aller Funktionen.',
+    'Handy: „Zurück“ bleibt in der App.',
+  ] },
+  { id: 1, version: '0.1.0', date: '24.12.2026', items: [
+    'Erste öffentliche Version: Lernpfad, Prüfung, Flugfunk, Trainer, 3D-Rotorköpfe und Sprachbedienung.',
   ] },
 ]
 
 const KEY = 'pilot-trainer:news'
 export const markNewsSeen = () => localStorage.setItem(KEY, String(news[0].id))
-export const lastSeenNews = () => Number(localStorage.getItem(KEY))
+/** Ohne Merker (Stand vor den Versionshinweisen) gilt nur der neueste Eintrag als ungesehen. */
+export const lastSeenNews = () => Number(localStorage.getItem(KEY) ?? news[0].id - 1)
 
 /** Noch nicht gesehene Einträge, höchstens die drei neuesten. */
 export const unseen = (seen: number) => news.filter(n => n.id > seen).slice(0, 3)
