@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { column, GroupId, groups, Hit, spaces, stand } from '../airspace/model'
-import { fmtLimit, LonLat } from '../airspace/openair'
+import { fmtLimit, LonLat } from '../airspace/limits'
 import { createScene } from '../airspace/scene'
 import { Rules } from './Rules'
 import '../airspace/airspace.css'
@@ -18,7 +18,7 @@ export function AirspaceView() {
   const labels = useRef<(HTMLSpanElement | null)[]>([])
   const scene = useRef<ReturnType<typeof createScene>>(undefined)
   const [on, setOn] = useState<GroupId[]>(() => groups.filter(g => g.on).map(g => g.id))
-  const [exaggeration, setExaggeration] = useState(10)
+  const [exaggeration, setExaggeration] = useState(7)
   const [cut, setCut] = useState<number | null>(null)
   const [point, setPoint] = useState<{ at: LonLat; hits: Hit[] }>()
   const [selected, setSelected] = useState<number | null>(null)
@@ -59,7 +59,7 @@ export function AirspaceView() {
       <p className="air-hint">Ziehen dreht, zwei Finger (oder rechte Maustaste) verschieben und zoomen. Auf das Gelände tippen zeigt alle Lufträume darüber.</p>
       <div className="air-sliders">
         <label>Höhenschnitt: <b>{cut === null ? 'aus' : `${cut.toLocaleString('de-AT')} ft MSL`}</b>
-          <input type="range" min={0} max={19500} step={500} value={cut ?? 0} onChange={e => setCut(+e.target.value || null)} />
+          <input type="range" min={0} max={24500} step={500} value={cut ?? 0} onChange={e => setCut(+e.target.value || null)} />
         </label>
         <label>Überhöhung: <b>{exaggeration}-fach</b>
           <input type="range" min={1} max={20} value={exaggeration} onChange={e => setExaggeration(+e.target.value)} />
@@ -67,22 +67,22 @@ export function AirspaceView() {
       </div>
       {point && <div className="panel">
         <h2>Über diesem Punkt <small>{point.at[1].toFixed(2)}° N, {point.at[0].toFixed(2)}° O</small></h2>
-        {point.hits.length === 0 && <p>In den Daten liegt hier kein eigener Luftraum. Es gilt die allgemeine Luftraumstruktur laut AIP.</p>}
+        {point.hits.length === 0 && <p>Für diesen Punkt enthalten die Daten keinen Luftraum.</p>}
         <ul className="air-column">
           {point.hits.map(hit => {
             const i = spaces.indexOf(hit.space)
-            return <li key={i}><button aria-pressed={selected === i} style={{ '--c': groups.find(g => g.id === hit.group)!.color } as React.CSSProperties}
+            return <li key={i}><button aria-pressed={selected === i} style={{ '--c': groups.find(g => g.id === hit.space.group)!.color } as React.CSSProperties}
               onClick={() => setSelected(selected === i ? null : i)}>
-              <b>{hit.space.name}</b><span>Klasse/Art {hit.space.cls}</span>
+              <b>{hit.space.name}</b><span>{hit.space.type}</span>
               <span>{fmtLimit(hit.space.floor)} bis {fmtLimit(hit.space.ceil)}</span>
-              {(hit.space.floor.ref === 'agl' && hit.space.floor.ft > 0) && <span className="dim">Untergrenze hier etwa {ft(hit.floor).toLocaleString('de-AT')} ft MSL</span>}
+              {(hit.space.floor.ref === 'agl' && hit.space.floor.ft > 0 || hit.space.floor.min) && <span className="dim">Untergrenze hier etwa {ft(hit.floor).toLocaleString('de-AT')} ft MSL</span>}
             </button></li>
           })}
         </ul>
       </div>}
       <div className="row"><Rules of="airspace" /></div>
       <p className="air-hint">Nur zum Lernen, nicht zur Flugplanung. Stand {stand}. Flugflächen sind bei Standarddruck gezeichnet, Höhen über Grund beim Höhenschnitt mit dem mittleren Gelände gerechnet.
-        Lufträume: <a href="https://www.austrocontrol.at/en/pilots/pre-flight_preparation/aim_products/airspace_structure" target="_blank" rel="noreferrer">Austro Control</a> (kommerzielle Nutzung nur mit deren Genehmigung).
+        Lufträume: <a href="https://www.austrocontrol.at/en/pilots/pre-flight_preparation/aim_products/airspace_structure" target="_blank" rel="noreferrer">Austro Control</a> (nur nicht-kommerzielle Nutzung).
         Gelände: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">Terrain Tiles</a>. Grenze: Natural Earth.</p>
     </section>
   )

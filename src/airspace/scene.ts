@@ -2,8 +2,8 @@ import {
   BufferGeometry, Color, DirectionalLight, DoubleSide, Float32BufferAttribute, Group, HemisphereLight, Line, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MeshLambertMaterial, PerspectiveCamera, PlaneGeometry, Raycaster, Scene, ShapeUtils, Vector2, Vector3, WebGLRenderer,
 } from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
-import { border, FT, GroupId, groupOf, groups, ground, h, heights, lat0, lat1, lon0, lon1, spaces, toLonLat, toXZ, w } from './model'
-import { Airspace, LonLat, msl } from './openair'
+import { border, FT, GroupId, groups, ground, h, heights, lat0, lat1, lon0, lon1, spaces, toLonLat, toXZ, w } from './model'
+import { Airspace, LonLat, msl } from './limits'
 
 export interface SceneState { on: GroupId[]; exaggeration: number; cut: number | null; selected: number | null }
 export interface Label { el: HTMLElement; at: LonLat }
@@ -30,7 +30,7 @@ const geo = (pos: number[]) => {
 function body(s: Airspace) {
   const ring = densify(s.poly)
   const xz = ring.map(toXZ)
-  const y = (l: Airspace['floor'], p: LonLat) => Math.max(ground(p), l.ref === 'agl' ? ground(p) + l.ft * FT : l.ft * FT) / 1000
+  const y = (l: Airspace['floor'], p: LonLat) => Math.max(ground(p), msl(l, ground(p) / FT) * FT) / 1000
   const lo = ring.map(p => y(s.floor, p)), hi = ring.map((p, i) => Math.max(lo[i], y(s.ceil, p)))
   const sides: number[] = [], edges: number[] = []
   const v = (i: number, ys: number[]) => [xz[i][0], ys[i], xz[i][1]]
@@ -91,7 +91,7 @@ export function createScene(host: HTMLElement, labels: () => Label[], pick: (p: 
   for (const ring of border) world.add(new Line(geo(densify(ring).flatMap(p => { const [x, z] = toXZ(p); return [x, ground(p) / 1000 + 0.12, z] })), lineMat))
 
   const air = spaces.map((s, i) => {
-    const color = groups.find(g => g.id === groupOf(s))!.color
+    const color = groups.find(g => g.id === s.group)!.color
     const { faces, edges } = body(s)
     const fill = new MeshBasicMaterial({ color, transparent: true, side: DoubleSide, depthWrite: false })
     const line = new LineBasicMaterial({ color, transparent: true })
@@ -100,7 +100,7 @@ export function createScene(host: HTMLElement, labels: () => Label[], pick: (p: 
     world.add(group)
     // Für den Höhenschnitt: Grenzen über Grund mit dem mittleren Gelände unter dem Umriss
     const g = s.poly.reduce((sum, p) => sum + ground(p), 0) / s.poly.length / FT
-    return { i, group, fill, line, id: groupOf(s), lo: msl(s.floor, g), hi: msl(s.ceil, g) }
+    return { i, group, fill, line, id: s.group as GroupId, lo: msl(s.floor, g), hi: msl(s.ceil, g) }
   })
 
   const camera = new PerspectiveCamera(40, 1, 1, 4000)
@@ -173,7 +173,7 @@ export function createScene(host: HTMLElement, labels: () => Label[], pick: (p: 
         const inCut = cut === null || (a.lo <= cut && a.hi >= cut)
         const sel = selected === a.i
         a.group.visible = sel || on.includes(a.id) && inCut
-        a.fill.opacity = sel ? 0.45 : selected === null ? 0.13 : 0.05
+        a.fill.opacity = sel ? 0.45 : (a.id === 'ctr' ? 0.4 : 0.1) * (selected === null ? 1 : 0.35)
         a.line.opacity = sel ? 1 : selected === null ? 0.75 : 0.3
       }
       dirty = 2

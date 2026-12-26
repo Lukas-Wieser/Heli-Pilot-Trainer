@@ -1,6 +1,7 @@
 // Erzeugt die Daten der Luftraum-3D-Ansicht.
 //   node scripts/luftraum.mjs gelaende                     Gelände und Staatsgrenze
-//   node scripts/luftraum.mjs raeume <datei.txt> <Stand>   Lufträume aus einer OpenAir-Datei
+//   node scripts/luftraum.mjs raeume <datei.kml> <Stand>   Lufträume aus der KML-Datei von Austro Control
+// Quelle: austrocontrol.at, „KML File Airspaces Austria“ (.kmz ist ein Zip mit der .kml). Nicht-kommerzielle Nutzung.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { inflateSync } from 'node:zlib'
 
@@ -60,14 +61,58 @@ async function gelaende() {
   writeFileSync(out('gelaende.json'), JSON.stringify({ lon0: LON0, lon1: LON1, lat0: LAT0, lat1: LAT1, w: W, h: H, heights: Buffer.from(heights.buffer).toString('base64'), border: rings }))
 }
 
+/** Weniger Stützpunkte (Douglas-Peucker), tol in Grad: 0,001° sind rund 100 m. */
+function simplify(p, tol = 0.001) {
+  if (p.length < 3) return p
+  const [ax, ay] = p[0], [bx, by] = p.at(-1), dx = bx - ax, dy = by - ay
+  let max = 0, at = 0
+  p.forEach(([x, y], i) => {
+    const t = Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / (dx * dx + dy * dy || 1)))
+    const d = Math.hypot(x - ax - t * dx, y - ay - t * dy)
+    if (d > max) { max = d; at = i }
+  })
+  return max <= tol ? [p[0], p.at(-1)] : [...simplify(p.slice(0, at + 1), tol).slice(0, -1), ...simplify(p.slice(at), tol)]
+}
+
+// Ordner der Datei → Gruppe und Bezeichnung in der App
+const kinds = [
+  [/^Control zones/, 'ctr', 'Kontrollzone (CTR)', 'CTR'], [/^Military control zone/, 'ctr', 'Militärische Kontrollzone (MCTR)', 'MCTR'],
+  [/^Control areas/, null, 'Kontrollbezirk', 'CTA'], [/^Terminal control/, null, 'Nahkontrollbezirk', 'TMA'], [/^Military terminal/, null, 'Militärischer Nahkontrollbezirk', 'MTMA'],
+  [/^Radio mandatory/, 'zone', 'Funkpflichtzone (RMZ)', 'RMZ'], [/^Transponder/, 'zone', 'Transponderpflichtzone (TMZ)', 'TMZ'],
+  [/^Restricted areas military/, 'gebiet', 'Militärisches Beschränkungsgebiet', 'LO R'], [/^Restricted/, 'gebiet', 'Beschränkungsgebiet', 'LO R'], [/^Danger/, 'gebiet', 'Gefahrengebiet', 'LO D'],
+  [/^Temporary reserved/, 'sonst', 'Zeitweilig reservierter Luftraum (TRA)', 'TRA'], [/^Military temporary/, 'sonst', 'Militärisch reservierter Luftraum (MTRA)', 'MTRA'],
+  [/^Military training/, 'sonst', 'Militärisches Übungsgebiet (MTA)', 'MTA'], [/^Military aerodrome/, 'sonst', 'Militärische Flugplatzverkehrszone (MATZ)', 'MATZ'],
+  [/^Gliding/, 'sonst', 'Segelfluggebiet', 'Segelflug'], [/^Hang gliding/, 'sonst', 'Hänge- und Paragleitergebiet', 'HG/PG'],
+]
+
 async function raeume(file, stand) {
-  const { parseOpenAir } = await import('../src/airspace/openair.ts')
-  const bytes = readFileSync(file)
-  let text = bytes.toString('utf8')
-  if (text.includes('\ufffd')) text = bytes.toString('latin1')
-  const spaces = parseOpenAir(text).map(s => ({ ...s, poly: s.poly.map(p => p.map(v => +v.toFixed(5))) }))
+  const { parseLimit } = await import('../src/airspace/limits.ts')
+  const kml = readFileSync(file, 'utf8'), stack = [], spaces = []
+  for (const [token, placemark] of kml.matchAll(/<(Placemark)\b[\s\S]*?<\/Placemark>|<Folder\b[^>]*>\s*<name>[^<]*<\/name>|<Folder\b[^>]*>|<\/Folder>/g)) {
+    if (!placemark) { if (token === '</Folder>') stack.pop(); else stack.push(token.match(/<name>([^<]*)/)?.[1] ?? ''); continue }
+    const i = stack.findIndex(f => /^(Zivile|Militärische) Lufträume|^Luftsportgebiete/.test(f))
+    if (i < 0) continue
+    const [folder, ...sub] = stack.slice(i + 1)
+    const kind = kinds.find(k => k[0].test(folder))
+    if (!kind) throw new Error(`Unbekannter Ordner: ${folder}`)
+    let [, group, type, short] = kind
+    const name = token.match(/<name>([^<]*)/)[1].trim()
+    const text = token.match(/<description>([\s\S]*?)<\/description>/)[1].replace(/<(style|script)[\s\S]*?<\/\1>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+    const [, upper, lower] = text.match(/Upper Limit (.*?) Lower Limit (.*?) ACHTUNG/)
+    // Deckel und Boden sind die beiden ebenen Vielecke, alle anderen sind Seitenwände
+    const flat = [...token.matchAll(/<coordinates>([^<]*)<\/coordinates>/g)].map(m => m[1].trim().split(/\s+/).map(q => q.split(',').map(Number)))
+      .filter(p => p.every(q => q[2] === p[0][2])).sort((a, b) => b.length - a.length)[0]
+    let poly = flat.map(q => [+q[0].toFixed(5), +q[1].toFixed(5)])
+    if (String(poly[0]) === String(poly.at(-1))) poly.pop()
+    const mid = poly.length >> 1
+    poly = [...simplify(poly.slice(0, mid + 1)).slice(0, -1), ...simplify([...poly.slice(mid), poly[0]]).slice(0, -1)]
+    const cls = name.match(/^Luftraumklasse (\w)/)?.[1]
+    if (cls) { group = cls.toLowerCase(); type += `, Klasse ${cls}` }
+    const sector = cls ? sub.at(-1) : name
+    spaces.push({ group, type, name: `${short} ${sector}`, floor: parseLimit(lower), ceil: parseLimit(upper), poly })
+  }
   writeFileSync(out('luftraum.json'), JSON.stringify({ stand, spaces }))
-  console.log(spaces.length, 'Lufträume', Object.entries(Object.groupBy(spaces, s => s.cls)).map(([k, v]) => `${k}:${v.length}`).join(' '))
+  console.log(spaces.length, 'Lufträume', Object.entries(Object.groupBy(spaces, s => s.group)).map(([k, v]) => `${k}:${v.length}`).join(' '), spaces.reduce((n, s) => n + s.poly.length, 0), 'Punkte')
 }
 
 const [cmd, ...args] = process.argv.slice(2)
