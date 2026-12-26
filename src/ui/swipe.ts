@@ -13,7 +13,7 @@ export function swipeKey(dx: number, dy: number, ms: number, width: number): Swi
 }
 
 // Dort bedeutet waagrechtes Ziehen etwas anderes: Eingabefelder, Menü, vergrößertes Bild, 3D-Modell
-const blocked = 'input, textarea, select, dialog, header, .backdrop, .zoom, canvas'
+const blocked = 'input, textarea, select, dialog, header, .backdrop, .zoom, canvas, .rh-view'
 
 function scrollsSideways(el: Element | null) {
   for (; el && el !== document.body; el = el.parentElement)
@@ -21,7 +21,8 @@ function scrollsSideways(el: Element | null) {
   return false
 }
 
-const card = () => document.querySelector<HTMLElement>('main .panel')
+// Stehen mehrere Felder auf der Seite, markiert data-swipe die Lernkarte
+const card = () => document.querySelector<HTMLElement>('main [data-swipe]') ?? document.querySelector<HTMLElement>('main .panel')
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 const ease = { duration: 220, easing: 'ease-out' }
 
