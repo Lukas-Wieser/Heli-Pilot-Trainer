@@ -8,8 +8,14 @@
 .air-error { padding:20px; color:#fff; }
 .air-hint { color:var(--dim); font-size:.85rem; }
 .air-sliders { position:absolute; left:8px; right:8px; bottom:8px; display:flex; flex-wrap:wrap; gap:2px 16px; padding:6px 12px; border-radius:12px; background:#0b1220b8; color:#fff; font-size:.85rem; }
-.air-sliders label { flex:1 1 200px; }
+.air-sliders > * { flex:1 1 200px; }
 .air-sliders input { display:block; width:100%; accent-color:#38d6c4; }
+/* Doppelslider: zwei Regler auf einer Schiene, anfassen lassen sich nur die Knöpfe */
+.air-band { position:relative; height:24px; }
+.air-band::before { content:''; position:absolute; left:0; right:0; top:10px; height:4px; border-radius:2px; background:#8ea0bd; }
+.air-band input { position:absolute; inset:0; height:24px; margin:0; appearance:none; background:none; pointer-events:none; }
+.air-band input::-webkit-slider-thumb { appearance:none; pointer-events:auto; width:22px; height:22px; border-radius:50%; background:#38d6c4; border:2px solid #fff; cursor:pointer; }
+.air-band input::-moz-range-thumb { pointer-events:auto; width:18px; height:18px; border-radius:50%; background:#38d6c4; border:2px solid #fff; cursor:pointer; }
 .air-full { position:absolute; top:8px; right:8px; padding:4px 10px; font-size:.85rem; color:#fff; background:#0b1220b8; }
 .air-stage { margin-bottom:8px; }
 .air-stage.full { position:fixed; inset:0; z-index:5; margin:0; background:var(--bg); }

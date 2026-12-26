@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { column, GroupId, groups, Hit, spaces, stand } from '../airspace/model'
 import { fmtLimit, LonLat } from '../airspace/limits'
-import { createScene } from '../airspace/scene'
+import { CEILING, createScene } from '../airspace/scene'
 import { useFullscreen } from '../ui/useFullscreen'
 import { Rules } from './Rules'
 import '../airspace/airspace.css'
@@ -13,6 +13,9 @@ const places: [string, number, number, number][] = [
 ]
 const cities = places.slice(1)
 const ft = (n: number) => Math.round(n / 100) * 100
+const feet = (n: number) => `${n.toLocaleString('de-AT')} ft`
+const bandText = ([from, to]: [number, number]) =>
+  to >= CEILING ? from === 0 ? 'alle Höhen' : `ab ${feet(from)} MSL` : from === 0 ? `bis ${feet(to)} MSL` : `${feet(from)} bis ${feet(to)} MSL`
 
 export function AirspaceView() {
   const host = useRef<HTMLDivElement>(null)
@@ -20,7 +23,7 @@ export function AirspaceView() {
   const scene = useRef<ReturnType<typeof createScene>>(undefined)
   const [on, setOn] = useState<GroupId[]>(() => groups.filter(g => g.on).map(g => g.id))
   const [exaggeration, setExaggeration] = useState(3)
-  const [cut, setCut] = useState<number | null>(null)
+  const [band, setBand] = useState<[number, number]>([0, CEILING])
   const [point, setPoint] = useState<{ at: LonLat; hits: Hit[] }>()
   const [selected, setSelected] = useState<number | null>(null)
   const [error, setError] = useState(false)
@@ -37,7 +40,7 @@ export function AirspaceView() {
     } catch { setError(true) }
     return () => { scene.current?.dispose(); scene.current = undefined }
   }, [])
-  useEffect(() => scene.current?.set({ on, exaggeration, cut, selected }), [on, exaggeration, cut, selected])
+  useEffect(() => scene.current?.set({ on, exaggeration, band, selected }), [on, exaggeration, band, selected])
   useEffect(() => scene.current?.mark(point?.at), [point])
 
   const go = (name: string) => {
@@ -82,9 +85,14 @@ export function AirspaceView() {
           {error && <p className="air-error">Die 3D-Ansicht braucht WebGL und lässt sich hier nicht starten.</p>}
           <button className="air-full" aria-pressed={full} onClick={toggleFull}>{full ? 'Vollbild beenden' : 'Vollbild'}</button>
           <div className="air-sliders">
-            <label>Höhenschnitt: <b>{cut === null ? 'aus' : `${cut.toLocaleString('de-AT')} ft MSL`}</b>
-              <input type="range" min={0} max={24500} step={500} value={cut ?? 0} onChange={e => setCut(+e.target.value || null)} />
-            </label>
+            <div>Höhenschnitt: <b>{bandText(band)}</b>
+              <div className="air-band">
+                <input type="range" aria-label="Untergrenze" min={0} max={CEILING} step={500} value={band[0]}
+                  onChange={e => setBand([Math.min(+e.target.value, band[1] - 500), band[1]])} />
+                <input type="range" aria-label="Obergrenze" min={0} max={CEILING} step={500} value={band[1]}
+                  onChange={e => setBand([band[0], Math.max(+e.target.value, band[0] + 500)])} />
+              </div>
+            </div>
             <label>Überhöhung: <b>{exaggeration === 1 ? 'keine (echt)' : `${exaggeration}-fach`}</b>
               <input type="range" min={1} max={15} value={exaggeration} onChange={e => setExaggeration(+e.target.value)} />
             </label>
@@ -95,7 +103,7 @@ export function AirspaceView() {
       <p className="air-hint">Ziehen dreht, zwei Finger (oder rechte Maustaste) verschieben und zoomen. Auf das Gelände tippen zeigt alle Lufträume darüber.</p>
       {!full && pointList}
       <div className="row"><Rules of="airspace" /></div>
-      <p className="air-hint">Nur zum Lernen, nicht zur Flugplanung. Stand {stand}. Flugflächen sind bei Standarddruck gezeichnet, Höhen über Grund beim Höhenschnitt mit dem mittleren Gelände gerechnet.
+      <p className="air-hint">Nur zum Lernen, nicht zur Flugplanung. Stand {stand}. Flugflächen sind bei Standarddruck gezeichnet, beim Höhenschnitt zählen Grenzen über Grund mit dem mittleren Gelände.
         Lufträume: <a href="https://www.austrocontrol.at/en/pilots/pre-flight_preparation/aim_products/airspace_structure" target="_blank" rel="noreferrer">Austro Control</a> (nur nicht-kommerzielle Nutzung).
         Gelände: <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">Terrain Tiles</a>. Grenze: Natural Earth.</p>
     </section>

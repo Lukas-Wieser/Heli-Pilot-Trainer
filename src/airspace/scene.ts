@@ -1,11 +1,13 @@
 import {
-  BufferGeometry, Color, DirectionalLight, DoubleSide, Float32BufferAttribute, Group, HemisphereLight, Line, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MeshLambertMaterial, PerspectiveCamera, PlaneGeometry, Raycaster, Scene, ShapeUtils, Vector2, Vector3, WebGLRenderer,
+  BufferGeometry, Color, DirectionalLight, DoubleSide, Float32BufferAttribute, Group, HemisphereLight, Line, LineBasicMaterial, LineSegments, Mesh, MeshBasicMaterial, MeshLambertMaterial, PerspectiveCamera, Plane, PlaneGeometry, Raycaster, Scene, ShapeUtils, Vector2, Vector3, WebGLRenderer,
 } from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { border, FT, GroupId, groups, ground, h, heights, lat0, lat1, lon0, lon1, spaces, toLonLat, toXZ, w } from './model'
 import { Airspace, LonLat, msl } from './limits'
 
-export interface SceneState { on: GroupId[]; exaggeration: number; cut: number | null; selected: number | null }
+export interface SceneState { on: GroupId[]; exaggeration: number; /** Höhenband in ft MSL; CEILING als Obergrenze heißt: nach oben offen */
+  band: [number, number]; selected: number | null }
+export const CEILING = 25000
 export interface Label { el: HTMLElement; at: LonLat }
 
 /** Umriss in Stücke von höchstens ~2 km teilen, damit Grenzen über Grund dem Gelände folgen. */
@@ -78,6 +80,10 @@ export function createScene(host: HTMLElement, labels: () => Label[], pick: (p: 
   const renderer = new WebGLRenderer({ antialias: true, alpha: true })
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2))
   host.prepend(renderer.domElement)
+  renderer.localClippingEnabled = true
+  // Schneiden die Lufträume an der Unter- und Obergrenze des Höhenbands ab (Gelände bleibt ganz)
+  const below = new Plane(new Vector3(0, 1, 0), 0), above = new Plane(new Vector3(0, -1, 0), 1e6)
+  const planes = [below, above]
   const scene = new Scene()
   const sun = new DirectionalLight('#fff3e0', 1.8)
   sun.position.set(-300, 200, -150)
@@ -93,8 +99,8 @@ export function createScene(host: HTMLElement, labels: () => Label[], pick: (p: 
   const air = spaces.map((s, i) => {
     const color = groups.find(g => g.id === s.group)!.color
     const { faces, edges } = body(s)
-    const fill = new MeshBasicMaterial({ color, transparent: true, side: DoubleSide, depthWrite: false })
-    const line = new LineBasicMaterial({ color, transparent: true })
+    const fill = new MeshBasicMaterial({ color, transparent: true, side: DoubleSide, depthWrite: false, clippingPlanes: planes })
+    const line = new LineBasicMaterial({ color, transparent: true, clippingPlanes: planes })
     const group = new Group()
     group.add(new Mesh(faces, fill), new LineSegments(edges, line))
     world.add(group)
@@ -167,12 +173,15 @@ export function createScene(host: HTMLElement, labels: () => Label[], pick: (p: 
   loop()
 
   return {
-    set({ on, exaggeration, cut, selected }: SceneState) {
+    set({ on, exaggeration, band: [from, to], selected }: SceneState) {
       world.scale.y = exaggeration
+      const height = (ft: number) => ft * FT / 1000 * exaggeration
+      below.constant = from > 0 ? -height(from) : 0
+      above.constant = to < CEILING ? height(to) : 1e6
       for (const a of air) {
-        const inCut = cut === null || (a.lo <= cut && a.hi >= cut)
+        const inBand = (from === 0 || a.hi > from) && (to >= CEILING || a.lo < to)
         const sel = selected === a.i
-        a.group.visible = sel || on.includes(a.id) && inCut
+        a.group.visible = sel || on.includes(a.id) && inBand
         a.fill.opacity = sel ? 0.45 : (a.id === 'ctr' ? 0.4 : 0.1) * (selected === null ? 1 : 0.35)
         a.line.opacity = sel ? 1 : selected === null ? 0.75 : 0.3
       }
