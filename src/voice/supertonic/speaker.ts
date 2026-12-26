@@ -64,6 +64,7 @@ export function download(status: Status): Promise<void> {
 export const isDownloading = () => !!downloading
 
 let engine: Promise<any> | undefined
+let chip = '' // womit das Modell rechnet, für die Meldung bei Pausen
 const styles: Record<string, Promise<any>> = {}
 
 async function createEngine(status: Status) {
@@ -72,6 +73,7 @@ async function createEngine(status: Status) {
   const ort = await import(/* @vite-ignore */ `${ORT}ort.${gpu ? 'webgpu' : 'wasm'}.min.mjs`)
   ort.env.wasm.wasmPaths = ORT
   setOrt(ort)
+  chip = gpu ? 'Grafikchip' : 'Prozessor'
   // helper.js erwartet Pfade; Dateien vorher laden und als lokale URLs anbieten
   const urls: Record<string, string> = {}
   for (const f of FILES) urls[f] = URL.createObjectURL(await (await cached(modelUrl(f), status)).blob())
@@ -110,14 +112,15 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
   const fallback = browserSpeaker(fallbackVoice)
   const audio = new AudioContext()
   let run = 0
-  let source: AudioBufferSourceNode | undefined
+  const sources = new Set<AudioBufferSourceNode>()
+  const silence = () => { sources.forEach(s => s.stop()); sources.clear() }
   let queue: Promise<unknown> = Promise.resolve() // das Modell rechnet nur einen Satz gleichzeitig
 
   return {
     say(input, done) {
       const parts = sentences(input)
       const mine = ++run
-      source?.stop()
+      silence()
       fallback.stop()
       const generate = (text: string) => {
         const job = queue.then(async () => {
@@ -127,21 +130,30 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
           styles[style] ??= voiceStyle(style, status)
           const english = text.startsWith(ENGLISH)
           const { wav } = await tts.call(english ? text.slice(1) : text, english ? 'en' : 'de', await styles[style], STEPS, SPEED)
-          return trim(wav, tts.sampleRate)
+          return { samples: trim(wav, tts.sampleRate), rate: tts.sampleRate as number }
         })
         queue = job.catch(() => {})
         return job
       }
-      const play = async (samples: Float32Array) => {
-        const rate = (await engine).sampleRate
+      // Sätze werden auf der Zeitachse der Audio-Ausgabe eingeplant. Die Übergänge hängen so nicht
+      // am Hauptthread, den das Berechnen des nächsten Satzes blockiert.
+      let end = 0
+      let played = Promise.resolve()
+      const schedule = ({ samples, rate }: { samples: Float32Array, rate: number }) => {
         const buffer = audio.createBuffer(1, samples.length, rate)
         buffer.getChannelData(0).set(samples)
-        await audio.resume()
-        if (mine !== run) return
-        source = audio.createBufferSource()
+        const source = audio.createBufferSource()
         source.buffer = buffer
         source.connect(audio.destination)
-        await new Promise<void>(resolve => { source!.onended = () => setTimeout(resolve, PAUSE * 1000); source!.start() })
+        const start = Math.max(audio.currentTime + 0.05, end)
+        end = start + buffer.duration + PAUSE
+        sources.add(source)
+        played = new Promise(resolve => { source.onended = () => { sources.delete(source); resolve() } })
+        source.start(start)
+      }
+      const finished = async () => {
+        await played
+        await new Promise(resolve => setTimeout(resolve, PAUSE * 1000))
       }
       void (async () => {
         let i = 0
@@ -153,25 +165,30 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
             fallback.say(parts, done)
             return
           }
-          if (mine !== run) return
-          let next = generate(parts[0])
+          // alle Sätze nacheinander erzeugen, ohne auf die Wiedergabe zu warten
           for (; i < parts.length && mine === run; i++) {
-            const samples = await next
-            if (!samples || mine !== run) return
-            // nächsten Satz schon erzeugen, während dieser läuft
-            if (i + 1 < parts.length) { next = generate(parts[i + 1]); next.catch(() => {}) }
-            status('🔊 liest vor (Mikrofon pausiert)')
-            await play(samples)
+            const speech = await generate(parts[i])
+            if (!speech || mine !== run) return
+            await audio.resume()
+            if (mine !== run) return
+            const late = i > 0 && audio.currentTime > end
+            schedule(speech)
+            if (i === 0 || late) status(late
+              ? `🔊 liest vor (Mikrofon pausiert). Pause, weil das Gerät (${chip}) die Stimme langsamer berechnet, als sie spricht.`
+              : '🔊 liest vor (Mikrofon pausiert)')
+            await new Promise(resolve => setTimeout(resolve)) // Oberfläche zwischendurch reagieren lassen
           }
+          await finished()
           if (mine === run) done()
         } catch (e) {
           console.error(e)
+          await finished() // bereits eingeplante Sätze zu Ende sprechen
           if (mine !== run) return
           status('Natürliche Stimme nicht verfügbar, nutze Browser-Stimme.')
           fallback.say(parts.slice(i), done)
         }
       })()
     },
-    stop() { run++; source?.stop(); fallback.stop() },
+    stop() { run++; silence(); fallback.stop() },
   }
 }
