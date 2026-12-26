@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { inflateSync } from 'node:zlib'
 
 const out = name => new URL(`../src/content/${name}`, import.meta.url)
-const [LON0, LON1, LAT0, LAT1, W, H] = [9.4, 17.3, 46.2, 49.15, 400, 220]
+const [LON0, LON1, LAT0, LAT1, W, H] = [9.4, 17.3, 46.2, 49.15, 540, 300]
 
 /** Kleiner PNG-Leser: 8 Bit, RGB oder RGBA, ohne Interlace (so liefert es der Kacheldienst). */
 function png(buf) {

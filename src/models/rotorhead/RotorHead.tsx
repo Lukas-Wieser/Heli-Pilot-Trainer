@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import questions from '../../content/chapter-questions.json'
 import { Fact } from '../../facts'
 import { withOptions } from '../../store'
+import { useFullscreen } from '../../ui/useFullscreen'
 import { QuestionCard } from '../../views/QuestionCard'
 import { useKeys } from '../../views/useKeys'
 import { hasGamepads, JoystickPanel, useJoystick } from './Joystick'
@@ -39,6 +40,8 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
   const [failed, setFailed] = useState(false)
   const set = (s: Partial<ModelState>) => setState(old => ({ ...old, ...s }))
   const joystick = useJoystick(set)
+  const stage = useRef<HTMLDivElement>(null)
+  const [full, toggleFull] = useFullscreen(stage)
 
   const { tour, quiz, parts, fact } = models[state.type]
   const card = tour[i]
@@ -141,7 +144,7 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
         </section>
       </div>
 
-      <div className="rh-stage">
+      <div className={full ? 'rh-stage full' : 'rh-stage'} ref={stage}>
         <div className="rh-types" role="group" aria-label="Bauart">
           <span>Rotorkopf</span>
           {(Object.keys(models) as HeadType[]).map(t => <button key={t} className={state.type === t ? 'on' : ''} aria-pressed={state.type === t} onClick={() => switchTo(t)}>{models[t].label.replace(' (Wippe)', '')}</button>)}
@@ -150,6 +153,7 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
           <div className="rh-views" role="group" aria-label="Ansicht">
             {(Object.keys(VIEW_LABELS) as View[]).map(v => <button key={v} className={state.view === v ? 'on' : ''} onClick={() => set({ view: v })}>{VIEW_LABELS[v]}</button>)}
           </div>
+          <button className="rh-full" aria-pressed={full} onClick={toggleFull}>{full ? 'Vollbild beenden' : 'Vollbild'}</button>
           {failed && <p className="rh-fail">Dieses Gerät kann kein 3D anzeigen (WebGL fehlt).</p>}
           {!failed && <div className="rh-labels" aria-hidden="true">
             {SIDES.map(s => <span key={s} className="side" ref={el => { anchors.current[s] = el }}>{s}</span>)}

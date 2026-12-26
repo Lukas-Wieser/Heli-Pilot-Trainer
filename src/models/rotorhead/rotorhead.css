@@ -18,6 +18,12 @@
 .rh-types { display:flex; flex-wrap:nowrap; overflow-x:auto; gap:6px; align-items:center; margin-bottom:8px; }
 .rh-types span { color:var(--dim); font-size:.88rem; }
 .rh-types button { padding:7px 11px; font-size:.88rem; white-space:nowrap; }
+.rh-full { position:absolute; top:48px; right:8px; padding:4px 10px; font-size:.8rem; background:var(--rh-btn); }
+.rh .rh-stage.full { position:fixed; inset:0; z-index:5; margin:0; padding:calc(8px + env(safe-area-inset-top)) 8px calc(8px + env(safe-area-inset-bottom)); display:flex; flex-direction:column; background:var(--bg); }
+.rh .rh-stage.full .rh-view { flex:1; height:auto; min-height:0; }
+.rh .rh-stage.full .rh-joy { max-height:35%; overflow:auto; }
+/* das Verschieben der breiten Ansicht würde das Vollbild mitverschieben */
+.rh:has(> .rh-stage.full) { transform:none; }
 .rh-views { position:absolute; top:8px; left:8px; right:8px; display:flex; gap:6px; overflow-x:auto; scrollbar-width:thin; }
 .rh-views button { flex:none; white-space:nowrap; padding:5px 10px; font-size:.8rem; background:var(--rh-btn); }
 .rh-actions { position:absolute; right:10px; bottom:165px; display:flex; flex-direction:column; align-items:flex-end; gap:5px; }
