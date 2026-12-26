@@ -5,7 +5,7 @@ import { merge, same } from './merge'
 
 const KEY = 'pilot-trainer:sync'
 /** Fest eingebaute OAuth-Client-ID (kein Geheimnis). Leer: jede Person trägt ihre eigene ein. */
-export const BUILT_IN_ID = ''
+export const BUILT_IN_ID: string = '711779748504-jvdpbse2vbkp5imn9ffasd9p1qcrl367.apps.googleusercontent.com'
 
 export interface Sync {
   enabled: boolean; clientId: string; needsLogin: boolean; status: string

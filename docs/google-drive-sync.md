@@ -4,6 +4,8 @@ Optional und ab Werk ausgeschaltet. Synchronisiert wird nur der Lernfortschritt 
 
 ## Einmalig: OAuth-Client-ID anlegen
 
+Nur für Betreiber der App: Die Client-ID ist fest eingebaut (`BUILT_IN_ID` in `src/sync/useSync.ts`). Ein Fork braucht eine eigene.
+
 1. [Google Cloud Console](https://console.cloud.google.com/projectcreate): neues Projekt anlegen, z. B. „Pilot Trainer“.
 2. [Google Drive API aktivieren](https://console.cloud.google.com/apis/library/drive.googleapis.com).
 3. [Google Auth Platform](https://console.cloud.google.com/auth/overview) einrichten: Zielgruppe „Extern“, App-Name und deine E-Mail-Adresse. Unter „Zielgruppe“ dein Google-Konto als Testnutzer hinzufügen.
@@ -14,7 +16,7 @@ Optional und ab Werk ausgeschaltet. Synchronisiert wird nur der Lernfortschritt 
 
 ## Auf jedem Gerät
 
-Einstellungen → „Synchronisieren mit Google Drive“ einschalten, Client-ID eintragen, „Bei Google anmelden“.
+Einstellungen → „Synchronisieren mit Google Drive“ einschalten, „Bei Google anmelden“. Solange die Google-App im Testmodus ist, können sich nur eingetragene Testnutzer anmelden.
 
 ## Verhalten
 
