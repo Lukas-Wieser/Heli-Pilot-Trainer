@@ -10,7 +10,7 @@ export function News({ entries, close }: { entries: typeof news; close: () => vo
   const done = () => { markNewsSeen(); close() }
 
   return (
-    <dialog ref={dialog} className="rules welcome" aria-labelledby="neuigkeiten" onClose={done}>
+    <dialog ref={dialog} className="rules welcome" data-novoice aria-labelledby="neuigkeiten" onClose={done}>
       <div className="ruleshead"><b id="neuigkeiten">Neu in der App</b><small>Version {version}</small></div>
       <div className="rulesbody">
         {entries.map(n => <section key={n.id}>

@@ -12,9 +12,9 @@ export function Path({ state, open, go }: Ctx) {
   const next = chapters.filter(c => !c.short).find(c => !state.done[c.id])
   return (
     <>
-      <section className="hero">
+      <section className="hero" data-novoice>
         <div>
-          <h1 data-novoice>Dein Lernpfad</h1>
+          <h1>Dein Lernpfad</h1>
           <p>Lesen, verstehen, gleich abfragen. {chapters.filter(c => state.done[c.id]).length} von {chapters.length} Kapiteln geschafft.</p>
           {next && <button className="primary" onClick={() => open(next.id)}>Weiter mit: {en(next.title)}</button>}
           {weak > 0 && <button onClick={() => go('weak')}>{weak} Schwachstellen üben</button>}
@@ -22,7 +22,7 @@ export function Path({ state, open, go }: Ctx) {
       </section>
       {ordered.map(s => (
         <section key={s.id} className="subject">
-          <h2 data-novoice><span className="code">{s.id}</span> {s.name}</h2>
+          <h2><span className="code">{s.id}</span> {s.name}</h2>
           <div className="grid">
             {chapters.filter(c => c.s === s.id).map((c, n) => {
               const fig = c.steps.flatMap(x => 'card' in x && x.card.fig ? [x.card.fig] : [])[0]

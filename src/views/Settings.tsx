@@ -28,23 +28,23 @@ export function Settings({ state, update, showWelcome, showNews, sync }: Ctx) {
   }
   return (
     <>
-      <section className="panel modes">
-        <h2 data-novoice>Darstellung</h2>
+      <section className="panel modes" data-novoice>
+        <h2>Darstellung</h2>
         <div className="row">
           {themes.map(([t, label]) => <button key={t} className={t === theme ? 'chosen' : ''} aria-pressed={t === theme} onClick={() => { setTheme(t); choose(t) }}>{label}</button>)}
         </div>
       </section>
       <VoiceSettings />
-      <section className="panel">
-        <h2 data-novoice>Begrüßung</h2>
+      <section className="panel" data-novoice>
+        <h2>Begrüßung</h2>
         <div className="row">
           <button onClick={showWelcome}>Willkommensfenster anzeigen</button>
           <button onClick={showNews}>Neu in der App</button>
         </div>
       </section>
       <SyncSettings sync={sync} />
-      <section className="panel">
-        <h2 data-novoice>Sicherung</h2>
+      <section className="panel" data-novoice>
+        <h2>Sicherung</h2>
         <div className="row">
           <button onClick={download}>Exportieren</button>
           <label className="file">Importieren<input type="file" accept=".json" onChange={restore} hidden /></label>

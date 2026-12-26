@@ -52,8 +52,8 @@ export function Exam({ update, subject }: Ctx) {
   })
 
   if (!exam) return (
-    <section className="panel center">
-      <h1 data-novoice>Prüfungssimulation</h1>
+    <section className="panel center" data-novoice>
+      <h1>Prüfungssimulation</h1>
       <p>{subjectName(subject)}: {max} Fragen, {Math.round(max * SECONDS_PER_QUESTION / 60)} Minuten, bestanden ab 75 %.</p>
       <button className="primary" onClick={start}>Prüfung starten</button>
     </section>

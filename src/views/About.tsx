@@ -7,8 +7,8 @@ const ext = { target: '_blank', rel: 'noreferrer' }
 export function About() {
   return (
     <>
-      <section className="panel about">
-        <h2 data-novoice>Über den Pilot Trainer</h2>
+      <section className="panel about" data-novoice>
+        <h2>Über den Pilot Trainer</h2>
         <p>Lern-App für die Hubschrauber-Theorie (CPL(H)/ATPL(H)): bebilderte Lernkarten mit Zwischenfragen, Schwächentraining, Prüfungssimulation, Flugfunk, Rechen- und Flugtrainer, 3D-Modelle und Sprachbedienung.</p>
         <p>Ich habe die App für meine eigene Ausbildung erstellt.</p>
         <p className="warn"><b>In Entwicklung.</b> Keine Gewährleistung für Richtigkeit, Vollständigkeit oder Aktualität. Die Inhalte sind KI-erstellt und nur teilweise geprüft. Nicht für Flugplanung oder Flugbetrieb verwenden.</p>
@@ -22,8 +22,8 @@ export function About() {
           <dt>Rechtliches</dt><dd><a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></dd>
         </dl>
       </section>
-      <section className="panel about">
-        <h2 data-novoice>Versionsverlauf</h2>
+      <section className="panel about" data-novoice>
+        <h2>Versionsverlauf</h2>
         {news.map(n => <article key={n.id}>
           <h3>Version {n.version} <small>{n.date}</small></h3>
           <ul>{n.items.map(t => <li key={t}>{t}</li>)}</ul>

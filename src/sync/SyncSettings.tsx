@@ -2,8 +2,8 @@ import { BUILT_IN_ID, Sync } from './useSync'
 
 export function SyncSettings({ sync }: { sync: Sync }) {
   return (
-    <section className="panel">
-      <h2 data-novoice>Synchronisieren mit Google Drive</h2>
+    <section className="panel" data-novoice>
+      <h2>Synchronisieren mit Google Drive</h2>
       <p>Hält den Lernstand auf Handy und PC gleich. Er liegt in einem versteckten App-Ordner deines Google Drive; auf deine anderen Dateien hat die App keinen Zugriff.</p>
       <label><input type="checkbox" checked={sync.enabled} onChange={e => sync.enable(e.target.checked)} /> Synchronisieren einschalten</label>
       {sync.enabled && <>

@@ -77,8 +77,8 @@ export function Weak({ state, update, open }: Ctx) {
   const radio = weakest(cards, state)
   return (
     <>
-      <section className="panel">
-        <h1 data-novoice>Deine Schwachstellen</h1>
+      <section className="panel" data-novoice>
+        <h1>Deine Schwachstellen</h1>
         {drill && <p><b>Runde fertig.</b></p>}
         {!list.length && !radio.length && <p>Noch keine. Sobald du eine Frage falsch beantwortest, taucht sie hier auf.</p>}
         {!!list.length && <>
@@ -87,9 +87,9 @@ export function Weak({ state, update, open }: Ctx) {
         </>}
       </section>
       {list.map(({ c, weak }) => (
-        <section key={c.id} className="panel">
+        <section key={c.id} className="panel" data-novoice>
           <div className="meta"><span>{subjectName(c.s)}</span><span>{weak} schwache {weak === 1 ? 'Frage' : 'Fragen'}</span></div>
-          <h2 data-novoice>{en(c.title)}</h2>
+          <h2>{en(c.title)}</h2>
           <div className="row">
             <button onClick={() => open(c.id)}>Karten wiederholen</button>
             <button onClick={() => start(c)}>Nur dieses Kapitel üben</button>
@@ -97,8 +97,8 @@ export function Weak({ state, update, open }: Ctx) {
         </section>
       ))}
       {!!radio.length && (
-        <section className="panel">
-          <h2 data-novoice>Flugfunk ({radio.length})</h2>
+        <section className="panel" data-novoice>
+          <h2>Flugfunk ({radio.length})</h2>
           <ul>{radio.slice(0, 10).map(c => <li key={c.id}>{en(c.q)}</li>)}</ul>
         </section>
       )}
