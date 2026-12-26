@@ -8,6 +8,11 @@ export function loadVoiceSettings(): VoiceSettings {
   try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') } }
   catch { return DEFAULTS }
 }
+// eigener Schlüssel, damit der Schalter nicht als Stimmenwahl (voiceChosen) zählt
+const ANSWERS = 'pilot-trainer:voice-answers'
+/** Liest die Sprachbedienung nach der Frage auch die Antworten vor? */
+export const readAnswers = () => localStorage.getItem(ANSWERS) === '1'
+export const saveReadAnswers = (on: boolean) => localStorage.setItem(ANSWERS, on ? '1' : '0')
 /** Wird nach jedem Speichern auf window ausgelöst. */
 export const CHANGED = 'voice-settings'
 export function saveVoiceSettings(s: VoiceSettings) {

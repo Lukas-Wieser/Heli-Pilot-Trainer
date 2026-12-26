@@ -33,13 +33,13 @@ export function choose(el: HTMLSelectElement, value: string) {
 }
 
 /** Text des ersten Abschnitts: das, was man gerade bearbeitet. */
-export function readable(): string[] {
+export function readable(answers = true): string[] {
   const panel = overlay() ?? document.querySelector('main .panel, main .hero')
   if (!panel) return []
   // Gibt es einen Erklärtext, ersetzt er Stichpunkte und Merksatz
   const skip = (el: Element) => el.matches('.points li, .tip') && !!(el.closest('article') ?? panel).querySelector('.lead')
   return [...panel.querySelectorAll<HTMLElement>('h1, h2, .points li, .tip, .option, .answer, p:not(.answer):not(.tip)')]
-    .filter(el => !el.matches('.fact') && !skip(el)).map(el => {
+    .filter(el => !el.matches('.fact') && !skip(el) && (answers || !el.classList.contains('option'))).map(el => {
     if (el.classList.contains('option')) return `${el.querySelector('kbd')?.textContent}. ${label(el)}`
     const text = el.textContent ?? ''
     return text && el.lang === 'en' ? ENGLISH + text : text
