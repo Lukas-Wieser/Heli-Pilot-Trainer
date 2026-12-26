@@ -9,7 +9,7 @@ export const BUILT_IN_ID: string = '711779748504-jvdpbse2vbkp5imn9ffasd9p1qcrl36
 
 export interface Sync {
   enabled: boolean; clientId: string; needsLogin: boolean; status: string
-  enable: (on: boolean) => void; setClientId: (id: string) => void; now: () => void
+  enable: (on: boolean) => void; signIn: () => void; setClientId: (id: string) => void; now: () => void
 }
 
 const saved = (): { enabled: boolean; clientId: string } => {
@@ -73,12 +73,19 @@ export function useSync(state: State, setState: Dispatch<SetStateAction<State>>)
     login(clientId).then(run, (e: Error) => setStatus(e.message))
   }, [clientId, run])
 
+  /** Anmelden und dabei den Sync einschalten; bei Abbruch bleibt er aus. */
+  const signIn = useCallback(() => {
+    setStatus('')
+    const popup = window.google ? login(clientId) : prepare().then(() => login(clientId))
+    popup.then(() => { setNeedsLogin(false); setConfig(c => ({ ...c, enabled: true })) }, (e: Error) => setStatus(e.message))
+  }, [clientId])
+
   return useMemo(() => ({
-    enabled: config.enabled, clientId: config.clientId, needsLogin, status, now,
+    enabled: config.enabled, clientId: config.clientId, needsLogin, status, now, signIn,
     enable: on => {
       if (!on) { logout(); synced.current = undefined; setNeedsLogin(true); setStatus('') }
       setConfig(c => ({ ...c, enabled: on }))
     },
     setClientId: id => setConfig(c => ({ ...c, clientId: id })),
-  }), [config, needsLogin, status, now])
+  }), [config, needsLogin, status, now, signIn])
 }
