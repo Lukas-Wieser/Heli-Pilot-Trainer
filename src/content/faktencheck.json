@@ -546,6 +546,54 @@
   "aica825": {
    "title": "Austro Control AIC A 8/25, Sprechfunkverfahren (ab 1.5.2025), Standardwörter und 2.4",
    "url": "https://www.austrocontrol.at/jart/prj3/ac/data/dokumente/LO_Circ_2025_A_08_en_2025-04-25_1004440.pdf"
+  },
+  "an11": {
+   "title": "ICAO Annex 11, Air Traffic Services",
+   "url": "https://www.peter2000.co.uk/aviation/icao-documents/an11_cons.pdf"
+  },
+  "an12": {
+   "title": "ICAO Annex 12, Search and Rescue",
+   "url": "https://ffac.ch/wp-content/uploads/2019/12/ICAO-Annex-12-Search-and-Rescue-9th-ed.-amd.-19-2024.pdf"
+  },
+  "caassar": {
+   "title": "CAAS Singapur, MOS Search and Rescue (Zeichen)",
+   "url": "https://Www.Caas.Gov.Sg/docs/default-source/pdf/mos_searchrescue_11.pdf"
+  },
+  "lkafis": {
+   "title": "CAA Nepal, AFIS-Handbuch 9.2.1 (Notphasen)",
+   "url": "https://caanepal.gov.np/storage/app/media/LK-AFISOM-MERGED-2017.pdf"
+  },
+  "an15": {
+   "title": "ICAO Annex 15, Aeronautical Information Services",
+   "url": "https://www.icao.int/safety/CAPSCA/PublishingImages/Pages/ICAO-SARPs-(Annexes-and-PANS)/an15_1.pdf"
+  },
+  "skyaip": {
+   "title": "SKYbrary, Aeronautical Information Publications",
+   "url": "https://skybrary.aero/articles/aeronautical-information-publications-aips"
+  },
+  "aim23": {
+   "title": "FAA AIM 2-3",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html"
+  },
+  "aim21": {
+   "title": "FAA AIM 2-1",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html"
+  },
+  "wppapi": {
+   "title": "Wikipedia, PAPI",
+   "url": "https://en.wikipedia.org/wiki/Precision_approach_path_indicator"
+  },
+  "wpfl": {
+   "title": "Wikipedia, Flight level",
+   "url": "https://en.wikipedia.org/wiki/Flight_level"
+  },
+  "eu996": {
+   "title": "VO (EU) 996/2010",
+   "url": "https://legislation.gov.uk/eur/2010/996/adopted/data.pdf"
+  },
+  "eu376": {
+   "title": "VO (EU) 376/2014",
+   "url": "https://www.legislation.gov.uk/eur/2014/376/2014-04-03"
   }
  },
  "checked": {
@@ -2738,6 +2786,306 @@
    "h": "f71a92b0",
    "src": "aica825",
    "date": "2026-12-25"
+  },
+  "kap:k2-ats:Ziele und Dienste": {
+   "h": "64878abe",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "txt:k2-ats:Ziele und Dienste": {
+   "h": "3c814507",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "kap:k2-ats:FIR, Kontrollbezirk und Kontrollzone": {
+   "h": "6aa92b96",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "txt:k2-ats:FIR, Kontrollbezirk und Kontrollzone": {
+   "h": "b358889f",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "kap:k2-ats:Freigaben zurücklesen": {
+   "h": "c4287ad5",
+   "src": "sera8015",
+   "date": "2026-12-26"
+  },
+  "txt:k2-ats:Freigaben zurücklesen": {
+   "h": "9402c759",
+   "src": "sera8015",
+   "date": "2026-12-26"
+  },
+  "kap:k2-ats:Flugplan einhalten und Positionsmeldungen": {
+   "h": "c6cbf610",
+   "src": "sera8015",
+   "date": "2026-12-26"
+  },
+  "txt:k2-ats:Flugplan einhalten und Positionsmeldungen": {
+   "h": "7a98730a",
+   "src": "sera8015",
+   "date": "2026-12-26"
+  },
+  "kap:k2-alt:Übergangshöhe, Übergangsfläche, Übergangsschicht": {
+   "h": "34bcd41b",
+   "src": "aipenr17,wpfl",
+   "date": "2026-12-26"
+  },
+  "txt:k2-alt:Übergangshöhe, Übergangsfläche, Übergangsschicht": {
+   "h": "de814db9",
+   "src": "aipenr17,wpfl",
+   "date": "2026-12-26"
+  },
+  "kap:k2-alt:QNH und QFE im Flugablauf": {
+   "h": "25bdd0aa",
+   "src": "aipenr17",
+   "date": "2026-12-26"
+  },
+  "txt:k2-alt:QNH und QFE im Flugablauf": {
+   "h": "4176faca",
+   "src": "aipenr17",
+   "date": "2026-12-26"
+  },
+  "kap:k2-platz:Pistenbezeichnung und Markierungen": {
+   "h": "8aa5b43f",
+   "src": "aim23",
+   "date": "2026-12-26"
+  },
+  "txt:k2-platz:Pistenbezeichnung und Markierungen": {
+   "h": "5895b1b6",
+   "src": "aim23",
+   "date": "2026-12-26"
+  },
+  "kap:k2-platz:Hubschrauberlandeplatz": {
+   "h": "06263242",
+   "src": "aim23",
+   "date": "2026-12-26"
+  },
+  "txt:k2-platz:Hubschrauberlandeplatz": {
+   "h": "6cef23b1",
+   "src": "aim23",
+   "date": "2026-12-26"
+  },
+  "kap:k2-platz:Befeuerung": {
+   "h": "df125387",
+   "src": "aim21",
+   "date": "2026-12-26"
+  },
+  "txt:k2-platz:Befeuerung": {
+   "h": "f9a5a06c",
+   "src": "aim21",
+   "date": "2026-12-26"
+  },
+  "kap:k2-platz:PAPI: die Gleitweghilfe": {
+   "h": "f828f359",
+   "src": "wppapi",
+   "date": "2026-12-26"
+  },
+  "txt:k2-platz:PAPI: die Gleitweghilfe": {
+   "h": "0c784e63",
+   "src": "wppapi",
+   "date": "2026-12-26"
+  },
+  "kap:k2-sar:AIP: das Luftfahrthandbuch": {
+   "h": "71e8efbc",
+   "src": "skyaip,an15",
+   "date": "2026-12-26"
+  },
+  "txt:k2-sar:AIP: das Luftfahrthandbuch": {
+   "h": "24deea54",
+   "src": "skyaip,an15",
+   "date": "2026-12-26"
+  },
+  "kap:k2-sar:NOTAM oder AIP Supplement?": {
+   "h": "5a408021",
+   "src": "an15",
+   "date": "2026-12-26"
+  },
+  "txt:k2-sar:NOTAM oder AIP Supplement?": {
+   "h": "5533705f",
+   "src": "an15",
+   "date": "2026-12-26"
+  },
+  "kap:k2-sar:Die drei Notphasen": {
+   "h": "3a973dcb",
+   "src": "lkafis,an11",
+   "date": "2026-12-26"
+  },
+  "txt:k2-sar:Die drei Notphasen": {
+   "h": "f1f973cc",
+   "src": "lkafis,an11",
+   "date": "2026-12-26"
+  },
+  "kap:k2-sar:Du siehst ein Unglück": {
+   "h": "945208f6",
+   "src": "an12",
+   "date": "2026-12-26"
+  },
+  "txt:k2-sar:Du siehst ein Unglück": {
+   "h": "ddac0822",
+   "src": "an12",
+   "date": "2026-12-26"
+  },
+  "kap:k2-sar:Boden-Luft-Zeichen für Überlebende": {
+   "h": "eec85e69",
+   "src": "an12,caassar",
+   "date": "2026-12-26"
+  },
+  "txt:k2-sar:Boden-Luft-Zeichen für Überlebende": {
+   "h": "c0a068d1",
+   "src": "an12,caassar",
+   "date": "2026-12-26"
+  },
+  "kap:k2-unfall:Unfall, Störung, schwere Störung": {
+   "h": "6aee4a6e",
+   "src": "eu996",
+   "date": "2026-12-26"
+  },
+  "txt:k2-unfall:Unfall, Störung, schwere Störung": {
+   "h": "c45959e6",
+   "src": "eu996",
+   "date": "2026-12-26"
+  },
+  "kap:k2-unfall:Untersuchung und Meldepflicht": {
+   "h": "189adc3e",
+   "src": "eu996,eu376",
+   "date": "2026-12-26"
+  },
+  "txt:k2-unfall:Untersuchung und Meldepflicht": {
+   "h": "20e9b01d",
+   "src": "eu996,eu376",
+   "date": "2026-12-26"
+  },
+  "R-ats-1": {
+   "h": "6c6a7602",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "R-ats-2": {
+   "h": "3b908aea",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "R-ats-3": {
+   "h": "4c5fec84",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "R-ats-4": {
+   "h": "189ada8a",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "R-ats-5": {
+   "h": "e189da16",
+   "src": "sera8015",
+   "date": "2026-12-26"
+  },
+  "R-ats-6": {
+   "h": "496339a4",
+   "src": "sera8015",
+   "date": "2026-12-26"
+  },
+  "R-alt-1": {
+   "h": "e938889b",
+   "src": "aipenr17",
+   "date": "2026-12-26"
+  },
+  "R-alt-3": {
+   "h": "a1c8707c",
+   "src": "aipenr17",
+   "date": "2026-12-26"
+  },
+  "R-alt-4": {
+   "h": "35ebe7e7",
+   "src": "aipenr17",
+   "date": "2026-12-26"
+  },
+  "R-alt-2": {
+   "h": "9343c90c",
+   "src": "wpfl",
+   "date": "2026-12-26"
+  },
+  "R-platz-1": {
+   "h": "5fb6d8fd",
+   "src": "aim23",
+   "date": "2026-12-26"
+  },
+  "R-platz-5": {
+   "h": "69367b61",
+   "src": "aim23",
+   "date": "2026-12-26"
+  },
+  "R-platz-2": {
+   "h": "c590a293",
+   "src": "aim21",
+   "date": "2026-12-26"
+  },
+  "R-platz-3": {
+   "h": "4a717a36",
+   "src": "aim21",
+   "date": "2026-12-26"
+  },
+  "R-platz-4": {
+   "h": "7e4b963b",
+   "src": "wppapi",
+   "date": "2026-12-26"
+  },
+  "R-sar-1": {
+   "h": "faf2e30c",
+   "src": "skyaip",
+   "date": "2026-12-26"
+  },
+  "R-sar-2": {
+   "h": "32a82663",
+   "src": "an15",
+   "date": "2026-12-26"
+  },
+  "R-sar-3": {
+   "h": "17196302",
+   "src": "an15",
+   "date": "2026-12-26"
+  },
+  "R-sar-4": {
+   "h": "88fc66a0",
+   "src": "lkafis",
+   "date": "2026-12-26"
+  },
+  "R-sar-5": {
+   "h": "c2d30035",
+   "src": "an11",
+   "date": "2026-12-26"
+  },
+  "R-sar-6": {
+   "h": "afdcfd7d",
+   "src": "an12",
+   "date": "2026-12-26"
+  },
+  "R-sar-7": {
+   "h": "e05dd1d7",
+   "src": "an12,caassar",
+   "date": "2026-12-26"
+  },
+  "R-unf-1": {
+   "h": "bce5797a",
+   "src": "eu996",
+   "date": "2026-12-26"
+  },
+  "R-unf-2": {
+   "h": "42793277",
+   "src": "eu996",
+   "date": "2026-12-26"
+  },
+  "R-unf-3": {
+   "h": "7c2e1890",
+   "src": "eu996",
+   "date": "2026-12-26"
+  },
+  "R-unf-4": {
+   "h": "4940b3c9",
+   "src": "eu376",
+   "date": "2026-12-26"
   }
  }
 }

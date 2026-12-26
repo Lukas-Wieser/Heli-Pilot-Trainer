@@ -1812,5 +1812,369 @@
    "3000 ft"
   ],
   "e": "SERA.5005(c): 600 m (2000 ft) in hohem Gelände."
+ },
+ {
+  "nr": 216,
+  "id": "R-ats-1",
+  "s": "010",
+  "t": "Flugverkehrsdienste",
+  "q": "Welche Dienste gehören zu den Flugverkehrsdiensten (ATS)?",
+  "a": [
+   "Flugverkehrskontrolle, Fluginformationsdienst und Alarmdienst",
+   "Flugverkehrskontrolle, Wetterdienst und Zoll",
+   "Fluginformationsdienst, Flugberatung und Abfertigung",
+   "Suchdienst, Rettungsdienst und Feuerwehr"
+  ],
+  "e": "ICAO Annex 11, 2.3."
+ },
+ {
+  "nr": 217,
+  "id": "R-ats-2",
+  "s": "010",
+  "t": "Flugverkehrsdienste",
+  "q": "Was ist KEIN Ziel der Flugverkehrskontrolle (ATC)?",
+  "a": [
+   "Such- und Rettungsstellen alarmieren",
+   "Zusammenstöße zwischen Luftfahrzeugen verhindern",
+   "Zusammenstöße mit Hindernissen am Rollfeld verhindern",
+   "Den Verkehr flüssig halten"
+  ],
+  "e": "Das Alarmieren ist Aufgabe des Alarmdienstes."
+ },
+ {
+  "nr": 218,
+  "id": "R-ats-3",
+  "s": "010",
+  "t": "Flugverkehrsdienste",
+  "q": "Welcher kontrollierte Luftraum reicht vom Boden nach oben?",
+  "a": [
+   "Die Kontrollzone (CTR)",
+   "Der Kontrollbezirk (CTA)",
+   "Die obere Fluginformationsregion",
+   "Die Luftstraße"
+  ],
+  "e": "CTR beginnt am Boden, CTA frühestens 700 ft darüber."
+ },
+ {
+  "nr": 219,
+  "id": "R-ats-4",
+  "s": "010",
+  "t": "Flugverkehrsdienste",
+  "q": "Wie tief darf die Untergrenze eines Kontrollbezirks mindestens liegen?",
+  "a": [
+   "700 ft über Grund oder Wasser",
+   "Am Boden",
+   "3000 ft über Grund",
+   "1000 ft über MSL"
+  ],
+  "e": "Annex 11: mindestens 200 m (700 ft)."
+ },
+ {
+  "nr": 220,
+  "id": "R-ats-5",
+  "s": "010",
+  "t": "Flugverkehrsdienste",
+  "q": "Welche Anweisung musst du immer zurücklesen?",
+  "a": [
+   "Halte vor der Piste (hold short of runway)",
+   "Die aktuelle Windmeldung",
+   "Den Hinweis auf Vogelschwärme",
+   "Die Uhrzeit"
+  ],
+  "e": "SERA.8015(e): Anweisungen zur Piste sind immer zurückzulesen."
+ },
+ {
+  "nr": 221,
+  "id": "R-ats-6",
+  "s": "010",
+  "t": "Flugverkehrsdienste",
+  "q": "Ab welcher Abweichung der wahren Eigengeschwindigkeit vom Flugplan ist ATS zu informieren?",
+  "a": [
+   "Mehr als 5 %",
+   "Mehr als 1 %",
+   "Mehr als 15 %",
+   "Erst ab 50 kt"
+  ],
+  "e": "SERA.8020."
+ },
+ {
+  "nr": 222,
+  "id": "R-alt-1",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Wie hoch ist die Übergangshöhe (transition altitude) in der FIR Wien im Regelfall?",
+  "a": [
+   "10 000 ft MSL",
+   "5000 ft MSL",
+   "18 000 ft MSL",
+   "3000 ft AGL"
+  ],
+  "e": "AIP Austria ENR 1.7."
+ },
+ {
+  "nr": 223,
+  "id": "R-alt-2",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Was ist die Übergangsschicht (transition layer)?",
+  "a": [
+   "Der Luftraum zwischen Übergangshöhe und Übergangsfläche",
+   "Die niedrigste nutzbare Flugfläche",
+   "Die Grenze zwischen Troposphäre und Stratosphäre",
+   "Der Luftraum unter 1000 ft über Grund"
+  ],
+  "e": "Zwischen TA und TL."
+ },
+ {
+  "nr": 224,
+  "id": "R-alt-3",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Das QNH wird mit 1013,8 hPa berechnet. Was wird durchgegeben?",
+  "a": [
+   "1013 hPa",
+   "1014 hPa",
+   "1013,8 hPa",
+   "1013,25 hPa"
+  ],
+  "e": "QNH wird in ganzen hPa abgerundet."
+ },
+ {
+  "nr": 225,
+  "id": "R-alt-4",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Wann bekommst du beim Abflug in Österreich das QNH?",
+  "a": [
+   "Mit der Rollfreigabe",
+   "Erst nach dem Start",
+   "Nur auf Anfrage",
+   "Beim Verlassen der Kontrollzone"
+  ],
+  "e": "AIP Austria ENR 1.7, 2.2.1."
+ },
+ {
+  "nr": 226,
+  "id": "R-platz-1",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Die Mittellinie einer Piste verläuft mit 143° missweisend. Wie heißt diese Pistenrichtung?",
+  "a": [
+   "14",
+   "143",
+   "15",
+   "32"
+  ],
+  "e": "143° wird auf 140° gerundet: Piste 14."
+ },
+ {
+  "nr": 227,
+  "id": "R-platz-2",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Welche Farbe haben die Randfeuer eines Rollwegs?",
+  "a": [
+   "Blau",
+   "Weiß",
+   "Grün",
+   "Rot"
+  ],
+  "e": "Rand blau, Mittellinie grün."
+ },
+ {
+  "nr": 228,
+  "id": "R-platz-3",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Du landest bei Nacht. Welche Farbe markiert die Pistenschwelle?",
+  "a": [
+   "Grün",
+   "Rot",
+   "Blau",
+   "Gelb"
+  ],
+  "e": "Schwelle grün, Ende rot."
+ },
+ {
+  "nr": 229,
+  "id": "R-platz-4",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Die PAPI zeigt vier rote Lichter. Was bedeutet das?",
+  "a": [
+   "Du bist deutlich zu tief",
+   "Du bist deutlich zu hoch",
+   "Du bist genau richtig",
+   "Die Piste ist gesperrt"
+  ],
+  "e": "Alle rot: zu tief."
+ },
+ {
+  "nr": 230,
+  "id": "R-platz-5",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Woran erkennst du einen Krankenhaus-Hubschrauberlandeplatz?",
+  "a": [
+   "Rotes H auf weißem Kreuz",
+   "Gelbes H im blauen Kreis",
+   "Weißes Doppelkreuz",
+   "Schwarzes C auf Gelb"
+  ],
+  "e": "Markierung laut FAA AIM."
+ },
+ {
+  "nr": 231,
+  "id": "R-sar-1",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "In welchem Teil der AIP stehen die Angaben zu einem Flugplatz?",
+  "a": [
+   "AD",
+   "GEN",
+   "ENR",
+   "AIC"
+  ],
+  "e": "GEN, ENR, AD: Flugplätze stehen unter AD."
+ },
+ {
+  "nr": 232,
+  "id": "R-sar-2",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "In welchem Abstand liegen die AIRAC-Stichtage?",
+  "a": [
+   "28 Tage",
+   "14 Tage",
+   "30 Tage",
+   "3 Monate"
+  ],
+  "e": "Annex 15: 28 Tage."
+ },
+ {
+  "nr": 233,
+  "id": "R-sar-3",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "Wo wird eine vorübergehende Änderung veröffentlicht, die länger als drei Monate gilt?",
+  "a": [
+   "Im AIP Supplement",
+   "Nur als NOTAM",
+   "Im Bordbuch",
+   "Im METAR"
+  ],
+  "e": "Annex 15, 6.3.1.3."
+ },
+ {
+  "nr": 234,
+  "id": "R-sar-4",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "Ein Luftfahrzeug hat Landefreigabe, ist aber 5 Minuten nach der erwarteten Landezeit nicht gelandet und nicht erreichbar. Welche Phase gilt?",
+  "a": [
+   "ALERFA",
+   "INCERFA",
+   "DETRESFA",
+   "Noch keine"
+  ],
+  "e": "Annex 11: Alarmphase."
+ },
+ {
+  "nr": 235,
+  "id": "R-sar-5",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "Wie heißt die Notphase (höchste Stufe)?",
+  "a": [
+   "DETRESFA",
+   "ALERFA",
+   "INCERFA",
+   "MAYFA"
+  ],
+  "e": "INCERFA, ALERFA, DETRESFA."
+ },
+ {
+  "nr": 236,
+  "id": "R-sar-6",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "Du entdeckst als Erster ein abgestürztes Luftfahrzeug. Was tust du, wenn möglich und zumutbar?",
+  "a": [
+   "In Sicht behalten, Position bestimmen und melden",
+   "Sofort weiterfliegen und nach der Landung berichten",
+   "Funkstille halten",
+   "Nur den Transponder auf 7500 stellen"
+  ],
+  "e": "Annex 12, 5.6.2."
+ },
+ {
+  "nr": 237,
+  "id": "R-sar-7",
+  "s": "010",
+  "t": "Flugberatung und SAR",
+  "q": "Was bedeutet ein großes X als Bodenzeichen?",
+  "a": [
+   "Brauche ärztliche Hilfe",
+   "Brauche Hilfe",
+   "Nein",
+   "Landen verboten"
+  ],
+  "e": "V: Hilfe, X: ärztliche Hilfe."
+ },
+ {
+  "nr": 238,
+  "id": "R-unf-1",
+  "s": "010",
+  "t": "Unfalluntersuchung",
+  "q": "Bis zu welcher Frist gilt ein Tod nach einem Unfall als tödliche Verletzung?",
+  "a": [
+   "30 Tage",
+   "7 Tage",
+   "48 Stunden",
+   "1 Jahr"
+  ],
+  "e": "VO 996/2010, Art. 2."
+ },
+ {
+  "nr": 239,
+  "id": "R-unf-2",
+  "s": "010",
+  "t": "Unfalluntersuchung",
+  "q": "Ein Zusammenstoß wurde nur knapp vermieden, niemand verletzt, kein Schaden. Wie ist das am ehesten einzustufen?",
+  "a": [
+   "Schwere Störung (serious incident)",
+   "Unfall (accident)",
+   "Kein meldepflichtiges Ereignis",
+   "Verkehrsübertretung"
+  ],
+  "e": "Ein Unfall war sehr wahrscheinlich."
+ },
+ {
+  "nr": 240,
+  "id": "R-unf-3",
+  "s": "010",
+  "t": "Unfalluntersuchung",
+  "q": "Was ist das Ziel der Sicherheitsuntersuchung nach einem Unfall?",
+  "a": [
+   "Künftige Unfälle zu verhüten",
+   "Die Schuldfrage zu klären",
+   "Schadenersatz festzulegen",
+   "Die Lizenz zu entziehen"
+  ],
+  "e": "Ohne Zuweisung von Schuld oder Haftung."
+ },
+ {
+  "nr": 241,
+  "id": "R-unf-4",
+  "s": "010",
+  "t": "Unfalluntersuchung",
+  "q": "Innerhalb welcher Frist sind meldepflichtige Ereignisse nach VO (EU) 376/2014 zu melden?",
+  "a": [
+   "72 Stunden",
+   "24 Stunden",
+   "7 Tage",
+   "30 Tage"
+  ],
+  "e": "Art. 4."
  }
 ]

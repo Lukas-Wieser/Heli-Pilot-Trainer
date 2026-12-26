@@ -2,7 +2,7 @@
 
 | Fach | MC-Fragen | Eigene Unterlagen | Lücken |
 |---|---|---|---|
-| 010 Luftrecht | 48 | Luftrecht DTO, SFCL-Skriptum (Segelflug/TMG) | ATS/Freigaben, Höhenmesserverfahren, Flugplätze (Markierungen, Befeuerung), AIS, SAR, Unfalluntersuchung, Security, Kennzeichen/Lufttüchtigkeit, Abfangen, CAT-Regeln |
+| 010 Luftrecht | 74 | Luftrecht DTO, SFCL-Skriptum (Segelflug/TMG) | Funkausfall-Verfahren, AIC, Security, Kennzeichen/Lufttüchtigkeit, Abfangen, CAT-Regeln |
 | 021 Zelle, Systeme, Triebwerk | 9 | Flugzeugkunde, Bauweise, Propeller (nur Fläche) | Hubschraubertechnik fast komplett |
 | 022 Instrumentierung | 7 | Höhenmesser, Fahrtmesser, Vario, Transponder | Autopilot, FMS, Warnsysteme |
 | 031 Masse und Schwerpunkt | 5 | Schwerpunkt (Folien ohne Text), W&B TMG | Hubschrauber-Beladepläne, seitlicher CG |
@@ -24,7 +24,7 @@ Die PPL(A)-Lernkarten (reine Bild-PDFs) und das SFCL-Skriptum (Nutzung laut Auto
 3. PWA für das Handy
 4. MCP-Server für Claude Desktop (gemeinsame Datendatei für den Lernstand)
 
-Voll ausgearbeitete Kapitel mit Bildern: 050 Meteorologie, 082 Flugprinzipien Hubschrauber; 010 Luftrecht: Internationales Recht, Lizenzen, Luftverkehrsregeln, Lufträume. Alle anderen Fächer sind Kurzfassungen.
+Voll ausgearbeitete Kapitel mit Bildern: 050 Meteorologie, 082 Flugprinzipien Hubschrauber; 010 Luftrecht: Internationales Recht, Lizenzen, Luftverkehrsregeln, Lufträume, Flugverkehrsdienste, Höhenmesserverfahren, Flugplätze, Flugberatung und SAR, Unfalluntersuchung. Alle anderen Fächer sind Kurzfassungen.
 
 ## Ergänzt aus den „KI Unterlagen“ (24.12.2026)
 Die PPL(A)-Bildkarten (6 Module, 4 Bonus) dienten nur zur Themenfindung; Texte und Grafiken sind neu, geprüft gegen die Quellen in `faktencheck.json`. Die Karten enthalten Fehler (z. B. Karte 65: Steuerkurs 102° statt ca. 078°; Karte 84: Seitenwind bei reinem Rückenwind) und sind selbst keine Quelle.
