@@ -9,6 +9,7 @@ import { Fact } from '../facts'
 import type { InfoCard, Step } from '../types'
 import { Peilscheibe } from './Peilscheibe'
 import { Learned } from './Learned'
+import { Nr } from './Nr'
 import { Rules } from './Rules'
 import { QuestionCard } from './QuestionCard'
 import { useKeys } from './useKeys'
@@ -123,6 +124,7 @@ function Lesson({ known, chapterId, card, zoom, showModel, go, open }: { known: 
 export function Info({ card, zoom }: { card: InfoCard; zoom: (bild: ReactNode) => void }) {
   return (
     <>
+      <Nr of={`K-${card.nr}`} />
       <h1>{en(card.title)}</h1>
       {card.fig === 'peilung' ? <Peilscheibe /> : card.fig && <div className="figure illu" onClick={() => zoom(illustrations[card.fig!])}>{illustrations[card.fig]}</div>}
       {card.text && <p className="lead">{en(card.text)}</p>}

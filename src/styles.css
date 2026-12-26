@@ -89,6 +89,7 @@ header button.voice.active { border-color:var(--bad); color:var(--bad); }
 .voicepack { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:6px 0 2px; }
 .voicebar:has(.voicepack) { width:min(94vw, 26rem); text-align:center; }
 header button.remote.connected { color:var(--good); border-color:var(--good); }
+.nr { display: block; font: .75rem ui-monospace, monospace; color: var(--dim); text-align: right; user-select: all }
 .fact { font-size: .8rem; opacity: .7; margin: .75rem 0 0 }
 .fact.open { color: var(--warn) }
 .fact a { color: inherit }

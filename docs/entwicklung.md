@@ -22,6 +22,9 @@ Beim ersten Öffnen zeigt die App Begrüßung und den Hinweis zur Gewährleistun
 ## Version
 Die Versionsnummer steht nur in `package.json` (Anzeige am Seitenende, auch der MCP-Server liest sie von dort). Erhöhen mit `npm version <neu> --no-git-tag-version`.
 
+## Nummern
+Jede Lernkarte (`K-12`), Frage (`F-34`) und Flugfunk-Karte (`FF-5`) hat eine feste Nummer, die in der App angezeigt wird, damit man Fehler genau melden kann. Neue Einträge in `src/content` bekommen ihre Nummer mit `npm run nummern` (sonst schlägt `npm test` fehl). Vorhandene Nummern nie ändern. Flugfunk: die Nummer aus der `id`.
+
 ## Rechnen
 Kopfrechnen mit Faustformeln: Fuß/Meter, ft/min und m/s, NM/km, Flugzeit aus Strecke und Geschwindigkeit über Grund (`src/calc/`). Bei Umrechnungen gelten bis zu ±5 % Abweichung als richtig, bei Zeiten ±10 % (mindestens 10 s). Aufgabenarten mit vielen Fehlern kommen öfter. Die Antwort kann getippt oder gesprochen werden.
 

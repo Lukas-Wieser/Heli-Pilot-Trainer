@@ -7,6 +7,7 @@
   "steps": [
    {
     "card": {
+     "nr": 1,
      "title": "Zusammensetzung",
      "fig": "luft",
      "points": [
@@ -22,6 +23,7 @@
    },
    {
     "card": {
+     "nr": 2,
      "title": "Die Schichten",
      "points": [
       "Troposphäre: hier findet das Wetter statt. Die Temperatur nimmt mit der Höhe ab.",
@@ -37,6 +39,7 @@
    },
    {
     "card": {
+     "nr": 3,
      "title": "ISA: die Normatmosphäre",
      "points": [
       "Meereshöhe: 15 °C, 1013,25 hPa, 1,225 kg/m³, trockene Luft.",
@@ -64,6 +67,7 @@
   "steps": [
    {
     "card": {
+     "nr": 4,
      "title": "Was ist Luftdruck?",
      "points": [
       "Gewichtskraft der Luftsäule pro Fläche. Einheit hPa.",
@@ -75,6 +79,7 @@
    },
    {
     "card": {
+     "nr": 5,
      "title": "Druck nimmt mit der Höhe ab",
      "points": [
       "Exponentiell: alle ca. 18 000 ft (5500 m) halbiert sich der Druck.",
@@ -92,6 +97,7 @@
    },
    {
     "card": {
+     "nr": 6,
      "title": "QNH, QFE, Standard",
      "fig": "qnh",
      "points": [
@@ -120,6 +126,7 @@
   "steps": [
    {
     "card": {
+     "nr": 7,
      "title": "Luftfeuchtigkeit",
      "points": [
       "Wie viel Wasserdampf die Luft halten kann, hängt nur von der Temperatur ab. Warme Luft hält mehr.",
@@ -136,6 +143,7 @@
    },
    {
     "card": {
+     "nr": 8,
      "title": "Adiabatische Vorgänge",
      "points": [
       "Nach oben sinkt der Luftdruck. Das Luftpaket dehnt sich aus, verbraucht dabei eigene Energie und kühlt ab.",
@@ -160,6 +168,7 @@
    },
    {
     "card": {
+     "nr": 9,
      "title": "Stabil oder labil?",
      "points": [
       "Umgebungsluft kühlt mit der Höhe stärker ab als das Luftpaket: labil. Es steigt weiter (Quellwolken, Böen).",
@@ -175,6 +184,7 @@
    },
    {
     "card": {
+     "nr": 10,
      "title": "Wolkenbildung",
      "points": [
       "Thermisch: erwärmte Luft steigt und kondensiert an der Basis (Cumulus).",
@@ -189,6 +199,7 @@
    },
    {
     "card": {
+     "nr": 11,
      "title": "Orografische Wolken und Stau",
      "points": [
       "Wind drückt Luft am Berg hinauf. Ab dem Kondensationsniveau bildet sich Staubewölkung.",
@@ -200,6 +211,7 @@
    },
    {
     "card": {
+     "nr": 12,
      "title": "Wolkenfamilien",
      "points": [
       "Hoch (ca. 16 500–45 000 ft, 5–13 km in mittleren Breiten): Ci, Cc, Cs. Bestehen überwiegend aus Eis.",
@@ -214,6 +226,7 @@
    },
    {
     "card": {
+     "nr": 13,
      "title": "Wolkentypen im Überblick",
      "points": [
       "Name verrät die Form: Cirro = hoch, Alto = mittelhoch, Stratus = Schicht, Cumulus = Haufen, Nimbus = Regen.",
@@ -323,6 +336,7 @@
   "steps": [
    {
     "card": {
+     "nr": 14,
      "title": "Hoch und Tief",
      "points": [
       "Luft strömt vom Hoch ins Tief (Druckgradientkraft). Enge Isobaren bedeuten starken Wind.",
@@ -338,6 +352,7 @@
    },
    {
     "card": {
+     "nr": 15,
      "title": "Coriolis und Reibung",
      "points": [
       "Corioliskraft lenkt auf der Nordhalbkugel nach rechts, am Pol am stärksten, am Äquator null.",
@@ -353,6 +368,7 @@
    },
    {
     "card": {
+     "nr": 16,
      "title": "Seewind und Landwind",
      "points": [
       "Tag: Land wird wärmer, Luft steigt, Wind vom Wasser zum Land. Maximum am Nachmittag.",
@@ -364,6 +380,7 @@
    },
    {
     "card": {
+     "nr": 17,
      "title": "Landwind bei Nacht",
      "points": [
       "Das Land kühlt rascher ab als das Wasser. Die Zirkulation kehrt sich um."
@@ -377,6 +394,7 @@
    },
    {
     "card": {
+     "nr": 18,
      "title": "Talwind und Bergwind",
      "points": [
       "Tag: Talwind, talaufwärts (anabatisch).",
@@ -388,6 +406,7 @@
    },
    {
     "card": {
+     "nr": 19,
      "title": "Bergwind bei Nacht",
      "points": [
       "Ausgekühlte Luft sinkt von den Hängen ins Tal und fließt hinaus."
@@ -409,6 +428,7 @@
   "steps": [
    {
     "card": {
+     "nr": 20,
      "title": "Was ist eine Front?",
      "points": [
       "Grenze zwischen zwei Luftmassen. Die vorrückende Luft gibt der Front den Namen.",
@@ -424,6 +444,7 @@
    },
    {
     "card": {
+     "nr": 21,
      "title": "Warmfront",
      "points": [
       "Warmluft gleitet flach auf Kaltluft auf (Ausdehnung bis ca. 1000 km).",
@@ -438,6 +459,7 @@
    },
    {
     "card": {
+     "nr": 22,
      "title": "Kaltfront",
      "points": [
       "Kaltluft schiebt sich keilförmig unter die Warmluft.",
@@ -453,6 +475,7 @@
    },
    {
     "card": {
+     "nr": 23,
      "title": "Okklusion",
      "points": [
       "Die schnellere Kaltfront holt die Warmfront ein.",
@@ -476,6 +499,7 @@
   "steps": [
    {
     "card": {
+     "nr": 24,
      "title": "Nebel",
      "fig": "nebel",
      "points": [
@@ -495,6 +519,7 @@
    },
    {
     "card": {
+     "nr": 25,
      "title": "Föhn",
      "points": [
       "Stau und Niederschlag im Luv (Abkühlung feuchtadiabatisch).",
@@ -509,6 +534,7 @@
    },
    {
     "card": {
+     "nr": 26,
      "title": "Leewellen und Rotoren",
      "points": [
       "Stabile Schichtung und kräftiger Wind quer zum Kamm erzeugen Wellen.",
@@ -524,6 +550,7 @@
    },
    {
     "card": {
+     "nr": 27,
      "title": "Gewitter",
      "points": [
       "Braucht Labilität, Feuchte und Hebung.",
@@ -536,6 +563,7 @@
    },
    {
     "card": {
+     "nr": 28,
      "title": "Der Cumulonimbus",
      "points": [
       "Amboss zeigt, dass die Wolke die Tropopause erreicht.",
@@ -558,6 +586,7 @@
   "steps": [
    {
     "card": {
+     "nr": 29,
      "title": "METAR lesen",
      "fig": "metar",
      "points": [
@@ -574,6 +603,7 @@
    },
    {
     "card": {
+     "nr": 30,
      "title": "Wolken, Sicht und CAVOK",
      "fig": "wolkenmengen",
      "points": [
@@ -590,6 +620,7 @@
    },
    {
     "card": {
+     "nr": 31,
      "title": "TAF und Änderungsgruppen",
      "fig": "taf",
      "points": [
@@ -614,6 +645,7 @@
   "steps": [
    {
     "card": {
+     "nr": 32,
      "title": "Nebel und Dunst",
      "fig": "sicht",
      "points": [
@@ -630,6 +662,7 @@
    },
    {
     "card": {
+     "nr": 33,
      "title": "Inversion",
      "fig": "inversion",
      "points": [
@@ -646,6 +679,7 @@
    },
    {
     "card": {
+     "nr": 34,
      "title": "Vereisung",
      "fig": "vereisung",
      "points": [
@@ -670,6 +704,7 @@
   "steps": [
    {
     "card": {
+     "nr": 35,
      "title": "Vier Kräfte",
      "points": [
       "Auftrieb gegen Gewicht, Schub gegen Widerstand.",
@@ -684,6 +719,7 @@
    },
    {
     "card": {
+     "nr": 36,
      "title": "Anstellwinkel am Blatt",
      "points": [
       "Einstellwinkel: Profilsehne zur Rotorebene. Vom Piloten gesteuert.",
@@ -699,6 +735,7 @@
    },
    {
     "card": {
+     "nr": 37,
      "title": "Drehmoment und Heckrotor",
      "points": [
       "Das Triebwerk dreht den Rotor, der Rumpf will sich entgegengesetzt drehen.",
@@ -722,6 +759,7 @@
   "steps": [
    {
     "card": {
+     "nr": 38,
      "title": "Die drei Steuer",
      "points": [
       "Collective: ändert alle Einstellwinkel gleich. Steigen und Sinken.",
@@ -740,6 +778,7 @@
    },
    {
     "card": {
+     "nr": 39,
      "title": "Taumelscheibe",
      "points": [
       "Unterer Teil steht, oberer dreht mit dem Rotor.",
@@ -764,6 +803,7 @@
   "steps": [
    {
     "card": {
+     "nr": 40,
      "title": "Bodeneffekt",
      "points": [
       "In Bodennähe (bis etwa ein Rotordurchmesser) kann der Abwind nicht frei abfließen.",
@@ -779,6 +819,7 @@
    },
    {
     "card": {
+     "nr": 41,
      "title": "Leistungsbedarf",
      "points": [
       "Schweben braucht viel Leistung.",
@@ -797,6 +838,7 @@
    },
    {
     "card": {
+     "nr": 42,
      "title": "Dissymmetry of Lift",
      "points": [
       "Vorlaufendes Blatt: Umfangs- plus Fluggeschwindigkeit. Rücklaufendes: Differenz.",
@@ -823,6 +865,7 @@
   "steps": [
    {
     "card": {
+     "nr": 43,
      "title": "Prinzip",
      "points": [
       "Triebwerk weg: Freilauf trennt, Collective sofort senken.",
@@ -841,6 +884,7 @@
    },
    {
     "card": {
+     "nr": 44,
      "title": "Höhen-Geschwindigkeits-Diagramm",
      "points": [
       "Markiert Bereiche, aus denen eine Autorotation kaum gelingt: niedrig und langsam (außer ganz knapp über Grund) sowie sehr tief und schnell.",
@@ -863,6 +907,7 @@
   "steps": [
    {
     "card": {
+     "nr": 45,
      "title": "Vortex Ring State",
      "points": [
       "Sinken (ab ca. 300 ft/min), wenig Fahrt, Leistung anliegend.",
@@ -878,6 +923,7 @@
    },
    {
     "card": {
+     "nr": 46,
      "title": "LTE",
      "fig": "lte",
      "points": [
@@ -892,6 +938,7 @@
    },
    {
     "card": {
+     "nr": 47,
      "title": "Mast Bumping",
      "fig": "bumping",
      "points": [
@@ -906,6 +953,7 @@
    },
    {
     "card": {
+     "nr": 48,
      "title": "Bodenresonanz und Dynamic Rollover",
      "fig": "bodenres",
      "points": [
@@ -931,6 +979,7 @@
   "steps": [
    {
     "card": {
+     "nr": 49,
      "title": "Chicago-Abkommen und ICAO",
      "fig": "icao",
      "points": [
@@ -947,6 +996,7 @@
    },
    {
     "card": {
+     "nr": 50,
      "title": "Die 19 Anhänge (Annexes)",
      "fig": "annexes",
      "points": [
@@ -969,6 +1019,7 @@
    },
    {
     "card": {
+     "nr": 51,
      "title": "Die Freiheiten der Luft",
      "fig": "freiheiten",
      "points": [
@@ -989,6 +1040,7 @@
    },
    {
     "card": {
+     "nr": 52,
      "title": "Dokumente an Bord (internationale Flüge)",
      "fig": "dokumente",
      "points": [
@@ -1005,6 +1057,7 @@
    },
    {
     "card": {
+     "nr": 53,
      "title": "Straftaten an Bord und Haftung",
      "fig": "abkommen",
      "points": [
@@ -1035,6 +1088,7 @@
   "steps": [
    {
     "card": {
+     "nr": 54,
      "title": "CPL(H) und ATPL(H)",
      "fig": "lizenz",
      "points": [
@@ -1061,6 +1115,7 @@
    },
    {
     "card": {
+     "nr": 55,
      "title": "Voraussetzungen für die ATPL(H)",
      "fig": "atplh",
      "points": [
@@ -1080,6 +1135,7 @@
    },
    {
     "card": {
+     "nr": 56,
      "title": "Fortlaufende Flugerfahrung und Verlängerung",
      "fig": "recency",
      "points": [
@@ -1099,6 +1155,7 @@
    },
    {
     "card": {
+     "nr": 57,
      "title": "Altersgrenzen und Sprache",
      "fig": "alter",
      "points": [
@@ -1118,6 +1175,7 @@
    },
    {
     "card": {
+     "nr": 58,
      "title": "Medical: Gültigkeit und Tauglichkeit",
      "fig": "medical",
      "points": [
@@ -1146,6 +1204,7 @@
   "steps": [
    {
     "card": {
+     "nr": 59,
      "title": "Verantwortung des Piloten",
      "fig": "pic",
      "points": [
@@ -1166,6 +1225,7 @@
    },
    {
     "card": {
+     "nr": 60,
      "title": "Luftverkehrsregeln",
      "fig": "vfr",
      "points": [
@@ -1194,6 +1254,7 @@
    },
    {
     "card": {
+     "nr": 61,
      "title": "Ausweichregeln",
      "fig": "ausweichen",
      "points": [
@@ -1210,6 +1271,7 @@
    },
    {
     "card": {
+     "nr": 62,
      "title": "Flugplan",
      "fig": "flugplan",
      "points": [
@@ -1229,6 +1291,7 @@
    },
    {
     "card": {
+     "nr": 63,
      "title": "Lichtsignale vom Turm",
      "fig": "lichtsignale",
      "points": [
@@ -1249,6 +1312,7 @@
    },
    {
     "card": {
+     "nr": 64,
      "title": "Bodensignale am Flugplatz",
      "fig": "bodensignale",
      "points": [
@@ -1277,6 +1341,7 @@
   "steps": [
    {
     "card": {
+     "nr": 65,
      "title": "Luftraumklassen",
      "fig": "klassen",
      "points": [
@@ -1297,6 +1362,7 @@
    },
    {
     "card": {
+     "nr": 66,
      "title": "Wer wird wovon getrennt?",
      "fig": "staffelung",
      "points": [
@@ -1313,6 +1379,7 @@
    },
    {
     "card": {
+     "nr": 67,
      "title": "Sonder-VFR und Kontrollzone",
      "fig": "svfr",
      "points": [
@@ -1332,6 +1399,7 @@
    },
    {
     "card": {
+     "nr": 68,
      "title": "Nacht-VFR",
      "fig": "nacht",
      "points": [
@@ -1356,6 +1424,7 @@
   "steps": [
    {
     "card": {
+     "nr": 69,
      "title": "Die Halbkreisflugregel",
      "fig": "halbkreis",
      "points": [
@@ -1376,6 +1445,7 @@
    },
    {
     "card": {
+     "nr": 70,
      "title": "Welcher Kurs zählt?",
      "fig": "halbkreis-kurs",
      "points": [
@@ -1394,6 +1464,7 @@
    },
    {
     "card": {
+     "nr": 71,
      "title": "Ab wann und mit welcher Einstellung?",
      "fig": "halbkreis-hoehe",
      "points": [
@@ -1423,6 +1494,7 @@
   "steps": [
    {
     "card": {
+     "nr": 72,
      "title": "Rotorsystem",
      "model": "vollgelenkig",
      "fig": "rotorkopf",
@@ -1462,6 +1534,7 @@
   "steps": [
    {
     "card": {
+     "nr": 73,
      "title": "Triebwerk und Kraftstoff",
      "fig": "turbine",
      "points": [
@@ -1487,6 +1560,7 @@
    },
    {
     "card": {
+     "nr": 74,
      "title": "Vergaservereisung",
      "fig": "vergaser",
      "points": [
@@ -1512,6 +1586,7 @@
   "steps": [
    {
     "card": {
+     "nr": 75,
      "title": "Druckinstrumente",
      "fig": "pitot",
      "points": [
@@ -1538,6 +1613,7 @@
    },
    {
     "card": {
+     "nr": 76,
      "title": "Verstopfte Anschlüsse",
      "fig": "verstopft",
      "points": [
@@ -1563,6 +1639,7 @@
   "steps": [
    {
     "card": {
+     "nr": 77,
      "title": "Kreisel und Kompass",
      "fig": "kreisel",
      "points": [
@@ -1585,6 +1662,7 @@
    },
    {
     "card": {
+     "nr": 78,
      "title": "Kompassfehler",
      "fig": "kompass-fehler",
      "points": [
@@ -1610,6 +1688,7 @@
   "steps": [
    {
     "card": {
+     "nr": 79,
      "title": "Grundlagen",
      "fig": "hebel",
      "points": [
@@ -1638,6 +1717,7 @@
    },
    {
     "card": {
+     "nr": 80,
      "title": "Beladerechnung",
      "fig": "belade",
      "points": [
@@ -1654,6 +1734,7 @@
    },
    {
     "card": {
+     "nr": 81,
      "title": "Hüllkurve: Start und Landung",
      "fig": "huelle",
      "points": [
@@ -1678,6 +1759,7 @@
   "steps": [
    {
     "card": {
+     "nr": 82,
      "title": "Treibstoff und Zeit",
      "fig": "sprit",
      "points": [
@@ -1711,6 +1793,7 @@
   "steps": [
    {
     "card": {
+     "nr": 83,
      "title": "Leistung und Höhen-Geschwindigkeits-Diagramm",
      "fig": "hv",
      "points": [
@@ -1740,6 +1823,7 @@
    },
    {
     "card": {
+     "nr": 84,
      "title": "Dichtehöhe",
      "fig": "dichtehoehe",
      "points": [
@@ -1765,6 +1849,7 @@
   "steps": [
    {
     "card": {
+     "nr": 85,
      "title": "Physiologie",
      "fig": "hypoxie",
      "points": [
@@ -1794,6 +1879,7 @@
    },
    {
     "card": {
+     "nr": 86,
      "title": "Scheinneigung und Steilspirale",
      "fig": "desorientierung",
      "points": [
@@ -1810,6 +1896,7 @@
    },
    {
     "card": {
+     "nr": 87,
      "title": "Sauerstoff, CO₂ und CO",
      "fig": "atemnot",
      "points": [
@@ -1835,6 +1922,7 @@
   "steps": [
    {
     "card": {
+     "nr": 88,
      "title": "Psychologie und CRM",
      "fig": "tem",
      "points": [
@@ -1856,6 +1944,7 @@
    },
    {
     "card": {
+     "nr": 89,
      "title": "Selbstcheck vor dem Flug",
      "fig": "imsafe",
      "points": [
@@ -1880,6 +1969,7 @@
   "steps": [
    {
     "card": {
+     "nr": 90,
      "title": "Grundlagen",
      "fig": "einsechzig",
      "points": [
@@ -1911,6 +2001,7 @@
    },
    {
     "card": {
+     "nr": 91,
      "title": "Vom Kartenkurs zum Kompass",
      "fig": "kursleiter",
      "points": [
@@ -1927,6 +2018,7 @@
    },
    {
     "card": {
+     "nr": 92,
      "title": "Winddreieck",
      "fig": "winddreieck",
      "points": [
@@ -1952,6 +2044,7 @@
   "steps": [
    {
     "card": {
+     "nr": 93,
      "title": "Funknavigation",
      "fig": "vor",
      "points": [
@@ -1990,6 +2083,7 @@
   "steps": [
    {
     "card": {
+     "nr": 94,
      "title": "Verfahren und Notfälle",
      "fig": "aussen",
      "points": [
@@ -2015,6 +2109,7 @@
    },
    {
     "card": {
+     "nr": 95,
      "title": "Wirbelschleppen",
      "fig": "wirbel",
      "points": [
@@ -2031,6 +2126,7 @@
    },
    {
     "card": {
+     "nr": 96,
      "title": "Notlage und Dringlichkeit",
      "fig": "notruf",
      "points": [
@@ -2056,6 +2152,7 @@
   "steps": [
    {
     "card": {
+     "nr": 97,
      "title": "Sprechfunk",
      "fig": "funk",
      "points": [
@@ -2089,6 +2186,7 @@
   "steps": [
    {
     "card": {
+     "nr": 98,
      "title": "Die vier Peilungen",
      "fig": "peilung",
      "points": [
@@ -2108,6 +2206,7 @@
    },
    {
     "card": {
+     "nr": 99,
      "title": "Umrechnen mit der Variation",
      "tip": "Erst den Nordbezug umrechnen, dann bei Bedarf um 180 Grad drehen.",
      "points": [
@@ -2131,6 +2230,7 @@
    },
    {
     "card": {
+     "nr": 100,
      "title": "QTF, QGH und Peilklassen",
      "points": [
       "QTF: Standort aus der Kreuzpeilung mehrerer Stationen.",
@@ -2150,6 +2250,7 @@
    },
    {
     "card": {
+     "nr": 101,
      "title": "QNH, QFE, QNE und QFF",
      "fig": "qnh",
      "tip": "Prüfungsfalle: QNH ist nicht QFF.",

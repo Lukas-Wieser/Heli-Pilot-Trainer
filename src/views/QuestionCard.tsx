@@ -2,6 +2,7 @@ import { en } from '../en'
 import { cloud } from '../data'
 import { Fact } from '../facts'
 import { Learned } from './Learned'
+import { Nr } from './Nr'
 import type { Shuffled } from '../store'
 
 export function QuestionCard({ q, chosen, reveal, onChoose, learned }: {
@@ -10,6 +11,7 @@ export function QuestionCard({ q, chosen, reveal, onChoose, learned }: {
   return (
     <>
       {learned && <Learned />}
+      <Nr of={`F-${q.nr}`} />
       <h2>{en(q.q)}</h2>
       {q.photo && <div className="figure"><img className="cloud" src={cloud(q.photo)} alt="Wolkenbild zur Frage" /></div>}
       {q.options.map((o, i) => {
