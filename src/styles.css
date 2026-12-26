@@ -1,7 +1,7 @@
 :root { --bg:#0b1220; --panel:#131d30; --line:#25344f; --text:#e6edf7; --dim:#8ea0bd; --accent:#38d6c4; --good:#3ecf7a; --bad:#ff6b6b; --warn:#ffb454; --glow:#17284a; --header:#0b1220ee; --on-accent:#04201d; --chosen:#173843; --right:#12392b; --wrong:#3d1c27; --tip:#2a2418; color-scheme:dark; }
 :root[data-theme=light] { --bg:#e9eef6; --panel:#fff; --line:#c5d0e0; --text:#16233a; --dim:#52627c; --accent:#0b7268; --good:#157a3f; --bad:#c22f2f; --warn:#8a5300; --glow:#fff; --header:#e9eef6ee; --on-accent:#fff; --chosen:#d5efec; --right:#d9f2e2; --wrong:#fbe0e0; --tip:#fff4dc; color-scheme:light; }
 * { box-sizing: border-box; }
-body { margin:0; background:radial-gradient(1200px 600px at 70% -10%,var(--glow),var(--bg)) fixed var(--bg); color:var(--text); font:16px/1.5 system-ui,sans-serif; }
+body { margin:0; overscroll-behavior-x:none; background:radial-gradient(1200px 600px at 70% -10%,var(--glow),var(--bg)) fixed var(--bg); color:var(--text); font:16px/1.5 system-ui,sans-serif; }
 header { position:sticky; top:0; z-index:1; background:var(--header); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:8px; padding:calc(8px + env(safe-area-inset-top)) 16px 8px; }
 header .menu { font-size:0; padding:4px 10px; }
 header .menu::before { content:'☰'; font-size:1.5rem; line-height:1; }
@@ -13,7 +13,7 @@ nav div + div { margin-top:4px; padding-top:4px; border-top:1px solid var(--line
 nav span { padding:2px 14px; font-size:.75rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--dim); }
 header nav button { text-align:left; padding-top:4px; padding-bottom:4px; }
 .backdrop { position:fixed; inset:0; z-index:1; }
-main { max-width:900px; margin:0 auto; padding:16px; }
+main { max-width:900px; margin:0 auto; padding:16px; overflow-x:clip; }
 button, select, .file { font:inherit; color:var(--text); background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:8px 14px; cursor:pointer; }
 button:hover:not(:disabled), .file:hover { border-color:var(--accent); }
 button:disabled { cursor:default; opacity:.9; }
@@ -124,9 +124,19 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .rules h1 { margin:0 0 12px; font-size:1.4rem; }
 .welcome { width:min(560px,calc(100vw - 24px)); }
 .welcome h2 { font-size:1.2rem; margin:20px 0 8px; }
-.welcome ol { margin:0; padding-left:22px; }
+.welcome ol, .welcome ul { margin:0; padding-left:22px; }
+.welcome li + li { margin-top:8px; }
+.about { margin-bottom:16px; }
+.about .warn { border-left:4px solid var(--accent); padding-left:12px; }
+.about dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 16px; margin:16px 0 0; }
+.about dt { font-weight:700; }
+.about dd { margin:0; overflow-wrap:anywhere; }
+.about h3 { margin:20px 0 8px; font-size:1.05rem; }
+.about h3 small { font-weight:400; margin-left:8px; }
+.about ul { margin:0; padding-left:22px; }
 .welcome .warn { border-left:4px solid var(--accent); padding-left:12px; margin-bottom:0; }
 .welcome .bye { font-weight:700; margin:20px 0 0; }
+.welcome .google { display:flex; align-items:center; gap:10px; margin:0 auto; }
 .welcomefoot { display:flex; justify-content:flex-end; padding:12px 20px; border-top:1px solid var(--line); }
 
 /* Handy: Kopfzeile kompakt halten, der Seitenname steht im Menü */

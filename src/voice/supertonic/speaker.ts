@@ -1,11 +1,13 @@
 import { loadTextToSpeech, loadVoiceStyle, setOrt } from './helper.js'
 import { browserSpeaker, Speaker } from '../engines'
 import { ENGLISH, sentences } from '../speakable'
+import queueSource from './queue.js?raw'
 
 // Modell: Supertonic 3 (OpenRAIL-M), fester Stand
 const MODEL = 'https://huggingface.co/supertone-oss-archive/supertonic-3/resolve/aafc6e32416a594460b32413efc49d7fe4ce6d46'
 const ORT = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/'
 const STEPS = 5, SPEED = 1.1, PAUSE = 0.15
+const RATE = 44100 // Abtastrate des Modells (tts.json)
 
 type Status = (text: string) => void
 
@@ -64,6 +66,7 @@ export function download(status: Status): Promise<void> {
 export const isDownloading = () => !!downloading
 
 let engine: Promise<any> | undefined
+let chip = '' // womit das Modell rechnet, für die Meldung bei Pausen
 const styles: Record<string, Promise<any>> = {}
 
 async function createEngine(status: Status) {
@@ -72,6 +75,7 @@ async function createEngine(status: Status) {
   const ort = await import(/* @vite-ignore */ `${ORT}ort.${gpu ? 'webgpu' : 'wasm'}.min.mjs`)
   ort.env.wasm.wasmPaths = ORT
   setOrt(ort)
+  chip = gpu ? 'Grafikchip' : 'Prozessor'
   // helper.js erwartet Pfade; Dateien vorher laden und als lokale URLs anbieten
   const urls: Record<string, string> = {}
   for (const f of FILES) urls[f] = URL.createObjectURL(await (await cached(modelUrl(f), status)).blob())
@@ -105,19 +109,30 @@ export function trim(wav: ArrayLike<number>, rate: number, threshold = 0.01): Fl
   return all.subarray(Math.max(0, a - margin), Math.min(all.length, b + margin + 1))
 }
 
+/** Ausgabe im Audio-Thread; Sätze werden angehängt und nacheinander gespielt (queue.js). */
+async function openQueue(audio: AudioContext) {
+  const url = URL.createObjectURL(new Blob([queueSource], { type: 'text/javascript' }))
+  try { await audio.audioWorklet.addModule(url) } finally { URL.revokeObjectURL(url) }
+  const node = new AudioWorkletNode(audio, 'speech-queue', { numberOfInputs: 0, outputChannelCount: [1] })
+  node.connect(audio.destination)
+  return node
+}
+
 /** Lokale Stimme; bei Fehlern liest die Browser-Stimme weiter. */
 export function supertonicSpeaker(style: string, status: Status, fallbackVoice?: string): Speaker {
   const fallback = browserSpeaker(fallbackVoice)
-  const audio = new AudioContext()
+  const audio = new AudioContext({ sampleRate: RATE })
   let run = 0
-  let source: AudioBufferSourceNode | undefined
+  let output: Promise<AudioWorkletNode> | undefined
+  let lastId = 0
+  const silence = () => { output?.then(node => node.port.postMessage(null), () => {}) }
   let queue: Promise<unknown> = Promise.resolve() // das Modell rechnet nur einen Satz gleichzeitig
 
   return {
     say(input, done) {
       const parts = sentences(input)
       const mine = ++run
-      source?.stop()
+      silence()
       fallback.stop()
       const generate = (text: string) => {
         const job = queue.then(async () => {
@@ -132,16 +147,21 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
         queue = job.catch(() => {})
         return job
       }
-      const play = async (samples: Float32Array) => {
-        const rate = (await engine).sampleRate
-        const buffer = audio.createBuffer(1, samples.length, rate)
-        buffer.getChannelData(0).set(samples)
+      let played = Promise.resolve()
+      const append = async (speech: Float32Array, follows: boolean) => {
+        const node = await (output ??= openQueue(audio))
         await audio.resume()
         if (mine !== run) return
-        source = audio.createBufferSource()
-        source.buffer = buffer
-        source.connect(audio.destination)
-        await new Promise<void>(resolve => { source!.onended = () => setTimeout(resolve, PAUSE * 1000); source!.start() })
+        const id = ++lastId
+        const samples = new Float32Array(speech.length + Math.round(PAUSE * RATE)) // Pause als Stille anhängen
+        samples.set(speech)
+        played = new Promise(resolve => {
+          node.port.onmessage = ({ data }) => {
+            if (data.late) status(`🔊 liest vor (Mikrofon pausiert). Pause, weil das Gerät (${chip}) die Stimme langsamer berechnet, als sie spricht.`)
+            else if (data.done === lastId) resolve()
+          }
+        })
+        node.port.postMessage({ id, samples, follows }, [samples.buffer])
       }
       void (async () => {
         let i = 0
@@ -153,25 +173,25 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
             fallback.say(parts, done)
             return
           }
-          if (mine !== run) return
-          let next = generate(parts[0])
+          // alle Sätze nacheinander erzeugen, ohne auf die Wiedergabe zu warten
           for (; i < parts.length && mine === run; i++) {
-            const samples = await next
-            if (!samples || mine !== run) return
-            // nächsten Satz schon erzeugen, während dieser läuft
-            if (i + 1 < parts.length) { next = generate(parts[i + 1]); next.catch(() => {}) }
-            status('🔊 liest vor (Mikrofon pausiert)')
-            await play(samples)
+            const speech = await generate(parts[i])
+            if (!speech || mine !== run) return
+            if (i === 0) status('🔊 liest vor (Mikrofon pausiert)')
+            await append(speech, i > 0)
+            await new Promise(resolve => setTimeout(resolve)) // Oberfläche zwischendurch reagieren lassen
           }
+          await played
           if (mine === run) done()
         } catch (e) {
           console.error(e)
+          await played // bereits angehängte Sätze zu Ende sprechen
           if (mine !== run) return
           status('Natürliche Stimme nicht verfügbar, nutze Browser-Stimme.')
           fallback.say(parts.slice(i), done)
         }
       })()
     },
-    stop() { run++; source?.stop(); fallback.stop() },
+    stop() { run++; silence(); fallback.stop() },
   }
 }

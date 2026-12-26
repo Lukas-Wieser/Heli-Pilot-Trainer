@@ -49,7 +49,7 @@ export function login(clientId: string): Promise<void> {
         localStorage.setItem(TOKEN, JSON.stringify({ value: r.access_token, until: Date.now() + ((r.expires_in ?? 3600) - 60) * 1000 }))
         ok()
       },
-      error_callback: e => fail(new Error(e.type === 'popup_closed' ? 'Anmeldung abgebrochen.' : 'Das Google-Fenster konnte nicht geöffnet werden.')),
+      error_callback: e => fail(new Error(e.type === 'popup_closed' ? 'Anmeldung abgebrochen.' : 'Das Google-Fenster konnte nicht geöffnet werden. Bitte nochmal tippen.')),
     }).requestAccessToken({ prompt: '' })
   })
 }

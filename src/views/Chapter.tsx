@@ -64,7 +64,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   useKeys(k => {
     const o = quiz?.options[Number(k) - 1]
     if (o) choose(o)
-    else if (k === 'ArrowRight' || k === 'Enter') forward()
+    else if (step && (k === 'ArrowRight' || k === 'Enter')) forward()
     else if (k === 'ArrowLeft' && i > 0 && !peek) move(i - 1)
   })
 
