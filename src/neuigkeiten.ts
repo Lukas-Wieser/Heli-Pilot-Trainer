@@ -40,5 +40,5 @@ export const markNewsSeen = () => localStorage.setItem(KEY, String(news[0].id))
 /** Ohne Merker (Stand vor den Versionshinweisen) gilt nur der neueste Eintrag als ungesehen. */
 export const lastSeenNews = () => Number(localStorage.getItem(KEY) ?? news[0].id - 1)
 
-/** Noch nicht gesehene Einträge, höchstens die drei neuesten. */
-export const unseen = (seen: number) => news.filter(n => n.id > seen).slice(0, 3)
+/** Alle Einträge seit dem zuletzt gesehenen. */
+export const unseen = (seen: number) => news.filter(n => n.id > seen)
