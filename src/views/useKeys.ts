@@ -6,9 +6,7 @@ export function useKeys(handler: (key: string) => void) {
   // Nur einmal anmelden: neu Zeichnen während der Geste darf sie nicht abbrechen
   const latest = useRef(handler)
   useEffect(() => { latest.current = handler })
-  useEffect(() => onSwipe(key => {
-    if (!document.querySelector('dialog[open], .zoom')) latest.current(key)
-  }), [])
+  useEffect(() => onSwipe(key => latest.current(key)), [])
   useEffect(() => {
     const f = (e: KeyboardEvent) => {
       if (document.querySelector('dialog[open]')) return // Fenster über dem Trainer: Tasten gehören dem Fenster
