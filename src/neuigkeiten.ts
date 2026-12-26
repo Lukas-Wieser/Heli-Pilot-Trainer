@@ -5,6 +5,7 @@ export const news = [
   { id: 1, items: [
     'Nach einem Update zeigt dieses Fenster, was neu ist.',
     'Handy: Mit Wischen nach links oder rechts blätterst du weiter und zurück.',
+    'Im Willkommensfenster kannst du dich direkt mit deinem Google-Konto anmelden.',
     'Die natürliche Vorlesestimme macht weniger Pausen zwischen den Sätzen.',
   ] },
 ]
