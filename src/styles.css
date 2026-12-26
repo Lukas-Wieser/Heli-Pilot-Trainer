@@ -20,7 +20,7 @@ button:disabled { cursor:default; opacity:.9; }
 header button { border-color:transparent; background:none; }
 header button.active { border-color:var(--accent); color:var(--accent); }
 .brand { font-weight:700; }
-header .sync { border-color:var(--accent); }
+header .sync { border-color:var(--accent); margin-right:8px; }
 .sync svg { display:none; width:1.4rem; height:1.4rem; vertical-align:middle; fill:none; stroke:var(--accent); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
 .primary { background:var(--accent); border-color:var(--accent); color:var(--on-accent); font-weight:600; }
 .good { border-color:var(--good); } .bad { border-color:var(--bad); }
@@ -143,11 +143,14 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 
 /* Handy: Kopfzeile kompakt halten, der Seitenname steht im Menü */
 @media (max-width:700px) {
-  header { gap:2px; padding-left:6px; padding-right:6px; }
+  header { gap:2px; padding-left:6px; padding-right:16px; }
   header button { padding-left:8px; padding-right:8px; white-space:nowrap; }
   header .where { visibility:hidden; }
   header .brand { min-width:0; overflow:hidden; text-overflow:ellipsis; }
   .sync svg { display:block; }
   .sync span { display:none; }
   .brand img { margin-right:4px; }
+}
+@media (max-width:380px) {
+  header .brand { font-size:.9rem; padding-left:4px; padding-right:4px; }
 }
