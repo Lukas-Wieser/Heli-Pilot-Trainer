@@ -2,6 +2,7 @@
 // Vor jedem Merge auf main oben einen Eintrag ergänzen: nur kurz, was Nutzer merken.
 // id fortlaufend; version ist die, die der Merge vergibt (Version auf main, letzte Stelle + 1).
 export const news = [
+  { id: 8, version: '0.1.7', date: '26.12.2026', items: ['Sprachmodus liest in Menüs keine Überschriften mehr vor.'] },
   { id: 7, version: '0.1.6', date: '26.12.2026', items: [
     'Nach einem Update zeigt ein Fenster, was neu ist.',
     'Neue Seite „Über“ mit Versionsverlauf.',
@@ -39,5 +40,5 @@ export const markNewsSeen = () => localStorage.setItem(KEY, String(news[0].id))
 /** Ohne Merker (Stand vor den Versionshinweisen) gilt nur der neueste Eintrag als ungesehen. */
 export const lastSeenNews = () => Number(localStorage.getItem(KEY) ?? news[0].id - 1)
 
-/** Noch nicht gesehene Einträge, höchstens die drei neuesten. */
-export const unseen = (seen: number) => news.filter(n => n.id > seen).slice(0, 3)
+/** Alle Einträge seit dem zuletzt gesehenen. */
+export const unseen = (seen: number) => news.filter(n => n.id > seen)

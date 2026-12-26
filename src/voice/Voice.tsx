@@ -51,7 +51,7 @@ export function Voice() {
     }
     const hush = () => { speaker.stop(); listening() }
 
-    const screenText = () => readable(readAnswers())
+    const screenText = () => readable(readAnswers(), false)
     const readNew = () => {
       // Neue Karte oder Frage: auch gleichlautende Texte wieder vorlesen
       const now = document.querySelector('main .panel')

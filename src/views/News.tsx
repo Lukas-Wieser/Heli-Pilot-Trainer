@@ -13,7 +13,10 @@ export function News({ entries, close }: { entries: typeof news; close: () => vo
     <dialog ref={dialog} className="rules welcome" aria-labelledby="neuigkeiten" onClose={done}>
       <div className="ruleshead"><b id="neuigkeiten">Neu in der App</b><small>Version {version}</small></div>
       <div className="rulesbody">
-        <ul>{entries.flatMap(n => n.items).map(t => <li key={t}>{t}</li>)}</ul>
+        {entries.map(n => <section key={n.id}>
+          {entries.length > 1 && <h2>Version {n.version}</h2>}
+          <ul>{n.items.map(t => <li key={t}>{t}</li>)}</ul>
+        </section>)}
       </div>
       <div className="welcomefoot"><button ref={ok} className="primary" onClick={done}>Alles klar</button></div>
     </dialog>
