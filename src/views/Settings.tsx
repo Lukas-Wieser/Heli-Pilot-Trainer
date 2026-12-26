@@ -8,7 +8,7 @@ import type { Ctx } from '../App'
 
 const themes: [Theme, string][] = [['dark', 'Dunkel'], ['light', 'Hell'], ['system', 'Wie das Gerät']]
 
-export function Settings({ state, update, showWelcome, sync }: Ctx) {
+export function Settings({ state, update, showWelcome, showNews, sync }: Ctx) {
   const [theme, choose] = useState(getTheme)
   const download = () => {
     const a = document.createElement('a')
@@ -37,7 +37,10 @@ export function Settings({ state, update, showWelcome, sync }: Ctx) {
       <VoiceSettings />
       <section className="panel">
         <h2>Begrüßung</h2>
-        <div className="row"><button onClick={showWelcome}>Willkommensfenster anzeigen</button></div>
+        <div className="row">
+          <button onClick={showWelcome}>Willkommensfenster anzeigen</button>
+          <button onClick={showNews}>Neu in der App</button>
+        </div>
       </section>
       <SyncSettings sync={sync} />
       <section className="panel">

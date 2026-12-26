@@ -19,6 +19,9 @@ Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/
 ## Willkommensfenster
 Beim ersten Öffnen zeigt die App Begrüßung und den Hinweis zur Gewährleistung, am Handy zusätzlich die Installationsanleitung (`src/views/Welcome.tsx`, gemerkt unter `pilot-trainer:welcome` im Speicher des Browsers). Erneut aufrufen: Einstellungen → „Willkommensfenster anzeigen“.
 
+## Versionshinweise
+Nach einem Update zeigt die App einmal das Fenster „Neu in der App“ (`src/views/News.tsx`, gemerkt unter `pilot-trainer:news`). Vor jedem Merge auf `main` in `src/neuigkeiten.ts` oben einen kurzen Eintrag mit der nächsten `id` ergänzen; ohne neuen Eintrag erscheint kein Fenster. Wer die App zum ersten Mal öffnet, sieht nur das Willkommensfenster. Erneut aufrufen: Einstellungen → „Neu in der App“.
+
 ## Version
 Die Versionsnummer steht nur in `package.json` (Anzeige am Seitenende, auch der MCP-Server liest sie von dort). Erhöhen mit `npm version <neu> --no-git-tag-version`.
 
