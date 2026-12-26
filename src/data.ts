@@ -19,7 +19,7 @@ const ownRules = (id: keyof typeof trainerJson) => ({ prefix: [`regeln:${id}`], 
 /** Lernzusammenfassung je Trainer. Gibt es ein Lernkapitel, kommen dessen Karten; ein neuer Trainer braucht hier einen Eintrag. */
 export const trainerRules = {
   calc: ownRules('calc'), pattern: ownRules('pattern'), translate: ownRules('translate'),
-  semi: chapterRules('k2-halbkreis'), qcodes: chapterRules('qgruppen'),
+  semi: chapterRules('k2-halbkreis'), airspace: chapterRules('k2-raum'), qcodes: chapterRules('qgruppen'),
   clouds: { ...chapterRules('met3'), cards: chapterRules('met3').cards.filter(c => c.fig === 'stockwerke' || c.fig === 'wolken-typen') },
 }
 

@@ -11,6 +11,7 @@ const groups: [string, Tile[]][] = [
   ['Lernen', [
     ['learn', 'Lernpfad', 'Lernkarten mit Bildern, dazwischen passende Fragen.', 'kraefte'],
     ['models', '3D-Modelle', 'Rotorköpfe zum Drehen, Zerlegen und Steuern.', 'rotorkopf'],
+    ['airspace', 'Lufträume 3D', 'Österreichs Lufträume zum Drehen und Antippen.', 'klassen'],
   ]],
   ['Abfragen', [
     ['train', 'Wiederholen', 'Gemischte Fragen aus einem oder allen Fächern.', 'kreisel'],
