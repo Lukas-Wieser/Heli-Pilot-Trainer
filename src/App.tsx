@@ -90,7 +90,10 @@ export default function App() {
         <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
         <button className="brand" onClick={() => ctx.go('home')}><img src={logo} alt="" />Pilot Trainer</button>
         <span className="where">{view === 'chapter' ? '' : views[view]}</span>
-        {sync.enabled && sync.needsLogin && <button title="Mit Google Drive synchronisieren" onClick={sync.now}>Synchronisieren</button>}
+        {sync.enabled && sync.needsLogin && <button className="sync" title="Mit Google Drive synchronisieren" onClick={sync.now}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.3-4.9M4 13a8 8 0 0 0 14.3 4.9M5 2v4.5h4.5M19 22v-4.5h-4.5" /></svg>
+          <span>Synchronisieren</span>
+        </button>}
         <Voice />
         <Remote state={state} view={view} chapter={chapter} />
         {menu && <div className="backdrop" onClick={() => setMenu(false)} />}

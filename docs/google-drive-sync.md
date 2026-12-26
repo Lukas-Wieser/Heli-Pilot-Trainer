@@ -21,5 +21,5 @@ Einstellungen → „Synchronisieren mit Google Drive“ einschalten, „Bei Goo
 ## Verhalten
 
 - Synchronisiert wird beim Start, beim Wechsel zur App und ein paar Sekunden nach jeder Änderung.
-- Die Anmeldung gilt eine Stunde. Danach erscheint oben der Knopf „Synchronisieren“; bis dahin wird lokal gespeichert und nichts geht verloren.
+- Die Anmeldung gilt eine Stunde. Danach erscheint oben der Knopf „Synchronisieren“ (am Handy als Pfeil-Symbol); bis dahin wird lokal gespeichert und nichts geht verloren.
 - Beide Stände werden zusammengeführt, je Karte gewinnt die neuere Antwort. „Zurücksetzen“ und „Importieren“ gelten auch für die anderen Geräte.
