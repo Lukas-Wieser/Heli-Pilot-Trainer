@@ -26,16 +26,17 @@ import { Path } from './views/Path'
 import { Home } from './views/Home'
 import { ChapterView } from './views/Chapter'
 import { Models } from './views/Models'
+import { AirspaceView } from './views/Airspace'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Settings } from './views/Settings'
 import logo from '../public/logo.svg?inline'
 
-const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen', about: 'Über' } as const
+const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen', about: 'Über' } as const
 // Gliederung des Menüs; Statistik, Einstellungen und Über stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['', ['home']],
-  ['Lernen', ['learn', 'models']],
+  ['Lernen', ['learn', 'models', 'airspace']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate', 'qcodes']],
   ['Trainer', ['calc', 'pattern', 'semi', 'clouds']],
@@ -118,6 +119,7 @@ export default function App() {
         {view === 'learn' && <Path {...ctx} />}
         {view === 'chapter' && <ChapterView key={chapter} {...ctx} />}
         {view === 'models' && <Models {...ctx} />}
+        {view === 'airspace' && <AirspaceView />}
         {view === 'weak' && <Weak {...ctx} />}
         {view === 'train' && <Training key={subject} {...ctx} />}
         {view === 'exam' && <Exam key={subject} {...ctx} />}

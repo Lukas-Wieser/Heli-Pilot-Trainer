@@ -80,6 +80,8 @@ Der Code und die eigenen Grafiken stehen unter der [GNU Affero General Public Li
 
 Davon ausgenommen:
 
+- Luftraumdaten (`src/content/luftraum.json`): [Austro Control](https://www.austrocontrol.at/en/pilots/pre-flight_preparation/aim_products/airspace_structure), kommerzielle Nutzung nur mit deren Genehmigung. Nicht zur Navigation.
+- Gelände und Grenze (`src/content/gelaende.json`): [Terrain Tiles](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) und Natural Earth.
 - Die Bilder auf der Startseite (`src/assets/start-buch.webp`) und im Willkommensfenster (`src/assets/kompass.webp`) sind KI-generiert.
 - Wolkenfotos von Wikimedia Commons: CC BY-SA, siehe Bildnachweis oben.
 - Zweites Foto je Wolkengattung im Wolkenquiz: [NOAA JetStream](https://www.noaa.gov/jetstream/clouds/ten-basic-clouds), [gemeinfrei](https://www.weather.gov/disclaimer).

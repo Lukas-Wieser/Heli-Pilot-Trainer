@@ -1486,6 +1486,364 @@
   ]
  },
  {
+  "id": "k2-ats",
+  "s": "010",
+  "title": "Flugverkehrsdienste",
+  "intro": "Wer dich kontrolliert, informiert und alarmiert.",
+  "steps": [
+   {
+    "card": {
+     "nr": 115,
+     "title": "Ziele und Dienste",
+     "fig": "atsdienste",
+     "points": [
+      "Ziele der ATS: Zusammenstöße zwischen Luftfahrzeugen und mit Hindernissen am Rollfeld verhindern, den Verkehr flüssig halten, beraten und informieren, Such- und Rettungsstellen alarmieren.",
+      "Flugverkehrskontrolle (ATC service): Bezirks-, Anflug- und Flugplatzkontrolle (area, approach, aerodrome control).",
+      "Fluginformationsdienst (FIS, flight information service): Informationen für sichere und wirtschaftliche Flüge.",
+      "Alarmdienst (alerting service): verständigt die zuständigen Stellen, wenn ein Luftfahrzeug Hilfe braucht."
+     ],
+     "text": "Die Flugverkehrsdienste, kurz ATS, haben fünf Ziele: Zusammenstöße zwischen Luftfahrzeugen verhindern, Zusammenstöße mit Hindernissen am Rollfeld verhindern, den Verkehr flüssig halten, beraten und informieren und bei Bedarf Suche und Rettung alarmieren. Dafür gibt es drei Dienste: die Flugverkehrskontrolle mit Bezirks-, Anflug- und Flugplatzkontrolle, den Fluginformationsdienst und den Alarmdienst."
+    }
+   },
+   {
+    "quiz": "R-ats-1"
+   },
+   {
+    "quiz": "R-ats-2"
+   },
+   {
+    "card": {
+     "nr": 116,
+     "title": "FIR, Kontrollbezirk und Kontrollzone",
+     "fig": "luftraumaufbau",
+     "points": [
+      "FIR (flight information region): Gebiet mit Fluginformations- und Alarmdienst, z. B. FIR Wien.",
+      "Kontrollbezirk (CTA, control area): kontrollierter Luftraum ab einer Untergrenze von mindestens 700 ft (200 m) über Grund oder Wasser.",
+      "Kontrollzone (CTR, control zone): reicht vom Boden bis zu einer Obergrenze.",
+      "Die CTR reicht seitlich mindestens 5 NM (9,3 km) in die Anflugrichtungen."
+     ],
+     "text": "Die größte Einheit ist das Fluginformationsgebiet, die FIR. Dort gibt es überall Fluginformations- und Alarmdienst. Darin liegt der kontrollierte Luftraum. Ein Kontrollbezirk beginnt erst in mindestens 700 Fuß über Grund. Die Kontrollzone rund um einen Flugplatz reicht dagegen bis zum Boden und erstreckt sich in den Anflugrichtungen mindestens fünf nautische Meilen weit."
+    }
+   },
+   {
+    "quiz": "R-ats-3"
+   },
+   {
+    "quiz": "R-ats-4"
+   },
+   {
+    "card": {
+     "nr": 117,
+     "title": "Freigaben zurücklesen",
+     "fig": "freigabe",
+     "points": [
+      "Sicherheitsrelevante Freigaben werden per Funk zurückgelesen (read back).",
+      "Immer: Streckenfreigaben und alles zur Piste: Einfahren, Landen, Starten, Anhalten davor, Kreuzen, Rollen, Zurückrollen.",
+      "Ebenso: Piste in Betrieb, Höhenmessereinstellung, Transpondercode, neue Frequenz, Höhe, Steuerkurs, Geschwindigkeit, Übergangsfläche.",
+      "Andere Freigaben: zurücklesen oder eindeutig bestätigen."
+     ],
+     "text": "Was für die Sicherheit zählt, liest du dem Lotsen zurück. Dazu gehören Streckenfreigaben und alles rund um die Piste, also einfahren, landen, starten, davor halten, kreuzen und rollen. Dazu kommen die Piste in Betrieb, die Höhenmessereinstellung, der Transpondercode, eine neue Frequenz sowie Anweisungen zu Höhe, Steuerkurs und Geschwindigkeit. So merkt der Lotse sofort, wenn du etwas falsch verstanden hast."
+    }
+   },
+   {
+    "quiz": "R-ats-5"
+   },
+   {
+    "card": {
+     "nr": 118,
+     "title": "Flugplan einhalten und Positionsmeldungen",
+     "fig": "position",
+     "points": [
+      "Bei Flügen mit Kontrolle: unbeabsichtigt vom Kurs abgekommen, dann so bald wie möglich zurück.",
+      "Wahre Eigengeschwindigkeit weicht im Reiseflug um mehr als 5 % vom Flugplan ab: ATS informieren.",
+      "Überflugzeit am nächsten Punkt, an der FIR-Grenze oder am Ziel ändert sich um mehr als 2 Minuten: neue Schätzung melden (Behörde kann anderes festlegen).",
+      "An Pflichtmeldepunkten Zeit und Höhe melden. Bei kontrollierten Flügen: dauernde Hörbereitschaft."
+     ],
+     "text": "Ein kontrollierter Flug hält sich an seinen Plan. Kommst du unbeabsichtigt vom Kurs ab, korrigierst du so bald wie möglich. Weicht deine wahre Eigengeschwindigkeit um mehr als 5 Prozent ab oder verschiebt sich die geschätzte Zeit um mehr als 2 Minuten, meldest du das. An Pflichtmeldepunkten gibst du Zeit und Höhe durch und bleibst dauernd auf Empfang."
+    }
+   },
+   {
+    "quiz": "R-ats-6"
+   }
+  ]
+ },
+ {
+  "id": "k2-alt",
+  "s": "010",
+  "title": "Höhenmesserverfahren",
+  "intro": "Wann du QNH, QFE oder Standard einstellst.",
+  "steps": [
+   {
+    "card": {
+     "nr": 119,
+     "title": "Übergangshöhe, Übergangsfläche, Übergangsschicht",
+     "fig": "uebergang",
+     "points": [
+      "Bis zur Übergangshöhe (transition altitude, TA) fliegst du mit QNH und gibst Höhen (altitude) an.",
+      "Darüber gilt Standard 1013,25 hPa und du fliegst Flugflächen (flight level, FL).",
+      "Die Übergangsfläche (transition level) ist die niedrigste nutzbare Flugfläche über der TA.",
+      "Der Luftraum dazwischen ist die Übergangsschicht (transition layer).",
+      "Österreich: TA 10 000 ft MSL in der FIR Wien. Für Anflüge nach Innsbruck teilt ATC eine eigene zu."
+     ],
+     "text": "Unten fliegst du mit dem QNH, oben mit der Standardeinstellung 1013. Die Grenze beim Steigen ist die Übergangshöhe, in Österreich 10000 Fuß. Beim Sinken ist die Übergangsfläche maßgebend, die dir die Flugsicherung nennt. Zwischen beiden liegt die Übergangsschicht. Für Anflüge nach Innsbruck gilt eine eigene Übergangshöhe, die du von der Flugsicherung bekommst."
+    }
+   },
+   {
+    "quiz": "R-alt-1"
+   },
+   {
+    "quiz": "R-alt-2"
+   },
+   {
+    "card": {
+     "nr": 120,
+     "title": "QNH und QFE im Flugablauf",
+     "fig": "altablauf",
+     "points": [
+      "Abflug: Das QNH kommt mit der Rollfreigabe.",
+      "Ankunft: QNH unaufgefordert beim ersten Kontakt, spätestens mit der ersten Höhenfreigabe in Fuß.",
+      "QNH wird in ganzen hPa angegeben, immer abgerundet.",
+      "QFE gibt es auf Anfrage. Bezug ist die Flugplatzhöhe, bei Präzisionsanflugpisten die Schwelle."
+     ],
+     "text": "Beim Abflug bekommst du das QNH zusammen mit der Rollfreigabe. Beim Anflug nennt es dir die Flugsicherung von sich aus beim ersten Kontakt, spätestens mit der ersten Höhenfreigabe. Es wird in ganzen Hektopascal angegeben und immer abgerundet. Das QFE, das am Platz null anzeigt, gibt es auf Anfrage."
+    }
+   },
+   {
+    "quiz": "R-alt-3"
+   },
+   {
+    "quiz": "R-alt-4"
+   }
+  ]
+ },
+ {
+  "id": "k2-platz",
+  "s": "010",
+  "title": "Flugplätze",
+  "intro": "Pisten, Markierungen, Feuer und Heliports.",
+  "steps": [
+   {
+    "card": {
+     "nr": 121,
+     "title": "Pistenbezeichnung und Markierungen",
+     "fig": "pisten",
+     "points": [
+      "Pistennummer: missweisende Richtung der Mittellinie, auf Zehner gerundet, ohne Null am Ende. 273° wird zu 27.",
+      "Parallelpisten: L (left), C (centre), R (right).",
+      "Versetzte Schwelle (displaced threshold): weißer Querbalken mit Pfeilen davor. Dort nicht aufsetzen, Start ist möglich.",
+      "Gelbe Kreuze: Piste oder Rollweg gesperrt. Rollwegmarkierungen sind gelb, Pistenmarkierungen weiß."
+     ],
+     "text": "Die Pistennummer ist die missweisende Richtung der Mittellinie, auf Zehner gerundet. Eine Piste mit 273 Grad heißt also 27, in der Gegenrichtung 09. Liegen Pisten parallel, kommen L, C oder R dazu. Vor einer versetzten Schwelle darfst du nicht aufsetzen, wohl aber starten. Gelbe Kreuze bedeuten gesperrt."
+    }
+   },
+   {
+    "quiz": "R-platz-1"
+   },
+   {
+    "card": {
+     "nr": 122,
+     "title": "Befeuerung",
+     "fig": "befeuerung",
+     "points": [
+      "Pistenrandfeuer: weiß. Auf Instrumentenpisten im letzten Abschnitt gelb (Vorsichtszone).",
+      "Schwelle: grün. Pistenende: rot.",
+      "Rollwegrand: blau. Rollwegmittellinie: grün.",
+      "Flugplatzdrehfeuer (FAA-Beispiel): Landflugplatz weiß-grün, Heliport grün-gelb-weiß."
+     ],
+     "text": "Nachts erkennst du alles an den Farben. Die Pistenränder leuchten weiß, auf Instrumentenpisten im letzten Stück gelb. Die Schwelle ist grün, das Pistenende rot. Rollwege haben blaue Randfeuer und grüne Mittellinienfeuer."
+    }
+   },
+   {
+    "quiz": "R-platz-2"
+   },
+   {
+    "quiz": "R-platz-3"
+   },
+   {
+    "card": {
+     "nr": 123,
+     "title": "PAPI: die Gleitweghilfe",
+     "fig": "papi",
+     "points": [
+      "PAPI (precision approach path indicator): Lichter in einer Reihe neben der Piste.",
+      "Gleich viele weiß und rot: richtig auf dem Gleitweg.",
+      "Mehr weiß: zu hoch. Alle weiß: deutlich zu hoch.",
+      "Mehr rot: zu tief. Alle rot: deutlich zu tief."
+     ],
+     "text": "Die PAPI zeigt dir mit Farben, ob du richtig anfliegst. Siehst du zwei weiße und zwei rote Lichter, bist du auf dem Gleitweg. Je mehr weiß, desto höher bist du, je mehr rot, desto tiefer. Die Eselsbrücke auf Englisch: red on red, you are dead."
+    }
+   },
+   {
+    "quiz": "R-platz-4"
+   },
+   {
+    "card": {
+     "nr": 124,
+     "title": "Hubschrauberlandeplatz",
+     "fig": "helipad",
+     "points": [
+      "Lande- und Startflächen sind mit einem H markiert.",
+      "Das H ist auf die vorgesehene Anflugrichtung ausgerichtet.",
+      "Markierungen sind weiß. Krankenhaus-Landeplatz: rotes H auf weißem Kreuz."
+     ],
+     "text": "Einen Hubschrauberlandeplatz erkennst du am großen H. Es ist so ausgerichtet, dass es zur vorgesehenen Anflugrichtung passt. An Krankenhäusern steht ein rotes H auf einem weißen Kreuz."
+    }
+   },
+   {
+    "quiz": "R-platz-5"
+   }
+  ]
+ },
+ {
+  "id": "k2-sar",
+  "s": "010",
+  "title": "Flugberatung und SAR",
+  "intro": "Wo die Informationen stehen und wie Hilfe kommt.",
+  "steps": [
+   {
+    "card": {
+     "nr": 125,
+     "title": "AIP: das Luftfahrthandbuch",
+     "fig": "aip",
+     "points": [
+      "Die AIP (Aeronautical Information Publication) enthält die dauerhaften Luftfahrtinformationen eines Staates.",
+      "Drei Teile: GEN (general), ENR (en route) und AD (aerodromes).",
+      "Änderungen folgen einem festen Zyklus. Wichtige betriebliche Änderungen kommen zu AIRAC-Terminen.",
+      "AIRAC: Stichtage alle 28 Tage. Die Information soll mindestens 42 Tage vorher versandt werden und 28 Tage vorher ankommen."
+     ],
+     "text": "Das Luftfahrthandbuch, die AIP, ist das Nachschlagewerk eines Staates. Es hat drei Teile: Allgemeines, Strecke und Flugplätze. Wichtige Änderungen treten zu festen AIRAC-Terminen in Kraft, alle 28 Tage, damit sich alle darauf einstellen können."
+    }
+   },
+   {
+    "quiz": "R-sar-1"
+   },
+   {
+    "quiz": "R-sar-2"
+   },
+   {
+    "card": {
+     "nr": 126,
+     "title": "NOTAM oder AIP Supplement?",
+     "fig": "notam",
+     "points": [
+      "NOTAM: vorübergehend und kurz, oder kurzfristig wichtig. Wird rasch verteilt.",
+      "AIP Supplement: vorübergehende Änderungen ab drei Monaten.",
+      "Auch kurze Änderungen mit viel Text oder Grafiken kommen ins Supplement.",
+      "Vor jedem Flug NOTAM und Supplements zu Strecke und Plätzen prüfen."
+     ],
+     "text": "Ändert sich kurzfristig etwas, zum Beispiel eine gesperrte Piste, erscheint ein NOTAM. Dauert eine vorübergehende Änderung drei Monate oder länger, oder braucht sie viel Text und Bilder, steht sie in einem AIP Supplement. Beides gehört zur Flugvorbereitung."
+    }
+   },
+   {
+    "quiz": "R-sar-3"
+   },
+   {
+    "card": {
+     "nr": 127,
+     "title": "Die drei Notphasen",
+     "fig": "sarphasen",
+     "points": [
+      "INCERFA (Ungewissheit): 30 Minuten keine erwartete Meldung oder 30 Minuten nach der letzten ETA nicht angekommen.",
+      "ALERFA (Bereitschaft): Nachforschungen bleiben erfolglos, oder mit Landefreigabe nicht innerhalb von 5 Minuten gelandet und kein Funkkontakt.",
+      "DETRESFA (Not): Gefahr ist wahrscheinlich, Kraftstoff erschöpft oder reicht nicht, Notlandung wahrscheinlich oder erfolgt.",
+      "Ausgelöst werden die Phasen vom Alarmdienst."
+     ],
+     "text": "Der Alarmdienst arbeitet in drei Stufen. Ungewissheit, INCERFA, gilt, wenn 30 Minuten lang eine erwartete Meldung ausbleibt oder du 30 Minuten nach der erwarteten Ankunft fehlst. Bereitschaft, ALERFA, folgt, wenn die Nachforschungen nichts bringen oder du fünf Minuten nach der erwarteten Landung nicht gelandet bist. Die Notphase, DETRESFA, gilt, wenn eine ernste Gefahr wahrscheinlich ist, etwa weil der Kraftstoff aus ist."
+    }
+   },
+   {
+    "quiz": "R-sar-4"
+   },
+   {
+    "quiz": "R-sar-5"
+   },
+   {
+    "card": {
+     "nr": 128,
+     "title": "Du siehst ein Unglück",
+     "fig": "unglueck",
+     "points": [
+      "Wenn möglich und zumutbar: in Sicht behalten, bis du weg musst oder die Leitstelle (RCC) dich nicht mehr braucht.",
+      "Position bestimmen und an RCC oder ATS melden: Art und Zustand, Uhrzeit (UTC), Personen, Wetter, Zugang am Boden.",
+      "Bist du als Erster dort und keine SAR-Maschine da: Du koordinierst weitere Luftfahrzeuge, bis sie eintrifft.",
+      "Hörst du ein Notsignal auf 121,5 MHz: Ort des ersten Empfangs notieren, melden, weiter mithören."
+     ],
+     "text": "Siehst du ein Luftfahrzeug oder Schiff in Not, bleibst du nach Möglichkeit dort und behältst es im Auge. Du bestimmst die Position und meldest alles an die Rettungsleitstelle oder die Flugsicherung. Bist du als Erster vor Ort, führst du die anderen an, bis ein Such- und Rettungsluftfahrzeug kommt. Hörst du einen Notsender auf 121,5, merkst du dir, wo du ihn zuerst empfangen hast."
+    }
+   },
+   {
+    "quiz": "R-sar-6"
+   },
+   {
+    "card": {
+     "nr": 129,
+     "title": "Boden-Luft-Zeichen für Überlebende",
+     "fig": "bodencode",
+     "points": [
+      "V: Brauche Hilfe.",
+      "X: Brauche ärztliche Hilfe.",
+      "N: Nein. Y: Ja.",
+      "Pfeil: Gehe in diese Richtung. Zeichen mindestens 2,5 m lang und gut sichtbar.",
+      "Verstanden bei Tag: Luftfahrzeug wackelt mit den Flügeln. Bei Nacht: Landescheinwerfer zweimal ein und aus."
+     ],
+     "text": "Überlebende legen große Zeichen aus, mindestens zweieinhalb Meter lang. Ein V heißt, ich brauche Hilfe, ein X, ich brauche ärztliche Hilfe, N heißt nein und Y ja. Ein Pfeil zeigt die Marschrichtung. Das Flugzeug bestätigt bei Tag durch Wackeln mit den Flügeln, bei Nacht mit zweimaligem Blinken der Landescheinwerfer."
+    }
+   },
+   {
+    "quiz": "R-sar-7"
+   }
+  ]
+ },
+ {
+  "id": "k2-unfall",
+  "s": "010",
+  "title": "Unfalluntersuchung",
+  "intro": "Begriffe, Meldepflicht und Ziel der Untersuchung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 130,
+     "title": "Unfall, Störung, schwere Störung",
+     "fig": "unfallbegriffe",
+     "points": [
+      "Unfall (accident): vom Einsteigen mit Flugabsicht bis alle ausgestiegen sind, mit tödlich oder schwer Verletzten, erheblichem Schaden oder vermisstem bzw. unzugänglichem Luftfahrzeug.",
+      "Tödlich verletzt: Tod innerhalb von 30 Tagen.",
+      "Schwere Verletzung z. B.: über 48 Stunden Spital (Beginn innerhalb 7 Tagen) oder ein Knochenbruch (außer einfache Brüche von Fingern, Zehen, Nase).",
+      "Störung (incident): kein Unfall, beeinträchtigt die Sicherheit. Schwere Störung (serious incident): ein Unfall war sehr wahrscheinlich."
+     ],
+     "text": "Die europäische Verordnung unterscheidet drei Begriffe. Ein Unfall liegt vor, wenn zwischen Ein- und Aussteigen jemand schwer oder tödlich verletzt wird, das Luftfahrzeug erheblich beschädigt ist oder vermisst wird. Als tödlich gilt eine Verletzung, wenn der Tod innerhalb von 30 Tagen eintritt. Eine Störung beeinträchtigt die Sicherheit, ohne ein Unfall zu sein. Bei einer schweren Störung war ein Unfall sehr wahrscheinlich."
+    }
+   },
+   {
+    "quiz": "R-unf-1"
+   },
+   {
+    "quiz": "R-unf-2"
+   },
+   {
+    "card": {
+     "nr": 131,
+     "title": "Untersuchung und Meldepflicht",
+     "fig": "untersuchung",
+     "points": [
+      "Ziel der Sicherheitsuntersuchung: künftige Unfälle verhüten, ohne Schuld oder Haftung zuzuweisen (VO (EU) 996/2010).",
+      "Unfälle und schwere Störungen werden immer untersucht, durch eine unabhängige Untersuchungsstelle.",
+      "Wer davon weiß und beteiligt ist, meldet sie unverzüglich.",
+      "Meldepflichtige Ereignisse (occurrences) nach VO (EU) 376/2014: innerhalb von 72 Stunden.",
+      "Just Culture: Wer unbeabsichtigte Fehler meldet, ist grundsätzlich geschützt, nicht bei Vorsatz oder grober Missachtung."
+     ],
+     "text": "Die Sicherheitsuntersuchung sucht keine Schuldigen. Sie soll den nächsten Unfall verhindern. Unfälle und schwere Störungen meldet man unverzüglich an die Untersuchungsstelle. Andere meldepflichtige Ereignisse sind innerhalb von 72 Stunden zu melden. Wer ehrlich meldet, ist geschützt, außer bei Vorsatz oder grober Missachtung offensichtlicher Risiken."
+    }
+   },
+   {
+    "quiz": "R-unf-3"
+   },
+   {
+    "quiz": "R-unf-4"
+   }
+  ]
+ },
+ {
   "id": "k3",
   "s": "021",
   "title": "Rotorsystem",
