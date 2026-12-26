@@ -25,13 +25,13 @@ export function ground([lon, lat]: LonLat) {
 }
 
 export const groups = [
-  { id: 'ctr', label: 'CTR', color: '#ff5d5d', on: true },
-  { id: 'c', label: 'C', color: '#4d8dff', on: false },
-  { id: 'd', label: 'D', color: '#a06bff', on: true },
-  { id: 'e', label: 'E', color: '#3ecf7a', on: false },
-  { id: 'zone', label: 'TMZ/RMZ', color: '#ffb454', on: true },
-  { id: 'gebiet', label: 'Beschränkt/Gefahr', color: '#ff4fb0', on: false },
-  { id: 'sonst', label: 'Sonstige', color: '#9fb2c8', on: false },
+  { id: 'ctr', label: 'CTR', color: '#ff5d5d' },
+  { id: 'c', label: 'C', color: '#4d8dff' },
+  { id: 'd', label: 'D', color: '#a06bff' },
+  { id: 'e', label: 'E', color: '#3ecf7a' },
+  { id: 'zone', label: 'TMZ/RMZ', color: '#ffb454' },
+  { id: 'gebiet', label: 'Beschränkt/Gefahr', color: '#ff4fb0' },
+  { id: 'sonst', label: 'Sonstige', color: '#9fb2c8' },
 ] as const
 export type GroupId = typeof groups[number]['id']
 

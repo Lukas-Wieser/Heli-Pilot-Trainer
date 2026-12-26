@@ -17,11 +17,20 @@ const feet = (n: number) => `${n.toLocaleString('de-AT')} ft`
 const bandText = ([from, to]: [number, number]) =>
   to >= CEILING ? from === 0 ? 'alle Höhen' : `ab ${feet(from)} MSL` : from === 0 ? `bis ${feet(to)} MSL` : `${feet(from)} bis ${feet(to)} MSL`
 
+// Ausgeblendetes merkt sich das Gerät; ohne Wahl sind alle Arten eingeschaltet
+const KEY = 'pilot-trainer:auswahl:luftraum'
+function savedGroups(): GroupId[] {
+  try {
+    const off = JSON.parse(localStorage.getItem(KEY) ?? '[]') as GroupId[]
+    return groups.map(g => g.id).filter(id => !off.includes(id))
+  } catch { return groups.map(g => g.id) }
+}
+
 export function AirspaceView() {
   const host = useRef<HTMLDivElement>(null)
   const labels = useRef<(HTMLSpanElement | null)[]>([])
   const scene = useRef<ReturnType<typeof createScene>>(undefined)
-  const [on, setOn] = useState<GroupId[]>(() => groups.filter(g => g.on).map(g => g.id))
+  const [on, setOn] = useState(savedGroups)
   const [exaggeration, setExaggeration] = useState(3)
   const [band, setBand] = useState<[number, number]>([0, CEILING])
   const [point, setPoint] = useState<{ at: LonLat; hits: Hit[] }>()
@@ -40,6 +49,9 @@ export function AirspaceView() {
     } catch { setError(true) }
     return () => { scene.current?.dispose(); scene.current = undefined }
   }, [])
+  useEffect(() => {
+    try { localStorage.setItem(KEY, JSON.stringify(groups.map(g => g.id).filter(id => !on.includes(id)))) } catch { /* ohne Speicher gilt die Wahl bis zum Neuladen */ }
+  }, [on])
   useEffect(() => scene.current?.set({ on, exaggeration, band, selected }), [on, exaggeration, band, selected])
   useEffect(() => scene.current?.mark(point?.at), [point])
 
@@ -70,8 +82,9 @@ export function AirspaceView() {
     </>
   )
 
-  return (
-    <section className="airspace">
+  // Im Vollbild liegen die Knöpfe mit im Fenster
+  const toolbar = (
+    <>
       <div className="air-groups" role="group" aria-label="Luftraumarten">
         {groups.map(g => <button key={g.id} aria-pressed={on.includes(g.id)} style={{ '--c': g.color } as React.CSSProperties}
           onClick={() => setOn(on.includes(g.id) ? on.filter(x => x !== g.id) : [...on, g.id])}>{g.label}</button>)}
@@ -79,6 +92,12 @@ export function AirspaceView() {
       <div className="air-groups" role="group" aria-label="Ort">
         {places.map(([name]) => <button key={name} onClick={() => go(name)}>{name}</button>)}
       </div>
+    </>
+  )
+
+  return (
+    <section className="airspace">
+      {!full && toolbar}
       <div className={full ? 'air-stage full' : 'air-stage'} ref={stage}>
         <div className="air-host" ref={host}>
           {cities.map(([name], i) => <span key={name} ref={el => { labels.current[i] = el }} className="air-label">{name}</span>)}
@@ -94,11 +113,11 @@ export function AirspaceView() {
               </div>
             </div>
             <label>Überhöhung: <b>{exaggeration === 1 ? 'keine (echt)' : `${exaggeration}-fach`}</b>
-              <input type="range" min={1} max={15} value={exaggeration} onChange={e => setExaggeration(+e.target.value)} />
+              <input type="range" min={1} max={10} value={exaggeration} onChange={e => setExaggeration(+e.target.value)} />
             </label>
           </div>
         </div>
-        {full && pointList}
+        {full && <div className="air-top">{toolbar}{pointList}</div>}
       </div>
       <p className="air-hint">Ziehen dreht, zwei Finger (oder rechte Maustaste) verschieben und zoomen. Auf das Gelände tippen zeigt alle Lufträume darüber.</p>
       {!full && pointList}
