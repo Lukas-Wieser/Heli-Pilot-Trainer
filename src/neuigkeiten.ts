@@ -2,6 +2,7 @@
 // Vor jedem Merge auf main oben einen Eintrag ergänzen: nur kurz, was Nutzer merken.
 // id fortlaufend; version ist die, die der Merge vergibt (Version auf main, letzte Stelle + 1).
 export const news = [
+  { id: 8, version: '0.1.7', date: '26.12.2026', items: ['Sprachmodus liest in Menüs keine Überschriften mehr vor.'] },
   { id: 7, version: '0.1.6', date: '26.12.2026', items: [
     'Nach einem Update zeigt ein Fenster, was neu ist.',
     'Neue Seite „Über“ mit Versionsverlauf.',
