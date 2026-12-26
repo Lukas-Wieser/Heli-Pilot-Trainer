@@ -93,6 +93,8 @@ main > .bar { margin:10px 0; }
 .voice.active, header button.voice { border-color:var(--line); }
 header button.voice.active { border-color:var(--bad); color:var(--bad); }
 .voicebar { position:fixed; left:50%; bottom:12px; transform:translateX(-50%); z-index:3; background:var(--panel); border:1px solid var(--accent); border-radius:20px; padding:6px 16px; max-width:94vw; font-size:.9rem; }
+main .panel { touch-action:manipulation; }  /* Doppeltippen stoppt das Vorlesen, statt zu zoomen */
+.voicebar .stop { margin-left:10px; padding:2px 10px; border-color:var(--bad); color:var(--bad); }
 .voicepack { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding:6px 0 2px; }
 .voicebar:has(.voicepack) { width:min(94vw, 26rem); text-align:center; }
 header button.remote.connected { color:var(--good); border-color:var(--good); }

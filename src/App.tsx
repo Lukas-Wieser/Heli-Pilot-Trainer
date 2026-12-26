@@ -5,6 +5,7 @@ import { load, save, State } from './store'
 import { stamp } from './sync/merge'
 import { Sync, useSync } from './sync/useSync'
 import { useBackNavigation } from './ui/useBackNavigation'
+import { useStored } from './views/useStored'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
 import { Cards } from './views/Cards'
@@ -48,7 +49,7 @@ export default function App() {
   const [view, setView] = useState<View>('home')
   const [chapter, setChapter] = useState('')
   const [model, setModel] = useState<HeadType>()
-  const [subject, setSubject] = useState('all')
+  const [subject, setSubject] = useStored('fach', 'all', ['all', ...subjects.map(s => s.id)])
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   const [updates, setUpdates] = useState(() => welcomeSeen() ? unseen(lastSeenNews()) : [])

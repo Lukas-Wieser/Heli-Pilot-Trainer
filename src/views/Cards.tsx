@@ -1,5 +1,4 @@
 import { en } from '../en'
-import { useState } from 'react'
 import type { Ctx } from '../App'
 import { cards } from '../data'
 import type { Card } from '../types'
@@ -9,13 +8,14 @@ import { Nav, useHistory } from './history'
 import { Learned } from './Learned'
 import { Nr } from './Nr'
 import { useKeys } from './useKeys'
+import { useStored } from './useStored'
 
 const topics = [...new Set(cards.map(c => c.t))]
 
 export function Cards({ state, update }: Ctx) {
-  const [topic, setTopic] = useState('all')
+  const [topic, setTopic] = useStored('cards-topic', 'all', ['all', ...topics])
   const pool = cards.filter(c => topic === 'all' || c.t === topic)
-  const history = useHistory<{ card: Card; open: boolean; rated?: boolean }>('cards', () => ({ card: pick(unlearned(cards, state), state, 1)[0], open: false }),
+  const history = useHistory<{ card: Card; open: boolean; rated?: boolean }>('cards', () => ({ card: pick(unlearned(pool, state), state, 1)[0], open: false }),
     e => e.rated !== undefined)
   const { card, open, rated } = history.entry
 

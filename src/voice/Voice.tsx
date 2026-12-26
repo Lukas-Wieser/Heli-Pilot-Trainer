@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { $$, buttons as screenButtons, choose, label, options as screenOptions, readable, dictationField, dictate, select as screenSelect, enterValue, valueInput } from '../ui/screen'
 import { parseBearing, parseDuration, parseNumber } from '../calc/parse'
 import { parse } from './commands'
@@ -17,6 +17,8 @@ export function Voice() {
   const [status, setStatus] = useState('')
   const [pack, setPack] = useState<() => Promise<boolean>>()
   const [loading, setLoading] = useState(false)
+  const [reading, setReading] = useState(false)
+  const stopReading = useRef(() => {})
   const loadPack = async () => {
     setLoading(true)
     const ok = await pack!().catch(() => false)
@@ -37,19 +39,35 @@ export function Voice() {
       onError: setStatus,
       onDownloadable: install => { if (!declined) setPack(() => install) },
     })
+    const talking = (v: boolean) => { speaking = v; setReading(v) }
     const listening = () => {
-      speaking = false
+      talking(false)
       setStatus(listener ? '🎤 hört zu' : 'Nur Vorlesen: dieser Browser erkennt keine Sprache.')
       listener?.start()
     }
     const say = (parts: string[]) => {
       if (!parts.length) return
-      speaking = true
+      talking(true)
       listener?.pause() // nicht die eigene Stimme erkennen
       setStatus('🔊 liest vor (Mikrofon pausiert)')
       speaker.say(parts, listening)
     }
     const hush = () => { speaker.stop(); listening() }
+    stopReading.current = hush
+    // Ins Übersetzungsfeld klicken oder tippen: nicht weiter vorlesen, sondern gleich zuhören
+    const onField = (e: Event) => { if (speaking && (e.target as Element).matches?.('textarea[data-dictate]')) hush() }
+    const fieldEvents = ['focusin', 'pointerdown', 'input']
+    // Doppeltippen (oder Doppelklick) auf die Karte stoppt das Vorlesen. Selbst gezählt, weil „dblclick“ am Handy nicht verlässlich kommt.
+    let last = { time: 0, x: 0, y: 0 }
+    const onTap = (e: MouseEvent) => {
+      const el = e.target as Element
+      if (!el.closest('main .panel') || el.closest('button, a, input, textarea, select, label, canvas')) return
+      const double = e.timeStamp - last.time < 400 && Math.hypot(e.clientX - last.x, e.clientY - last.y) < 40
+      last = { time: double ? 0 : e.timeStamp, x: e.clientX, y: e.clientY }
+      if (double && speaking) hush()
+    }
+    document.addEventListener('click', onTap)
+    fieldEvents.forEach(t => document.addEventListener(t, onField))
 
     const screenText = () => readable(readAnswers(), false)
     const readNew = () => {
@@ -109,7 +127,9 @@ export function Voice() {
 
     return () => {
       clearTimeout(timer); observer.disconnect(); window.removeEventListener('keydown', key)
-      listener?.dispose(); speaker.stop(); setStatus(''); setPack(undefined)
+      fieldEvents.forEach(t => document.removeEventListener(t, onField))
+      document.removeEventListener('click', onTap)
+      listener?.dispose(); speaker.stop(); setReading(false); setStatus(''); setPack(undefined)
     }
   }, [on])
 
@@ -156,6 +176,7 @@ export function Voice() {
       </div>}
       {on && <div className="voicebar">
         <span role="status">{status}</span>
+        {reading && <button className="stop" onClick={() => stopReading.current()}>⏹ Vorlesen stoppen</button>}
         {pack && <div className="voicepack">
           <span>Deutsches Sprachpaket für die Offline-Erkennung herunterladen? Ohne Paket verarbeitet der Browserhersteller die Aufnahme online.</span>
           <button onClick={loadPack} disabled={loading}>{loading ? 'Lädt …' : 'Herunterladen'}</button>
