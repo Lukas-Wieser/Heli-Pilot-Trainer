@@ -28,6 +28,7 @@ export function Welcome({ close }: { close: () => void }) {
           <p>Danach muss die App nur zum Aktualisieren online sein. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
         </>}
         <p className="warn"><b>In Entwicklung.</b> Keine Gewährleistung für Richtigkeit, Vollständigkeit oder Aktualität. Die Inhalte sind KI-erstellt und nur teilweise geprüft. Nicht für Flugplanung oder Flugbetrieb verwenden.</p>
+        <p><small><a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></small></p>
         <p className="bye">Viel Spaß beim Lernen!</p>
       </div>
       <div className="welcomefoot"><button ref={start} className="primary" onClick={done}>Los geht’s</button></div>
