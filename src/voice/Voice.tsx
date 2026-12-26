@@ -67,6 +67,7 @@ export function Voice() {
       if (double && speaking) hush()
     }
     document.addEventListener('click', onTap)
+    document.body.classList.add('speech') // Karten nicht markierbar, sonst markiert das Doppeltippen Text
     fieldEvents.forEach(t => document.addEventListener(t, onField))
 
     const screenText = () => readable(readAnswers(), false)
@@ -129,6 +130,7 @@ export function Voice() {
       clearTimeout(timer); observer.disconnect(); window.removeEventListener('keydown', key)
       fieldEvents.forEach(t => document.removeEventListener(t, onField))
       document.removeEventListener('click', onTap)
+      document.body.classList.remove('speech')
       listener?.dispose(); speaker.stop(); setReading(false); setStatus(''); setPack(undefined)
     }
   }, [on])
