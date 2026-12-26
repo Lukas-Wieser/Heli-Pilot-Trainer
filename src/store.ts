@@ -52,7 +52,7 @@ export function pick<T extends { id: string }>(items: T[], s: State, n: number, 
 /** Gelernt = zuletzt richtig beantwortet bzw. gewusst. */
 export const learned = (s: State, id: string) => (s.progress[id]?.box ?? 0) > 0
 
-/** Eine Lernkarte ist erst gelernt, wenn ihre Fragen beantwortet sind. Zugehörig sind die Fragen,
+/** Eine Lernkarte ist erst gelernt, wenn ihre Fragen (zuletzt) richtig beantwortet sind. Zugehörig sind die Fragen,
  *  die ihr im Kapitel folgen; stehen mehrere Karten davor, teilen sie sich diese. */
 export function cardLearned(s: State, steps: Step[], title: string): boolean {
   let i = steps.findIndex(x => 'card' in x && x.card.title === title)
@@ -62,7 +62,7 @@ export function cardLearned(s: State, steps: Step[], title: string): boolean {
   for (; i < steps.length; i++, n++) {
     const x = steps[i]
     if (!('quiz' in x)) break
-    if (!s.progress[x.quiz]) return false
+    if (!learned(s, x.quiz)) return false
   }
   return n > 0
 }

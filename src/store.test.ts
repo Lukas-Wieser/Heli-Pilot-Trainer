@@ -67,9 +67,11 @@ describe('Inhalte', () => {
 describe('Lernkarten', () => {
   const card = (title: string) => ({ card: { nr: 1, title, points: [] } })
   const steps = [card('a'), { quiz: 'q1' }, card('b'), card('c'), { quiz: 'q2' }, { quiz: 'q3' }, card('d')]
-  it('ist erst gelernt, wenn ihre Fragen beantwortet sind', () => {
+  it('ist erst gelernt, wenn ihre Fragen richtig beantwortet sind', () => {
     expect(cardLearned(s0, steps, 'a')).toBe(false)
-    expect(cardLearned(answer(s0, 'q1', false), steps, 'a')).toBe(true)
+    expect(cardLearned(answer(s0, 'q1', false), steps, 'a')).toBe(false)
+    expect(cardLearned(answer(s0, 'q1', true), steps, 'a')).toBe(true)
+    expect(cardLearned(answer(answer(s0, 'q1', true), 'q1', false), steps, 'a')).toBe(false)
     const half = answer(s0, 'q2', true)
     expect(cardLearned(half, steps, 'b')).toBe(false)
     const both = answer(half, 'q3', true)
