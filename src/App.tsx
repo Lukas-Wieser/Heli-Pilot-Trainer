@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { version } from '../package.json'
 import { subjects, questions, cards, CLOUD_QUIZ } from './data'
 import { load, save, State } from './store'
+import { stamp } from './sync/merge'
+import { Sync, useSync } from './sync/useSync'
 import { useBackNavigation } from './ui/useBackNavigation'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
@@ -23,6 +25,7 @@ import { Models } from './views/Models'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Settings } from './views/Settings'
+import logo from '../public/logo.svg?inline'
 
 const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen' } as const
 // Gliederung des Menüs; Statistik und Einstellungen stehen ohne Überschrift abgesetzt am Ende
@@ -35,7 +38,7 @@ const groups: [string, (keyof typeof views)[]][] = [
   ['', ['stats', 'settings']],
 ]
 export type View = keyof typeof views | 'chapter'
-export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void }
+export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; sync: Sync }
 
 export default function App() {
   const [state, setState] = useState(load)
@@ -46,6 +49,7 @@ export default function App() {
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   useEffect(() => save(state), [state])
+  const sync = useSync(state, setState)
   useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
     setView(p.view); setChapter(p.chapter); setModel(p.model ?? undefined); setMenu(false)
   }, []))
@@ -70,16 +74,18 @@ export default function App() {
     showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
     showWelcome: () => setWelcome(true),
     open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
-    update: f => setState(f),
+    update: f => setState(s => stamp(s, f(s), Date.now())),
+    sync,
     go: (v, s) => { if (s) setSubject(s); setModel(undefined); setView(v); window.scrollTo(0, 0) },
-  }), [state, subject, chapter, model])
+  }), [state, subject, chapter, model, sync])
 
   return (
     <>
       <header>
         <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
-        <button className="brand" onClick={() => ctx.go('home')}>🚁 Pilot Trainer</button>
+        <button className="brand" onClick={() => ctx.go('home')}><img src={logo} alt="" />Pilot Trainer</button>
         <span className="where">{view === 'chapter' ? '' : views[view]}</span>
+        {sync.enabled && sync.needsLogin && <button title="Mit Google Drive synchronisieren" onClick={sync.now}>Synchronisieren</button>}
         <Voice />
         <Remote state={state} view={view} chapter={chapter} />
         {menu && <div className="backdrop" onClick={() => setMenu(false)} />}
@@ -115,7 +121,7 @@ export default function App() {
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
         {view === 'settings' && <Settings {...ctx} />}
-        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a></p>
+        <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a> · <a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></p>
       </main>
       {welcome && <Welcome close={() => setWelcome(false)} />}
     </>

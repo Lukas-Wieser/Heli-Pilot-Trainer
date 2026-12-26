@@ -15,6 +15,8 @@ export function screen({ view, chapter }: AppInfo) {
   return {
     view,
     chapter: current && { id: current.id, title: current.title, subject: subjectName(current.s) },
+    // Feste Nummern der sichtbaren Karte bzw. Frage (K-12, F-34, FF-5)
+    nr: [...document.querySelectorAll(overlay() ? 'dialog[open] .nr' : 'main .panel .nr')].map(e => e.textContent),
     text: readable().map(t => t.replace(ENGLISH, '')),
     options: options().map((b, i) => ({
       n: i + 1, text: label(b), enabled: !b.disabled,

@@ -3,7 +3,7 @@ import { $$, buttons as screenButtons, choose, label, options as screenOptions, 
 import { parseBearing, parseDuration, parseNumber } from '../calc/parse'
 import { parse } from './commands'
 import { browserListener } from './engines'
-import { loadVoiceSettings, saveVoiceSettings, voiceChosen } from './settings'
+import { loadVoiceSettings, readAnswers, saveVoiceSettings, voiceChosen } from './settings'
 import { download, isDownloaded } from './supertonic/speaker'
 import { createSpeaker } from './VoiceSettings'
 
@@ -51,11 +51,12 @@ export function Voice() {
     }
     const hush = () => { speaker.stop(); listening() }
 
+    const screenText = () => readable(readAnswers())
     const readNew = () => {
       // Neue Karte oder Frage: auch gleichlautende Texte wieder vorlesen
       const now = document.querySelector('main .panel')
       if (now !== panel) { panel = now; spoken = new Set() }
-      const parts = readable()
+      const parts = screenText()
       const fresh = parts.filter(p => !spoken.has(p))
       spoken = new Set(parts)
       const right = $$('main .option.right')[0]
@@ -90,7 +91,7 @@ export function Voice() {
         else if (c.type === 'select') {
           choose(select!, select!.options[c.index].value)
         }
-        else if (c.type === 'repeat') say(readable())
+        else if (c.type === 'repeat') say(screenText())
         else if (c.type === 'stop') hush()
         else if (c.type === 'off') setOn(false)
         else if (c.type === 'help') say([HELP])
@@ -103,8 +104,8 @@ export function Voice() {
 
     const key = (e: KeyboardEvent) => { if (e.key === 'Escape') hush() }
     window.addEventListener('keydown', key)
-    say(['Sprache an. Sag Hilfe für die Befehle.', ...readable()])
-    spoken = new Set(readable())
+    say(['Sprache an. Sag Hilfe für die Befehle.', ...screenText()])
+    spoken = new Set(screenText())
 
     return () => {
       clearTimeout(timer); observer.disconnect(); window.removeEventListener('keydown', key)

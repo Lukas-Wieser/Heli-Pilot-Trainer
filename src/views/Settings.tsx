@@ -1,11 +1,14 @@
 import { ChangeEvent, useState } from 'react'
 import { getTheme, setTheme, Theme } from '../theme'
 import { VoiceSettings } from '../voice/VoiceSettings'
+import { empty } from '../store'
+import { replaced } from '../sync/merge'
+import { SyncSettings } from '../sync/SyncSettings'
 import type { Ctx } from '../App'
 
 const themes: [Theme, string][] = [['dark', 'Dunkel'], ['light', 'Hell'], ['system', 'Wie das Gerät']]
 
-export function Settings({ state, update, showWelcome }: Ctx) {
+export function Settings({ state, update, showWelcome, sync }: Ctx) {
   const [theme, choose] = useState(getTheme)
   const download = () => {
     const a = document.createElement('a')
@@ -19,7 +22,7 @@ export function Settings({ state, update, showWelcome }: Ctx) {
     try {
       const s = JSON.parse(await file.text())
       if (!s.progress || !Array.isArray(s.exams)) throw new Error()
-      update(() => ({ ...s, done: s.done ?? {}, calc: s.calc ?? {} }))
+      update(() => replaced({ ...s, done: s.done ?? {}, calc: s.calc ?? {} }, Date.now()))
     } catch { alert('Keine gültige Fortschrittsdatei.') }
     e.target.value = ''
   }
@@ -36,12 +39,13 @@ export function Settings({ state, update, showWelcome }: Ctx) {
         <h2>Begrüßung</h2>
         <div className="row"><button onClick={showWelcome}>Willkommensfenster anzeigen</button></div>
       </section>
+      <SyncSettings sync={sync} />
       <section className="panel">
         <h2>Sicherung</h2>
         <div className="row">
           <button onClick={download}>Exportieren</button>
           <label className="file">Importieren<input type="file" accept=".json" onChange={restore} hidden /></label>
-          <button className="bad" data-novoice onClick={() => confirm('Gesamten Fortschritt löschen?') && update(() => ({ progress: {}, exams: [], done: {}, calc: {} }))}>Zurücksetzen</button>
+          <button className="bad" data-novoice onClick={() => confirm('Gesamten Fortschritt löschen?') && update(() => ({ ...empty(), reset: Date.now() }))}>Zurücksetzen</button>
         </div>
       </section>
     </>

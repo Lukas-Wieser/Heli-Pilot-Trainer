@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { browserSpeaker, germanVoices, Speaker } from './engines'
-import { CHANGED, loadVoiceSettings, saveVoiceSettings, VoiceSettings as Settings } from './settings'
+import { CHANGED, loadVoiceSettings, readAnswers, saveReadAnswers, saveVoiceSettings, VoiceSettings as Settings } from './settings'
 import { download, isDownloaded, isDownloading, STYLES, supertonicSpeaker } from './supertonic/speaker'
 
 const SAMPLE = 'Die Wolkenbasis liegt bei ca. 3200 ft. Was bedeutet das für deinen Flug?'
@@ -16,6 +16,7 @@ export function VoiceSettings() {
   const speaker = useRef<Speaker>(undefined)
   const [downloaded, setDownloaded] = useState<boolean>()
   const [loading, setLoading] = useState(false)
+  const [answers, setAnswers] = useState(readAnswers)
   const load = async () => {
     setLoading(true)
     try {
@@ -83,6 +84,10 @@ export function VoiceSettings() {
           ? '✓ Heruntergeladen und auf diesem Gerät gespeichert.'
           : 'Wird erst nach Klick auf „Stimme herunterladen“ von Hugging Face geladen. Bis dahin liest die Browser-Stimme vor. Am besten in Chrome oder Edge.'
         : 'Die Stimmen mit „Natural“ in Microsoft Edge klingen deutlich besser, brauchen aber Internet.'}</small></p>
+      <label>
+        <input type="checkbox" checked={answers} onChange={e => { saveReadAnswers(e.target.checked); setAnswers(e.target.checked) }} />
+        {' '}Bei Fragen auch die Antworten vorlesen
+      </label>
       {status && <p role="status">{status}</p>}
     </section>
   )

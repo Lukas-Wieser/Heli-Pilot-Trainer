@@ -1,5 +1,6 @@
 [
  {
+  "nr": 88,
   "id": "L-met1-1",
   "s": "050",
   "t": "Die Atmosphäre",
@@ -13,6 +14,7 @@
   "e": "Der Anteil bleibt gleich, nur der Partialdruck sinkt."
  },
  {
+  "nr": 89,
   "id": "L-met1-2",
   "s": "050",
   "t": "Die Atmosphäre",
@@ -26,6 +28,7 @@
   "e": "Warme Luft dehnt die Troposphäre aus."
  },
  {
+  "nr": 90,
   "id": "L-met2-3",
   "s": "050",
   "t": "Luftdruck und Höhenmessung",
@@ -39,6 +42,7 @@
   "e": "Halbierung alle ca. 5500 m."
  },
  {
+  "nr": 91,
   "id": "L-met2-4",
   "s": "050",
   "t": "Luftdruck und Höhenmessung",
@@ -52,6 +56,7 @@
   "e": "Ca. 8 m bzw. 27 ft."
  },
  {
+  "nr": 92,
   "id": "L-met3-5",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -65,6 +70,7 @@
   "e": "Kalte Luft kann weniger aufnehmen."
  },
  {
+  "nr": 93,
   "id": "L-met3-6",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -78,6 +84,7 @@
   "e": "Latente Wärme."
  },
  {
+  "nr": 94,
   "id": "L-met3-12",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -91,6 +98,7 @@
   "e": "Adiabatisch: Abkühlung durch Ausdehnung, ohne Wärmeaustausch mit der Umgebung."
  },
  {
+  "nr": 95,
   "id": "L-met3-7",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -104,6 +112,7 @@
   "e": "Sehr stabile Schichtung."
  },
  {
+  "nr": 96,
   "id": "L-met3-8",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -117,6 +126,7 @@
   "e": "Ns: dick, grau, geschichtet."
  },
  {
+  "nr": 97,
   "id": "L-met3-9",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -130,6 +140,7 @@
   "e": "Hohe Wolken."
  },
  {
+  "nr": 98,
   "id": "L-met3-10",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -143,6 +154,7 @@
   "e": "Cirrostratus ist ein durchscheinender Eisschleier. Altostratus zeigt keinen Halo."
  },
  {
+  "nr": 99,
   "id": "L-met3-11",
   "s": "050",
   "t": "Feuchte, Temperatur und Wolken",
@@ -156,6 +168,7 @@
   "e": "Altostratus: graue oder bläuliche Schicht, stellenweise dünn genug, um die Sonne zu erahnen."
  },
  {
+  "nr": 100,
   "id": "L-met4-10",
   "s": "050",
   "t": "Wind",
@@ -169,6 +182,7 @@
   "e": "Weniger Reibung, mehr Coriolis: Rechtsdrehung."
  },
  {
+  "nr": 101,
   "id": "L-met4-11",
   "s": "050",
   "t": "Wind",
@@ -182,6 +196,7 @@
   "e": "Seewind."
  },
  {
+  "nr": 102,
   "id": "L-met4-12",
   "s": "050",
   "t": "Wind",
@@ -195,6 +210,7 @@
   "e": "Kata = hinab."
  },
  {
+  "nr": 103,
   "id": "L-met5-13",
   "s": "050",
   "t": "Fronten",
@@ -208,6 +224,7 @@
   "e": "Fallend vor der Warmfront, steigend nach der Kaltfront."
  },
  {
+  "nr": 104,
   "id": "L-met5-14",
   "s": "050",
   "t": "Fronten",
@@ -221,6 +238,7 @@
   "e": "Die Bewölkung sinkt ab und verdichtet sich."
  },
  {
+  "nr": 105,
   "id": "L-met5-15",
   "s": "050",
   "t": "Fronten",
@@ -234,6 +252,7 @@
   "e": "Kaltfronten ziehen schneller."
  },
  {
+  "nr": 106,
   "id": "L-met6-16",
   "s": "050",
   "t": "Gefahren: Nebel, Föhn, Gewitter",
@@ -247,6 +266,7 @@
   "e": "Die Kondensationswärme bleibt in der Luft."
  },
  {
+  "nr": 107,
   "id": "L-met6-17",
   "s": "050",
   "t": "Gefahren: Nebel, Föhn, Gewitter",
@@ -260,6 +280,7 @@
   "e": "Rotoren."
  },
  {
+  "nr": 108,
   "id": "L-poh1-18",
   "s": "082",
   "t": "Auftrieb am Rotor",
@@ -273,6 +294,7 @@
   "e": "Der Schubvektor bekommt eine Komponente nach vorne."
  },
  {
+  "nr": 109,
   "id": "L-poh1-19",
   "s": "082",
   "t": "Auftrieb am Rotor",
@@ -286,6 +308,7 @@
   "e": "Die Anströmung kommt steiler von oben."
  },
  {
+  "nr": 110,
   "id": "L-poh2-20",
   "s": "082",
   "t": "Steuerung",
@@ -299,6 +322,7 @@
   "e": "Phasenverschiebung."
  },
  {
+  "nr": 111,
   "id": "L-poh4-21",
   "s": "082",
   "t": "Autorotation",
@@ -312,6 +336,7 @@
   "e": "Lageenergie wird umgesetzt."
  },
  {
+  "nr": 112,
   "id": "L-poh5-22",
   "s": "082",
   "t": "Gefährliche Flugzustände",
@@ -325,6 +350,7 @@
   "e": "Der Heckrotor arbeitet am Limit."
  },
  {
+  "nr": 113,
   "id": "M-kopf-1",
   "s": "021",
   "t": "Rotorkopf",
@@ -338,6 +364,7 @@
   "e": "Der Pitch Link ist die Stange zwischen drehender Taumelscheibe und Blattverstellhebel (Pitch Horn). Der Mitnehmer dreht die Scheibe nur mit."
  },
  {
+  "nr": 114,
   "id": "M-kopf-2",
   "s": "021",
   "t": "Rotorkopf",
@@ -351,6 +378,7 @@
   "e": "Dadurch ändern alle Blätter ihren Einstellwinkel gleich. Gekippt wird sie durch den Cyclic."
  },
  {
+  "nr": 115,
   "id": "M-kopf-3",
   "s": "082",
   "t": "Steuerung",
@@ -364,6 +392,7 @@
   "e": "Die Wirkung kommt rund 90° später: größter Einstellwinkel links, höchster Blattpunkt hinten. Die Rotorebene kippt nach vorn."
  },
  {
+  "nr": 116,
   "id": "M-kopf-4",
   "s": "082",
   "t": "Steuerung",
@@ -377,6 +406,7 @@
   "e": "Bei umgekehrter Drehrichtung tauschen die Seiten. Der höchste Blattpunkt liegt weiterhin hinten."
  },
  {
+  "nr": 117,
   "id": "M-voll-1",
   "s": "021",
   "t": "Rotorkopf",
@@ -390,6 +420,7 @@
   "e": "Das Schlaggelenk hat einen waagrechten Bolzen. Am senkrechten Bolzen des Schwenkgelenks eilt das Blatt vor und nach."
  },
  {
+  "nr": 118,
   "id": "M-voll-2",
   "s": "021",
   "t": "Rotorkopf",
@@ -403,6 +434,7 @@
   "e": "Das Zug-Torsions-Element ist zugfest, aber leicht verdrehbar. So bleibt das Blatt verstellbar."
  },
  {
+  "nr": 119,
   "id": "M-voll-3",
   "s": "021",
   "t": "Rotorkopf",
@@ -416,6 +448,7 @@
   "e": "Der Schwerpunkt rückt näher an die Drehachse. Weil der Drehimpuls erhalten bleibt, will das Blatt schneller drehen."
  },
  {
+  "nr": 120,
   "id": "M-voll-4",
   "s": "021",
   "t": "Rotorkopf",
@@ -429,6 +462,7 @@
   "e": "Er sitzt zwischen Hülse und Blatt und dämpft die Bewegung um das Schwenkgelenk."
  },
  {
+  "nr": 121,
   "id": "M-kopf-5",
   "s": "021",
   "t": "Rotorkopf",
@@ -442,6 +476,7 @@
   "e": "Die tiefe Aufhängung (Underslinging) hält den Schwerpunkt der Blätter beim Schlagen nahe der Drehachse."
  },
  {
+  "nr": 122,
   "id": "M-kopf-6",
   "s": "021",
   "t": "Rotorkopf",
@@ -455,6 +490,7 @@
   "e": "Das ist Mast Bumping. Es muss unbedingt vermieden werden."
  },
  {
+  "nr": 123,
   "id": "M-los-1",
   "s": "021",
   "t": "Rotorkopf",
@@ -468,6 +504,7 @@
   "e": "Die Steuertüte ist außen fest mit dem Blatt verbunden. Der Pitch Link dreht sie über den Blattverstellhebel."
  },
  {
+  "nr": 124,
   "id": "M-los-2",
   "s": "021",
   "t": "Rotorkopf",
@@ -481,6 +518,7 @@
   "e": "Der Biegeträger ist innen dünn und breit und gibt wie eine Blattfeder nach."
  },
  {
+  "nr": 125,
   "id": "M-los-3",
   "s": "082",
   "t": "Steuerung",
@@ -494,6 +532,7 @@
   "e": "Je weiter außen das wirkliche oder gedachte Schlaggelenk liegt, desto kleiner wird der Versatz. 90° gelten nur beim Gelenk in der Mastmitte."
  },
  {
+  "nr": 126,
   "id": "M-los-4",
   "s": "021",
   "t": "Rotorkopf",
@@ -507,6 +546,7 @@
   "e": "Beim lagerlosen Kopf übernimmt der Biegeträger diese Bewegungen. Taumelscheibe, Pitch Links und Dämpfer hat er auch."
  },
  {
+  "nr": 127,
   "id": "wolke-cirrus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -521,6 +561,7 @@
   "photo": "cirrus"
  },
  {
+  "nr": 128,
   "id": "wolke-cirrus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -535,6 +576,7 @@
   "photo": "cirrus-2"
  },
  {
+  "nr": 129,
   "id": "wolke-cirrocumulus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -549,6 +591,7 @@
   "photo": "cirrocumulus"
  },
  {
+  "nr": 130,
   "id": "wolke-cirrocumulus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -563,6 +606,7 @@
   "photo": "cirrocumulus-2"
  },
  {
+  "nr": 131,
   "id": "wolke-cirrostratus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -577,6 +621,7 @@
   "photo": "cirrostratus"
  },
  {
+  "nr": 132,
   "id": "wolke-cirrostratus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -591,6 +636,7 @@
   "photo": "cirrostratus-2"
  },
  {
+  "nr": 133,
   "id": "wolke-altocumulus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -605,6 +651,7 @@
   "photo": "altocumulus"
  },
  {
+  "nr": 134,
   "id": "wolke-altocumulus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -619,6 +666,7 @@
   "photo": "altocumulus-2"
  },
  {
+  "nr": 135,
   "id": "wolke-altostratus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -633,6 +681,7 @@
   "photo": "altostratus"
  },
  {
+  "nr": 136,
   "id": "wolke-altostratus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -647,6 +696,7 @@
   "photo": "altostratus-2"
  },
  {
+  "nr": 137,
   "id": "wolke-nimbostratus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -661,6 +711,7 @@
   "photo": "nimbostratus"
  },
  {
+  "nr": 138,
   "id": "wolke-nimbostratus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -675,6 +726,7 @@
   "photo": "nimbostratus-2"
  },
  {
+  "nr": 139,
   "id": "wolke-stratocumulus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -689,6 +741,7 @@
   "photo": "stratocumulus"
  },
  {
+  "nr": 140,
   "id": "wolke-stratocumulus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -703,6 +756,7 @@
   "photo": "stratocumulus-2"
  },
  {
+  "nr": 141,
   "id": "wolke-stratus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -717,6 +771,7 @@
   "photo": "stratus"
  },
  {
+  "nr": 142,
   "id": "wolke-stratus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -731,6 +786,7 @@
   "photo": "stratus-2"
  },
  {
+  "nr": 143,
   "id": "wolke-cumulus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -745,6 +801,7 @@
   "photo": "cumulus"
  },
  {
+  "nr": 144,
   "id": "wolke-cumulus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -759,6 +816,7 @@
   "photo": "cumulus-2"
  },
  {
+  "nr": 145,
   "id": "wolke-cumulonimbus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -773,6 +831,7 @@
   "photo": "cumulonimbus"
  },
  {
+  "nr": 146,
   "id": "wolke-cumulonimbus-2",
   "s": "050",
   "t": "Wolkenquiz",
@@ -787,6 +846,7 @@
   "photo": "cumulonimbus-2"
  },
  {
+  "nr": 147,
   "id": "wolke-lenticularis",
   "s": "050",
   "t": "Wolkenquiz",
@@ -801,6 +861,7 @@
   "photo": "lenticularis"
  },
  {
+  "nr": 148,
   "id": "wolke-mammatus",
   "s": "050",
   "t": "Wolkenquiz",
@@ -815,6 +876,7 @@
   "photo": "mammatus"
  },
  {
+  "nr": 149,
   "id": "L-hk-1",
   "s": "010",
   "t": "Halbkreisflugregel",
@@ -828,6 +890,7 @@
   "e": "000° bis 179°: ungerade Tausender plus 500 ft."
  },
  {
+  "nr": 150,
   "id": "L-hk-2",
   "s": "010",
   "t": "Halbkreisflugregel",
@@ -841,6 +904,7 @@
   "e": "180° gehört schon zur westlichen Hälfte: gerade Tausender plus 500 ft."
  },
  {
+  "nr": 151,
   "id": "L-hk-3",
   "s": "010",
   "t": "Halbkreisflugregel",
@@ -854,6 +918,7 @@
   "e": "Die SERA-Tabelle der Reiseflughöhen ist nach dem missweisenden Kurs über Grund gegliedert."
  },
  {
+  "nr": 152,
   "id": "L-hk-4",
   "s": "010",
   "t": "Halbkreisflugregel",
@@ -867,6 +932,7 @@
   "e": "002° minus 5° sind missweisend 357°, also westliche Hälfte: gerade Tausender plus 500 ft."
  },
  {
+  "nr": 153,
   "id": "L-hk-5",
   "s": "010",
   "t": "Halbkreisflugregel",
@@ -880,6 +946,7 @@
   "e": "SERA.5005 (g) und AIP Austria: mehr als 900 m (3000 ft) über Grund oder Wasser."
  },
  {
+  "nr": 154,
   "id": "L-hk-6",
   "s": "010",
   "t": "Halbkreisflugregel",
@@ -893,6 +960,7 @@
   "e": "Über der Übergangshöhe von 10 000 ft gilt 1013 hPa. Nach Osten passt FL 115, FL 105 gehört nach Westen, FL 110 ist eine IFR-Stufe."
  },
  {
+  "nr": 155,
   "id": "QG-1",
   "s": "062",
   "t": "Q-Gruppen",
@@ -906,6 +974,7 @@
   "e": "QDM: missweisend und zur Station."
  },
  {
+  "nr": 156,
   "id": "QG-2",
   "s": "062",
   "t": "Q-Gruppen",
@@ -919,6 +988,7 @@
   "e": "QTE passt zur Karte: rechtweisend, von der Station."
  },
  {
+  "nr": 157,
   "id": "QG-3",
   "s": "062",
   "t": "Q-Gruppen",
@@ -932,6 +1002,7 @@
   "e": "QTE = 090 + 5 = 095, QUJ = 095 + 180 = 275."
  },
  {
+  "nr": 158,
   "id": "QG-4",
   "s": "062",
   "t": "Q-Gruppen",
@@ -945,6 +1016,7 @@
   "e": "QDR = 200 + 10 = 210, QDM = 210 − 180 = 030."
  },
  {
+  "nr": 159,
   "id": "QG-5",
   "s": "062",
   "t": "Q-Gruppen",
@@ -958,6 +1030,7 @@
   "e": "QDR = QDM ± 180°, die Variation spielt keine Rolle."
  },
  {
+  "nr": 160,
   "id": "QG-6",
   "s": "062",
   "t": "Q-Gruppen",
@@ -971,6 +1044,7 @@
   "e": "A ±2°, B ±5°, C ±10°, D schlechter."
  },
  {
+  "nr": 161,
   "id": "QG-7",
   "s": "062",
   "t": "Q-Gruppen",
@@ -984,6 +1058,7 @@
   "e": "QTF ist eine Standortangabe, meist aus einer Kreuzpeilung."
  },
  {
+  "nr": 162,
   "id": "QG-8",
   "s": "062",
   "t": "Q-Gruppen",
@@ -997,6 +1072,7 @@
   "e": "QFE ist der Druck am Platz."
  },
  {
+  "nr": 163,
   "id": "QG-9",
   "s": "062",
   "t": "Q-Gruppen",
@@ -1010,6 +1086,7 @@
   "e": "Das QNH nutzt ISA-Annahmen, das QFF die tatsächliche Temperatur."
  },
  {
+  "nr": 164,
   "id": "P-met7-1",
   "s": "050",
   "t": "METAR und TAF",
@@ -1023,6 +1100,7 @@
   "e": "Richtung, aus der der Wind kommt, dann Mittelwind, G und Spitzenböe."
  },
  {
+  "nr": 165,
   "id": "P-met7-2",
   "s": "050",
   "t": "METAR und TAF",
@@ -1036,6 +1114,7 @@
   "e": "BKN steht für broken: 5–7 Oktas."
  },
  {
+  "nr": 166,
   "id": "P-met7-3",
   "s": "050",
   "t": "METAR und TAF",
@@ -1049,6 +1128,7 @@
   "e": "Dauerhaft wäre BECMG oder FM, die Wahrscheinlichkeit steht bei PROB."
  },
  {
+  "nr": 167,
   "id": "P-met8-1",
   "s": "050",
   "t": "Sicht, Inversion und Vereisung",
@@ -1062,6 +1142,7 @@
   "e": "FG erst unter 1 km, HZ sind trockene Teilchen, FU ist Rauch."
  },
  {
+  "nr": 168,
   "id": "P-met8-2",
   "s": "050",
   "t": "Sicht, Inversion und Vereisung",
@@ -1075,6 +1156,7 @@
   "e": "Die stabile Schichtung unterbindet die Durchmischung."
  },
  {
+  "nr": 169,
   "id": "P-met8-3",
   "s": "050",
   "t": "Sicht, Inversion und Vereisung",
@@ -1088,6 +1170,7 @@
   "e": "Große Tropfen fließen vor dem Gefrieren auseinander."
  },
  {
+  "nr": 170,
   "id": "P-k4-1",
   "s": "021",
   "t": "Triebwerk und Kraftstoff",
@@ -1101,6 +1184,7 @@
   "e": "Die Drehzahl fällt erst nach größerem Leistungsverlust."
  },
  {
+  "nr": 171,
   "id": "P-k5-1",
   "s": "022",
   "t": "Druckinstrumente",
@@ -1114,6 +1198,7 @@
   "e": "Ohne Änderung des statischen Drucks gibt es keine Anzeige."
  },
  {
+  "nr": 172,
   "id": "P-k6-1",
   "s": "022",
   "t": "Kreisel und Kompass",
@@ -1127,6 +1212,7 @@
   "e": "ANDS: Accelerate North, Decelerate South."
  },
  {
+  "nr": 173,
   "id": "P-k12-1",
   "s": "061",
   "t": "Grundlagen",
@@ -1140,6 +1226,7 @@
   "e": "West is best: addieren."
  },
  {
+  "nr": 174,
   "id": "P-k12-2",
   "s": "061",
   "t": "Grundlagen",
@@ -1153,6 +1240,7 @@
   "e": "GS = 75 kt, 50 / 75 h = 40 min."
  },
  {
+  "nr": 175,
   "id": "P-k7-1",
   "s": "031",
   "t": "Grundlagen",
@@ -1166,6 +1254,7 @@
   "e": "(2000 + 184) kgm / 840 kg = 2,60 m."
  },
  {
+  "nr": 176,
   "id": "P-k9-1",
   "s": "034",
   "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
@@ -1179,6 +1268,7 @@
   "e": "ISA in 4000 ft: 7 °C. 15 °C × 120 ft = 1800 ft Zuschlag."
  },
  {
+  "nr": 177,
   "id": "P-k10-1",
   "s": "040",
   "t": "Physiologie",
@@ -1192,6 +1282,7 @@
   "e": "Utriculus und Sacculus erfassen lineare Beschleunigungen."
  },
  {
+  "nr": 178,
   "id": "P-k10-2",
   "s": "040",
   "t": "Physiologie",
@@ -1205,6 +1296,7 @@
   "e": "Heizung aus, Frischluft, Sauerstoff, landen."
  },
  {
+  "nr": 179,
   "id": "P-k2-1",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1218,6 +1310,7 @@
   "e": "Motorluftfahrzeuge weichen Segelflugzeugen auch dann aus, wenn diese von links kommen."
  },
  {
+  "nr": 180,
   "id": "P-k14-1",
   "s": "070",
   "t": "Verfahren und Notfälle",
@@ -1231,6 +1324,7 @@
   "e": "Der Abwind reicht weit über den Rotorkreis hinaus."
  },
  {
+  "nr": 181,
   "id": "P-k14-2",
   "s": "070",
   "t": "Verfahren und Notfälle",
@@ -1244,6 +1338,7 @@
   "e": "7700 Notfall, 7500 Entführung, 7000 VFR."
  },
  {
+  "nr": 182,
   "id": "P-met6-1",
   "s": "050",
   "t": "Gefahren: Nebel, Föhn, Gewitter",
@@ -1257,6 +1352,7 @@
   "e": "Ursache ist die adiabatische Abkühlung beim Aufsteigen, nicht die Ausstrahlung des Bodens."
  },
  {
+  "nr": 183,
   "id": "P-k7-2",
   "s": "031",
   "t": "Grundlagen",
@@ -1270,6 +1366,7 @@
   "e": "(5272 − 576) kg·m / 1400 kg = 3,35 m."
  },
  {
+  "nr": 184,
   "id": "P-k11-1",
   "s": "040",
   "t": "Psychologie und CRM",
@@ -1283,6 +1380,7 @@
   "e": "Gemeint ist Druck von außen, zum Beispiel wartende Personen oder Termine."
  },
  {
+  "nr": 185,
   "id": "R-intl-1",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1296,6 +1394,7 @@
   "e": "Annex 1 ist Personal Licensing."
  },
  {
+  "nr": 186,
   "id": "R-intl-2",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1309,6 +1408,7 @@
   "e": "Annex 13: Aircraft Accident and Incident Investigation."
  },
  {
+  "nr": 187,
   "id": "R-intl-3",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1322,6 +1422,7 @@
   "e": "Annex 14 heißt Aerodromes."
  },
  {
+  "nr": 188,
   "id": "R-intl-4",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1335,6 +1436,7 @@
   "e": "Technische Landung ohne gewerblichen Verkehr."
  },
  {
+  "nr": 189,
   "id": "R-intl-5",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1348,6 +1450,7 @@
   "e": "Kabotage ist Inlandsverkehr durch ausländische Betreiber."
  },
  {
+  "nr": 190,
   "id": "R-intl-6",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1361,6 +1464,7 @@
   "e": "Artikel 29 nennt unter anderem Eintragungsschein und Lufttüchtigkeitszeugnis."
  },
  {
+  "nr": 191,
   "id": "R-intl-7",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1374,6 +1478,7 @@
   "e": "Das Tokioter Abkommen regelt Straftaten an Bord."
  },
  {
+  "nr": 192,
   "id": "R-intl-8",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1387,6 +1492,7 @@
   "e": "Den Haag 1970: Entführungen."
  },
  {
+  "nr": 193,
   "id": "R-intl-9",
   "s": "010",
   "t": "Internationales Luftrecht",
@@ -1400,6 +1506,7 @@
   "e": "Es löst im Kern das Warschauer System ab."
  },
  {
+  "nr": 194,
   "id": "R-liz-1",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1413,6 +1520,7 @@
   "e": "FCL.305: PIC in CAT nur auf single-pilot aircraft."
  },
  {
+  "nr": 195,
   "id": "R-liz-2",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1426,6 +1534,7 @@
   "e": "FCL.510.H: 1000 Stunden, davon 350 im Zweipilotenbetrieb."
  },
  {
+  "nr": 196,
   "id": "R-liz-3",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1439,6 +1548,7 @@
   "e": "FCL.510.H(c): 100 Stunden Nacht."
  },
  {
+  "nr": 197,
   "id": "R-liz-4",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1452,6 +1562,7 @@
   "e": "FCL.060."
  },
  {
+  "nr": 198,
   "id": "R-liz-5",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1465,6 +1576,7 @@
   "e": "FCL.740.H(a)(1): 2 Stunden und Check in den letzten 3 Monaten."
  },
  {
+  "nr": 199,
   "id": "R-liz-6",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1478,6 +1590,7 @@
   "e": "FCL.065: ab 60 nur multi-pilot, ab 65 nicht mehr."
  },
  {
+  "nr": 200,
   "id": "R-liz-7",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1491,6 +1604,7 @@
   "e": "FCL.055: Level 4 vier Jahre, Level 5 sechs Jahre."
  },
  {
+  "nr": 201,
   "id": "R-liz-8",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1504,6 +1618,7 @@
   "e": "MED.A.045."
  },
  {
+  "nr": 202,
   "id": "R-liz-9",
   "s": "010",
   "t": "Lizenzen und Medical",
@@ -1517,6 +1632,7 @@
   "e": "Ab 40 im single-pilot CAT mit Fluggästen: 6 Monate."
  },
  {
+  "nr": 203,
   "id": "R-reg-1",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1530,6 +1646,7 @@
   "e": "SERA.2010(a)."
  },
  {
+  "nr": 204,
   "id": "R-reg-2",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1543,6 +1660,7 @@
   "e": "SERA.4001(d)."
  },
  {
+  "nr": 205,
   "id": "R-reg-3",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1556,6 +1674,7 @@
   "e": "SERA.4001(b)."
  },
  {
+  "nr": 206,
   "id": "R-reg-4",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1569,6 +1688,7 @@
   "e": "Blinkrot im Flug: aerodrome unsafe, do not land."
  },
  {
+  "nr": 207,
   "id": "R-reg-5",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1582,6 +1702,7 @@
   "e": "Grün dauernd am Boden: cleared for take-off."
  },
  {
+  "nr": 208,
   "id": "R-reg-6",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1595,6 +1716,7 @@
   "e": "Zwei Diagonalen: Landeverbot."
  },
  {
+  "nr": 209,
   "id": "R-reg-7",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -1608,6 +1730,7 @@
   "e": "Double white cross: glider flights in progress."
  },
  {
+  "nr": 210,
   "id": "R-raum-1",
   "s": "010",
   "t": "Lufträume",
@@ -1621,6 +1744,7 @@
   "e": "C und D sind für VFR freigabepflichtig."
  },
  {
+  "nr": 211,
   "id": "R-raum-2",
   "s": "010",
   "t": "Lufträume",
@@ -1634,6 +1758,7 @@
   "e": "AIP Austria ENR 1.4."
  },
  {
+  "nr": 212,
   "id": "R-raum-3",
   "s": "010",
   "t": "Lufträume",
@@ -1647,6 +1772,7 @@
   "e": "In D keine Staffelung für VFR."
  },
  {
+  "nr": 213,
   "id": "R-raum-4",
   "s": "010",
   "t": "Lufträume",
@@ -1660,6 +1786,7 @@
   "e": "SERA.5010: Hubschrauber 800 m."
  },
  {
+  "nr": 214,
   "id": "R-raum-5",
   "s": "010",
   "t": "Lufträume",
@@ -1673,6 +1800,7 @@
   "e": "SERA.5005(b)."
  },
  {
+  "nr": 215,
   "id": "R-raum-6",
   "s": "010",
   "t": "Lufträume",

@@ -4,11 +4,12 @@ import type { Ctx } from '../App'
 import { chapters, pathChapters, questions, subjectName, CLOUD_QUIZ } from '../data'
 import { illustrations } from '../illustrations'
 import { Bildnachweis } from '../illustrations-wolken'
-import { answer, learned, shuffle, withOptions } from '../store'
+import { answer, cardLearned, learned, shuffle, withOptions } from '../store'
 import { Fact } from '../facts'
 import type { InfoCard, Step } from '../types'
 import { Peilscheibe } from './Peilscheibe'
 import { Learned } from './Learned'
+import { Nr } from './Nr'
 import { Rules } from './Rules'
 import { QuestionCard } from './QuestionCard'
 import { useKeys } from './useKeys'
@@ -19,7 +20,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   // Gelernte Karten und richtig beantwortete Fragen nicht nochmal; ist nichts offen, alles zur Wiederholung
   const [open_] = useState(() => {
     const rest = chapter.steps.filter(x => 'card' in x
-      ? !state.done[chapter.id] && !state.seen?.[`${chapter.id}:${x.card.title}`]
+      ? !cardLearned(state, chapter.steps, x.card.title)
       : !state.progress[x.quiz]?.box)
     const start = rest.length ? rest : chapter.steps
     return chapter.shuffle ? shuffle(start) : start
@@ -34,14 +35,15 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   // Antworten je Position nur einmal mischen
   const quiz = useMemo(() => step && 'quiz' in step ? withOptions(questions.find(q => q.id === step.quiz)!) : undefined, [i, all]) // nicht neu mischen, wenn steps wächst
   const picked = chosen[i]
-  const blocked = !!quiz && !picked
+  // Übersprungene Fragen: in diesem Durchgang an keiner Stelle beantwortet
+  const answered = new Set(steps.flatMap((x, j) => 'quiz' in x && chosen[j] ? [x.quiz] : []))
+  const skipped = new Set(steps.flatMap(x => 'quiz' in x && !answered.has(x.quiz) ? [x.quiz] : [])).size
 
   const move = (n: number) => { setI(n); window.scrollTo(0, 0) }
   const forward = () => {
     if (peek) return setPeek(undefined)
-    if (blocked) return
-    if (step && 'card' in step) update(s => ({ ...s, seen: { ...s.seen, [`${chapter.id}:${step.card.title}`]: Date.now() } }))
-    if (i === steps.length - 1) update(s => ({ ...s, done: { ...s.done, [chapter.id]: Date.now() } }))
+    // Mit übersprungenen Fragen gilt das Kapitel noch nicht als geschafft
+    if (i === steps.length - 1 && !skipped) update(s => ({ ...s, done: { ...s.done, [chapter.id]: Date.now() } }))
     move(i + 1)
   }
   const choose = (o: string) => {
@@ -70,8 +72,9 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
     const next = pathChapters[pathChapters.indexOf(chapter) + 1]
     return (
       <section className="panel center">
-        <h1>{trainer ? 'Quiz geschafft' : 'Kapitel geschafft'}</h1>
+        <h1>{trainer ? 'Quiz' : 'Kapitel'} {skipped ? 'durchgesehen' : 'geschafft'}</h1>
         <p>{en(chapter.title)}</p>
+        {skipped > 0 && <p>{skipped === 1 ? '1 Frage übersprungen, sie kommt' : `${skipped} Fragen übersprungen, sie kommen`} beim nächsten Mal wieder.</p>}
         <div className="row mid">
           {trainer ? <button className="primary" onClick={showAll}>Nochmal von vorne</button> : <button onClick={() => go('learn')}>Zum Lernpfad</button>}
           {!trainer && next && <button className="primary" onClick={() => open(next.id)}>Nächstes: {en(next.title)}</button>}
@@ -85,7 +88,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
       <div className="meta">{trainer ? <Rules of="clouds" /> : <button onClick={() => go('learn')}>← Lernpfad</button>}<span>{subjectName(chapter.s)} · {en(chapter.title)}</span>{!all && <button onClick={showAll}>{chapter.shuffle ? 'Alle Fragen zeigen' : 'Gelernte Karten auch zeigen'}</button>}</div>
       <div className="bar"><i style={{ width: `${100 * i / steps.length}%` }} /></div>
       <section className={`panel ${quiz ? 'quiz' : ''}`} key={i}>
-        {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={!!(state.done[chapter.id] || state.seen?.[`${chapter.id}:${(peek ?? (step as { card: InfoCard }).card).title}`])} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} open={open} /> : quiz && (
+        {peek || 'card' in step ? <Lesson chapterId={chapter.id} known={cardLearned(state, chapter.steps, (peek ?? (step as { card: InfoCard }).card).title)} card={peek ?? (step as { card: InfoCard }).card} zoom={setZoom} showModel={showModel} go={go} open={open} /> : quiz && (
           <>
             <span className="badge">Kurz abgefragt</span>
             <QuestionCard q={quiz} chosen={picked} reveal={!!picked} onChoose={choose} learned={learned(state, quiz.id)} />
@@ -95,7 +98,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
         )}
         <div className="row spread">
           <button disabled={i === 0 || !!peek} onClick={() => move(i - 1)}>Zurück</button>
-          <button className="primary" disabled={blocked && !peek} onClick={forward}>{peek ? 'Zurück zur Frage' : 'Weiter'}</button>
+          <button className="primary" onClick={forward}>{peek ? 'Zurück zur Frage' : 'Weiter'}</button>
         </div>
       </section>
       {zoom && <button className="zoom" aria-label="Vergrößerung schließen" onClick={() => setZoom(undefined)}>{zoom}</button>}
@@ -120,6 +123,7 @@ function Lesson({ known, chapterId, card, zoom, showModel, go, open }: { known: 
 export function Info({ card, zoom }: { card: InfoCard; zoom: (bild: ReactNode) => void }) {
   return (
     <>
+      <Nr of={`K-${card.nr}`} />
       <h1>{en(card.title)}</h1>
       {card.fig === 'peilung' ? <Peilscheibe /> : card.fig && <div className="figure illu" onClick={() => zoom(illustrations[card.fig!])}>{illustrations[card.fig]}</div>}
       {card.text && <p className="lead">{en(card.text)}</p>}

@@ -1,5 +1,6 @@
 [
  {
+  "nr": 1,
   "id": "010-1",
   "s": "010",
   "t": "Grundlagen und Lizenzen",
@@ -13,6 +14,7 @@
   "e": "Die Chicago Convention schuf die ICAO."
  },
  {
+  "nr": 2,
   "id": "010-2",
   "s": "010",
   "t": "Grundlagen und Lizenzen",
@@ -26,6 +28,7 @@
   "e": "Part-FCL: CPL 18, ATPL 21."
  },
  {
+  "nr": 3,
   "id": "010-3",
   "s": "010",
   "t": "Grundlagen und Lizenzen",
@@ -39,6 +42,7 @@
   "e": "Part-FCL."
  },
  {
+  "nr": 4,
   "id": "010-4",
   "s": "010",
   "t": "Grundlagen und Lizenzen",
@@ -52,6 +56,7 @@
   "e": "Berufsmäßige Lizenzen brauchen Klasse 1."
  },
  {
+  "nr": 5,
   "id": "010-5",
   "s": "010",
   "t": "Grundlagen und Lizenzen",
@@ -65,6 +70,7 @@
   "e": "1178/2011 = Aircrew, 965/2012 = Flugbetrieb, 1321/2014 = Instandhaltung."
  },
  {
+  "nr": 6,
   "id": "010-6",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -78,6 +84,7 @@
   "e": "SERA.3210."
  },
  {
+  "nr": 7,
   "id": "010-7",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -91,6 +98,7 @@
   "e": "Rechts vor links."
  },
  {
+  "nr": 8,
   "id": "010-8",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -104,6 +112,7 @@
   "e": "Der Überholende weicht nach rechts aus."
  },
  {
+  "nr": 9,
   "id": "010-9",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -117,6 +126,7 @@
   "e": "SERA.5005 f."
  },
  {
+  "nr": 10,
   "id": "010-10",
   "s": "010",
   "t": "Luftverkehrsregeln",
@@ -130,6 +140,7 @@
   "e": "7500 Entführung, 7600 Funkausfall, 7700 Notfall."
  },
  {
+  "nr": 11,
   "id": "021-11",
   "s": "021",
   "t": "Rotorsystem",
@@ -143,6 +154,7 @@
   "e": "Flapping, lead-lag, feathering."
  },
  {
+  "nr": 12,
   "id": "021-12",
   "s": "021",
   "t": "Rotorsystem",
@@ -156,6 +168,7 @@
   "e": "Voraussetzung für Autorotation."
  },
  {
+  "nr": 13,
   "id": "021-13",
   "s": "021",
   "t": "Rotorsystem",
@@ -169,6 +182,7 @@
   "e": "Swashplate."
  },
  {
+  "nr": 14,
   "id": "021-14",
   "s": "021",
   "t": "Rotorsystem",
@@ -182,6 +196,7 @@
   "e": "Bei niedrigem g kippt die Scheibe unkontrolliert gegen den Mast."
  },
  {
+  "nr": 15,
   "id": "021-15",
   "s": "021",
   "t": "Rotorsystem",
@@ -195,6 +210,7 @@
   "e": "Er dämpft Schwenkbewegungen der Blätter."
  },
  {
+  "nr": 16,
   "id": "021-16",
   "s": "021",
   "t": "Triebwerk und Kraftstoff",
@@ -208,6 +224,7 @@
   "e": "Nur gasdynamische Kopplung."
  },
  {
+  "nr": 17,
   "id": "021-17",
   "s": "021",
   "t": "Triebwerk und Kraftstoff",
@@ -221,6 +238,7 @@
   "e": "Farbe dient der Verwechslungsprüfung."
  },
  {
+  "nr": 18,
   "id": "021-18",
   "s": "021",
   "t": "Triebwerk und Kraftstoff",
@@ -234,6 +252,7 @@
   "e": "Verdunstung und Druckabfall kühlen das Gemisch stark ab."
  },
  {
+  "nr": 19,
   "id": "021-19",
   "s": "021",
   "t": "Triebwerk und Kraftstoff",
@@ -247,6 +266,7 @@
   "e": "Typisch: Der Kraftstoff zündet, bevor genug Luft durch das Triebwerk strömt."
  },
  {
+  "nr": 20,
   "id": "022-20",
   "s": "022",
   "t": "Druckinstrumente",
@@ -260,6 +280,7 @@
   "e": "Höhenmesser und Vario: nur Statik."
  },
  {
+  "nr": 21,
   "id": "022-21",
   "s": "022",
   "t": "Druckinstrumente",
@@ -273,6 +294,7 @@
   "e": "Bei QFE zeigt er null."
  },
  {
+  "nr": 22,
   "id": "022-22",
   "s": "022",
   "t": "Druckinstrumente",
@@ -286,6 +308,7 @@
   "e": "High to low, look out below."
  },
  {
+  "nr": 23,
   "id": "022-23",
   "s": "022",
   "t": "Druckinstrumente",
@@ -299,6 +322,7 @@
   "e": "Geringere Luftdichte."
  },
  {
+  "nr": 24,
   "id": "022-24",
   "s": "022",
   "t": "Kreisel und Kompass",
@@ -312,6 +336,7 @@
   "e": "3°/s."
  },
  {
+  "nr": 25,
   "id": "022-25",
   "s": "022",
   "t": "Kreisel und Kompass",
@@ -325,6 +350,7 @@
   "e": "Grundprinzip des Wendezeigers."
  },
  {
+  "nr": 26,
   "id": "022-26",
   "s": "022",
   "t": "Kreisel und Kompass",
@@ -338,6 +364,7 @@
   "e": "Der Winkel geografisch/magnetisch ist die Variation (Missweisung)."
  },
  {
+  "nr": 27,
   "id": "031-27",
   "s": "031",
   "t": "Grundlagen",
@@ -351,6 +378,7 @@
   "e": "80 × 2,5."
  },
  {
+  "nr": 28,
   "id": "031-28",
   "s": "031",
   "t": "Grundlagen",
@@ -364,6 +392,7 @@
   "e": "(2000 + 640) / 1200 = 2,2 m."
  },
  {
+  "nr": 29,
   "id": "031-29",
   "s": "031",
   "t": "Grundlagen",
@@ -377,6 +406,7 @@
   "e": "(2640 − 230) / 1150 = 2,096 m."
  },
  {
+  "nr": 30,
   "id": "031-30",
   "s": "031",
   "t": "Grundlagen",
@@ -390,6 +420,7 @@
   "e": "Der Rumpf hängt mit der Nase hoch."
  },
  {
+  "nr": 31,
   "id": "031-31",
   "s": "031",
   "t": "Grundlagen",
@@ -403,6 +434,7 @@
   "e": "100 × 0,72."
  },
  {
+  "nr": 32,
   "id": "033-32",
   "s": "033",
   "t": "Treibstoff und Zeit",
@@ -416,6 +448,7 @@
   "e": "90/120 h."
  },
  {
+  "nr": 33,
   "id": "033-33",
   "s": "033",
   "t": "Treibstoff und Zeit",
@@ -429,6 +462,7 @@
   "e": "150 × 4/3."
  },
  {
+  "nr": 34,
   "id": "033-34",
   "s": "033",
   "t": "Treibstoff und Zeit",
@@ -442,6 +476,7 @@
   "e": "GS 80 kt."
  },
  {
+  "nr": 35,
   "id": "033-35",
   "s": "033",
   "t": "Treibstoff und Zeit",
@@ -455,6 +490,7 @@
   "e": "Notice to Airmen."
  },
  {
+  "nr": 36,
   "id": "034-36",
   "s": "034",
   "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
@@ -468,6 +504,7 @@
   "e": "Dead Man’s Curve."
  },
  {
+  "nr": 37,
   "id": "034-37",
   "s": "034",
   "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
@@ -481,6 +518,7 @@
   "e": "Dünnere Luft."
  },
  {
+  "nr": 38,
   "id": "034-38",
   "s": "034",
   "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
@@ -494,6 +532,7 @@
   "e": "Geringere induzierte Geschwindigkeit. Hohes Gras mindert den Effekt."
  },
  {
+  "nr": 39,
   "id": "034-39",
   "s": "034",
   "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
@@ -507,6 +546,7 @@
   "e": "Minimum der Leistungskurve."
  },
  {
+  "nr": 40,
   "id": "034-40",
   "s": "034",
   "t": "Leistung und Höhen-Geschwindigkeits-Diagramm",
@@ -520,6 +560,7 @@
   "e": "Höchstes Sicherheitsniveau."
  },
  {
+  "nr": 41,
   "id": "040-41",
   "s": "040",
   "t": "Physiologie",
@@ -533,6 +574,7 @@
   "e": "Selbstwahrnehmung versagt."
  },
  {
+  "nr": 42,
   "id": "040-42",
   "s": "040",
   "t": "Physiologie",
@@ -546,6 +588,7 @@
   "e": "Atmung über Bedarf."
  },
  {
+  "nr": 43,
   "id": "040-43",
   "s": "040",
   "t": "Physiologie",
@@ -559,6 +602,7 @@
   "e": "Farb- und geruchlos."
  },
  {
+  "nr": 44,
   "id": "040-44",
   "s": "040",
   "t": "Physiologie",
@@ -572,6 +616,7 @@
   "e": "Dekompressionskrankheit vermeiden."
  },
  {
+  "nr": 45,
   "id": "040-45",
   "s": "040",
   "t": "Physiologie",
@@ -585,6 +630,7 @@
   "e": "Das Vestibularorgan täuscht."
  },
  {
+  "nr": 46,
   "id": "040-46",
   "s": "040",
   "t": "Psychologie und CRM",
@@ -598,6 +644,7 @@
   "e": "Bestandteil von CRM."
  },
  {
+  "nr": 47,
   "id": "040-47",
   "s": "040",
   "t": "Psychologie und CRM",
@@ -611,6 +658,7 @@
   "e": "Gegenmittel: Es kann auch mich treffen."
  },
  {
+  "nr": 48,
   "id": "040-48",
   "s": "040",
   "t": "Psychologie und CRM",
@@ -624,6 +672,7 @@
   "e": "Get-there-itis."
  },
  {
+  "nr": 49,
   "id": "050-49",
   "s": "050",
   "t": "Atmosphäre",
@@ -637,6 +686,7 @@
   "e": "Standardatmosphäre."
  },
  {
+  "nr": 50,
   "id": "050-50",
   "s": "050",
   "t": "Atmosphäre",
@@ -650,6 +700,7 @@
   "e": "15 − 5×2."
  },
  {
+  "nr": 51,
   "id": "050-51",
   "s": "050",
   "t": "Atmosphäre",
@@ -663,6 +714,7 @@
   "e": "8 × 400."
  },
  {
+  "nr": 52,
   "id": "050-52",
   "s": "050",
   "t": "Atmosphäre",
@@ -676,6 +728,7 @@
   "e": "Ungesättigte Luft."
  },
  {
+  "nr": 53,
   "id": "050-53",
   "s": "050",
   "t": "Fronten, Wind und Gefahren",
@@ -689,6 +742,7 @@
   "e": "Kaltluft schiebt sich unter Warmluft."
  },
  {
+  "nr": 54,
   "id": "050-54",
   "s": "050",
   "t": "Fronten, Wind und Gefahren",
@@ -702,6 +756,7 @@
   "e": "Boden kühlt die Luft bis zum Taupunkt."
  },
  {
+  "nr": 55,
   "id": "050-55",
   "s": "050",
   "t": "Fronten, Wind und Gefahren",
@@ -715,6 +770,7 @@
   "e": "Coriolis."
  },
  {
+  "nr": 56,
   "id": "050-56",
   "s": "050",
   "t": "Fronten, Wind und Gefahren",
@@ -728,6 +784,7 @@
   "e": "Wolken oberhalb 5000 ft bzw. der höchsten MSA sind erlaubt."
  },
  {
+  "nr": 57,
   "id": "050-57",
   "s": "050",
   "t": "Fronten, Wind und Gefahren",
@@ -741,6 +798,7 @@
   "e": "Gefährlichste Phase."
  },
  {
+  "nr": 58,
   "id": "061-58",
   "s": "061",
   "t": "Grundlagen",
@@ -754,6 +812,7 @@
   "e": "Definition."
  },
  {
+  "nr": 59,
   "id": "061-59",
   "s": "061",
   "t": "Grundlagen",
@@ -767,6 +826,7 @@
   "e": "East is least."
  },
  {
+  "nr": 60,
   "id": "061-60",
   "s": "061",
   "t": "Grundlagen",
@@ -780,6 +840,7 @@
   "e": "2/30 × 60."
  },
  {
+  "nr": 61,
   "id": "061-61",
   "s": "061",
   "t": "Grundlagen",
@@ -793,6 +854,7 @@
   "e": "360°/24 h."
  },
  {
+  "nr": 62,
   "id": "061-62",
   "s": "061",
   "t": "Grundlagen",
@@ -806,6 +868,7 @@
   "e": "× 1,852."
  },
  {
+  "nr": 63,
   "id": "061-63",
   "s": "061",
   "t": "Grundlagen",
@@ -819,6 +882,7 @@
   "e": "Deviation ist der Fehler durch das Luftfahrzeug."
  },
  {
+  "nr": 64,
   "id": "062-64",
   "s": "062",
   "t": "Funknavigation",
@@ -832,6 +896,7 @@
   "e": "QDR ist die Gegenrichtung."
  },
  {
+  "nr": 65,
   "id": "062-65",
   "s": "062",
   "t": "Funknavigation",
@@ -845,6 +910,7 @@
   "e": "Sichtweitenausbreitung."
  },
  {
+  "nr": 66,
   "id": "062-66",
   "s": "062",
   "t": "Funknavigation",
@@ -858,6 +924,7 @@
   "e": "Drei Koordinaten und die Uhrzeit."
  },
  {
+  "nr": 67,
   "id": "062-67",
   "s": "062",
   "t": "Funknavigation",
@@ -871,6 +938,7 @@
   "e": "Slant range."
  },
  {
+  "nr": 68,
   "id": "062-68",
   "s": "062",
   "t": "Funknavigation",
@@ -884,6 +952,7 @@
   "e": "Radiale zählen von der Station weg."
  },
  {
+  "nr": 69,
   "id": "070-69",
   "s": "070",
   "t": "Verfahren und Notfälle",
@@ -897,6 +966,7 @@
   "e": "121,5 MHz dient der Zielpeilung."
  },
  {
+  "nr": 70,
   "id": "070-70",
   "s": "070",
   "t": "Verfahren und Notfälle",
@@ -910,6 +980,7 @@
   "e": "Gefahr bei Außenlandungen."
  },
  {
+  "nr": 71,
   "id": "070-71",
   "s": "070",
   "t": "Verfahren und Notfälle",
@@ -923,6 +994,7 @@
   "e": "Heavy, slow, clean."
  },
  {
+  "nr": 72,
   "id": "070-72",
   "s": "070",
   "t": "Verfahren und Notfälle",
@@ -936,6 +1008,7 @@
   "e": "Guard."
  },
  {
+  "nr": 73,
   "id": "082-73",
   "s": "082",
   "t": "Aerodynamik des Rotors",
@@ -949,6 +1022,7 @@
   "e": "Ausgleich durch Schlagbewegung."
  },
  {
+  "nr": 74,
   "id": "082-74",
   "s": "082",
   "t": "Aerodynamik des Rotors",
@@ -962,6 +1036,7 @@
   "e": "Retreating blade stall."
  },
  {
+  "nr": 75,
   "id": "082-75",
   "s": "082",
   "t": "Aerodynamik des Rotors",
@@ -975,6 +1050,7 @@
   "e": "Cyclic."
  },
  {
+  "nr": 76,
   "id": "082-76",
   "s": "082",
   "t": "Aerodynamik des Rotors",
@@ -988,6 +1064,7 @@
   "e": "Collective."
  },
  {
+  "nr": 77,
   "id": "082-77",
   "s": "082",
   "t": "Aerodynamik des Rotors",
@@ -1001,6 +1078,7 @@
   "e": "Weniger induzierter Widerstand."
  },
  {
+  "nr": 78,
   "id": "082-78",
   "s": "082",
   "t": "Kritische Flugzustände",
@@ -1014,6 +1092,7 @@
   "e": "Der Rotor sinkt in den eigenen Abwind."
  },
  {
+  "nr": 79,
   "id": "082-79",
   "s": "082",
   "t": "Kritische Flugzustände",
@@ -1027,6 +1106,7 @@
   "e": "Rotordrehzahl erhalten."
  },
  {
+  "nr": 80,
   "id": "082-80",
   "s": "082",
   "t": "Kritische Flugzustände",
@@ -1040,6 +1120,7 @@
   "e": "Querkorrektur bei entlasteter Scheibe führt zu Mast Bumping."
  },
  {
+  "nr": 81,
   "id": "082-81",
   "s": "082",
   "t": "Kritische Flugzustände",
@@ -1053,6 +1134,7 @@
   "e": "In der Luft entfällt die Kopplung mit dem Boden."
  },
  {
+  "nr": 82,
   "id": "082-82",
   "s": "082",
   "t": "Kritische Flugzustände",
@@ -1066,6 +1148,7 @@
   "e": "Schub reduziert das Kippmoment."
  },
  {
+  "nr": 83,
   "id": "082-83",
   "s": "082",
   "t": "Kritische Flugzustände",
@@ -1079,6 +1162,7 @@
   "e": "Anti-torque."
  },
  {
+  "nr": 84,
   "id": "090-84",
   "s": "090",
   "t": "Sprechfunk",
@@ -1092,6 +1176,7 @@
   "e": "PAN PAN = Dringlichkeit."
  },
  {
+  "nr": 85,
   "id": "090-85",
   "s": "090",
   "t": "Sprechfunk",
@@ -1105,6 +1190,7 @@
   "e": "Will comply."
  },
  {
+  "nr": 86,
   "id": "090-86",
   "s": "090",
   "t": "Sprechfunk",
@@ -1118,6 +1204,7 @@
   "e": "1 unverständlich, 2 zeitweise, 3 schwer, 4 verständlich, 5 ausgezeichnet."
  },
  {
+  "nr": 87,
   "id": "090-87",
   "s": "090",
   "t": "Sprechfunk",

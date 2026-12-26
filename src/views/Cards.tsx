@@ -7,6 +7,7 @@ import { answer, learned, unlearned, pick, mastery } from '../store'
 import { Fact } from '../facts'
 import { Nav, useHistory } from './history'
 import { Learned } from './Learned'
+import { Nr } from './Nr'
 import { useKeys } from './useKeys'
 
 const topics = [...new Set(cards.map(c => c.t))]
@@ -51,6 +52,7 @@ export function Cards({ state, update }: Ctx) {
       <section className="panel" key={history.i}>
         <div className="meta"><span>Flugfunk · {card.t}</span><span>{mastery(pool, state)} % sitzt</span></div>
         {learned(state, card.id) && <Learned />}
+        <Nr of={card.id.toUpperCase()} />
         <h2>{en(card.q)}</h2>
         {!open ? <button className="primary" onClick={show}>Antwort zeigen</button> : (
           <>

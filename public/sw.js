@@ -2,7 +2,8 @@
 // Hintergrund geholt und gilt ab dem nächsten Start.
 const APP = 'pilot-app'
 const CDN = 'pilot-cdn' // onnxruntime für die lokale Stimme, feste Version in der Adresse
-const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png']
+const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'logo.svg',
+  'datenschutz.html', 'nutzungsbedingungen.html', 'rechtliches.css']
 
 self.addEventListener('install', e => {
   self.skipWaiting()
@@ -25,7 +26,9 @@ self.addEventListener('fetch', e => {
     return
   }
   if (url.origin !== location.origin) return // Modell-Downloads speichert die App selbst
-  const key = req.mode === 'navigate' ? './' : req
+  // Nur die App selbst unter './' ablegen, nicht die Seiten mit Datenschutz und Nutzungsbedingungen
+  const isApp = req.mode === 'navigate' && /\/(index\.html)?$/.test(url.pathname)
+  const key = isApp ? './' : req
   const fresh = fetch(req).then(res => store(APP, key, res))
   e.waitUntil(fresh.catch(() => {}))
   e.respondWith(caches.match(key, { cacheName: APP }).then(hit => hit || fresh))

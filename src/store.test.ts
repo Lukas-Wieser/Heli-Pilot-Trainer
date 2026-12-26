@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { answer, mastery, pick, weakest } from './store'
+import { answer, cardLearned, mastery, pick, weakest } from './store'
 import questions from './content/questions.json'
 import cards from './content/flugfunk.json'
 import more from './content/chapter-questions.json'
@@ -61,5 +61,22 @@ describe('Inhalte', () => {
       if (step.card?.fig) expect(illustrations).toHaveProperty(step.card.fig)
       if (step.card) expect(step.card.fig).toBeTruthy()
     }
+  })
+})
+
+describe('Lernkarten', () => {
+  const card = (title: string) => ({ card: { nr: 1, title, points: [] } })
+  const steps = [card('a'), { quiz: 'q1' }, card('b'), card('c'), { quiz: 'q2' }, { quiz: 'q3' }, card('d')]
+  it('ist erst gelernt, wenn ihre Fragen richtig beantwortet sind', () => {
+    expect(cardLearned(s0, steps, 'a')).toBe(false)
+    expect(cardLearned(answer(s0, 'q1', false), steps, 'a')).toBe(false)
+    expect(cardLearned(answer(s0, 'q1', true), steps, 'a')).toBe(true)
+    expect(cardLearned(answer(answer(s0, 'q1', true), 'q1', false), steps, 'a')).toBe(false)
+    const half = answer(s0, 'q2', true)
+    expect(cardLearned(half, steps, 'b')).toBe(false)
+    const both = answer(half, 'q3', true)
+    expect(cardLearned(both, steps, 'b')).toBe(true)
+    expect(cardLearned(both, steps, 'c')).toBe(true)
+    expect(cardLearned(both, steps, 'd')).toBe(false)
   })
 })

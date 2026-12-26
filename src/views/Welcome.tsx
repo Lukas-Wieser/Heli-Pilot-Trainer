@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import kompass from '../assets/kompass.webp'
 
 const KEY = 'pilot-trainer:welcome'
 export const welcomeSeen = () => localStorage.getItem(KEY) !== null
@@ -16,8 +17,9 @@ export function Welcome({ close }: { close: () => void }) {
 
   return (
     <dialog ref={dialog} className="rules welcome" aria-labelledby="willkommen" onClose={done}>
-      <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer 🚁</b></div>
+      <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer</b></div>
       <div className="rulesbody">
+        <img className="kompass" src={kompass} alt="" />
         <p>Hi, cool, dass du Interesse an dieser Lern-App hast.</p>
         {mobile && !installed && <>
           <h2>Am Handy zum Startbildschirm hinzufügen</h2>
@@ -28,6 +30,7 @@ export function Welcome({ close }: { close: () => void }) {
           <p>Danach muss die App nur zum Aktualisieren online sein. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
         </>}
         <p className="warn"><b>In Entwicklung.</b> Keine Gewährleistung für Richtigkeit, Vollständigkeit oder Aktualität. Die Inhalte sind KI-erstellt und nur teilweise geprüft. Nicht für Flugplanung oder Flugbetrieb verwenden.</p>
+        <p><small><a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></small></p>
         <p className="bye">Viel Spaß beim Lernen!</p>
       </div>
       <div className="welcomefoot"><button ref={start} className="primary" onClick={done}>Los geht’s</button></div>

@@ -1,6 +1,7 @@
 {
  "calc": [
   {
+   "nr": 102,
    "title": "Höhe: Fuß und Meter",
    "fig": "rechnen-hoehe",
    "points": [
@@ -11,6 +12,7 @@
    "tip": "Der Trainer lässt bei Umrechnungen 5 Prozent Abweichung zu. Beide Faustformeln liegen weniger als 2 Prozent daneben."
   },
   {
+   "nr": 103,
    "title": "Steigrate: ft/min und m/s",
    "fig": "rechnen-steigrate",
    "points": [
@@ -21,6 +23,7 @@
    "tip": "Durch 200 geht im Kopf so: halbieren und zwei Stellen streichen."
   },
   {
+   "nr": 104,
    "title": "Strecke: NM und km",
    "fig": "rechnen-strecke",
    "points": [
@@ -31,6 +34,7 @@
    "tip": "Ein Knoten ist eine nautische Meile pro Stunde. Dieselbe Formel macht deshalb aus Knoten km/h."
   },
   {
+   "nr": 105,
    "title": "Flugzeit",
    "fig": "rechnen-zeit",
    "points": [
@@ -43,6 +47,7 @@
  ],
  "pattern": [
   {
+   "nr": 106,
    "title": "Piste und Richtung",
    "fig": "platzrunde-schenkel",
    "points": [
@@ -54,6 +59,7 @@
    "tip": "Stell dir vor, du startest auf der Piste: Auf welcher Seite liegt die Platzrunde? In diese Richtung drehst du."
   },
   {
+   "nr": 107,
    "title": "Kurs, Höhe und Meldung",
    "fig": "platzrunde-gegenanflug",
    "points": [
@@ -65,6 +71,7 @@
    "tip": "Die Platzrundenhöhe steht für jeden Platz in der AIP oder in den Verfahren des Platzes."
   },
   {
+   "nr": 108,
    "title": "Einflug in die Platzrunde",
    "fig": "platzrunde-einflug",
    "points": [
@@ -76,6 +83,7 @@
    "tip": "Nie im Sinkflug von oben in die Platzrunde. Ein Direktanflug nur nach Absprache."
   },
   {
+   "nr": 109,
    "title": "Einflug von der Gegenseite",
    "fig": "platzrunde-gegenseite",
    "points": [
@@ -87,6 +95,7 @@
    "tip": "SERA schreibt keinen bestimmten Einflug vor. Die Anflugkarte des Platzes geht immer vor."
   },
   {
+   "nr": 110,
    "title": "Anflugwinkel",
    "fig": "platzrunde-winkel",
    "points": [
@@ -97,6 +106,7 @@
    "tip": "Im Kopf: Entfernung in Metern mal 6, dann durch 10."
   },
   {
+   "nr": 111,
    "title": "VFR nach Innsbruck",
    "fig": "platzrunde-innsbruck",
    "points": [
@@ -110,6 +120,7 @@
  ],
  "translate": [
   {
+   "nr": 112,
    "title": "So wird übersetzt",
    "fig": "ue-ablauf",
    "points": [
@@ -120,6 +131,7 @@
    "tip": "Die Texte stammen aus einem Skript mit Stand 1999. Welche Texte heute geprüft werden, vorher beim Kurs oder beim Fernmeldebüro klären."
   },
   {
+   "nr": 113,
    "title": "Wörter mit fester Übersetzung",
    "fig": "ue-woerter",
    "points": [
@@ -131,6 +143,7 @@
    "tip": "Auf „not“, „only“, „unless“ und „except“ achten: sie drehen oder begrenzen die Aussage."
   },
   {
+   "nr": 114,
    "title": "Häufige Abkürzungen",
    "fig": "ue-kurz",
    "points": [
