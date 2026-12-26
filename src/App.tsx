@@ -18,6 +18,8 @@ import { Weak } from './views/Weak'
 import { Remote } from './remote/Remote'
 import { Voice } from './voice/Voice'
 import { Welcome, welcomeSeen } from './views/Welcome'
+import { News } from './views/News'
+import { lastSeenNews, news, unseen } from './neuigkeiten'
 import { Path } from './views/Path'
 import { Home } from './views/Home'
 import { ChapterView } from './views/Chapter'
@@ -38,7 +40,7 @@ const groups: [string, (keyof typeof views)[]][] = [
   ['', ['stats', 'settings']],
 ]
 export type View = keyof typeof views | 'chapter'
-export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; sync: Sync }
+export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; showNews: () => void; sync: Sync }
 
 export default function App() {
   const [state, setState] = useState(load)
@@ -48,6 +50,7 @@ export default function App() {
   const [subject, setSubject] = useState('all')
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
+  const [updates, setUpdates] = useState(() => welcomeSeen() ? unseen(lastSeenNews()) : [])
   useEffect(() => save(state), [state])
   const sync = useSync(state, setState)
   useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
@@ -73,6 +76,7 @@ export default function App() {
     state, subject, chapter, model,
     showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
     showWelcome: () => setWelcome(true),
+    showNews: () => setUpdates(news.slice(0, 1)),
     open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
     update: f => setState(s => stamp(s, f(s), Date.now())),
     sync,
@@ -124,6 +128,7 @@ export default function App() {
         <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a> · <a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></p>
       </main>
       {welcome && <Welcome close={() => setWelcome(false)} />}
+      {updates.length > 0 && <News entries={updates} close={() => setUpdates([])} />}
     </>
   )
 }

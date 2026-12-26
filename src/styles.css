@@ -124,7 +124,8 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .rules h1 { margin:0 0 12px; font-size:1.4rem; }
 .welcome { width:min(560px,calc(100vw - 24px)); }
 .welcome h2 { font-size:1.2rem; margin:20px 0 8px; }
-.welcome ol { margin:0; padding-left:22px; }
+.welcome ol, .welcome ul { margin:0; padding-left:22px; }
+.welcome li + li { margin-top:8px; }
 .welcome .warn { border-left:4px solid var(--accent); padding-left:12px; margin-bottom:0; }
 .welcome .bye { font-weight:700; margin:20px 0 0; }
 .welcomefoot { display:flex; justify-content:flex-end; padding:12px 20px; border-top:1px solid var(--line); }

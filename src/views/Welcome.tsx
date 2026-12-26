@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import kompass from '../assets/kompass.webp'
+import { markNewsSeen } from '../neuigkeiten'
 
 const KEY = 'pilot-trainer:welcome'
 export const welcomeSeen = () => localStorage.getItem(KEY) !== null
@@ -13,7 +14,8 @@ export function Welcome({ close }: { close: () => void }) {
   const start = useRef<HTMLButtonElement>(null)
   // Fokus erst nach showModal, sonst nimmt ihn der scrollbare Textbereich
   useEffect(() => { dialog.current!.showModal(); start.current!.focus() }, [])
-  const done = () => { localStorage.setItem(KEY, '1'); close() }
+  // Wer neu ist, braucht keine Versionshinweise
+  const done = () => { if (!welcomeSeen()) markNewsSeen(); localStorage.setItem(KEY, '1'); close() }
 
   return (
     <dialog ref={dialog} className="rules welcome" aria-labelledby="willkommen" onClose={done}>
