@@ -28,13 +28,13 @@ export function Welcome({ close, sync }: { close: () => void; sync: Sync }) {
   const done = () => { if (!welcomeSeen()) markNewsSeen(); localStorage.setItem(KEY, '1'); close() }
 
   return (
-    <dialog ref={dialog} className="rules welcome" aria-labelledby="willkommen" onClose={done}>
+    <dialog ref={dialog} className="rules welcome" data-novoice aria-labelledby="willkommen" onClose={done}>
       <div className="ruleshead"><b id="willkommen">Willkommen beim Pilot Trainer</b></div>
       <div className="rulesbody">
         <img className="kompass" src={kompass} alt="" />
         <p>Hi, cool, dass du Interesse an dieser Lern-App hast.</p>
         {mobile && !installed && <>
-          <h2 data-novoice>Am Handy zum Startbildschirm hinzufügen</h2>
+          <h2>Am Handy zum Startbildschirm hinzufügen</h2>
           <ol>
             <li>Android (Chrome, Firefox): Menü <b>⋮</b> öffnen<br />iPhone (Safari): <b>Teilen-Symbol</b> antippen</li>
             <li><b>„Zum Startbildschirm hinzufügen“</b>, <b>„App installieren“</b> bzw. <b>„Zum Home-Bildschirm“</b> wählen</li>
@@ -42,7 +42,7 @@ export function Welcome({ close, sync }: { close: () => void; sync: Sync }) {
           <p>Danach muss die App nur zum Aktualisieren online sein. Ausnahmen: der Download der natürlichen Stimme und meist die Spracherkennung.</p>
         </>}
         {BUILT_IN_ID && <>
-          <h2 data-novoice>Lernstand auf allen Geräten</h2>
+          <h2>Lernstand auf allen Geräten</h2>
           <p>Optional: Mit Google-Konto anmelden, dann bleibt der Lernstand über Google Drive auf Handy und PC gleich.</p>
           {sync.enabled && !sync.needsLogin
             ? <p role="status"><b>Angemeldet.</b> {sync.status}</p>

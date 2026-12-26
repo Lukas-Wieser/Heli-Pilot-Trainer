@@ -1,5 +1,4 @@
 import { en } from '../en'
-import { useState } from 'react'
 import type { Ctx } from '../App'
 import { pickKind, record } from '../calc/calc'
 import { kinds, makeTask, modes, Task } from '../calc/semi'
@@ -8,6 +7,7 @@ import { shuffle } from '../store'
 import { Rules } from './Rules'
 import { Nav, useHistory } from './history'
 import { useKeys } from './useKeys'
+import { useStored } from './useStored'
 
 const mixed = (task: Task) => ({ task, options: task.options.length === 2 ? [...task.options].sort() : shuffle(task.options) })
 
@@ -19,8 +19,8 @@ export function Semi({ state, update }: Ctx) {
     while (task.question === previous?.question) task = makeTask(task.kind)
     return mixed(task)
   }
-  const [mode, setMode] = useState(0)
-  const history = useHistory<ReturnType<typeof next> & { chosen?: string }>('semi', () => next(0), e => !!e.chosen)
+  const [mode, setMode] = useStored('semi-mode', 0, [...modes.keys()])
+  const history = useHistory<ReturnType<typeof next> & { chosen?: string }>('semi', () => next(mode), e => !!e.chosen)
   const { task, options, chosen } = history.entry
   const right = task.options[0]
 

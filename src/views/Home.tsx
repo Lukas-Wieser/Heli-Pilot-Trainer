@@ -43,9 +43,9 @@ export function Home({ state, go, open }: Ctx) {
   }
   return (
     <div className="start">
-      <section className="hero">
+      <section className="hero" data-novoice>
         <div className="herotext">
-          <h1 data-novoice>Pilot Trainer</h1>
+          <h1>Pilot Trainer</h1>
           <p>Lern-App für die Hubschrauber-Theorie. Womit willst du anfangen?</p>
           {next && <button className="primary" onClick={() => open(next.id)}>Weiterlernen: {en(next.title)}</button>}
           {weak > 0 && <button onClick={() => go('weak')}>{weak} Schwachstellen üben</button>}
@@ -54,7 +54,7 @@ export function Home({ state, go, open }: Ctx) {
       </section>
       {groups.map(([title, tiles]) => (
         <section key={title} className="subject">
-          <h2 data-novoice>{title}</h2>
+          <h2>{title}</h2>
           <div className="grid">
             {tiles.filter(([v]) => v !== 'translate' || texts.length).map(([v, name, about, fig]) => (
               <button key={v} className="tile" onClick={() => go(v)}>

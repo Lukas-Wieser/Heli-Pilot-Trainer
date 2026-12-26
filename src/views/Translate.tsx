@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import type { Ctx } from '../App'
 import { answer, State } from '../store'
 import { known, name, next, scoped, texts, Unit } from '../translate/translate'
@@ -6,16 +6,17 @@ import { Rules } from './Rules'
 import { Nav, useHistory } from './history'
 import { Learned } from './Learned'
 import { useKeys } from './useKeys'
+import { useStored } from './useStored'
 
 const modes = ['Satz für Satz', 'Ganzer Text']
 type Entry = { unit: Unit; own: string; open: boolean; rated?: boolean }
 
 /** Trainer für die Übersetzungstexte: englisch lesen, selbst übersetzen, mit dem Skript vergleichen. */
 export function Translate({ state, update }: Ctx) {
-  const [mode, setMode] = useState(0)
-  const [scope, setScope] = useState('all')
+  const [mode, setMode] = useStored('translate-mode', 0, [...modes.keys()])
+  const [scope, setScope] = useStored('translate-text', 'all', ['all', 'EFZ', 'AFZ', ...texts.map(name)])
   const fresh = (m: number, sc: string, s: State, previous?: Unit): Entry => ({ unit: next(sc, m === 1, s, previous), own: '', open: false })
-  const history = useHistory<Entry>('translate', () => fresh(0, 'all', state), e => e.rated !== undefined)
+  const history = useHistory<Entry>('translate', () => fresh(mode, scope, state), e => e.rated !== undefined)
   const { unit, own, open, rated } = history.entry
   const { text, pairs, sentence } = unit
 

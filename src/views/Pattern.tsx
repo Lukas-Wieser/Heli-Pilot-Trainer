@@ -9,6 +9,7 @@ import { fields } from '../pattern/fields'
 import { Rules } from './Rules'
 import { Nav, useHistory } from './history'
 import { useKeys } from './useKeys'
+import { useStored } from './useStored'
 
 interface Run { mode: number; field?: string; steps: Step[] }
 
@@ -20,7 +21,8 @@ export function Pattern({ state, update }: Ctx) {
     const field = fields.find(f => f.icao === icao) ?? nextField(log, previous)
     return { mode, field: field.icao, steps: round(field) }
   }
-  const history = useHistory<{ run: Run; i: number; input: string; said?: string | number }>('pattern', () => ({ run: start(0), i: 0, input: '' }), e => e.said !== undefined)
+  const [mode, setMode] = useStored('pattern-mode', 0, [...modes.keys()])
+  const history = useHistory<{ run: Run; i: number; input: string; said?: string | number }>('pattern', () => ({ run: start(mode), i: 0, input: '' }), e => e.said !== undefined)
   const { run, i, input, said } = history.entry
   const setInput = (text: string) => history.patch({ input: text })
   const step = run.steps[i]
@@ -37,7 +39,7 @@ export function Pattern({ state, update }: Ctx) {
       return { ...s, pattern: p }
     })
   }
-  const open = (mode: number, icao?: string) => history.reset({ run: start(mode, icao, run.field), i: 0, input: '' })
+  const open = (m: number, icao?: string) => { setMode(m); history.reset({ run: start(m, icao, run.field), i: 0, input: '' }) }
   const forward = () => history.forward(() => i + 1 < run.steps.length
     ? { run, i: i + 1, input: '' }
     : { run: start(run.mode, undefined, run.field), i: 0, input: '' })

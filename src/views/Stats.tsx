@@ -9,8 +9,8 @@ export function Stats({ state }: Ctx) {
   ]
   return (
     <>
-      <section className="panel">
-        <h2 data-novoice>Fortschritt</h2>
+      <section className="panel" data-novoice>
+        <h2>Fortschritt</h2>
         <table>
           <thead><tr><th>Fach</th><th>Richtig</th><th>Falsch</th><th>Sitzt</th></tr></thead>
           <tbody>{rows.map(r => (
@@ -23,8 +23,8 @@ export function Stats({ state }: Ctx) {
           ))}</tbody>
         </table>
       </section>
-      <section className="panel">
-        <h2 data-novoice>Prüfungen</h2>
+      <section className="panel" data-novoice>
+        <h2>Prüfungen</h2>
         {!state.exams.length && <p>Noch keine.</p>}
         <ul>{[...state.exams].reverse().map(e =>
           <li key={e.date}>{new Date(e.date).toLocaleString('de-AT')} · {subjectName(e.subject)} · {e.score}/{e.total}</li>)}

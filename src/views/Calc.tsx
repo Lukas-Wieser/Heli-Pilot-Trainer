@@ -1,11 +1,12 @@
 import { en } from '../en'
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import type { Ctx } from '../App'
 import { duration, isRight, kinds, makeTask, modes, num, pickKind, record, CalcLog, Task } from '../calc/calc'
 import { parseDuration, parseNumber } from '../calc/parse'
 import { Rules } from './Rules'
 import { Nav, useHistory } from './history'
 import { useKeys } from './useKeys'
+import { useStored } from './useStored'
 
 export function Calc({ state, update }: Ctx) {
   const next = (m: number, log: CalcLog, previous?: Task) => {
@@ -13,10 +14,10 @@ export function Calc({ state, update }: Ctx) {
     while (task.question === previous?.question) task = makeTask(task.kind)
     return task
   }
-  const [mode, setMode] = useState(0)
+  const [mode, setMode] = useStored('calc-mode', 0, [...modes.keys()])
   type Entry = { task: Task; input: string; result?: { ok: boolean; said: number } }
   const fresh = (m: number, previous?: Task): Entry => ({ task: next(m, state.calc, previous), input: '' })
-  const history = useHistory('calc', () => fresh(0), e => !!e.result)
+  const history = useHistory('calc', () => fresh(mode), e => !!e.result)
   const { task, input, result } = history.entry
   const setInput = (text: string) => history.patch({ input: text })
   const time = task.kind === 'time'

@@ -1,5 +1,5 @@
 import { en } from '../en'
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import type { Ctx } from '../App'
 import { pickKind, record } from '../calc/calc'
 import { parseBearing } from '../calc/parse'
@@ -10,6 +10,7 @@ import { Rules } from './Rules'
 import { Nav, useHistory } from './history'
 import { Learned } from './Learned'
 import { useKeys } from './useKeys'
+import { useStored } from './useStored'
 
 const modes = ['Gemischt', 'Peilungen rechnen', 'Bedeutungen', 'Grafik']
 type Task = { bearing: BearingTask } | { code: CodeTask }
@@ -26,8 +27,8 @@ function next(mode: number, state: State, previous?: Task): Task {
 }
 
 export function QCodes({ state, update }: Ctx) {
-  const [mode, setMode] = useState(0)
-  const history = useHistory<{ task: Task; input: string; chosen?: string; said?: number }>('qcodes', () => ({ task: next(0, state), input: '' }),
+  const [mode, setMode] = useStored('qcodes-mode', 0, [...modes.keys()])
+  const history = useHistory<{ task: Task; input: string; chosen?: string; said?: number }>('qcodes', () => ({ task: next(mode, state), input: '' }),
     e => e.chosen !== undefined || e.said !== undefined)
   const { task, input, chosen, said } = history.entry
   const setInput = (text: string) => history.patch({ input: text })

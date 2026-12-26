@@ -1,8 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import questions from '../../content/chapter-questions.json'
 import { Fact } from '../../facts'
 import { withOptions } from '../../store'
 import { QuestionCard } from '../../views/QuestionCard'
+import { useKeys } from '../../views/useKeys'
 import { hasGamepads, JoystickPanel, useJoystick } from './Joystick'
 import { effect, HeadType, models, PartId } from './content'
 import { RAD } from './kinematics'
@@ -45,8 +46,24 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
   const q = useMemo(() => task && withOptions(questions.find(x => x.id === task.id)!), [task])
   const picked = task && chosen[task.id]
 
+  // Beim Blättern und Antworten bleibt die Lernkarte an ihrer Stelle im Bildschirm, auch wenn sich darüber Höhen ändern
+  const lesson = useRef<HTMLElement>(null)
+  const anchor = useRef<number>(undefined)
+  const release = useRef<number>(undefined)
+  const keepPlace = () => {
+    const top = lesson.current!.getBoundingClientRect().top
+    anchor.current = Math.max(8, top) // war ihr Anfang schon hinausgescrollt, beginnt die neue Karte oben
+    // Kurz halten: das Modell stellt sich erst nach dem Blättern ein und ändert den Text darüber
+    clearTimeout(release.current)
+    release.current = window.setTimeout(() => { anchor.current = undefined }, 150)
+  }
+  useLayoutEffect(() => {
+    if (anchor.current !== undefined) window.scrollBy({ top: lesson.current!.getBoundingClientRect().top - anchor.current, behavior: 'instant' })
+  })
+
   const choose = (o: string) => {
     if (!q || picked) return
+    keepPlace()
     setChosen({ ...chosen, [q.id]: o })
     onAnswer?.(q.id, o === q.a[0])
     set(task.show)
@@ -58,7 +75,7 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
     const first = withoutUserSettings(models[type].tour[0].set)
     set({ type, ...first })
   }
-  const go = (n: number) => { stepped.current = true; setI(n); window.scrollTo(0, 0) }
+  const go = (n: number) => { keepPlace(); stepped.current = true; setI(n) }
   const pick = (id?: PartId) => {
     if (!q) return set({ part: id })
     if (task.tap && id && q.options.includes(parts[id]?.name ?? '')) choose(parts[id]!.name)
@@ -86,6 +103,11 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
   const says = effect(state)
   const secret = !!q && !picked // Lösung nicht über Beschriftung oder Erklärung verraten
   const part = state.part && parts[state.part]
+  // Pfeiltasten und Wischen am Handy blättern wie die Knöpfe
+  useKeys(k => {
+    if (k === 'ArrowLeft' && i > 0) go(i - 1)
+    else if (k === 'ArrowRight' && i < total && !(q && !picked)) go(i + 1)
+  })
 
   return (
     <div className="rh" data-model={secret ? undefined : `${says} Drehrichtung ${state.dir > 0 ? 'gegen den Uhrzeigersinn' : 'im Uhrzeigersinn'}.`}>
@@ -98,7 +120,7 @@ export function RotorHead({ type = 'vollgelenkig', onAnswer, onClose, closeLabel
           <p className="rh-sources">Quellen: {EXAMPLES[state.type].sources.map(([n, url]) => <a key={url} href={url} target="_blank" rel="noreferrer">{n}</a>)}</p>
         </div>}
         <div className="bar"><i style={{ width: `${100 * i / total}%` }} /></div>
-        <section className={`panel ${q ? 'quiz' : ''}`} key={`${state.type}${i}`}>
+        <section className={`panel ${q ? 'quiz' : i === total ? 'end' : ''}`} key={`${state.type}${i}`} ref={lesson} data-swipe>
           {card && <>
             <h1>{card.card.title}</h1>
             <ul className="points">{card.card.points.map(p => <li key={p}>{p}</li>)}</ul>

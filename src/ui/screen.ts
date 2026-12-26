@@ -33,14 +33,14 @@ export function choose(el: HTMLSelectElement, value: string) {
 }
 
 /** Text des ersten Abschnitts: das, was man gerade bearbeitet. */
-/** menuTitles = false: Überschriften von Menüseiten (data-novoice) auslassen, fürs Vorlesen. */
-export function readable(answers = true, menuTitles = true): string[] {
+/** menus = false: Menüseiten (data-novoice am Abschnitt) liefern nichts, fürs Vorlesen. */
+export function readable(answers = true, menus = true): string[] {
   const panel = overlay() ?? document.querySelector('main .panel, main .hero')
-  if (!panel) return []
+  if (!panel || (!menus && panel.matches('[data-novoice]'))) return []
   // Gibt es einen Erklärtext, ersetzt er Stichpunkte und Merksatz
   const skip = (el: Element) => el.matches('.points li, .tip') && !!(el.closest('article') ?? panel).querySelector('.lead')
   return [...panel.querySelectorAll<HTMLElement>('h1, h2, .points li, .tip, .option, .answer, p:not(.answer):not(.tip)')]
-    .filter(el => !el.matches('.fact') && (menuTitles || !el.matches('[data-novoice]')) && !skip(el) && (answers || !el.classList.contains('option'))).map(el => {
+    .filter(el => !el.matches('.fact') && !skip(el) && (answers || !el.classList.contains('option'))).map(el => {
     if (el.classList.contains('option')) return `${el.querySelector('kbd')?.textContent}. ${label(el)}`
     const text = el.textContent ?? ''
     return text && el.lang === 'en' ? ENGLISH + text : text
