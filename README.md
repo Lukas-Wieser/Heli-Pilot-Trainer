@@ -18,7 +18,7 @@ Läuft direkt im Browser, am PC und am Handy.
 
 Danach läuft die App auch ohne Netz. Updates kommen an, sobald sie mit Internet zweimal neu geöffnet wurde.
 
-- Der Fortschritt bleibt auf dem jeweiligen Gerät (Export/Import unter Einstellungen).
+- Der Fortschritt bleibt auf dem jeweiligen Gerät. Wer ihn auf mehreren Geräten braucht, schaltet unter Einstellungen den [Sync mit Google Drive](docs/google-drive-sync.md) ein oder nutzt Export/Import.
 - Die natürliche Stimme (Supertonic) braucht einmal das Modell, am besten im WLAN laden.
 - Die Spracherkennung braucht am Handy in der Regel Internet.
 

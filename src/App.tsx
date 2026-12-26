@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { version } from '../package.json'
 import { subjects, questions, cards, CLOUD_QUIZ } from './data'
 import { load, save, State } from './store'
+import { stamp } from './sync/merge'
+import { Sync, useSync } from './sync/useSync'
 import { useBackNavigation } from './ui/useBackNavigation'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
@@ -35,7 +37,7 @@ const groups: [string, (keyof typeof views)[]][] = [
   ['', ['stats', 'settings']],
 ]
 export type View = keyof typeof views | 'chapter'
-export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void }
+export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; sync: Sync }
 
 export default function App() {
   const [state, setState] = useState(load)
@@ -46,6 +48,7 @@ export default function App() {
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   useEffect(() => save(state), [state])
+  const sync = useSync(state, setState)
   useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
     setView(p.view); setChapter(p.chapter); setModel(p.model ?? undefined); setMenu(false)
   }, []))
@@ -70,9 +73,10 @@ export default function App() {
     showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
     showWelcome: () => setWelcome(true),
     open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
-    update: f => setState(f),
+    update: f => setState(s => stamp(s, f(s), Date.now())),
+    sync,
     go: (v, s) => { if (s) setSubject(s); setModel(undefined); setView(v); window.scrollTo(0, 0) },
-  }), [state, subject, chapter, model])
+  }), [state, subject, chapter, model, sync])
 
   return (
     <>
@@ -80,6 +84,7 @@ export default function App() {
         <button className="menu" aria-expanded={menu} aria-controls="hauptmenue" title="Menü" onClick={() => setMenu(!menu)}>Menü</button>
         <button className="brand" onClick={() => ctx.go('home')}>🚁 Pilot Trainer</button>
         <span className="where">{view === 'chapter' ? '' : views[view]}</span>
+        {sync.enabled && sync.needsLogin && <button title="Mit Google Drive synchronisieren" onClick={sync.now}>Synchronisieren</button>}
         <Voice />
         <Remote state={state} view={view} chapter={chapter} />
         {menu && <div className="backdrop" onClick={() => setMenu(false)} />}
