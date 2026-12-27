@@ -638,6 +638,14 @@
   "sera25": {
    "title": "EASA Easy Access Rules for SERA (Verordnung (EU) 923/2012), Stand Aug. 2025",
    "url": "https://www.easa.europa.eu/en/downloads/68174/en"
+  },
+  "easaadr": {
+   "title": "EASA Easy Access Rules for Aerodromes (VO (EU) 139/2014), Stand März 2026",
+   "url": "https://www.easa.europa.eu/pl/downloads/98016/en"
+  },
+  "faaaim74": {
+   "title": "FAA AIM 7-4 Wake Turbulence",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_4.html"
   }
  },
  "checked": {
@@ -3849,6 +3857,91 @@
   "S-mt1-10": {
    "h": "1e7d07fe",
    "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "txt:lw1:VMC-Mindestwerte": {
+   "h": "05d719e8",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "txt:lw1:Mindesthöhen im Sichtflug": {
+   "h": "62d9f0f0",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "txt:lw1:Flugplan: Pflicht und Fristen": {
+   "h": "2ef1a855",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "txt:lw1:Abfangen von Luftfahrzeugen": {
+   "h": "18537cde",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "txt:lw1:Transponderbetrieb und Codes": {
+   "h": "9bba9ce0",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "txt:lw1:Freigaben, Flugplantreue und Meldungen": {
+   "h": "81b9caf2",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw2-2": {
+   "h": "a3f4f092",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw3-12": {
+   "h": "74b3a4ce",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw3-1": {
+   "h": "3fd1710a",
+   "src": "easaadr",
+   "date": "2026-12-27"
+  },
+  "S-lw3-2": {
+   "h": "9e3beb75",
+   "src": "easaadr",
+   "date": "2026-12-27"
+  },
+  "S-lw3-3": {
+   "h": "3a6dc907",
+   "src": "easaadr",
+   "date": "2026-12-27"
+  },
+  "S-lw3-5": {
+   "h": "fd3bcb42",
+   "src": "easaadr",
+   "date": "2026-12-27"
+  },
+  "S-lw3-7": {
+   "h": "25163217",
+   "src": "easaadr",
+   "date": "2026-12-27"
+  },
+  "S-lw3-8": {
+   "h": "d1255d63",
+   "src": "easaadr",
+   "date": "2026-12-27"
+  },
+  "txt:lw2:Wirbelschleppen": {
+   "h": "fa42aebb",
+   "src": "faaaim74",
+   "date": "2026-12-27"
+  },
+  "S-lw2-7": {
+   "h": "3226f86f",
+   "src": "faaaim74",
+   "date": "2026-12-27"
+  },
+  "S-lw2-8": {
+   "h": "9839c514",
+   "src": "faaaim74",
    "date": "2026-12-27"
   }
  }
