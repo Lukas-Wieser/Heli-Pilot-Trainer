@@ -4542,5 +4542,565 @@
    "Nichts"
   ],
   "e": "Lampen- und Schleifentest."
+ },
+ {
+  "nr": 411,
+  "id": "S-lw1-1",
+  "s": "010",
+  "t": "VMC-Mindestwerte",
+  "q": "VMC-Mindestflugsicht unter FL 100 oberhalb von 3000 ft AMSL?",
+  "a": [
+   "5 km",
+   "8 km",
+   "1500 m",
+   "800 m"
+  ],
+  "e": "Tabelle S5-1."
+ },
+ {
+  "nr": 412,
+  "id": "S-lw1-2",
+  "s": "010",
+  "t": "VMC-Mindestwerte",
+  "q": "Wolkenabstand in Klasse D unterhalb von FL 100?",
+  "a": [
+   "1500 m horizontal, 1000 ft vertikal",
+   "Frei von Wolken",
+   "600 m horizontal, 500 ft vertikal",
+   "1000 m horizontal, 100 ft vertikal"
+  ],
+  "e": "SERA.5001."
+ },
+ {
+  "nr": 413,
+  "id": "S-lw1-3",
+  "s": "010",
+  "t": "Mindesthöhen im Sichtflug",
+  "q": "Mindesthöhe über einer Stadt im VFR-Flug?",
+  "a": [
+   "1000 ft über dem höchsten Hindernis im Umkreis von 600 m",
+   "500 ft über Grund",
+   "2000 ft über Grund",
+   "300 ft über den Dächern"
+  ],
+  "e": "SERA.5005(f)."
+ },
+ {
+  "nr": 414,
+  "id": "S-lw1-4",
+  "s": "010",
+  "t": "Mindesthöhen im Sichtflug",
+  "q": "Wann darf die Mindesthöhe unterschritten werden?",
+  "a": [
+   "Bei Start und Landung oder mit Genehmigung",
+   "Immer bei guter Sicht",
+   "Nur nachts",
+   "Nie"
+  ],
+  "e": "SERA.3105."
+ },
+ {
+  "nr": 415,
+  "id": "S-lw1-5",
+  "s": "010",
+  "t": "Lichter am Luftfahrzeug",
+  "q": "Du siehst nachts voraus ein rotes Licht rechts und ein grünes links. Was gilt?",
+  "a": [
+   "Das Luftfahrzeug kommt auf dich zu",
+   "Es fliegt von dir weg",
+   "Es steht am Boden",
+   "Es ist ein Heißluftballon"
+  ],
+  "e": "Sein linkes (rotes) Licht liegt auf deiner rechten Seite."
+ },
+ {
+  "nr": 416,
+  "id": "S-lw1-6",
+  "s": "010",
+  "t": "Lichter am Luftfahrzeug",
+  "q": "Müssen Anti-Collision-Lichter am Tag leuchten, wenn vorhanden?",
+  "a": [
+   "Ja, im Flug",
+   "Nein, nur nachts",
+   "Nur in Kontrollzonen",
+   "Nur im IFR-Flug"
+  ],
+  "e": "SERA.3215(c)."
+ },
+ {
+  "nr": 417,
+  "id": "S-lw1-7",
+  "s": "010",
+  "t": "Flugplan: Pflicht und Fristen",
+  "q": "Wie früh vor der Abflugzeit muss der Flugplan sonst spätestens vorliegen?",
+  "a": [
+   "60 Minuten",
+   "10 Minuten",
+   "6 Stunden",
+   "24 Stunden"
+  ],
+  "e": "SERA.4001(d)."
+ },
+ {
+  "nr": 418,
+  "id": "S-lw1-8",
+  "s": "010",
+  "t": "Flugplan: Pflicht und Fristen",
+  "q": "Ab welcher Verspätung ist bei unkontrolliertem Flug zu ändern?",
+  "a": [
+   "1 Stunde",
+   "10 Minuten",
+   "3 Stunden",
+   "15 Minuten"
+  ],
+  "e": "SERA.4015(b)."
+ },
+ {
+  "nr": 419,
+  "id": "S-lw1-9",
+  "s": "010",
+  "t": "Abfangen von Luftfahrzeugen",
+  "q": "Welche Frequenz rufst du beim Abfangen zuerst?",
+  "a": [
+   "121,500 MHz",
+   "118,000 MHz",
+   "123,450 MHz",
+   "108,000 MHz"
+  ],
+  "e": "Notfrequenz."
+ },
+ {
+  "nr": 420,
+  "id": "S-lw1-10",
+  "s": "010",
+  "t": "Abfangen von Luftfahrzeugen",
+  "q": "Welchen Code wählst du, wenn du abgefangen wirst und nichts anderes angewiesen ist?",
+  "a": [
+   "7700",
+   "7500",
+   "7000",
+   "2000"
+  ],
+  "e": "SERA.11015(b)."
+ },
+ {
+  "nr": 421,
+  "id": "S-lw1-11",
+  "s": "010",
+  "t": "Transponderbetrieb und Codes",
+  "q": "Welcher Code gilt ohne Flugverkehrsdienst, wenn nichts anderes vorgeschrieben ist?",
+  "a": [
+   "7000",
+   "2000",
+   "7600",
+   "1200"
+  ],
+  "e": "SERA.13005(b)(3)."
+ },
+ {
+  "nr": 422,
+  "id": "S-lw1-12",
+  "s": "010",
+  "t": "Transponderbetrieb und Codes",
+  "q": "Wann wird IDENT gedrückt?",
+  "a": [
+   "Nur auf Aufforderung der Flugsicherung",
+   "Alle 10 Minuten",
+   "Bei jedem Frequenzwechsel",
+   "Beim Start immer"
+  ],
+  "e": "SERA.13001(b)."
+ },
+ {
+  "nr": 423,
+  "id": "S-lw1-13",
+  "s": "010",
+  "t": "Freigaben, Flugplantreue und Meldungen",
+  "q": "Ab welcher Änderung der Zeitschätzung ist eine Meldung nötig?",
+  "a": [
+   "Mehr als 2 Minuten",
+   "Mehr als 15 Minuten",
+   "Mehr als 30 Minuten",
+   "Gar nicht"
+  ],
+  "e": "SERA.8020(b)(4)."
+ },
+ {
+  "nr": 424,
+  "id": "S-lw1-14",
+  "s": "010",
+  "t": "Freigaben, Flugplantreue und Meldungen",
+  "q": "Was gehört in eine Positionsmeldung?",
+  "a": [
+   "Kennung, Position und Zeit",
+   "Kraftstoffpreis",
+   "Lizenznummer",
+   "Geburtsdatum"
+  ],
+  "e": "SERA.8025(b)."
+ },
+ {
+  "nr": 425,
+  "id": "S-lw2-1",
+  "s": "010",
+  "t": "Staffelung",
+  "q": "Übliche vertikale Mindeststaffelung unterhalb FL 290?",
+  "a": [
+   "1000 ft",
+   "500 ft",
+   "2000 ft",
+   "100 ft"
+  ],
+  "e": "Doc 4444."
+ },
+ {
+  "nr": 426,
+  "id": "S-lw2-2",
+  "s": "010",
+  "t": "Staffelung",
+  "q": "In welcher Luftraumklasse wird VFR von IFR gestaffelt, VFR aber nicht von VFR?",
+  "a": [
+   "C",
+   "D",
+   "E",
+   "G"
+  ],
+  "e": "D und E nur Information."
+ },
+ {
+  "nr": 427,
+  "id": "S-lw2-3",
+  "s": "010",
+  "t": "Überwachungsdienst (Radar)",
+  "q": "„Traffic, 3 o’clock“ bedeutet …",
+  "a": [
+   "Verkehr rechts querab",
+   "Verkehr genau voraus",
+   "Verkehr links querab",
+   "Verkehr um 3 Uhr Ortszeit"
+  ],
+  "e": "Uhrzeigersystem."
+ },
+ {
+  "nr": 428,
+  "id": "S-lw2-4",
+  "s": "010",
+  "t": "Überwachungsdienst (Radar)",
+  "q": "Was tust du, wenn ein zugewiesener Kurs in Wolken führt (VFR)?",
+  "a": [
+   "ATC informieren und in VMC bleiben",
+   "Einfach hineinfliegen",
+   "Transponder ausschalten",
+   "Sofort landen ohne Meldung"
+  ],
+  "e": "VFR bleibt VMC."
+ },
+ {
+  "nr": 429,
+  "id": "S-lw2-5",
+  "s": "010",
+  "t": "ATIS, FIS und Alarmdienst",
+  "q": "Was ist der Kennbuchstabe im ATIS?",
+  "a": [
+   "Die Ausgabe der aktuellen Information",
+   "Die Pistenrichtung",
+   "Das Rufzeichen",
+   "Die Luftraumklasse"
+  ],
+  "e": "Er wechselt bei jeder neuen Meldung."
+ },
+ {
+  "nr": 430,
+  "id": "S-lw2-6",
+  "s": "010",
+  "t": "ATIS, FIS und Alarmdienst",
+  "q": "Staffelt der Fluginformationsdienst Luftfahrzeuge?",
+  "a": [
+   "Nein, er informiert nur",
+   "Ja, immer",
+   "Nur nachts",
+   "Nur Hubschrauber"
+  ],
+  "e": "Kein ATC-Dienst."
+ },
+ {
+  "nr": 431,
+  "id": "S-lw2-7",
+  "s": "010",
+  "t": "Wirbelschleppen",
+  "q": "Wann sind Wirbelschleppen am stärksten?",
+  "a": [
+   "Schweres, langsames Luftfahrzeug in sauberer Konfiguration",
+   "Leichtes, schnelles Luftfahrzeug",
+   "Stehendes Luftfahrzeug",
+   "Bei Regen"
+  ],
+  "e": "Hoher Auftriebsbeiwert, große Masse."
+ },
+ {
+  "nr": 432,
+  "id": "S-lw2-8",
+  "s": "010",
+  "t": "Wirbelschleppen",
+  "q": "Wohin bewegen sich die Wirbel?",
+  "a": [
+   "Sie sinken und treiben mit dem Wind",
+   "Sie steigen stets",
+   "Sie bleiben ortsfest",
+   "Nur gegen den Wind"
+  ],
+  "e": "Daher Abstand unterhalb und dahinter."
+ },
+ {
+  "nr": 433,
+  "id": "S-lw2-9",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Wann stellst du im Steigflug auf 1013,25 hPa?",
+  "a": [
+   "Beim Durchsteigen der Übergangshöhe",
+   "Gleich nach dem Abheben",
+   "Erst im Sinkflug",
+   "Bei 500 ft AGL"
+  ],
+  "e": "Darüber Flugflächen."
+ },
+ {
+  "nr": 434,
+  "id": "S-lw2-10",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Was zeigt der Höhenmesser mit QFE am Platz?",
+  "a": [
+   "Null",
+   "Die Platzhöhe über dem Meer",
+   "FL 0",
+   "Die Dichtehöhe"
+  ],
+  "e": "Höhe über dem Bezugspunkt."
+ },
+ {
+  "nr": 435,
+  "id": "S-lw2-11",
+  "s": "010",
+  "t": "Parallele Instrumentenpisten",
+  "q": "Was ist die NTZ?",
+  "a": [
+   "Eine Zone zwischen den Anflügen, in die nicht eingeflogen werden darf",
+   "Die normale Betriebszone",
+   "Die Aufsetzzone",
+   "Der Wartebereich"
+  ],
+  "e": "No transgression zone."
+ },
+ {
+  "nr": 436,
+  "id": "S-lw2-12",
+  "s": "010",
+  "t": "Parallele Instrumentenpisten",
+  "q": "Größter Anschneidewinkel für den Localizer bei Parallelbetrieb?",
+  "a": [
+   "30°",
+   "45°",
+   "90°",
+   "15°"
+  ],
+  "e": "Doc 4444."
+ },
+ {
+  "nr": 437,
+  "id": "S-lw3-1",
+  "s": "010",
+  "t": "Pistenstrecken und Flächen",
+  "q": "Was ist in TODA zusätzlich zur TORA enthalten?",
+  "a": [
+   "Die Clearway",
+   "Die Stopway",
+   "Der Rollweg",
+   "Das Vorfeld"
+  ],
+  "e": "Takeoff distance available."
+ },
+ {
+  "nr": 438,
+  "id": "S-lw3-2",
+  "s": "010",
+  "t": "Pistenstrecken und Flächen",
+  "q": "Welche Strecke nutzt du für einen Startabbruch?",
+  "a": [
+   "ASDA",
+   "TODA",
+   "LDA",
+   "Nur TORA minus Stopway"
+  ],
+  "e": "Accelerate-stop."
+ },
+ {
+  "nr": 439,
+  "id": "S-lw3-3",
+  "s": "010",
+  "t": "Anflugbefeuerung",
+  "q": "Welche Farbe haben Schwellenfeuer?",
+  "a": [
+   "Grün",
+   "Rot",
+   "Gelb",
+   "Blau"
+  ],
+  "e": "Blau sind Rollwegränder."
+ },
+ {
+  "nr": 440,
+  "id": "S-lw3-4",
+  "s": "010",
+  "t": "Anflugbefeuerung",
+  "q": "Wozu dient der Querbalken der Anflugbefeuerung?",
+  "a": [
+   "Als Hilfe für Querlage und Entfernung",
+   "Als Haltebalken",
+   "Zur Kennzeichnung gesperrter Flächen",
+   "Als Windrichtungsanzeige"
+  ],
+  "e": "Horizontbezug."
+ },
+ {
+  "nr": 441,
+  "id": "S-lw3-5",
+  "s": "010",
+  "t": "Hindernisse und gesperrte Flächen",
+  "q": "Was bedeutet ein großes Kreuz auf einer Piste?",
+  "a": [
+   "Gesperrt",
+   "Hubschrauberlandeplatz",
+   "Schwelle",
+   "Haltepunkt"
+  ],
+  "e": "Closed marking."
+ },
+ {
+  "nr": 442,
+  "id": "S-lw3-6",
+  "s": "010",
+  "t": "Hindernisse und gesperrte Flächen",
+  "q": "Wie sind Hochspannungsleitungen oft markiert?",
+  "a": [
+   "Mit Kugeln",
+   "Mit blauen Feuern",
+   "Gar nie",
+   "Mit PAPI"
+  ],
+  "e": "Auffällige Farben."
+ },
+ {
+  "nr": 443,
+  "id": "S-lw3-7",
+  "s": "010",
+  "t": "Rettung, Feuerwehr und Vorfeld",
+  "q": "Was ist das Hauptziel des Rettungs- und Feuerwehrdienstes?",
+  "a": [
+   "Leben retten",
+   "Flugzeuge bergen",
+   "Lärm messen",
+   "Gebühren erheben"
+  ],
+  "e": "Annex 14."
+ },
+ {
+  "nr": 444,
+  "id": "S-lw3-8",
+  "s": "010",
+  "t": "Rettung, Feuerwehr und Vorfeld",
+  "q": "Wonach richtet sich die RFF-Kategorie?",
+  "a": [
+   "Länge und Rumpfbreite der Luftfahrzeuge",
+   "Zahl der Parkplätze",
+   "Höhe des Turms",
+   "Zahl der Pisten allein"
+  ],
+  "e": "Größte regelmäßig verkehrende."
+ },
+ {
+  "nr": 445,
+  "id": "S-lw3-9",
+  "s": "010",
+  "t": "Ein- und Ausreise",
+  "q": "Welcher Annex behandelt die Abfertigungserleichterung?",
+  "a": [
+   "Annex 9",
+   "Annex 13",
+   "Annex 17",
+   "Annex 6"
+  ],
+  "e": "Facilitation."
+ },
+ {
+  "nr": 446,
+  "id": "S-lw3-10",
+  "s": "010",
+  "t": "Ein- und Ausreise",
+  "q": "Wo findest du die Einreisebestimmungen eines Staates?",
+  "a": [
+   "In der AIP, Teil GEN",
+   "Im METAR",
+   "Im Flughandbuch",
+   "Im Funkspruch"
+  ],
+  "e": "General."
+ },
+ {
+  "nr": 447,
+  "id": "S-lw3-11",
+  "s": "010",
+  "t": "Luftsicherheit (Security)",
+  "q": "Was regelt Annex 17?",
+  "a": [
+   "Luftsicherheit gegen widerrechtliche Eingriffe",
+   "Unfalluntersuchung",
+   "Flugplätze",
+   "Lizenzen"
+  ],
+  "e": "Security."
+ },
+ {
+  "nr": 448,
+  "id": "S-lw3-12",
+  "s": "010",
+  "t": "Luftsicherheit (Security)",
+  "q": "Welcher Code signalisiert einen widerrechtlichen Eingriff?",
+  "a": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "e": "SERA.13005."
+ },
+ {
+  "nr": 449,
+  "id": "S-lw3-13",
+  "s": "010",
+  "t": "EASA und das EU-Regelwerk",
+  "q": "Was sind AMC?",
+  "a": [
+   "Anerkannte Nachweisverfahren zur Erfüllung der Regeln",
+   "Verbindliche Gesetze eines Staates",
+   "Funkverfahren",
+   "Wetterkarten"
+  ],
+  "e": "Acceptable means of compliance."
+ },
+ {
+  "nr": 450,
+  "id": "S-lw3-14",
+  "s": "010",
+  "t": "EASA und das EU-Regelwerk",
+  "q": "Wer stellt das Lufttüchtigkeitszeugnis aus?",
+  "a": [
+   "Der Eintragungsstaat",
+   "ICAO",
+   "Der Hersteller",
+   "Die Flugschule"
+  ],
+  "e": "State of registry."
  }
 ]

@@ -1894,6 +1894,457 @@
   ]
  },
  {
+  "id": "lw1",
+  "s": "010",
+  "title": "Sichtflugregeln im Detail",
+  "intro": "SERA: Minima, Höhen, Lichter, Flugplan, Codes und Abfangen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 221,
+     "title": "VMC-Mindestwerte",
+     "fig": "lr_vmc",
+     "points": [
+      "Ab 10 000 ft (FL 100): 8 km Sicht, Wolkenabstand 1500 m waagrecht und 1000 ft senkrecht.",
+      "Darunter bis 3000 ft AMSL bzw. 1000 ft AGL (höherer Wert): 5 km, gleiche Wolkenabstände.",
+      "Darunter in A bis E: 5 km, 1500 m / 1000 ft.",
+      "Darunter in F und G: 5 km, frei von Wolken mit Erdsicht.",
+      "In F und G kann die Behörde für Hubschrauber bis 800 m Flugsicht zulassen, wenn langsam genug geflogen wird."
+     ],
+     "text": "Die Werte entscheiden, ob du überhaupt nach Sicht fliegen darfst. Nationale Ausnahmen stehen in der AIP."
+    }
+   },
+   {
+    "quiz": "S-lw1-1"
+   },
+   {
+    "quiz": "S-lw1-2"
+   },
+   {
+    "card": {
+     "nr": 222,
+     "title": "Mindesthöhen im Sichtflug",
+     "fig": "lr_hoehe",
+     "points": [
+      "Über dicht besiedeltem Gebiet und Menschenansammlungen: 1000 ft über dem höchsten Hindernis im Umkreis von 600 m.",
+      "Sonst: 500 ft über Grund oder Wasser bzw. über Hindernissen im Umkreis von 500 ft.",
+      "Immer so hoch, dass im Notfall eine Landung ohne unnötige Gefährdung möglich ist.",
+      "Ausnahmen: Start und Landung, Genehmigung der Behörde.",
+      "Reiseflughöhen: Flugflächen oberhalb der Übergangshöhe, sonst Höhen über Meer."
+     ],
+     "text": "Die Zahlen sind Untergrenzen. Beim Hubschrauber bestimmt auch das H/V-Diagramm, wie hoch du sinnvoll fliegst."
+    }
+   },
+   {
+    "quiz": "S-lw1-3"
+   },
+   {
+    "quiz": "S-lw1-4"
+   },
+   {
+    "card": {
+     "nr": 223,
+     "title": "Lichter am Luftfahrzeug",
+     "fig": "lr_lichter",
+     "points": [
+      "Nachts im Flug: Zusammenstoßwarnlicht und Navigationslichter.",
+      "Rot links (110°), grün rechts (110°), weiß nach hinten (140°).",
+      "Vorhandene Anti-Collision-Lichter auch am Tag einschalten.",
+      "Am Boden nachts: Navigationslichter, Umrisse, Anzeige laufender Triebwerke.",
+      "Blinklichter dürfen bei Blendung oder Störung der Aufgaben abgeschaltet oder gedimmt werden."
+     ],
+     "text": "Aus der Farbkombination erkennst du nachts die Flugrichtung des anderen."
+    }
+   },
+   {
+    "quiz": "S-lw1-5"
+   },
+   {
+    "quiz": "S-lw1-6"
+   },
+   {
+    "card": {
+     "nr": 224,
+     "title": "Flugplan: Pflicht und Fristen",
+     "fig": "lr_fpl",
+     "points": [
+      "Pflicht u. a. für Flüge mit Flugverkehrskontrolldienst, über Staatsgrenzen (sofern nichts anderes gilt) und Nachtflüge, die die Flugplatzumgebung verlassen.",
+      "Frühestens 120 h vor EOBT; mindestens 60 min vor Abflug, bei ATFM-Flügen 3 h.",
+      "Im Flug: so, dass er 10 min vor Einflug in Kontrollbezirk oder Kreuzen eines Airways vorliegt.",
+      "Verspätung melden: ab 30 min (kontrolliert) bzw. 1 h (unkontrolliert).",
+      "Ankunftsmeldung nach der Landung; entfällt, wo der Flugverkehrsdienst die Landung erkennt."
+     ],
+     "text": "Der Flugplan ist auch deine Lebensversicherung: Ohne Ankunftsmeldung wird gesucht."
+    }
+   },
+   {
+    "quiz": "S-lw1-7"
+   },
+   {
+    "quiz": "S-lw1-8"
+   },
+   {
+    "card": {
+     "nr": 225,
+     "title": "Abfangen von Luftfahrzeugen",
+     "fig": "lr_abfangen",
+     "points": [
+      "Sofort den Anweisungen und Sichtzeichen folgen.",
+      "Flugverkehrsdienst informieren, falls möglich.",
+      "Funkkontakt auf 121,500 MHz versuchen, wenn praktikabel auch 243 MHz.",
+      "Transponder Mode A 7700, sofern der Flugverkehrsdienst nichts anderes anweist.",
+      "„Folgen“: Wackeln und unregelmäßiges Blinken; beim Hubschrauber führt der Abfangende rechts voraus.",
+      "„Weiterfliegen“: steiles Wegkurven des Abfangenden."
+     ],
+     "text": "Ein Abfangmanöver ist selten, aber die Signale musst du ohne Nachschlagen erkennen."
+    }
+   },
+   {
+    "quiz": "S-lw1-9"
+   },
+   {
+    "quiz": "S-lw1-10"
+   },
+   {
+    "card": {
+     "nr": 226,
+     "title": "Transponderbetrieb und Codes",
+     "fig": "lr_codes",
+     "points": [
+      "Betriebsbereiten Transponder während des ganzen Fluges betreiben.",
+      "IDENT nur auf Aufforderung.",
+      "7700 Notfall, 7600 Funkausfall, 7500 widerrechtlicher Eingriff.",
+      "Sonst zugewiesenen Code; ohne Anweisung 2000 bzw. den vorgeschriebenen; ohne Flugverkehrsdienst 7000.",
+      "Abweichung des angezeigten Codes: auf Aufforderung prüfen und neu setzen."
+     ],
+     "text": "Die Codes für Sonderfälle kennt jede Flugsicherung sofort."
+    }
+   },
+   {
+    "quiz": "S-lw1-11"
+   },
+   {
+    "quiz": "S-lw1-12"
+   },
+   {
+    "card": {
+     "nr": 227,
+     "title": "Freigaben, Flugplantreue und Meldungen",
+     "fig": "lr_freigabe",
+     "points": [
+      "Kontrollierte Flüge halten den gültigen Flugplan ein; Änderungen brauchen eine Freigabe.",
+      "Sicherheitsrelevante Teile zurücklesen.",
+      "Notfall: abweichen erlaubt, danach so bald wie möglich melden.",
+      "Zeitschätzung ändert sich um mehr als 2 min: melden.",
+      "Positionsmeldung: Kennung, Position, Zeit, ggf. zugewiesene Fahrt, weitere verlangte Angaben.",
+      "Unpassende Freigabe: Änderung verlangen."
+     ],
+     "text": "Nach einer Freigabe bleibst du verantwortlich, dass du sie sicher ausführen kannst."
+    }
+   },
+   {
+    "quiz": "S-lw1-13"
+   },
+   {
+    "quiz": "S-lw1-14"
+   }
+  ]
+ },
+ {
+  "id": "lw2",
+  "s": "010",
+  "title": "ATC: Staffelung und Dienste",
+  "intro": "Staffelung, Radar, Information, Wirbel und Höhenmesser.",
+  "steps": [
+   {
+    "card": {
+     "nr": 228,
+     "title": "Staffelung",
+     "fig": "lr_staffel",
+     "points": [
+      "Vertikal: in der Regel mindestens 1000 ft unterhalb FL 290.",
+      "Horizontal: seitlich (Routen, Navigationspunkte) oder längs (Zeit, Entfernung).",
+      "Mit ATS-Überwachung typisch 5 NM, unter Bedingungen 3 NM.",
+      "Sichtstaffelung ist unter Bedingungen möglich.",
+      "Wen ATC staffelt, hängt von der Luftraumklasse ab."
+     ],
+     "text": "Staffelung ist Aufgabe der Flugverkehrskontrolle, Ausweichen bleibt aber immer auch deine."
+    }
+   },
+   {
+    "quiz": "S-lw2-1"
+   },
+   {
+    "quiz": "S-lw2-2"
+   },
+   {
+    "card": {
+     "nr": 229,
+     "title": "Überwachungsdienst (Radar)",
+     "fig": "lr_radar",
+     "points": [
+      "Vor dem Dienst wird das Luftfahrzeug identifiziert.",
+      "Vectoring: ATC gibt Steuerkurse vor.",
+      "Verkehrsinformation mit Uhrzeigerrichtung, Entfernung, Bewegung und Höhe.",
+      "Ende des Dienstes wird mitgeteilt.",
+      "Transponderausfall sofort melden; in Lufträumen mit Pflicht kann der Einflug verweigert werden."
+     ],
+     "text": "Radarführung nimmt dir nicht die Verantwortung für Wetter und Hindernisse im Sichtflug: Sag, wenn ein Kurs dich in Wolken führen würde."
+    }
+   },
+   {
+    "quiz": "S-lw2-3"
+   },
+   {
+    "quiz": "S-lw2-4"
+   },
+   {
+    "card": {
+     "nr": 230,
+     "title": "ATIS, FIS und Alarmdienst",
+     "fig": "lr_atis",
+     "points": [
+      "ATIS: automatische Platzinformation mit Kennbuchstaben.",
+      "Fluginformationsdienst (FIS): Wetter, NOTAM, bekannter Verkehr, ohne Staffelung.",
+      "Alarmdienst: benachrichtigt SAR; Phasen INCERFA, ALERFA, DETRESFA.",
+      "Flugverkehrsflussregelung (ATFM) vergibt Slots.",
+      "Kontaktfrequenz und Übergabe von Stelle zu Stelle erfolgen auf Anweisung."
+     ],
+     "text": "Den ATIS vor dem ersten Anruf abhören und den Buchstaben nennen."
+    }
+   },
+   {
+    "quiz": "S-lw2-5"
+   },
+   {
+    "quiz": "S-lw2-6"
+   },
+   {
+    "card": {
+     "nr": 231,
+     "title": "Wirbelschleppen",
+     "fig": "lr_wirbel",
+     "points": [
+      "Randwirbel entstehen mit dem Auftrieb; am stärksten bei schwer, langsam, Klappen eingefahren.",
+      "Sie sinken und driften mit dem Wind.",
+      "Hinter einem startenden Flugzeug vor dessen Abhebepunkt abheben, hinter einem landenden hinter dessen Aufsetzpunkt aufsetzen.",
+      "Hubschrauber erzeugen starken Abwind: im Schweben Abstand von etwa 3 Rotordurchmessern.",
+      "ATC wendet Wirbelschleppenstaffelung nach Gewichtsklassen an; im Sichtanflug ist der Pilot selbst verantwortlich."
+     ],
+     "text": "Leichte Hubschrauber sind durch Wirbel großer Flugzeuge besonders gefährdet."
+    }
+   },
+   {
+    "quiz": "S-lw2-7"
+   },
+   {
+    "quiz": "S-lw2-8"
+   },
+   {
+    "card": {
+     "nr": 232,
+     "title": "Höhenmesserverfahren",
+     "fig": "lr_alt",
+     "points": [
+      "Bis zur Übergangshöhe (TA): QNH, Höhe als altitude.",
+      "Ab der Übergangsfläche (TL) aufwärts: 1013,25 hPa, Flugflächen.",
+      "Umstellen: im Steigen an der TA, im Sinken an der TL.",
+      "TL ist die niedrigste nutzbare Flugfläche oberhalb der TA und hängt vom QNH ab.",
+      "QFE zeigt am Platz die Höhe über dem Bezugspunkt (null am Boden).",
+      "Ziele: sichere Hindernisfreiheit und vertikale Staffelung."
+     ],
+     "text": "Falsche Einstellung ist eine klassische Ursache für Höhenabweichungen. QNH immer zurücklesen."
+    }
+   },
+   {
+    "quiz": "S-lw2-9"
+   },
+   {
+    "quiz": "S-lw2-10"
+   },
+   {
+    "card": {
+     "nr": 233,
+     "title": "Parallele Instrumentenpisten",
+     "fig": "lr_parallel",
+     "points": [
+      "Unabhängige Anflüge: keine Staffelung zu Luftfahrzeugen am Nachbaranflug erforderlich, Überwachung je Anflug.",
+      "Abhängige Anflüge: vorgeschriebene diagonale Staffelung.",
+      "NOZ: normale Betriebszone je Anflug; NTZ: Zone dazwischen, in die nicht eingeflogen werden darf.",
+      "Eindrehen auf den Localizer mit höchstens 30°.",
+      "Segregierter Betrieb: eine Piste für Start, die andere für Landung.",
+      "Voraussetzung: geeignete Avionik (ILS) und Überwachungsradar."
+     ],
+     "text": "Für dich als VFR-Hubschrauberpilot vor allem Prüfungswissen: Die Begriffe NOZ und NTZ solltest du kennen."
+    }
+   },
+   {
+    "quiz": "S-lw2-11"
+   },
+   {
+    "quiz": "S-lw2-12"
+   }
+  ]
+ },
+ {
+  "id": "lw3",
+  "s": "010",
+  "title": "Flugplatzdetails, Grenzen und Sicherheit",
+  "intro": "Strecken, Feuer, Ein- und Ausreise, Security, EU-Recht.",
+  "steps": [
+   {
+    "card": {
+     "nr": 234,
+     "title": "Pistenstrecken und Flächen",
+     "fig": "lr_strecken",
+     "points": [
+      "TORA: verfügbare Startlaufstrecke.",
+      "TODA: TORA plus Freifläche (clearway).",
+      "ASDA: TORA plus Stoppbahn (stopway).",
+      "LDA: verfügbare Landestrecke, ab der Schwelle.",
+      "Runway strip umgibt die Piste; RESA liegt am Ende.",
+      "Tragfähigkeit als PCN bzw. neu PCR in der AIP; Verunreinigungen (Wasser, Schnee, Eis) werden gemeldet."
+     ],
+     "text": "Die Werte stehen in der AIP und im NOTAM."
+    }
+   },
+   {
+    "quiz": "S-lw3-1"
+   },
+   {
+    "quiz": "S-lw3-2"
+   },
+   {
+    "card": {
+     "nr": 235,
+     "title": "Anflugbefeuerung",
+     "fig": "lr_anflug",
+     "points": [
+      "Einfaches System: Mittellinie mit einem Querbalken, üblich 420 m.",
+      "Präzisionssysteme: längere Mittellinie und Querbalken, CAT I bis III.",
+      "Barrettes und Querbalken helfen, Entfernung und Querlage zu beurteilen.",
+      "Schwellenfeuer grün, Pistenende rot.",
+      "Helligkeit wird von der Platzkontrolle geregelt."
+     ],
+     "text": "Am Querbalken bei 300 m erkennst du beim Durchbrechen der Wolken sofort, ob du schräg liegst."
+    }
+   },
+   {
+    "quiz": "S-lw3-3"
+   },
+   {
+    "quiz": "S-lw3-4"
+   },
+   {
+    "card": {
+     "nr": 236,
+     "title": "Hindernisse und gesperrte Flächen",
+     "fig": "lr_hindernis",
+     "points": [
+      "Feste Hindernisse: farbig (z. B. rot-weiß), mit Markierern oder Flaggen und Hindernisfeuern.",
+      "Leitungen: Markierungskugeln.",
+      "Feuer niedriger, mittlerer oder hoher Intensität je nach Höhe.",
+      "Gesperrte Pisten: weißes Kreuz; gesperrte Rollwege: gelbes Kreuz.",
+      "Flächen vor der Schwelle, die nicht benutzbar sind: gelbe Winkel."
+     ],
+     "text": "Nicht jede Leitung ist markiert. Überflieg Leitungen an den Masten."
+    }
+   },
+   {
+    "quiz": "S-lw3-5"
+   },
+   {
+    "quiz": "S-lw3-6"
+   },
+   {
+    "card": {
+     "nr": 237,
+     "title": "Rettung, Feuerwehr und Vorfeld",
+     "fig": "lr_rff",
+     "points": [
+      "Hauptziel des RFF-Dienstes: Leben retten.",
+      "Die Kategorie richtet sich nach Größe der verkehrenden Luftfahrzeuge (Länge, Rumpfbreite).",
+      "Reaktionszeit höchstens 3 Minuten, angestrebt 2.",
+      "Am Vorfeld haben Rettungsfahrzeuge im Einsatz Vorrang; andere Fahrzeuge weichen rollenden Luftfahrzeugen.",
+      "Beim Betanken: Erdung, Fluchtwege, Rauchverbot."
+     ],
+     "text": "An kleinen Plätzen ist die Ausstattung gering. Plane das mit."
+    }
+   },
+   {
+    "quiz": "S-lw3-7"
+   },
+   {
+    "quiz": "S-lw3-8"
+   },
+   {
+    "card": {
+     "nr": 238,
+     "title": "Ein- und Ausreise",
+     "fig": "lr_einreise",
+     "points": [
+      "Ziel von Annex 9: Abfertigung erleichtern (facilitation).",
+      "Allgemeine Erklärung (general declaration) für das Luftfahrzeug, soweit verlangt.",
+      "Besatzung: Lizenz und Ausweis; Crew Member Certificate kann als Ausweis dienen.",
+      "Passagiere: Reisedokumente, ggf. Visum.",
+      "Abgewiesene Personen (inadmissible) muss der Betreiber zurückbefördern.",
+      "Zollflugplätze, Voranmeldung und AIP GEN beachten."
+     ],
+     "text": "Vor Auslandsflügen in die AIP des Ziellandes schauen: Schengen, Zoll und Voranmeldung sind unterschiedlich geregelt."
+    }
+   },
+   {
+    "quiz": "S-lw3-9"
+   },
+   {
+    "quiz": "S-lw3-10"
+   },
+   {
+    "card": {
+     "nr": 239,
+     "title": "Luftsicherheit (Security)",
+     "fig": "lr_security",
+     "points": [
+      "Annex 17 schützt die Zivilluftfahrt vor widerrechtlichen Eingriffen.",
+      "Staaten und Betreiber haben Sicherheitsprogramme.",
+      "Waffen, Sprengstoffe und gefährliche Gegenstände sind verboten bzw. geregelt.",
+      "PIC kann gegenüber störenden Personen erforderliche Maßnahmen ergreifen (Tokio-Abkommen).",
+      "Bei Entführung: 7500, ATS informieren; das Luftfahrzeug am Boden auf abgesonderter Position, mindestens 100 m Abstand."
+     ],
+     "text": "Security schützt vor Absicht, Safety vor Unfällen: Die Prüfung unterscheidet beides."
+    }
+   },
+   {
+    "quiz": "S-lw3-11"
+   },
+   {
+    "quiz": "S-lw3-12"
+   },
+   {
+    "card": {
+     "nr": 240,
+     "title": "EASA und das EU-Regelwerk",
+     "fig": "lr_easa",
+     "points": [
+      "EASA: Agentur der EU für Flugsicherheit mit Sitz in Köln.",
+      "Grundverordnung (EU) 2018/1139; darunter Durchführungs- und delegierte Verordnungen.",
+      "AMC sind anerkannte Nachweisverfahren, GM Erläuterungen, CS Zulassungsspezifikationen.",
+      "Air OPS: Verordnung (EU) 965/2012; Aircrew: 1178/2011; SERA: 923/2012.",
+      "Single European Sky: gemeinsame Organisation des Luftraums.",
+      "Lufttüchtigkeitszeugnis (CofA) stellt der Eintragungsstaat aus; es gilt mit gültiger ARC."
+     ],
+     "text": "Verordnungen gelten unmittelbar; AMC zeigen einen anerkannten Weg, sie zu erfüllen."
+    }
+   },
+   {
+    "quiz": "S-lw3-13"
+   },
+   {
+    "quiz": "S-lw3-14"
+   }
+  ]
+ },
+ {
   "id": "k3",
   "s": "021",
   "title": "Rotorsystem",

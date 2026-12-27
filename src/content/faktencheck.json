@@ -634,6 +634,10 @@
   "phak07": {
    "title": "FAA Pilot’s Handbook of Aeronautical Knowledge, Kap. 7",
    "url": "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
+  },
+  "sera25": {
+   "title": "EASA Easy Access Rules for SERA (Verordnung (EU) 923/2012), Stand Aug. 2025",
+   "url": "https://www.easa.europa.eu/en/downloads/68174/en"
   }
  },
  "checked": {
@@ -3755,6 +3759,86 @@
   "S-h8-11": {
    "h": "42214809",
    "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-lw1-1": {
+   "h": "a56e8101",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-2": {
+   "h": "d544d27b",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-3": {
+   "h": "0facb9d9",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-4": {
+   "h": "a89f7923",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-5": {
+   "h": "e25cc596",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-6": {
+   "h": "d315c32f",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-7": {
+   "h": "68ff3557",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-8": {
+   "h": "adff91d8",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-9": {
+   "h": "a052e8e9",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-10": {
+   "h": "51f7d061",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-11": {
+   "h": "d582758f",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-12": {
+   "h": "5cce922d",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-13": {
+   "h": "6d6adb7c",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-lw1-14": {
+   "h": "1ad81dee",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-c1-1": {
+   "h": "ab43a6b6",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-c1-2": {
+   "h": "0c453048",
+   "src": "sera25",
    "date": "2026-12-27"
   }
  }
