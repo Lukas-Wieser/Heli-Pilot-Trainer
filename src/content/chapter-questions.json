@@ -2176,5 +2176,579 @@
    "30 Tage"
   ],
   "e": "Art. 4."
+ },
+ {
+  "nr": 242,
+  "id": "S-h1-1",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Was trägt bei der Halbschalenbauweise die Lasten?",
+  "a": [
+   "Haut, Spanten und Stringer gemeinsam",
+   "Nur die Haut",
+   "Nur ein Rohrfachwerk",
+   "Nur die Spanten"
+  ],
+  "e": "Semi-monocoque: die Beplankung ist Teil der tragenden Struktur."
+ },
+ {
+  "nr": 243,
+  "id": "S-h1-2",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Warum haben viele Hubschrauberbauteile eine begrenzte Lebensdauer?",
+  "a": [
+   "Wegen Materialermüdung durch wechselnde Lasten",
+   "Wegen der UV-Strahlung allein",
+   "Weil Kraftstoff sie angreift",
+   "Weil die Versicherung das verlangt"
+  ],
+  "e": "Der Rotor erzeugt ständig Lastwechsel."
+ },
+ {
+  "nr": 244,
+  "id": "S-h1-3",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Was zeigt eine Chip-Warnung am Getriebe an?",
+  "a": [
+   "Metallspäne im Öl",
+   "Zu niedrigen Kraftstoffstand",
+   "Vereisung am Einlauf",
+   "Zu hohe Rotordrehzahl"
+  ],
+  "e": "Der magnetische Detektor fängt Abrieb."
+ },
+ {
+  "nr": 245,
+  "id": "S-h1-4",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Warum bleibt der Heckrotor beim Triebwerksausfall wirksam?",
+  "a": [
+   "Er wird vom Hauptgetriebe und damit vom drehenden Hauptrotor angetrieben",
+   "Er hat einen eigenen Elektromotor",
+   "Er dreht nur durch den Fahrtwind",
+   "Er wird hydraulisch angetrieben"
+  ],
+  "e": "Die Welle hängt rotorseitig vom Freilauf."
+ },
+ {
+  "nr": 246,
+  "id": "S-h1-5",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Wann trennt der Freilauf?",
+  "a": [
+   "Wenn die Triebwerksdrehzahl unter die Rotordrehzahl fällt",
+   "Wenn die Rotorbremse gezogen wird",
+   "Ab einer bestimmten Flughöhe",
+   "Wenn der Pilot den Kollektivhebel hebt"
+  ],
+  "e": "Dann kann der Rotor frei weiterdrehen."
+ },
+ {
+  "nr": 247,
+  "id": "S-h1-6",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Welches Triebwerk braucht keine Kupplung zum Anlassen?",
+  "a": [
+   "Freiturbine",
+   "Kolbentriebwerk",
+   "Turbine mit fester Welle",
+   "Jedes braucht eine"
+  ],
+  "e": "Gaserzeuger und Arbeitsturbine sind nur gasdynamisch gekoppelt."
+ },
+ {
+  "nr": 248,
+  "id": "S-h1-7",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Welche Wirkung nutzt das NOTAR-System am Heckausleger?",
+  "a": [
+   "Coandă-Effekt",
+   "Bodeneffekt",
+   "Magnus-Effekt eines rotierenden Auslegers",
+   "Venturi-Effekt im Vergaser"
+  ],
+  "e": "Die Schlitzluft lässt den Ausleger im Rotorabwind wie einen Flügel wirken."
+ },
+ {
+  "nr": 249,
+  "id": "S-h1-8",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Was ist ein Fenestron?",
+  "a": [
+   "Ein ummantelter Fan im Seitenleitwerk",
+   "Ein zweiter Hauptrotor",
+   "Eine Schubdüse ohne Gebläse",
+   "Eine Kupplung für die Heckrotorwelle"
+  ],
+  "e": "Fan-in-fin."
+ },
+ {
+  "nr": 250,
+  "id": "S-h2-1",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Wovon wird die Hydraulikpumpe meist angetrieben?",
+  "a": [
+   "Vom Hauptgetriebe",
+   "Von der Batterie",
+   "Vom Fahrtwind",
+   "Vom Heckrotorblatt"
+  ],
+  "e": "So läuft sie, solange der Rotor dreht."
+ },
+ {
+  "nr": 251,
+  "id": "S-h2-2",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Wozu dient ein Druckspeicher?",
+  "a": [
+   "Er hält nach einem Pumpenausfall kurz Druck bereit",
+   "Er speichert Kraftstoff",
+   "Er lädt die Batterie",
+   "Er kühlt das Getriebeöl"
+  ],
+  "e": "Kurze Reserve."
+ },
+ {
+  "nr": 252,
+  "id": "S-h2-3",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Du siehst im Flug eine anhaltende Entladung. Was ist wahrscheinlich?",
+  "a": [
+   "Der Generator liefert nicht genug",
+   "Die Batterie wird gerade voll geladen",
+   "Der Transponder sendet Ident",
+   "Die Pitotheizung ist aus"
+  ],
+  "e": "Die Last wird aus der Batterie gedeckt."
+ },
+ {
+  "nr": 253,
+  "id": "S-h2-4",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Wofür ist die Batterie vor allem da?",
+  "a": [
+   "Anlassen und Notversorgung",
+   "Dauerversorgung im Reiseflug",
+   "Antrieb der Hydraulikpumpe",
+   "Zündung der Turbine im Reiseflug"
+  ],
+  "e": "Im Normalbetrieb versorgt der Generator."
+ },
+ {
+  "nr": 254,
+  "id": "S-h2-5",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Was steuert die vierte Achse eines Autopiloten?",
+  "a": [
+   "Das Kollektiv",
+   "Die Rotorbremse",
+   "Die Trimmklappe des Heckauslegers",
+   "Das Fahrwerk"
+  ],
+  "e": "Nick, Roll, Gier, Kollektiv."
+ },
+ {
+  "nr": 255,
+  "id": "S-h2-6",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Was ist Force Trim?",
+  "a": [
+   "Ein passives System aus Federn und Magnetkupplung",
+   "Ein Computer, der die Höhe hält",
+   "Eine Pumpe im Hydrauliksystem",
+   "Ein zweiter Regler der Turbine"
+  ],
+  "e": "Keine Sensoren, keine Regelung."
+ },
+ {
+  "nr": 256,
+  "id": "S-h2-7",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Welche Rotordrehzahl-Grenzen sind enger?",
+  "a": [
+   "Die mit Antrieb (power on)",
+   "Die in der Autorotation (power off)",
+   "Beide sind immer gleich",
+   "Es gibt nur eine Höchstgrenze"
+  ],
+  "e": "Ohne Antrieb ist ein weiterer Bereich zulässig."
+ },
+ {
+  "nr": 257,
+  "id": "S-h2-8",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Was bedeutet der gelbe Bereich?",
+  "a": [
+   "Vorsichtsbereich",
+   "Verbotener Bereich",
+   "Normalbetrieb ohne Einschränkung",
+   "Instrument defekt"
+  ],
+  "e": "Oft mit Zeit- oder Betriebsbedingung."
+ },
+ {
+  "nr": 258,
+  "id": "S-k4-1",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Was treibt die N2-Turbine an?",
+  "a": [
+   "Getriebe und damit die Rotoren",
+   "Den Verdichter",
+   "Nur die Kraftstoffpumpe",
+   "Nichts, sie dreht frei ohne Last"
+  ],
+  "e": "N1 treibt den Verdichter."
+ },
+ {
+  "nr": 259,
+  "id": "S-k4-2",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Woran erkennst du Verdichterpumpen?",
+  "a": [
+   "Vibration, Leistungsverlust und steigende TOT",
+   "Sinkende TOT bei mehr Leistung",
+   "Steigende Rotordrehzahl ohne Geräusch",
+   "Nur am Kraftstoffdruck"
+  ],
+  "e": "Die Strömung im Verdichter reißt ab."
+ },
+ {
+  "nr": 260,
+  "id": "S-k4-3",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Wozu dient die Tankentlüftung?",
+  "a": [
+   "Sie verhindert, dass beim Verbrauch Unterdruck entsteht",
+   "Sie entfernt Wasser aus dem Kraftstoff",
+   "Sie kühlt den Kraftstoff",
+   "Sie misst die Restmenge"
+  ],
+  "e": "Sonst könnte der Zufluss stocken."
+ },
+ {
+  "nr": 261,
+  "id": "S-k4-4",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Warum liegen die Tanks nahe am Schwerpunkt?",
+  "a": [
+   "Damit der Verbrauch den Schwerpunkt wenig verschiebt",
+   "Damit der Kraftstoff warm bleibt",
+   "Damit keine Pumpe nötig ist",
+   "Damit der Heckrotor entlastet wird"
+  ],
+  "e": "CG-Wanderung klein halten."
+ },
+ {
+  "nr": 262,
+  "id": "S-k8-1",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Was musst du tun, wenn sich vor dem Start die Beladung ändert?",
+  "a": [
+   "Masse, Schwerpunkt, Leistung und Kraftstoff neu prüfen",
+   "Nur den Flugplan neu aufgeben",
+   "Nichts, wenn die Route gleich bleibt",
+   "Nur das TAF neu lesen"
+  ],
+  "e": "Alle abhängigen Werte können sich ändern."
+ },
+ {
+  "nr": 263,
+  "id": "S-k8-2",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Wie groß ist die Endreserve bei VFR am Tag nach Bodenmerkmalen?",
+  "a": [
+   "20 Minuten",
+   "10 Minuten",
+   "30 Minuten",
+   "45 Minuten"
+  ],
+  "e": "Bei Geschwindigkeit für größte Reichweite."
+ },
+ {
+  "nr": 264,
+  "id": "S-k8-3",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Trip-Kraftstoff 200 kg, VFR in nicht feindlicher Umgebung. Wie viel Contingency?",
+  "a": [
+   "10 kg",
+   "20 kg",
+   "5 kg",
+   "40 kg"
+  ],
+  "e": "5 % von 200 kg."
+ },
+ {
+  "nr": 265,
+  "id": "S-k8-4",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Welche Endreserve gilt für VFR bei Nacht?",
+  "a": [
+   "30 Minuten",
+   "20 Minuten",
+   "15 Minuten",
+   "60 Minuten"
+  ],
+  "e": "Nachts gelten 30 Minuten."
+ },
+ {
+  "nr": 266,
+  "id": "S-k8-5",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Wie früh darf ein Flugplan höchstens aufgegeben werden?",
+  "a": [
+   "120 Stunden vor EOBT",
+   "24 Stunden vor EOBT",
+   "7 Tage vor EOBT",
+   "3 Stunden vor EOBT"
+  ],
+  "e": "SERA.4001."
+ },
+ {
+  "nr": 267,
+  "id": "S-k8-6",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Flug mit Verkehrsflussregelung (ATFM). Wann spätestens aufgeben?",
+  "a": [
+   "3 Stunden vorher",
+   "60 Minuten vorher",
+   "30 Minuten vorher",
+   "Beim Anlassen"
+  ],
+  "e": "SERA.4001."
+ },
+ {
+  "nr": 268,
+  "id": "S-k8-7",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "D = 100 NM, GS hin 80 kt, GS zurück 120 kt. Wo liegt der PET?",
+  "a": [
+   "60 NM nach dem Start",
+   "40 NM nach dem Start",
+   "50 NM nach dem Start",
+   "75 NM nach dem Start"
+  ],
+  "e": "100 × 120 / 200 = 60 NM."
+ },
+ {
+  "nr": 269,
+  "id": "S-k8-8",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "E = 2 h, GS hin 80 kt, GS zurück 120 kt. Nach welcher Zeit ist der PNR erreicht?",
+  "a": [
+   "1 h 12 min",
+   "48 min",
+   "1 h",
+   "1 h 30 min"
+  ],
+  "e": "2 h × 120 / 200 = 1,2 h."
+ },
+ {
+  "nr": 270,
+  "id": "S-k8-9",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Wann erklärst du MAYDAY FUEL?",
+  "a": [
+   "Wenn bei der Landung voraussichtlich weniger als die Endreserve bleibt",
+   "Sobald du 5 Minuten hinter dem Plan bist",
+   "Wenn der Tank halb leer ist",
+   "Nur wenn das Triebwerk bereits steht"
+  ],
+  "e": "MINIMUM FUEL ist die Stufe davor."
+ },
+ {
+  "nr": 271,
+  "id": "S-k8-10",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "45 NM in 30 Minuten. Wie groß ist die Groundspeed?",
+  "a": [
+   "90 kt",
+   "45 kt",
+   "75 kt",
+   "135 kt"
+  ],
+  "e": "45 NM / 0,5 h."
+ },
+ {
+  "nr": 272,
+  "id": "S-n1-1",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Heckrotorwelle bricht im Schweben. Was tust du?",
+  "a": [
+   "Drosseln und autorotieren",
+   "Kollektiv voll ziehen",
+   "Fahrt aufholen und weiterfliegen",
+   "Nur das Gegenpedal halten"
+  ],
+  "e": "Ohne Motorleistung verschwindet das Drehmoment."
+ },
+ {
+  "nr": 273,
+  "id": "S-n1-2",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Was ist LTE?",
+  "a": [
+   "Ein aerodynamischer Zustand mit ungewolltem Gieren",
+   "Ein Bruch der Heckrotorwelle",
+   "Ein Ausfall der Pedalhydraulik",
+   "Ein Schaden am Heckrotorgetriebe"
+  ],
+  "e": "Kein Bauteil ist defekt."
+ },
+ {
+  "nr": 274,
+  "id": "S-n1-3",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Erste Reaktion auf LOW RPM?",
+  "a": [
+   "Kollektiv senken",
+   "Kollektiv heben",
+   "Stark drücken",
+   "Rotorbremse ziehen"
+  ],
+  "e": "Widerstand verringern, Drehzahl erholen."
+ },
+ {
+  "nr": 275,
+  "id": "S-n1-4",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Wobei tritt Overpitching besonders leicht auf?",
+  "a": [
+   "Bei hoher Dichtehöhe",
+   "Bei sehr kalter Luft auf Meereshöhe",
+   "Bei leerem Hubschrauber am Boden",
+   "Beim Sinkflug mit Vorwärtsfahrt"
+  ],
+  "e": "Wenig Leistungsreserve."
+ },
+ {
+  "nr": 276,
+  "id": "S-n1-5",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Was ist bei einem Triebwerksbrand das Grundprinzip?",
+  "a": [
+   "Kraftstoffzufuhr unterbrechen und landen",
+   "Weiterfliegen bis zum Heimatplatz",
+   "Mehr Leistung zum Ausblasen",
+   "Zuerst den Flugplan schließen"
+  ],
+  "e": "Brennstoff wegnehmen, schnell landen."
+ },
+ {
+  "nr": 277,
+  "id": "S-n2-1",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Mindestbesatzung eines HEMS-Flugs am Tag?",
+  "a": [
+   "1 Pilot und 1 HEMS technical crew member",
+   "2 Piloten und 1 Arzt",
+   "1 Pilot allein",
+   "2 Piloten immer"
+  ],
+  "e": "SPA.HEMS.130(e)."
+ },
+ {
+  "nr": 278,
+  "id": "S-n2-2",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Was braucht ein Betreiber zusätzlich zum AOC für HEMS?",
+  "a": [
+   "Eine besondere Genehmigung der Behörde (SPA)",
+   "Nichts weiter",
+   "Nur eine Versicherung",
+   "Eine Funklizenz für Sanitäter"
+  ],
+  "e": "SPA.HEMS.100."
+ },
+ {
+  "nr": 279,
+  "id": "S-n2-3",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Unter welcher Wassertemperatur brauchen Passagiere u. a. einen Überlebensanzug?",
+  "a": [
+   "10 °C",
+   "0 °C",
+   "20 °C",
+   "25 °C"
+  ],
+  "e": "Vorhergesagte Temperatur unter +10 °C."
+ },
+ {
+  "nr": 280,
+  "id": "S-n2-4",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Was müssen alle an Bord im HOFO-Betrieb tragen?",
+  "a": [
+   "Eine Rettungsweste",
+   "Einen Fallschirm",
+   "Eine Sauerstoffmaske",
+   "Einen Helm mit Nachtsichtgerät"
+  ],
+  "e": "SPA.HOFO.165(a)."
+ },
+ {
+  "nr": 281,
+  "id": "S-n2-5",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Was tut man gegen die statische Aufladung, bevor die Last angefasst wird?",
+  "a": [
+   "Erden",
+   "Den Rotor abstellen",
+   "Die Last nass machen",
+   "Die Funkgeräte ausschalten"
+  ],
+  "e": "Die Ladung wird zum Boden abgeleitet."
+ },
+ {
+  "nr": 282,
+  "id": "S-n2-6",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Die Last beginnt zu pendeln. Was ist richtig?",
+  "a": [
+   "Sanft steuern und Fahrt verringern",
+   "Schnell gegensteuern und beschleunigen",
+   "Sofort steil kurven",
+   "Nichts ändern, egal wie stark"
+  ],
+  "e": "Hektik verstärkt das Pendeln."
  }
 ]

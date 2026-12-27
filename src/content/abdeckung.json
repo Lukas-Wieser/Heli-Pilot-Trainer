@@ -1,0 +1,868 @@
+{
+ "quelle": "vorläufig",
+ "subjects": [
+  {
+   "s": "010",
+   "topics": [
+    {
+     "t": "Internationale Abkommen und Organisationen (ICAO, EASA, EU)",
+     "level": 2,
+     "k": [
+      49,
+      50,
+      51
+     ]
+    },
+    {
+     "t": "Lufttüchtigkeit, Staatszugehörigkeit und Kennzeichen",
+     "level": 1,
+     "k": [
+      52
+     ]
+    },
+    {
+     "t": "Lizenzen für Piloten (Part-FCL) und Medical",
+     "level": 2,
+     "k": [
+      54,
+      55,
+      56,
+      57,
+      58
+     ]
+    },
+    {
+     "t": "Luftverkehrsregeln (ICAO Annex 2 und SERA)",
+     "level": 3,
+     "k": [
+      59,
+      60,
+      61,
+      63,
+      64,
+      68,
+      69,
+      70,
+      71
+     ]
+    },
+    {
+     "t": "Flugbetrieb und Flugverfahren (PANS-OPS, Höhenmesser, Transponder)",
+     "level": 1,
+     "k": [
+      119,
+      120
+     ]
+    },
+    {
+     "t": "Flugverkehrsdienste und Luftraum",
+     "level": 2,
+     "k": [
+      65,
+      66,
+      67,
+      62,
+      115,
+      116,
+      117,
+      118
+     ]
+    },
+    {
+     "t": "Flugberatungsdienst (AIS): AIP, NOTAM",
+     "level": 2,
+     "k": [
+      125,
+      126
+     ]
+    },
+    {
+     "t": "Flugplätze und Hubschrauberlandeplätze",
+     "level": 2,
+     "k": [
+      121,
+      122,
+      123,
+      124
+     ]
+    },
+    {
+     "t": "Erleichterungen (Facilitation, Annex 9)",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Such- und Rettungsdienst (SAR)",
+     "level": 2,
+     "k": [
+      127,
+      128,
+      129
+     ]
+    },
+    {
+     "t": "Luftsicherheit (Security, Annex 17)",
+     "level": 1,
+     "k": [
+      53
+     ]
+    },
+    {
+     "t": "Untersuchung von Unfällen und Störungen",
+     "level": 2,
+     "k": [
+      130,
+      131
+     ]
+    }
+   ]
+  },
+  {
+   "s": "021",
+   "topics": [
+    {
+     "t": "Systemauslegung, Belastungen, Ermüdung und Wartung",
+     "level": 1,
+     "k": [
+      134
+     ]
+    },
+    {
+     "t": "Zelle und Struktur",
+     "level": 1,
+     "k": [
+      134
+     ]
+    },
+    {
+     "t": "Hydraulik",
+     "level": 2,
+     "k": [
+      138
+     ]
+    },
+    {
+     "t": "Landegestell: Kufen, Räder, Bremsen, Notschwimmer",
+     "level": 1,
+     "k": [
+      134,
+      151
+     ]
+    },
+    {
+     "t": "Flugsteuerung: Gestänge und Taumelscheibe",
+     "level": 1,
+     "k": [
+      72
+     ]
+    },
+    {
+     "t": "Vereisungsschutz und Klimaanlage",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Kraftstoffsystem",
+     "level": 2,
+     "k": [
+      133
+     ]
+    },
+    {
+     "t": "Elektrisches System und Elektronik",
+     "level": 2,
+     "k": [
+      139
+     ]
+    },
+    {
+     "t": "Kolbentriebwerk",
+     "level": 1,
+     "k": [
+      73,
+      74
+     ]
+    },
+    {
+     "t": "Turbine (Wellentriebwerk)",
+     "level": 2,
+     "k": [
+      73,
+      132
+     ]
+    },
+    {
+     "t": "Brand-, Rauch- und Überlebensschutz, Notausrüstung",
+     "level": 1,
+     "k": [
+      149,
+      151
+     ]
+    },
+    {
+     "t": "Hauptrotorkopf",
+     "level": 2,
+     "k": [
+      72
+     ]
+    },
+    {
+     "t": "Heckrotor, Fenestron, NOTAR",
+     "level": 2,
+     "k": [
+      137
+     ]
+    },
+    {
+     "t": "Getriebe, Kupplung, Freilauf, Antriebswellen",
+     "level": 2,
+     "k": [
+      135,
+      136
+     ]
+    },
+    {
+     "t": "Rotorblätter: Aufbau, Werkstoffe, Verstellung",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Vibrationen und Überwachung",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "022",
+   "topics": [
+    {
+     "t": "Sensoren und Anzeigegrundlagen",
+     "level": 1,
+     "k": [
+      75
+     ]
+    },
+    {
+     "t": "Luftwerte: Höhenmesser, Fahrtmesser, Variometer",
+     "level": 2,
+     "k": [
+      75,
+      76
+     ]
+    },
+    {
+     "t": "Magnetkompass und Fluxgate",
+     "level": 2,
+     "k": [
+      77,
+      78
+     ]
+    },
+    {
+     "t": "Kreiselinstrumente und Lagereferenz (AHRS)",
+     "level": 1,
+     "k": [
+      77
+     ]
+    },
+    {
+     "t": "Trägheitsnavigation (INS/IRS)",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Autopilot, Flight Director und Stabilisierung",
+     "level": 1,
+     "k": [
+      140
+     ]
+    },
+    {
+     "t": "Trimm- und Steuerhilfen",
+     "level": 1,
+     "k": [
+      140
+     ]
+    },
+    {
+     "t": "Warn- und Aufzeichnungssysteme (TAWS, FDR, CVR)",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Integrierte Anzeigen (PFD, MFD, EICAS)",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Triebwerks- und Rotorüberwachung, Grenzwertanzeigen",
+     "level": 1,
+     "k": [
+      141
+     ]
+    }
+   ]
+  },
+  {
+   "s": "031",
+   "topics": [
+    {
+     "t": "Zweck von Masse- und Schwerpunktrechnung",
+     "level": 2,
+     "k": [
+      79
+     ]
+    },
+    {
+     "t": "Beladung: Begriffe, Massen, Momente",
+     "level": 2,
+     "k": [
+      79,
+      80
+     ]
+    },
+    {
+     "t": "Wägung und Datenblatt des Hubschraubers",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Schwerpunktlage rechnen (längs und seitlich)",
+     "level": 1,
+     "k": [
+      80,
+      81
+     ]
+    },
+    {
+     "t": "Ladung, Frachtboden und Sicherung",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "033",
+   "topics": [
+    {
+     "t": "Navigationsplanung für VFR-Flüge",
+     "level": 2,
+     "k": [
+      142,
+      92
+     ]
+    },
+    {
+     "t": "Kraftstoffplanung",
+     "level": 2,
+     "k": [
+      82,
+      143
+     ]
+    },
+    {
+     "t": "Flugvorbereitung: Wetter, NOTAM, AIP",
+     "level": 2,
+     "k": [
+      142,
+      126
+     ]
+    },
+    {
+     "t": "ICAO-Flugplan",
+     "level": 2,
+     "k": [
+      144,
+      62
+     ]
+    },
+    {
+     "t": "Überwachung im Flug und Umplanung, PET, PNR",
+     "level": 2,
+     "k": [
+      145,
+      146
+     ]
+    },
+    {
+     "t": "IFR-Flugplanung (nur ATPL/IR)",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "034",
+   "topics": [
+    {
+     "t": "Grundlagen, Leistungsklassen und Definitionen",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Leistung im Schweben, Steigflug und Reiseflug",
+     "level": 1,
+     "k": [
+      83
+     ]
+    },
+    {
+     "t": "Dichtehöhe und Einflüsse auf die Leistung",
+     "level": 2,
+     "k": [
+      84
+     ]
+    },
+    {
+     "t": "Höhen-Geschwindigkeits-Diagramm",
+     "level": 2,
+     "k": [
+      83,
+      44
+     ]
+    },
+    {
+     "t": "Leistungsdiagramme lesen (Start, Strecke, Landung)",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "040",
+   "topics": [
+    {
+     "t": "Flugsicherheit, Unfallursachen, Sicherheitskultur",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Atmung, Kreislauf, Höhenphysiologie, Sauerstoffmangel",
+     "level": 2,
+     "k": [
+      85,
+      87
+     ]
+    },
+    {
+     "t": "Sehen, Hören, Gleichgewicht und Illusionen",
+     "level": 1,
+     "k": [
+      85,
+      86
+     ]
+    },
+    {
+     "t": "Gesundheit, Schlaf, Fitness, Vergiftungen",
+     "level": 1,
+     "k": [
+      87,
+      89
+     ]
+    },
+    {
+     "t": "Informationsverarbeitung, Aufmerksamkeit, Gedächtnis",
+     "level": 1,
+     "k": [
+      88
+     ]
+    },
+    {
+     "t": "Fehler, Entscheidung, Risiko",
+     "level": 1,
+     "k": [
+      88,
+      89
+     ]
+    },
+    {
+     "t": "Stress, Ermüdung, Arbeitsbelastung",
+     "level": 1,
+     "k": [
+      88,
+      89
+     ]
+    },
+    {
+     "t": "Zusammenarbeit, Kommunikation, Führung (CRM)",
+     "level": 1,
+     "k": [
+      88
+     ]
+    },
+    {
+     "t": "Automation",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "050",
+   "topics": [
+    {
+     "t": "Die Atmosphäre: Zusammensetzung, Temperatur, Druck, Dichte, ISA, Höhenmessung",
+     "level": 3,
+     "k": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "t": "Wind",
+     "level": 2,
+     "k": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "t": "Thermodynamik: Feuchte, Adiabatik, Stabilität",
+     "level": 3,
+     "k": [
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "t": "Wolken und Nebel",
+     "level": 3,
+     "k": [
+      10,
+      11,
+      12,
+      13,
+      24,
+      32
+     ]
+    },
+    {
+     "t": "Niederschlag",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Luftmassen und Fronten",
+     "level": 2,
+     "k": [
+      20,
+      21,
+      22,
+      23
+     ]
+    },
+    {
+     "t": "Drucksysteme",
+     "level": 1,
+     "k": [
+      14
+     ]
+    },
+    {
+     "t": "Klimatologie",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Flugwettergefahren: Vereisung, Turbulenz, Gewitter",
+     "level": 2,
+     "k": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      33,
+      34
+     ]
+    },
+    {
+     "t": "Wetterinformationen: METAR, TAF, Karten, SIGMET",
+     "level": 2,
+     "k": [
+      29,
+      30,
+      31
+     ]
+    }
+   ]
+  },
+  {
+   "s": "061",
+   "topics": [
+    {
+     "t": "Die Erde: Koordinaten, Zeit, Richtungen",
+     "level": 1,
+     "k": [
+      90
+     ]
+    },
+    {
+     "t": "Magnetismus, Variation, Deviation",
+     "level": 2,
+     "k": [
+      91
+     ]
+    },
+    {
+     "t": "Karten und Kartenprojektionen",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Koppelnavigation und Winddreieck",
+     "level": 2,
+     "k": [
+      91,
+      92
+     ]
+    },
+    {
+     "t": "Navigation im Flug (Sichtnavigation)",
+     "level": 1,
+     "k": [
+      146
+     ]
+    },
+    {
+     "t": "Großkreis, Kursgleiche, Zeitzonen",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "062",
+   "topics": [
+    {
+     "t": "Wellenausbreitung und Antennen",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Funkpeiler (VDF), NDB/ADF",
+     "level": 2,
+     "k": [
+      93,
+      98,
+      99,
+      100,
+      101
+     ]
+    },
+    {
+     "t": "VOR und DME",
+     "level": 1,
+     "k": [
+      93
+     ]
+    },
+    {
+     "t": "ILS",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Radar und Transponder",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Satellitennavigation (GNSS)",
+     "level": 1,
+     "k": [
+      93
+     ]
+    },
+    {
+     "t": "PBN und Flächennavigation",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "070",
+   "topics": [
+    {
+     "t": "Allgemeine Anforderungen, Betriebsarten, Betriebshandbuch",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Besondere Betriebsverfahren und Gefahren (Außenlandung, Wirbelschleppen, Lärm)",
+     "level": 2,
+     "k": [
+      94,
+      95
+     ]
+    },
+    {
+     "t": "Notverfahren: Heckrotor, Rotordrehzahl, Triebwerk",
+     "level": 2,
+     "k": [
+      147,
+      148,
+      96
+     ]
+    },
+    {
+     "t": "Brand und Rauch",
+     "level": 2,
+     "k": [
+      149
+     ]
+    },
+    {
+     "t": "Gefahrgut",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Flug- und Ruhezeiten",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Besondere Einsätze: HEMS, Offshore, Außenlast, Winde",
+     "level": 2,
+     "k": [
+      150,
+      151,
+      152
+     ]
+    }
+   ]
+  },
+  {
+   "s": "082",
+   "topics": [
+    {
+     "t": "Unterschallaerodynamik: Profile, Auftrieb, Widerstand",
+     "level": 1,
+     "k": [
+      35,
+      36
+     ]
+    },
+    {
+     "t": "Kräfte und Drehmoment, Heckrotor",
+     "level": 2,
+     "k": [
+      35,
+      37
+     ]
+    },
+    {
+     "t": "Steuerung und Blattbewegungen",
+     "level": 2,
+     "k": [
+      38,
+      39,
+      42
+     ]
+    },
+    {
+     "t": "Schweben, Bodeneffekt, Senkrechtflug",
+     "level": 2,
+     "k": [
+      40,
+      41
+     ]
+    },
+    {
+     "t": "Vorwärtsflug und Kurvenflug",
+     "level": 2,
+     "k": [
+      41,
+      42
+     ]
+    },
+    {
+     "t": "Autorotation",
+     "level": 2,
+     "k": [
+      43,
+      44
+     ]
+    },
+    {
+     "t": "Gefährliche Flugzustände",
+     "level": 2,
+     "k": [
+      45,
+      46,
+      47,
+      48
+     ]
+    },
+    {
+     "t": "Transsonik und Blattspitzeneffekte",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Stabilität und Steuerbarkeit",
+     "level": 0,
+     "k": []
+    }
+   ]
+  },
+  {
+   "s": "090",
+   "topics": [
+    {
+     "t": "Begriffe und Definitionen",
+     "level": 1,
+     "k": [
+      97,
+      114
+     ]
+    },
+    {
+     "t": "Sprechverfahren und Standardphraseologie (VFR und IFR)",
+     "level": 1,
+     "k": [
+      97,
+      117
+     ]
+    },
+    {
+     "t": "Funkverkehr an Plätzen, Wetterinformationen",
+     "level": 1,
+     "k": [
+      106,
+      107
+     ]
+    },
+    {
+     "t": "Funkausfall",
+     "level": 0,
+     "k": []
+    },
+    {
+     "t": "Not- und Dringlichkeitsverfahren",
+     "level": 2,
+     "k": [
+      96
+     ]
+    },
+    {
+     "t": "VHF-Ausbreitung, Frequenzen, Morsecode",
+     "level": 0,
+     "k": []
+    }
+   ]
+  }
+ ]
+}

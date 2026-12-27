@@ -1887,8 +1887,7 @@
   "id": "k4",
   "s": "021",
   "title": "Triebwerk und Kraftstoff",
-  "short": true,
-  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "intro": "Turbine, Kolbentriebwerk und der Weg des Kraftstoffs.",
   "steps": [
    {
     "card": {
@@ -1932,6 +1931,228 @@
    },
    {
     "quiz": "P-k4-1"
+   },
+   {
+    "card": {
+     "nr": 132,
+     "title": "Wellenturbine und Freiturbine",
+     "fig": "freiturbine",
+     "points": [
+      "Vier Stufen der Arbeit: ansaugen, verdichten, verbrennen, entspannen; die Verbrennung läuft kontinuierlich.",
+      "Gaserzeuger (N1/Ng) treibt Verdichter und Hilfsgeräte; die Arbeitsturbine (N2/Np) treibt das Getriebe.",
+      "Nur ein Teil der Luft wird verbrannt, der größte Teil kühlt.",
+      "Verdichterpumpen (compressor stall, surge): Vibration, Leistungsverlust, steigende TOT.",
+      "Temperaturanzeigen heißen je nach Hersteller TOT, ITT, MGT oder EGT."
+     ],
+     "text": "Bei der Freiturbine sitzen Gaserzeuger und Arbeitsturbine auf getrennten Wellen. Du überwachst N1 als Maß für die Leistung, N2 für den Antrieb und die Turbinentemperatur als Grenze."
+    }
+   },
+   {
+    "quiz": "S-k4-1"
+   },
+   {
+    "quiz": "S-k4-2"
+   },
+   {
+    "card": {
+     "nr": 133,
+     "title": "Kraftstoffsystem",
+     "fig": "kraftstoffsys",
+     "points": [
+      "Tank, Anzeige, Absperrventil, Filter, Leitungen und Pumpen; Tanks liegen nahe am Schwerpunkt.",
+      "Vor dem Flug Probe am Ablassventil (drain): Wasser und Schmutz erkennen.",
+      "Entlüftung (vent) verhindert Unterdruck im Tank.",
+      "Elektrische Pumpe als Reserve und für Vordruck, mechanische Pumpe am Triebwerk.",
+      "Nur den im Flughandbuch zugelassenen Kraftstoff tanken."
+     ],
+     "text": "Der Kraftstoff muss sauber und ohne Unterbrechung ankommen. Deshalb gibt es Entlüftung, Ablassventil, Filter und meist zwei Pumpen."
+    }
+   },
+   {
+    "quiz": "S-k4-3"
+   },
+   {
+    "quiz": "S-k4-4"
+   }
+  ]
+ },
+ {
+  "id": "h1",
+  "s": "021",
+  "title": "Zelle und Antriebsstrang",
+  "intro": "Was den Hubschrauber trägt und wie die Kraft zu den Rotoren kommt.",
+  "steps": [
+   {
+    "card": {
+     "nr": 134,
+     "title": "Zelle und Werkstoffe",
+     "fig": "zelle",
+     "points": [
+      "Die Zelle (airframe) nimmt Kräfte aus Rotor, Triebwerk, Landegestell und Zuladung auf.",
+      "Halbschale (semi-monocoque): Haut, Spanten und Stringer tragen gemeinsam.",
+      "Fachwerk (truss): Rohre tragen, die Verkleidung nicht.",
+      "Faserverbund (composites): hohe Festigkeit bei wenig Masse, Schäden sind aber oft von außen schwer zu erkennen.",
+      "Materialermüdung (fatigue) entsteht durch wechselnde Lasten; viele Bauteile haben deshalb eine begrenzte Lebensdauer."
+     ],
+     "text": "Die Zelle trägt alles zusammen. Meist ist sie als Halbschale gebaut: Die Haut trägt mit, Spanten geben die Form und Stringer versteifen längs. Weil der Rotor ständig wechselnde Lasten erzeugt, ist Materialermüdung beim Hubschrauber besonders wichtig."
+    }
+   },
+   {
+    "quiz": "S-h1-1"
+   },
+   {
+    "quiz": "S-h1-2"
+   },
+   {
+    "card": {
+     "nr": 135,
+     "title": "Hauptgetriebe und Antriebsstrang",
+     "fig": "antrieb",
+     "points": [
+      "Das Hauptgetriebe (main rotor transmission) untersetzt die hohe Triebwerksdrehzahl auf die niedrige Rotordrehzahl und treibt auch den Heckrotor an.",
+      "Es lenkt bei liegendem Triebwerk den Kraftfluss in den senkrechten Rotormast um.",
+      "Eigener Ölkreislauf; Öldruck und Öltemperatur werden überwacht.",
+      "Chip-Detektoren: Magnete sammeln Metallspäne und lösen eine Warnung aus.",
+      "Die Heckrotorwelle hängt am Getriebe: Der Heckrotor dreht sich auch in der Autorotation."
+     ],
+     "text": "Zwischen Triebwerk und Rotor sitzt das Hauptgetriebe. Es macht aus hoher Drehzahl niedrige Drehzahl mit viel Drehmoment. Es treibt auch die Heckrotorwelle und Zusatzgeräte an. Ein Chip-Detektor warnt dich, wenn sich Metallspäne im Öl sammeln."
+    }
+   },
+   {
+    "quiz": "S-h1-3"
+   },
+   {
+    "quiz": "S-h1-4"
+   },
+   {
+    "card": {
+     "nr": 136,
+     "title": "Freilauf, Kupplung und Rotorbremse",
+     "fig": "freilauf",
+     "points": [
+      "Der Freilauf (freewheeling unit, meist sprag clutch) sitzt zwischen Triebwerk und Getriebe.",
+      "Fällt die Triebwerksdrehzahl unter die Rotordrehzahl, trennt er: Autorotation ist möglich.",
+      "Kolbentriebwerke und Turbinen mit fester Welle brauchen eine Kupplung (clutch) zum Anlassen ohne Rotorlast; Freiturbinen nicht.",
+      "Eine Rotorbremse (rotor brake), falls vorhanden, bremst den Rotor nach dem Abstellen."
+     ],
+     "text": "Der Freilauf überträgt Drehmoment nur in eine Richtung. So kann der Rotor weiterdrehen, wenn das Triebwerk ausfällt. Beim Anlassen darf der schwere Rotor das Triebwerk nicht belasten, deshalb haben Kolbentriebwerke eine Kupplung. Bei der Freiturbine übernimmt das der Gasstrom."
+    }
+   },
+   {
+    "quiz": "S-h1-5"
+   },
+   {
+    "quiz": "S-h1-6"
+   },
+   {
+    "card": {
+     "nr": 137,
+     "title": "Heckrotor, Fenestron und NOTAR",
+     "fig": "gegendreh",
+     "points": [
+      "Der Heckrotor (tail rotor) gleicht das Drehmoment aus; Pedale verstellen den Blattwinkel.",
+      "Antrieb über Wellen mit Zwischen- und 90°-Getriebe.",
+      "Fenestron: ummantelter Fan im Seitenleitwerk, weniger Verletzungs- und Beschädigungsgefahr.",
+      "NOTAR: Gebläse im Heckausleger; Luft aus Schlitzen (Coandă-Effekt) und eine steuerbare Düse ersetzen den Heckrotor."
+     ],
+     "text": "Ohne Ausgleich würde sich der Rumpf gegen den Rotor drehen. Meist macht das ein Heckrotor, den du mit den Pedalen steuerst. Der Fenestron ist ein ummantelter Fan. NOTAR nutzt Luft aus Schlitzen am Heckausleger und eine drehbare Düse."
+    }
+   },
+   {
+    "quiz": "S-h1-7"
+   },
+   {
+    "quiz": "S-h1-8"
+   }
+  ]
+ },
+ {
+  "id": "h2",
+  "s": "021",
+  "title": "Steuerhilfen und Bordsysteme",
+  "intro": "Hydraulik, Elektrik, Stabilisierung und Grenzwerte.",
+  "steps": [
+   {
+    "card": {
+     "nr": 138,
+     "title": "Hydraulik",
+     "fig": "hydraulik",
+     "points": [
+      "Hydraulische Servos (servo actuators) verringern die Steuerkräfte.",
+      "Bestandteile: Behälter, Pumpe (meist vom Getriebe angetrieben), Filter, Druckregler, Ventile, teils Druckspeicher (accumulator).",
+      "Ausfall: Steuerung wird schwergängig, der Hubschrauber bleibt in der Regel steuerbar; Verfahren nach Flughandbuch.",
+      "Größere Hubschrauber haben oft zwei unabhängige Systeme."
+     ],
+     "text": "Die Rotorkräfte wären ohne Hilfe anstrengend oder gar nicht zu halten. Die Hydraulik verstärkt deine Eingaben. Weil die Pumpe meist am Getriebe hängt, arbeitet sie auch in der Autorotation."
+    }
+   },
+   {
+    "quiz": "S-h2-1"
+   },
+   {
+    "quiz": "S-h2-2"
+   },
+   {
+    "card": {
+     "nr": 139,
+     "title": "Elektrisches System",
+     "fig": "elektrik",
+     "points": [
+      "Meist 14 oder 28 V Gleichstrom (DC).",
+      "Turbine: Starter-Generator; kleiner Kolbenhubschrauber: riemengetriebene Lichtmaschine (alternator).",
+      "Batterie vor allem zum Anlassen und als Notreserve.",
+      "Sammelschiene (bus bar) verteilt den Strom; Sicherungsautomaten (circuit breakers) schützen die Leitungen.",
+      "Triebwerk und Flugsteuerung funktionieren in vielen Mustern auch ohne Bordstrom; Verfahren nach Flughandbuch."
+     ],
+     "text": "Der Generator versorgt das Bordnetz und lädt die Batterie. Fällt er aus, lebt alles aus der Batterie. Schalte dann unnötige Verbraucher ab und handle nach Checkliste."
+    }
+   },
+   {
+    "quiz": "S-h2-3"
+   },
+   {
+    "quiz": "S-h2-4"
+   },
+   {
+    "card": {
+     "nr": 140,
+     "title": "Stabilisierung und Autopilot",
+     "fig": "sas",
+     "points": [
+      "Force Trim: Federn und Magnetkupplung halten den Stick in der eingestellten Lage (passiv).",
+      "SAS (stability augmentation system): Computer und Stellglieder dämpfen Störungen.",
+      "Autopilot: hält Lage, Höhe, Kurs oder Fahrt; 2 Achsen (Nick, Roll), 3 (plus Gier), 4 (plus Kollektiv).",
+      "Der Pilot kann übersteuern bzw. trennen."
+     ],
+     "text": "Ein Hubschrauber ist von Natur aus wenig stabil. Force Trim nimmt dir das Halten ab, das SAS dämpft, und der Autopilot führt. Du musst wissen, wie du jedes System sofort trennst."
+    }
+   },
+   {
+    "quiz": "S-h2-5"
+   },
+   {
+    "quiz": "S-h2-6"
+   },
+   {
+    "card": {
+     "nr": 141,
+     "title": "Grenzwerte und Markierungen",
+     "fig": "limits",
+     "points": [
+      "Das Flughandbuch (rotorcraft flight manual, RFM) enthält die verbindlichen Grenzen und gehört zu genau einem Hubschrauber.",
+      "Grün: Normalbetrieb. Gelb: Vorsichtsbereich. Rot: Höchst- oder Mindestwert.",
+      "VNE (never exceed speed) kann von Höhe, Masse und Konfiguration abhängen.",
+      "Rotordrehzahl hat Grenzen mit und ohne Antrieb; der Bereich ohne Antrieb ist weiter.",
+      "Höchstleistungen sind oft zeitlich begrenzt."
+     ],
+     "text": "Die Farben helfen dir auf einen Blick. Entscheidend ist aber das Flughandbuch deines Hubschraubers, denn dort stehen auch Zeitlimits und Bedingungen."
+    }
+   },
+   {
+    "quiz": "S-h2-7"
+   },
+   {
+    "quiz": "S-h2-8"
    }
   ]
  },
@@ -2111,9 +2332,8 @@
  {
   "id": "k8",
   "s": "033",
-  "title": "Treibstoff und Zeit",
-  "short": true,
-  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "title": "Kraftstoff und Flugzeit",
+  "intro": "Rechnen, Reserven und Flugvorbereitung.",
   "steps": [
    {
     "card": {
@@ -2139,6 +2359,108 @@
    },
    {
     "quiz": "033-35"
+   },
+   {
+    "card": {
+     "nr": 142,
+     "title": "Ablauf der Flugvorbereitung",
+     "fig": "vorbereitung",
+     "points": [
+      "Wetter, NOTAM und AIP prüfen, dann Route, Höhen und Ausweichmöglichkeiten festlegen.",
+      "Masse, Schwerpunkt und Leistung für Start, Strecke und Landung rechnen.",
+      "Kraftstoff einschließlich Reserven rechnen.",
+      "Flugdurchführungsplan (navigation log) mit Kursen, Zeiten und Kraftstoff anlegen."
+     ],
+     "text": "Gute Vorbereitung entscheidet am Boden, was du in der Luft nicht mehr in Ruhe entscheiden kannst. Arbeite immer in derselben Reihenfolge, dann vergisst du nichts."
+    }
+   },
+   {
+    "quiz": "S-k8-1"
+   },
+   {
+    "card": {
+     "nr": 143,
+     "title": "Kraftstoffreserven (gewerblich)",
+     "fig": "reserven",
+     "points": [
+      "Geplant werden Trip-Kraftstoff, Zuschlag (contingency), Ausweichkraftstoff und Endreserve (final reserve).",
+      "Endreserve VFR am Tag nach Bodenmerkmalen: 20 min bei Geschwindigkeit für größte Reichweite.",
+      "Endreserve IFR sowie VFR nachts oder ohne Bodenmerkmale: 30 min (IFR: Warteflug in 1500 ft über dem Ziel).",
+      "Contingency: 10 % des Trip-Kraftstoffs bei IFR oder VFR in feindlicher Umgebung (hostile environment), sonst VFR 5 %.",
+      "Maßgebend sind die aktuelle Vorschrift und das Betriebshandbuch."
+     ],
+     "text": "Die Werte stammen aus den EASA-Regeln für den gewerblichen Hubschrauberbetrieb. Die Endreserve ist deine letzte Sicherheit und wird nicht verplant."
+    }
+   },
+   {
+    "quiz": "S-k8-2"
+   },
+   {
+    "quiz": "S-k8-3"
+   },
+   {
+    "quiz": "S-k8-4"
+   },
+   {
+    "card": {
+     "nr": 144,
+     "title": "Flugplan: Abgabe und Schließen",
+     "fig": "flugplan",
+     "points": [
+      "Pflicht unter anderem bei Flügen mit Flugverkehrskontrolldienst, über Staatsgrenzen (soweit nichts anderes gilt) und bei Nacht, wenn die Platzumgebung verlassen wird.",
+      "Für internationale Flüge und Flüge mit Kontroll- oder Beratungsdienst: höchstens 120 h vor EOBT, mindestens 60 min vor Abflug, bei möglicher Verkehrsflussregelung mindestens 3 h.",
+      "Inhalt unter anderem: Kennung, Flugregeln, Ausrüstung, Route, Ausweichplätze, Kraftstoff als Flugdauer, Personen an Bord.",
+      "Nach der Landung so früh wie möglich die Ankunftsmeldung (arrival report) abgeben."
+     ],
+     "text": "Der Flugplan sagt dem Flugverkehrsdienst, wo du hinwillst und wann man dich suchen muss. Vergiss das Schließen nicht, sonst läuft die Suche an."
+    }
+   },
+   {
+    "quiz": "S-k8-5"
+   },
+   {
+    "quiz": "S-k8-6"
+   },
+   {
+    "card": {
+     "nr": 145,
+     "title": "PET und PNR",
+     "fig": "pnr",
+     "points": [
+      "PET (point of equal time): Von hier dauert es gleich lang zum Ziel wie zurück.",
+      "PET-Strecke ab Start = D × GSheim / (GShin + GSheim).",
+      "PNR (point of no return): letzter Punkt, von dem du mit dem verfügbaren Kraftstoff zum Start zurückkommst.",
+      "PNR-Zeit = E × GSheim / (GShin + GSheim), E = Flugdauer ohne Reserve.",
+      "Gegenwind auf dem Hinweg verschiebt den PET Richtung Ziel."
+     ],
+     "text": "Beide Punkte berechnest du vor Flügen ohne Landemöglichkeit, etwa über Wasser. Der PET hilft bei der Entscheidung nach einem Problem, der PNR sagt, bis wann Umkehren noch geht."
+    }
+   },
+   {
+    "quiz": "S-k8-7"
+   },
+   {
+    "quiz": "S-k8-8"
+   },
+   {
+    "card": {
+     "nr": 146,
+     "title": "Überwachung im Flug",
+     "fig": "navlog",
+     "points": [
+      "An Wegpunkten Zeit und Kraftstoff mit dem Plan vergleichen.",
+      "Groundspeed aus Strecke und Zeit prüfen und die Ankunftszeit anpassen.",
+      "Reicht es nicht mehr sicher: früh umplanen oder zwischenlanden.",
+      "„MINIMUM FUEL“: Du bist auf einen Landeplatz festgelegt, jede Änderung der Freigabe könnte dazu führen, mit weniger als der Endreserve zu landen; „MAYDAY MAYDAY MAYDAY FUEL“, wenn die Endreserve beim Landen unterschritten würde."
+     ],
+     "text": "Der Plan ist eine Vorhersage. Erst der Vergleich unterwegs zeigt, ob Wind und Verbrauch passen."
+    }
+   },
+   {
+    "quiz": "S-k8-9"
+   },
+   {
+    "quiz": "S-k8-10"
    }
   ]
  },
@@ -2498,6 +2820,142 @@
    },
    {
     "quiz": "P-k14-2"
+   }
+  ]
+ },
+ {
+  "id": "n1",
+  "s": "070",
+  "title": "Notfälle am Hubschrauber",
+  "intro": "Heckrotor, Rotordrehzahl und Feuer.",
+  "steps": [
+   {
+    "card": {
+     "nr": 147,
+     "title": "Heckrotorausfall",
+     "fig": "heckausfall",
+     "points": [
+      "Antriebsausfall (z. B. Wellenbruch): sofortiges Drehen des Rumpfs, stärker bei viel Leistung und wenig Fahrt.",
+      "Im Schweben: Drosseln und Schwebeflug-Autorotation; im Vorwärtsflug: Kollektiv senken, drosseln, autorotieren.",
+      "Steuerungsausfall (Gestänge, Seil): Schub bleibt stehen; eine Autorotation ist meist nicht nötig.",
+      "LTE (loss of tail rotor effectiveness) ist aerodynamisch: Gegenpedal, Fahrt aufnehmen, Leistung verringern, soweit die Höhe es erlaubt.",
+      "Verbindlich sind die Verfahren im Flughandbuch."
+     ],
+     "text": "Unterscheide zuerst: Dreht sich der Heckrotor noch? Ohne Antrieb musst du das Drehmoment wegnehmen. Bei blockierter Steuerung suchst du die Fahrt und Leistung, bei der der feste Schub passt."
+    }
+   },
+   {
+    "quiz": "S-n1-1"
+   },
+   {
+    "quiz": "S-n1-2"
+   },
+   {
+    "card": {
+     "nr": 148,
+     "title": "Niedrige Rotordrehzahl",
+     "fig": "drehzahl",
+     "points": [
+      "Sofort: Kollektiv senken, Gas geben (falls möglich), im Vorwärtsflug zyklisch leicht ziehen.",
+      "Häufige Ursache: zu viel Kollektiv bei hoher Dichtehöhe (overpitching).",
+      "Sinkt die Drehzahl zu weit, droht Rotor Stall; in geringer Höhe ist er praktisch nicht zu beheben.",
+      "Bricht die Antriebswelle oder Kupplung, wie bei Triebwerksausfall autorotieren."
+     ],
+     "text": "Die Rotordrehzahl ist die wichtigste Größe im Hubschrauber. Reagiere auf das Warnhorn sofort und ohne nachzudenken mit Kollektiv nach unten."
+    }
+   },
+   {
+    "quiz": "S-n1-3"
+   },
+   {
+    "quiz": "S-n1-4"
+   },
+   {
+    "card": {
+     "nr": 149,
+     "title": "Brand an Bord",
+     "fig": "brand",
+     "points": [
+      "Zuerst fliegen: Flugzustand sichern, dann Checkliste.",
+      "Triebwerksbrand: Kraftstoffzufuhr unterbrechen, autorotieren bzw. sofort landen, Löschanlage nach Flughandbuch.",
+      "Elektrischer Brand: betroffene Stromquellen und Verbraucher abschalten, lüften, Feuerlöscher, so bald wie möglich landen.",
+      "Rauch in der Kabine: Lüftung nach Flughandbuch, an Löschmitteldämpfe denken."
+     ],
+     "text": "Die Reihenfolge und die Schalter sind von Muster zu Muster verschieden. Merke dir die Idee: dem Feuer die Nahrung nehmen und schnell auf den Boden."
+    }
+   },
+   {
+    "quiz": "S-n1-5"
+   }
+  ]
+ },
+ {
+  "id": "n2",
+  "s": "070",
+  "title": "Besondere Einsatzarten",
+  "intro": "Rettungsflug, Offshore und Außenlast.",
+  "steps": [
+   {
+    "card": {
+     "nr": 150,
+     "title": "HEMS: Rettungsflüge",
+     "fig": "hems",
+     "points": [
+      "HEMS (helicopter emergency medical service) braucht eine besondere Genehmigung (SPA.HEMS) zusätzlich zum AOC.",
+      "Mindestbesatzung am Tag: 1 Pilot und 1 HEMS technical crew member (Reduktion nur in geregelten Fällen).",
+      "Nacht: 2 Piloten, oder 1 Pilot und 1 HEMS technical crew member in Gebieten, die im Betriebshandbuch festgelegt sind.",
+      "Für Spitals-FATOs in dicht bebauter, feindlicher Umgebung gelten strenge Vorgaben zur Leistungsklasse."
+     ],
+     "text": "Rettungsflüge dürfen manches, was normal nicht erlaubt ist, dafür sind Genehmigung, Ausbildung und Besatzung genau geregelt."
+    }
+   },
+   {
+    "quiz": "S-n2-1"
+   },
+   {
+    "quiz": "S-n2-2"
+   },
+   {
+    "card": {
+     "nr": 151,
+     "title": "Offshore-Betrieb",
+     "fig": "offshore",
+     "points": [
+      "HOFO (helicopter offshore operations) ist genehmigungspflichtig (SPA.HOFO).",
+      "Alle an Bord tragen Rettungswesten und führen ein Notatemsystem (emergency breathing system) mit.",
+      "Passagiere tragen Überlebensanzüge u. a. bei vorhergesagter Wassertemperatur unter 10 °C, wenn die Rettung länger dauert als die Überlebenszeit, oder nachts.",
+      "Notschwimmer werden bei An- und Abflügen über Wasser scharf geschaltet, wenn es sicher möglich ist.",
+      "Die Crew trainiert Wassereinstieg und Überleben auf See."
+     ],
+     "text": "Über kaltem Wasser entscheidet die Ausrüstung über das Überleben. Deshalb sind Weste, Anzug, Atemsystem und Rettungsinsel genau geregelt."
+    }
+   },
+   {
+    "quiz": "S-n2-3"
+   },
+   {
+    "quiz": "S-n2-4"
+   },
+   {
+    "card": {
+     "nr": 152,
+     "title": "Außenlast",
+     "fig": "aussenlast",
+     "points": [
+      "Vor dem Flug Lasthaken und Notabwurf prüfen.",
+      "Masse und Schwerpunkt mit Last rechnen; Grenzen des Flughandbuch-Anhangs beachten.",
+      "Sanft steuern; beginnt die Last zu pendeln, Fahrt und Steuereingaben verringern.",
+      "Statische Aufladung: Die Last bzw. der Haken wird vor dem Anfassen geerdet.",
+      "Nicht unnötig über Menschen und Gebäude fliegen."
+     ],
+     "text": "Die Last verhält sich wie ein Pendel und verändert, wie der Hubschrauber reagiert. Plane Anflug und Abflug so, dass du die Last jederzeit sicher abwerfen kannst."
+    }
+   },
+   {
+    "quiz": "S-n2-5"
+   },
+   {
+    "quiz": "S-n2-6"
    }
   ]
  },

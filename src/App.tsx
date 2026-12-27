@@ -29,17 +29,18 @@ import { Models } from './views/Models'
 import { AirspaceView } from './views/Airspace'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
+import { Coverage } from './views/Coverage'
 import { Settings } from './views/Settings'
 import logo from '../public/logo.svg?inline'
 
-const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', settings: 'Einstellungen', about: 'Über' } as const
+const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', coverage: 'Abdeckung', settings: 'Einstellungen', about: 'Über' } as const
 // Gliederung des Menüs; Statistik, Einstellungen und Über stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['', ['home']],
   ['Lernen', ['learn', 'models', 'airspace', 'qcodes', 'calc', 'pattern', 'semi', 'clouds']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate']],
-  ['', ['stats', 'settings', 'about']],
+  ['', ['stats', 'coverage', 'settings', 'about']],
 ]
 export type View = keyof typeof views | 'chapter'
 export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; showNews: () => void; sync: Sync }
@@ -130,6 +131,7 @@ export default function App() {
         {view === 'clouds' && <ChapterView key={CLOUD_QUIZ} {...ctx} chapter={CLOUD_QUIZ} />}
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}
+        {view === 'coverage' && <Coverage {...ctx} />}
         {view === 'settings' && <Settings {...ctx} />}
         {view === 'about' && <About />}
         <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a> · <a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></p>

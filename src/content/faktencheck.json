@@ -594,6 +594,22 @@
   "eu376": {
    "title": "VO (EU) 376/2014",
    "url": "https://www.legislation.gov.uk/eur/2014/376/2014-04-03"
+  },
+  "hfh05": {
+   "title": "FAA Helicopter Flying Handbook, Kap. 5",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch05.pdf"
+  },
+  "airops150": {
+   "title": "EASA AMC3 CAT.OP.MPA.150(b)",
+   "url": "https://www.easa.europa.eu/en/downloads/136239/en"
+  },
+  "spahems": {
+   "title": "EASA Air Ops, SPA.HEMS",
+   "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=50"
+  },
+  "spahofo": {
+   "title": "EASA Air Ops, SPA.HOFO",
+   "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=51"
   }
  },
  "checked": {
@@ -3086,6 +3102,331 @@
    "h": "4940b3c9",
    "src": "eu376",
    "date": "2026-12-26"
+  },
+  "kap:h1:Hauptgetriebe und Antriebsstrang": {
+   "h": "f5dffc0b",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:h1:Hauptgetriebe und Antriebsstrang": {
+   "h": "f02ddab9",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h1-3": {
+   "h": "c27d3691",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h1-4": {
+   "h": "b9d86fb6",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:h1:Freilauf, Kupplung und Rotorbremse": {
+   "h": "b854ca7f",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:h1:Freilauf, Kupplung und Rotorbremse": {
+   "h": "648d6746",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h1-5": {
+   "h": "95af5a9a",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h1-6": {
+   "h": "84a029f6",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:h1:Heckrotor, Fenestron und NOTAR": {
+   "h": "c2483351",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:h1:Heckrotor, Fenestron und NOTAR": {
+   "h": "503795f1",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h1-7": {
+   "h": "fbad9ecb",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h1-8": {
+   "h": "2867ae3f",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:h2:Hydraulik": {
+   "h": "a9590871",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:h2:Hydraulik": {
+   "h": "77bca9b7",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h2-1": {
+   "h": "a2b14f84",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h2-2": {
+   "h": "f2bac780",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:h2:Elektrisches System": {
+   "h": "7f3cccd7",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:h2:Elektrisches System": {
+   "h": "a00d998a",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h2-3": {
+   "h": "36df7ab5",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h2-4": {
+   "h": "2ae5814f",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:h2:Stabilisierung und Autopilot": {
+   "h": "6a09df79",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:h2:Stabilisierung und Autopilot": {
+   "h": "0cd822d1",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h2-5": {
+   "h": "72e7d60d",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-h2-6": {
+   "h": "48266d0d",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:k4:Wellenturbine und Freiturbine": {
+   "h": "c9a99f6c",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:k4:Wellenturbine und Freiturbine": {
+   "h": "0761569e",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-k4-1": {
+   "h": "c10b9b9c",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-k4-2": {
+   "h": "5fbb1918",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:k4:Kraftstoffsystem": {
+   "h": "ca56deb9",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "txt:k4:Kraftstoffsystem": {
+   "h": "d0bb71d5",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-k4-3": {
+   "h": "b247ae8e",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "S-k4-4": {
+   "h": "216a575a",
+   "src": "hfh04",
+   "date": "2026-12-27"
+  },
+  "kap:h2:Grenzwerte und Markierungen": {
+   "h": "3bf7ab82",
+   "src": "hfh05",
+   "date": "2026-12-27"
+  },
+  "txt:h2:Grenzwerte und Markierungen": {
+   "h": "0de7cf73",
+   "src": "hfh05",
+   "date": "2026-12-27"
+  },
+  "S-h2-7": {
+   "h": "97a0175a",
+   "src": "hfh05",
+   "date": "2026-12-27"
+  },
+  "S-h2-8": {
+   "h": "d1aa94de",
+   "src": "hfh05",
+   "date": "2026-12-27"
+  },
+  "kap:k8:Kraftstoffreserven (gewerblich)": {
+   "h": "69a25896",
+   "src": "airops150",
+   "date": "2026-12-27"
+  },
+  "txt:k8:Kraftstoffreserven (gewerblich)": {
+   "h": "d357289e",
+   "src": "airops150",
+   "date": "2026-12-27"
+  },
+  "S-k8-2": {
+   "h": "b78b3e89",
+   "src": "airops150",
+   "date": "2026-12-27"
+  },
+  "S-k8-3": {
+   "h": "4689fe43",
+   "src": "airops150",
+   "date": "2026-12-27"
+  },
+  "S-k8-4": {
+   "h": "b4e00ad1",
+   "src": "airops150",
+   "date": "2026-12-27"
+  },
+  "kap:k8:Flugplan: Abgabe und Schließen": {
+   "h": "a0b9e5c7",
+   "src": "sera4001",
+   "date": "2026-12-27"
+  },
+  "txt:k8:Flugplan: Abgabe und Schließen": {
+   "h": "8bd9bcf7",
+   "src": "sera4001",
+   "date": "2026-12-27"
+  },
+  "S-k8-5": {
+   "h": "6fa56a42",
+   "src": "sera4001",
+   "date": "2026-12-27"
+  },
+  "S-k8-6": {
+   "h": "776b57c0",
+   "src": "sera4001",
+   "date": "2026-12-27"
+  },
+  "kap:k8:PET und PNR": {
+   "h": "4cbcf12a",
+   "src": "rechnung",
+   "date": "2026-12-27"
+  },
+  "txt:k8:PET und PNR": {
+   "h": "a4077fad",
+   "src": "rechnung",
+   "date": "2026-12-27"
+  },
+  "S-k8-7": {
+   "h": "390d2bae",
+   "src": "rechnung",
+   "date": "2026-12-27"
+  },
+  "S-k8-8": {
+   "h": "2cfdb70a",
+   "src": "rechnung",
+   "date": "2026-12-27"
+  },
+  "kap:n1:Heckrotorausfall": {
+   "h": "f7ff56e9",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "txt:n1:Heckrotorausfall": {
+   "h": "181acd15",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-n1-1": {
+   "h": "07b644fc",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-n1-2": {
+   "h": "cca14fcd",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "kap:n1:Niedrige Rotordrehzahl": {
+   "h": "7a0e2a88",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "txt:n1:Niedrige Rotordrehzahl": {
+   "h": "7fe67042",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-n1-3": {
+   "h": "275caa60",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-n1-4": {
+   "h": "dbb583f5",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "kap:n2:HEMS: Rettungsflüge": {
+   "h": "ab772275",
+   "src": "spahems",
+   "date": "2026-12-27"
+  },
+  "txt:n2:HEMS: Rettungsflüge": {
+   "h": "04243697",
+   "src": "spahems",
+   "date": "2026-12-27"
+  },
+  "S-n2-1": {
+   "h": "e7e2f1e2",
+   "src": "spahems",
+   "date": "2026-12-27"
+  },
+  "S-n2-2": {
+   "h": "e1a1e19d",
+   "src": "spahems",
+   "date": "2026-12-27"
+  },
+  "kap:n2:Offshore-Betrieb": {
+   "h": "443447c8",
+   "src": "spahofo",
+   "date": "2026-12-27"
+  },
+  "txt:n2:Offshore-Betrieb": {
+   "h": "3c07f96e",
+   "src": "spahofo",
+   "date": "2026-12-27"
+  },
+  "S-n2-3": {
+   "h": "6c88c610",
+   "src": "spahofo",
+   "date": "2026-12-27"
+  },
+  "S-n2-4": {
+   "h": "55697451",
+   "src": "spahofo",
+   "date": "2026-12-27"
   }
  }
 }
