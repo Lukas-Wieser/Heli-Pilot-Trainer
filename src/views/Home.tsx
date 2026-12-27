@@ -10,6 +10,7 @@ type Tile = [View, string, string, string]
 const groups: [string, Tile[]][] = [
   ['Lernen', [
     ['learn', 'Lernpfad', 'Lernkarten mit Bildern, dazwischen passende Fragen.', 'kraefte'],
+    ['podcast', 'Podcast', 'Themen anhören, mit Zwischenzusammenfassungen.', 'schichten'],
     ['models', '3D-Modelle', 'Rotorköpfe zum Drehen, Zerlegen und Steuern.', 'rotorkopf'],
     ['airspace', 'Lufträume 3D', 'Österreichs Lufträume zum Drehen und Antippen.', 'klassen'],
     ['qcodes', 'Q-Gruppen', 'QNH, QDM & Co. sicher erkennen.', 'peilung'],

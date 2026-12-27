@@ -48,6 +48,9 @@ Jeder Trainer hat den Knopf „Regeln nachlesen“ (`src/views/Rules.tsx`). Er �
 ## Halbkreisflug
 Trainer für die Halbkreisflugregel (VFR, Österreich; `src/calc/semi.ts`, Bild in `src/illustrations-halbkreis.tsx`): Kurs und Höhe zuordnen, Missweisung, Steuerkurs, Gelände, QNH oder Flugfläche, IFR zum Vergleich. Regel nach SERA.5005 (g), SERA Anlage 3 und AIP Austria ENR 1.2/1.7. Das Kapitel „Halbkreisflugregel“ (010) erklärt sie.
 
+## Podcast
+Themen zum Anhören (`src/podcast/script.ts`, `src/views/Podcast.tsx`): jedes Kapitel ist eine Folge aus den Erklärtexten seiner Lernkarten, nach je drei Karten eine Zwischenzusammenfassung, am Ende ein Rückblick (Merksatz, sonst erster Stichpunkt je Karte). Gelesen wird mit der unter Einstellungen gewählten Stimme.
+
 ## Sprachbedienung
 Knopf „🎤 Sprache“. Die App liest vor und hört zu. Sie versteht die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.
 Spracherkennung: Chrome oder Edge, am besten über `npm run dev` (localhost). Ohne lokales Sprachpaket geht die Aufnahme an den Dienst des Browserherstellers und braucht Internet.

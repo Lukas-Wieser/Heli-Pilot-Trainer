@@ -138,7 +138,13 @@ export function Voice() {
   // Vor dem ersten Start: Stimme wählen. Nichts wird ohne Klick geladen.
   const [ask, setAsk] = useState<'choose' | 'loading' | 'ready'>()
   const [progress, setProgress] = useState('')
-  const start = () => { setAsk(undefined); setOn(true) }
+  const start = () => { setAsk(undefined); setOn(true); window.dispatchEvent(new Event('pilot:voice-on')) }
+  // Spielt der Podcast, geht die Sprachbedienung aus, sonst hört sie ihm zu
+  useEffect(() => {
+    const off = () => setOn(false)
+    window.addEventListener('pilot:podcast', off)
+    return () => window.removeEventListener('pilot:podcast', off)
+  }, [])
   const toggle = async () => {
     if (on) return setOn(false)
     if (ask) return setAsk(undefined)
