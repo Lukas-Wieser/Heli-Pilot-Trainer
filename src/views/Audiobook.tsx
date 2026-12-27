@@ -4,14 +4,14 @@ import { pathChapters, subjects } from '../data'
 import { stepFor } from '../coverage'
 import { en } from '../en'
 import { illustrations } from '../illustrations'
-import { episode, spoken } from '../podcast/script'
+import { episode, spoken } from '../audiobook/script'
 import type { Speaker } from '../voice/engines'
 import { loadVoiceSettings } from '../voice/settings'
 import { createSpeaker } from '../voice/VoiceSettings'
 import { LicenceSelect } from './LicenceSelect'
 import { useStored } from './useStored'
 
-const POSITION = 'pilot-trainer:podcast'
+const POSITION = 'pilot-trainer:hoerbuch'
 
 /** Wo zuletzt gehört wurde. */
 function lastPosition(): { id: string; i: number } {
@@ -19,12 +19,12 @@ function lastPosition(): { id: string; i: number } {
   catch { return { id: '', i: 0 } }
 }
 
-export function Podcast({ licence, setLicence }: Ctx) {
+export function Audiobook({ licence, setLicence }: Ctx) {
   const chapters = pathChapters.map(c => ({ ...c, steps: c.steps.filter(x => stepFor(x, licence)) })).filter(c => c.steps.some(x => 'card' in x))
   const [pos, setPos] = useState(lastPosition)
   const [playing, setPlaying] = useState(false)
   const [status, setStatus] = useState('')
-  const [through, setThrough] = useStored('podcast-weiter', 1, [0, 1])
+  const [through, setThrough] = useStored('hoerbuch-weiter', 1, [0, 1])
   const speaker = useRef<Speaker>(undefined)
 
   const index = Math.max(0, chapters.findIndex(c => c.id === pos.id))
@@ -67,7 +67,7 @@ export function Podcast({ licence, setLicence }: Ctx) {
     return () => { over = true; document.removeEventListener('visibilitychange', request); lock?.release() }
   }, [playing])
 
-  // Sprachbedienung und Podcast reden nie gleichzeitig
+  // Sprachbedienung und Hörbuch reden nie gleichzeitig
   useEffect(() => {
     const pause = () => setPlaying(false)
     window.addEventListener('pilot:voice-on', pause)
@@ -75,7 +75,7 @@ export function Podcast({ licence, setLicence }: Ctx) {
   }, [])
 
   const toggle = () => {
-    if (!playing) window.dispatchEvent(new Event('pilot:podcast'))
+    if (!playing) window.dispatchEvent(new Event('pilot:audiobook'))
     setPlaying(!playing)
   }
 
