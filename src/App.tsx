@@ -24,7 +24,7 @@ import { News } from './views/News'
 import { About } from './views/About'
 import { lastSeenNews, news } from './neuigkeiten'
 import { Path } from './views/Path'
-import { Podcast } from './views/Podcast'
+import { Audiobook } from './views/Audiobook'
 import { Home } from './views/Home'
 import { ChapterView } from './views/Chapter'
 import { Models } from './views/Models'
@@ -37,11 +37,11 @@ import { licences, type Filter } from './coverage'
 import { Settings } from './views/Settings'
 import logo from '../public/logo.svg?inline'
 
-const views = { home: 'Start', learn: 'Lernpfad', podcast: 'Podcast', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', radionav: 'VOR / NDB', clouds: 'Wolkenquiz', stats: 'Statistik', coverage: 'Abdeckung', settings: 'Einstellungen', about: 'Über' } as const
+const views = { home: 'Start', learn: 'Lernpfad', audiobook: 'Hörbuch', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', radionav: 'VOR / NDB', clouds: 'Wolkenquiz', stats: 'Statistik', coverage: 'Abdeckung', settings: 'Einstellungen', about: 'Über' } as const
 // Gliederung des Menüs; Statistik, Einstellungen und Über stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['', ['home']],
-  ['Lernen', ['learn', 'podcast', 'models', 'airspace', 'qcodes', 'calc', 'pattern', 'semi', 'radionav', 'clouds']],
+  ['Lernen', ['learn', 'audiobook', 'models', 'airspace', 'qcodes', 'calc', 'pattern', 'semi', 'radionav', 'clouds']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate']],
   ['', ['stats', 'coverage', 'settings', 'about']],
@@ -124,7 +124,7 @@ export default function App() {
         {(view === 'train' || view === 'exam' || view === 'weak') && <LicenceSelect {...ctx} />}
         {view === 'home' && <Home {...ctx} />}
         {view === 'learn' && <Path {...ctx} />}
-        {view === 'podcast' && <Podcast {...ctx} />}
+        {view === 'audiobook' && <Audiobook {...ctx} />}
         {view === 'chapter' && <ChapterView key={`${chapter}:${licence}`} {...ctx} />}
         {view === 'models' && <Models {...ctx} />}
         {view === 'airspace' && <AirspaceView />}
