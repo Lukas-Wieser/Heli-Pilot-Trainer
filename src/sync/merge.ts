@@ -1,7 +1,7 @@
 /** Führt die Lernstände zweier Geräte zusammen, ohne dass eines das andere überschreibt. */
 import type { ExamResult, Progress, State } from '../store'
 
-const LOGS = ['calc', 'semi', 'qlog', 'pattern'] as const
+const LOGS = ['calc', 'semi', 'qlog', 'pattern', 'radionav'] as const
 type Entries<T> = Record<string, T>
 type Logs = Entries<boolean[] | undefined>
 
@@ -40,7 +40,7 @@ function since(s: State, reset: number): State {
     progress: keep(s.progress, p => p.at ?? 0),
     exams: s.exams.filter(e => e.date > reset),
     done: keep(s.done, t => t),
-    calc: log('calc'), semi: log('semi'), qlog: log('qlog'), pattern: log('pattern') as State['pattern'],
+    calc: log('calc'), semi: log('semi'), qlog: log('qlog'), radionav: log('radionav'), pattern: log('pattern') as State['pattern'],
     logAt: keep(s.logAt, t => t),
   }
 }
@@ -73,7 +73,7 @@ export function merge(local: State, remote: State): State {
     progress: union(a.progress, b.progress, newer),
     exams: [...exams.values()].sort((x, y) => x.date - y.date),
     done: union(a.done, b.done, latest),
-    calc: log('calc'), semi: log('semi'), qlog: log('qlog'), pattern: log('pattern') as State['pattern'],
+    calc: log('calc'), semi: log('semi'), qlog: log('qlog'), radionav: log('radionav'), pattern: log('pattern') as State['pattern'],
     logAt,
   }
 }

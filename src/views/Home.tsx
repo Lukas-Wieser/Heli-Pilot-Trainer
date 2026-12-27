@@ -16,6 +16,7 @@ const groups: [string, Tile[]][] = [
     ['calc', 'Rechnen', 'Kopfrechnen: Zeit, Strecke, Sprit, Höhe.', 'winddreieck'],
     ['pattern', 'Platzrunde', 'Anflug und Einflug in die Platzrunde üben.', 'platzrunde-winkel'],
     ['semi', 'Halbkreisflug', 'Die richtige Reiseflughöhe zum Kurs finden.', 'halbkreis'],
+    ['radionav', 'VOR / NDB', 'Funknavigation im Simulator fliegen.', 'funknav-vor'],
     ['clouds', 'Wolkenquiz', 'Wolkengattungen auf Fotos erkennen.', ''],
   ]],
   ['Abfragen', [

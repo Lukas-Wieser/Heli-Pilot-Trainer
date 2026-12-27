@@ -172,3 +172,11 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .licence { flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; }
 .lizenzen { display:inline-block; font-size:.75rem; color:var(--dim); margin-right:8px; }
 .vergleich { font-size:.85rem; } .vergleich td:not(:first-child), .vergleich th:not(:first-child) { text-align:right; white-space:nowrap; } .vergleich td:first-child { overflow-wrap:anywhere; hyphens:auto; }
+.funkuhren { display:flex; justify-content:center; gap:12px; margin-bottom:12px; }
+.funkuhren svg { flex:0 1 250px; min-width:0; font-family:B612,system-ui,sans-serif; }
+.funkkarte { display:block; width:100%; max-width:520px; margin:0 auto; border-radius:12px; font-family:B612,system-ui,sans-serif; user-select:none; }
+.funkkarte.zieh { cursor:grab; touch-action:none; }
+.funkwerte { text-align:center; font:.85rem ui-monospace,monospace; color:var(--dim); }
+.funkknopf { display:flex; gap:6px; justify-content:center; align-items:center; margin-top:10px; }
+.funkknopf span { min-width:5.5rem; }
+.funkknopf button { min-width:3.2rem; padding-left:6px; padding-right:6px; }

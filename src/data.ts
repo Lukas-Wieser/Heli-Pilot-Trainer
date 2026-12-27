@@ -18,7 +18,7 @@ const chapterRules = (id: string) => ({ prefix: ['kap', 'txt'].map(p => `${p}:${
 const ownRules = (id: keyof typeof trainerJson) => ({ prefix: [`regeln:${id}`], cards: trainerJson[id] as InfoCard[] })
 /** Lernzusammenfassung je Trainer. Gibt es ein Lernkapitel, kommen dessen Karten; ein neuer Trainer braucht hier einen Eintrag. */
 export const trainerRules = {
-  calc: ownRules('calc'), pattern: ownRules('pattern'), translate: ownRules('translate'),
+  calc: ownRules('calc'), pattern: ownRules('pattern'), translate: ownRules('translate'), radionav: ownRules('radionav'),
   semi: chapterRules('k2-halbkreis'), airspace: chapterRules('k2-raum'), qcodes: chapterRules('qgruppen'),
   clouds: { ...chapterRules('met3'), cards: chapterRules('met3').cards.filter(c => c.fig === 'stockwerke' || c.fig === 'wolken-typen') },
 }

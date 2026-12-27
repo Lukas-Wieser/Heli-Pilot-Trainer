@@ -15,6 +15,7 @@ import { QCodes } from './views/QCodes'
 import { Translate } from './views/Translate'
 import { texts } from './translate/translate'
 import { Semi } from './views/Semi'
+import { RadioNav } from './views/RadioNav'
 import { Weak } from './views/Weak'
 import { Remote } from './remote/Remote'
 import { Voice } from './voice/Voice'
@@ -35,11 +36,11 @@ import { licences, type Filter } from './coverage'
 import { Settings } from './views/Settings'
 import logo from '../public/logo.svg?inline'
 
-const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', clouds: 'Wolkenquiz', stats: 'Statistik', coverage: 'Abdeckung', settings: 'Einstellungen', about: 'Über' } as const
+const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', radionav: 'VOR / NDB', clouds: 'Wolkenquiz', stats: 'Statistik', coverage: 'Abdeckung', settings: 'Einstellungen', about: 'Über' } as const
 // Gliederung des Menüs; Statistik, Einstellungen und Über stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['', ['home']],
-  ['Lernen', ['learn', 'models', 'airspace', 'qcodes', 'calc', 'pattern', 'semi', 'clouds']],
+  ['Lernen', ['learn', 'models', 'airspace', 'qcodes', 'calc', 'pattern', 'semi', 'radionav', 'clouds']],
   ['Abfragen', ['train', 'weak', 'exam']],
   ['Flugfunk', ['cards', 'translate']],
   ['', ['stats', 'coverage', 'settings', 'about']],
@@ -133,6 +134,7 @@ export default function App() {
         {view === 'calc' && <Calc {...ctx} />}
         {view === 'pattern' && <Pattern {...ctx} />}
         {view === 'semi' && <Semi {...ctx} />}
+        {view === 'radionav' && <RadioNav {...ctx} />}
         {view === 'clouds' && <ChapterView key={CLOUD_QUIZ} {...ctx} chapter={CLOUD_QUIZ} />}
         {view === 'qcodes' && <QCodes {...ctx} />}
         {view === 'stats' && <Stats {...ctx} />}

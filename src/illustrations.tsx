@@ -1,3 +1,4 @@
+import { funknavBilder } from './illustrations-funknav'
 import type { ReactNode } from 'react'
 import { halbkreisBilder } from './illustrations-halbkreis'
 import { luftBilder } from './illustrations-luft'
@@ -102,4 +103,4 @@ const lte = (
     <rect y="390" width="680" height="30" fill={P.ink} /><Label x={340} y={410} a="middle" c={P.white} s={15}>Hauptrotor von oben gesehen gegen den Uhrzeigersinn</Label>
   </Bild>
 )
-export const illustrations: Record<string, ReactNode> = { ...halbkreisBilder, qnh, peilung: <Peilbild qdr={90} variation={5} />, variation: <Peilbild qdr={210} variation={-10} />, kreuzpeilung: Kreuzpeilung, turbine, lte, ...rotorBilder, ...flugBilder, ...bordBilder, ...wissenBilder, ...luftBilder, ...wolkenBilder, ...trainerBilder, ...praxisBilder, ...wetterBilder, ...rechtBilder, ...rechtBilder2, ...systemBilder }
+export const illustrations: Record<string, ReactNode> = { ...halbkreisBilder, ...funknavBilder, qnh, peilung: <Peilbild qdr={90} variation={5} />, variation: <Peilbild qdr={210} variation={-10} />, kreuzpeilung: Kreuzpeilung, turbine, lte, ...rotorBilder, ...flugBilder, ...bordBilder, ...wissenBilder, ...luftBilder, ...wolkenBilder, ...trainerBilder, ...praxisBilder, ...wetterBilder, ...rechtBilder, ...rechtBilder2, ...systemBilder }

@@ -610,6 +610,22 @@
   "spahofo": {
    "title": "EASA Air Ops, SPA.HOFO",
    "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=51"
+  },
+  "aimnav": {
+   "title": "FAA AIM, Kap. 1-1 (Navigationshilfen)",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/AIM_html/chap1_section_1.html"
+  },
+  "cdiwiki": {
+   "title": "Wikipedia, Course deviation indicator",
+   "url": "https://en.wikipedia.org/wiki/Course_deviation_indicator"
+  },
+  "adffiu": {
+   "title": "FIU ALLSTAR, Automatic Direction Finder",
+   "url": "https://web.eng.fiu.edu/allstar/ADF.htm"
+  },
+  "casandb": {
+   "title": "CASA, Operational notes NDB/ADF",
+   "url": "https://www.casa.gov.au/sites/default/files/2021-09/operational-notes-non-directional-beacons-ndb-associated-automatic-direction-finding-adf.pdf"
   }
  },
  "checked": {
@@ -3426,6 +3442,21 @@
   "S-n2-4": {
    "h": "55697451",
    "src": "spahofo",
+   "date": "2026-12-27"
+  },
+  "regeln:radionav:VOR und Radiale": {
+   "h": "101df0a3",
+   "src": "aimnav,vor",
+   "date": "2026-12-27"
+  },
+  "regeln:radionav:CDI, OBS und TO/FROM": {
+   "h": "d193ee3c",
+   "src": "cdiwiki,vor",
+   "date": "2026-12-27"
+  },
+  "regeln:radionav:NDB, ADF und RMI": {
+   "h": "6606b042",
+   "src": "aimnav,adffiu,casandb",
    "date": "2026-12-27"
   }
  }
