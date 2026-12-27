@@ -3590,5 +3590,313 @@
    "Höherer Öldruck"
   ],
   "e": "Weniger Luftmasse."
+ },
+ {
+  "nr": 343,
+  "id": "S-h4-1",
+  "s": "021",
+  "t": "Stromkreis, Ohm und Leistung",
+  "q": "Zwei gleiche Widerstände parallel ergeben …",
+  "a": [
+   "den halben Widerstand",
+   "den doppelten Widerstand",
+   "denselben Widerstand",
+   "null Widerstand"
+  ],
+  "e": "1/R = 2/R1."
+ },
+ {
+  "nr": 344,
+  "id": "S-h4-2",
+  "s": "021",
+  "t": "Stromkreis, Ohm und Leistung",
+  "q": "Ein Verbraucher zieht 5 A bei 28 V. Leistung?",
+  "a": [
+   "140 W",
+   "5,6 W",
+   "33 W",
+   "23 W"
+  ],
+  "e": "P = U × I."
+ },
+ {
+  "nr": 345,
+  "id": "S-h4-3",
+  "s": "021",
+  "t": "Sicherungen, Kurzschluss und Statik",
+  "q": "Ein Sicherungsautomat springt wiederholt heraus. Was heißt das?",
+  "a": [
+   "Es liegt ein Fehler vor",
+   "Er ist nur etwas locker",
+   "Die Batterie ist zu voll",
+   "Das ist normal"
+  ],
+  "e": "Nicht festhalten."
+ },
+ {
+  "nr": 346,
+  "id": "S-h4-4",
+  "s": "021",
+  "t": "Sicherungen, Kurzschluss und Statik",
+  "q": "Was passiert mit einer durchgebrannten Schmelzsicherung?",
+  "a": [
+   "Sie wird durch eine gleichwertige ersetzt",
+   "Sie wird rückgestellt",
+   "Sie wird überbrückt",
+   "Sie erholt sich beim Abkühlen"
+  ],
+  "e": "Ersatzsicherungen mitführen."
+ },
+ {
+  "nr": 347,
+  "id": "S-h4-5",
+  "s": "021",
+  "t": "Batterien",
+  "q": "Was ist eine Hauptaufgabe der Batterie?",
+  "a": [
+   "Triebwerk anlassen und Reserve bei Generatorausfall",
+   "Dauerversorgung im Flug",
+   "Hydraulikdruck erzeugen",
+   "Rotor antreiben"
+  ],
+  "e": "Im Flug versorgt der Generator."
+ },
+ {
+  "nr": 348,
+  "id": "S-h4-6",
+  "s": "021",
+  "t": "Batterien",
+  "q": "In welcher Einheit wird die Kapazität angegeben?",
+  "a": [
+   "Amperestunden",
+   "Volt",
+   "Ohm",
+   "Hertz"
+  ],
+  "e": "Ah."
+ },
+ {
+  "nr": 349,
+  "id": "S-h4-7",
+  "s": "021",
+  "t": "Stromerzeugung",
+  "q": "Was ist ein Starter-Generator?",
+  "a": [
+   "Er lässt das Triebwerk an und liefert danach Strom",
+   "Ein Zweitmotor für den Rotor",
+   "Eine Ersatzbatterie",
+   "Ein Spannungswandler AC zu DC"
+  ],
+  "e": "Typisch für Turbinen."
+ },
+ {
+  "nr": 350,
+  "id": "S-h4-8",
+  "s": "021",
+  "t": "Stromerzeugung",
+  "q": "Wozu dient der Spannungsregler?",
+  "a": [
+   "Er hält die Netzspannung konstant",
+   "Er erhöht die Kapazität der Batterie",
+   "Er ersetzt die Sicherungen",
+   "Er regelt die Rotordrehzahl"
+  ],
+  "e": "Unabhängig von Drehzahl und Last."
+ },
+ {
+  "nr": 351,
+  "id": "S-h4-9",
+  "s": "021",
+  "t": "Verteilung und Überwachung",
+  "q": "Das Amperemeter zeigt im Flug dauernd Entladung. Ursache?",
+  "a": [
+   "Generator liefert zu wenig oder ist ausgefallen",
+   "Batterie ist übervoll",
+   "Normaler Zustand",
+   "Die Sicherungen sind zu groß"
+  ],
+  "e": "Die Batterie versorgt das Netz."
+ },
+ {
+  "nr": 352,
+  "id": "S-h4-10",
+  "s": "021",
+  "t": "Verteilung und Überwachung",
+  "q": "Warum vor dem Anlassen elektrische Geräte ausschalten?",
+  "a": [
+   "Um sie vor Spannungsspitzen zu schützen",
+   "Damit der Rotor schneller dreht",
+   "Weil sie Kraftstoff verbrauchen",
+   "Um die Hydraulik zu entlasten"
+  ],
+  "e": "Besonders Funkgeräte."
+ },
+ {
+  "nr": 353,
+  "id": "S-h4-11",
+  "s": "021",
+  "t": "Elektromotor, Spule und Relais",
+  "q": "Wozu dient ein Relais?",
+  "a": [
+   "Mit kleinem Strom einen großen schalten",
+   "Spannung speichern",
+   "AC in DC umwandeln",
+   "Widerstand messen"
+  ],
+  "e": "Kurze dicke Leitungen."
+ },
+ {
+  "nr": 354,
+  "id": "S-h4-12",
+  "s": "021",
+  "t": "Elektromotor, Spule und Relais",
+  "q": "Was passiert bei blockiertem Elektromotor?",
+  "a": [
+   "Der Strom steigt stark an",
+   "Der Strom wird null",
+   "Die Spannung verdoppelt sich",
+   "Nichts"
+  ],
+  "e": "Keine Gegenspannung."
+ },
+ {
+  "nr": 355,
+  "id": "S-h5-1",
+  "s": "021",
+  "t": "Hydraulik: Bauteile",
+  "q": "Wovon wird die Hydraulikpumpe meist angetrieben?",
+  "a": [
+   "Vom Hauptgetriebe",
+   "Vom Heckrotorblatt",
+   "Von der Staudruckturbine",
+   "Von Hand"
+  ],
+  "e": "So läuft sie auch in der Autorotation."
+ },
+ {
+  "nr": 356,
+  "id": "S-h5-2",
+  "s": "021",
+  "t": "Hydraulik: Bauteile",
+  "q": "Wozu dient der Hydraulikspeicher?",
+  "a": [
+   "Er hält kurzzeitig Druck bei Pumpenausfall",
+   "Er filtert die Flüssigkeit",
+   "Er kühlt das Getriebe",
+   "Er speichert Strom"
+  ],
+  "e": "Accumulator."
+ },
+ {
+  "nr": 357,
+  "id": "S-h5-3",
+  "s": "021",
+  "t": "Hydraulikausfall",
+  "q": "Was gilt bei Ausfall der Hydraulik?",
+  "a": [
+   "Steuerbar, aber mit deutlich höheren Kräften",
+   "Keine Steuerung mehr möglich",
+   "Sofort Autorotation",
+   "Nur der Heckrotor fällt aus"
+  ],
+  "e": "Verfahren nach Flughandbuch."
+ },
+ {
+  "nr": 358,
+  "id": "S-h5-4",
+  "s": "021",
+  "t": "Hydraulikausfall",
+  "q": "Welche Landung ist beim Hydraulikausfall üblich?",
+  "a": [
+   "Flach mit etwas Vorwärtsfahrt",
+   "Senkrecht aus 500 ft",
+   "Mit Rückwärtsfahrt",
+   "Mit abgestelltem Triebwerk"
+  ],
+  "e": "Weniger feine Eingaben nötig."
+ },
+ {
+  "nr": 359,
+  "id": "S-h5-5",
+  "s": "021",
+  "t": "Zapfluft und Heizung",
+  "q": "Woher kommt die Heizluft bei Turbinenhubschraubern?",
+  "a": [
+   "Zapfluft aus dem Verdichter",
+   "Direkt aus dem Abgas",
+   "Von der Batterie",
+   "Aus dem Getriebeöl"
+  ],
+  "e": "Mit Umgebungsluft gemischt."
+ },
+ {
+  "nr": 360,
+  "id": "S-h5-6",
+  "s": "021",
+  "t": "Zapfluft und Heizung",
+  "q": "Welche Gefahr hat ein undichter Auspuffwärmetauscher?",
+  "a": [
+   "Kohlenmonoxid in der Kabine",
+   "Vergaserbrand",
+   "Überladen der Batterie",
+   "Hydraulikverlust"
+  ],
+  "e": "Geruchlos."
+ },
+ {
+  "nr": 361,
+  "id": "S-h5-7",
+  "s": "021",
+  "t": "Klimaanlage und Belüftung",
+  "q": "Wovon hängt die Kühlung durch Staudruckluft ab?",
+  "a": [
+   "Von Fahrt und Außentemperatur",
+   "Von der Batterie",
+   "Vom Hydraulikdruck",
+   "Von der Rotorbremse"
+  ],
+  "e": "Kühler als außen geht nicht."
+ },
+ {
+  "nr": 362,
+  "id": "S-h5-8",
+  "s": "021",
+  "t": "Klimaanlage und Belüftung",
+  "q": "Welches Bauteil gibt im Kältekreis die Wärme nach außen ab?",
+  "a": [
+   "Kondensator",
+   "Verdampfer",
+   "Expansionsventil",
+   "Filter"
+  ],
+  "e": "Condenser."
+ },
+ {
+  "nr": 363,
+  "id": "S-h5-9",
+  "s": "021",
+  "t": "Anti-Icing und De-Icing",
+  "q": "Wann soll Triebwerks-Anti-Ice eingeschaltet werden?",
+  "a": [
+   "Vor dem Einflug in Vereisungsbedingungen",
+   "Erst bei sichtbarem starken Eis",
+   "Nur am Boden",
+   "Nach dem Verlassen der Wolke"
+  ],
+  "e": "Vorbeugen."
+ },
+ {
+  "nr": 364,
+  "id": "S-h5-10",
+  "s": "021",
+  "t": "Anti-Icing und De-Icing",
+  "q": "Warum ist ungleiches Eis auf Rotorblättern gefährlich?",
+  "a": [
+   "Unwucht und wegfliegende Stücke",
+   "Es erhöht die Batteriespannung",
+   "Es schmiert die Blätter",
+   "Es senkt den Verbrauch"
+  ],
+  "e": "Besonders der Heckrotor ist gefährdet."
  }
 ]

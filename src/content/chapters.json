@@ -2484,6 +2484,256 @@
   ]
  },
  {
+  "id": "h4",
+  "s": "021",
+  "title": "Elektrik",
+  "intro": "Vom Ohmschen Gesetz bis zur Sammelschiene.",
+  "steps": [
+   {
+    "card": {
+     "nr": 187,
+     "title": "Stromkreis, Ohm und Leistung",
+     "fig": "stromkreis",
+     "points": [
+      "Spannung U (Volt) treibt den Strom I (Ampere) gegen den Widerstand R (Ohm): U = R × I.",
+      "Leistung P = U × I (Watt).",
+      "Reihenschaltung: Widerstände addieren sich. Parallelschaltung: Gesamtwiderstand kleiner als der kleinste.",
+      "Gleichstrom (DC) fließt in eine Richtung, Wechselstrom (AC) wechselt mit der Frequenz in Hertz; dreiphasig: drei um 120° versetzte Spannungen.",
+      "Leiter, Halbleiter, Isolatoren; PTC/NTC: Widerstand steigt bzw. sinkt mit der Temperatur."
+     ],
+     "text": "Mit diesen Grundgesetzen verstehst du jede Störung: zu wenig Widerstand heißt zu viel Strom."
+    }
+   },
+   {
+    "quiz": "S-h4-1"
+   },
+   {
+    "quiz": "S-h4-2"
+   },
+   {
+    "card": {
+     "nr": 188,
+     "title": "Sicherungen, Kurzschluss und Statik",
+     "fig": "schutz",
+     "points": [
+      "Sicherung (fuse) schmilzt bei Überstrom und wird ersetzt.",
+      "Sicherungsautomat (circuit breaker) löst aus und kann rückgestellt werden.",
+      "Löst er wieder aus: nicht erneut drücken, Fehler suchen.",
+      "Kurzschluss: fast kein Widerstand, sehr hoher Strom, Brandgefahr.",
+      "Statik: Entlader am Luftfahrzeug, Erdung vor dem Tanken, Masseverbindungen."
+     ],
+     "text": "Schutzelemente verhindern, dass Leitungen überhitzen. Mehrfaches Rückstellen kann einen Kabelbrand auslösen."
+    }
+   },
+   {
+    "quiz": "S-h4-3"
+   },
+   {
+    "quiz": "S-h4-4"
+   },
+   {
+    "card": {
+     "nr": 189,
+     "title": "Batterien",
+     "fig": "batterie",
+     "points": [
+      "Aufgaben: Anlassen, Verbraucher bei stehendem Triebwerk, Reserve bei Generatorausfall.",
+      "Typen: Blei-Säure, Nickel-Cadmium, Lithium.",
+      "Kapazität in Amperestunden (Ah); Kälte und Alter verringern sie.",
+      "Zellen in Reihe ergeben die Batteriespannung; geladen wird mit etwas höherer Spannung.",
+      "Thermal Runaway bei NiCd und Lithium: Temperatur überwachen, im Brandfall Verfahren befolgen."
+     ],
+     "text": "Die Batterie ist dein Notvorrat. Wie lange sie reicht, hängt davon ab, wie viel du abschaltest."
+    }
+   },
+   {
+    "quiz": "S-h4-5"
+   },
+   {
+    "quiz": "S-h4-6"
+   },
+   {
+    "card": {
+     "nr": 190,
+     "title": "Stromerzeugung",
+     "fig": "erzeugung",
+     "points": [
+      "Kolbenhubschrauber: Alternator mit Riemenantrieb, leicht und auch bei niedriger Drehzahl ergiebig.",
+      "Turbinenhubschrauber: Starter-Generator am Hilfsgetriebe, erst Anlasser, dann Generator.",
+      "Spannungsregler hält die Spannung konstant, ggf. mit Überspannungsschutz.",
+      "Rückstromschutz verhindert, dass die Batterie den stehenden Generator speist.",
+      "Trafo ändert AC-Spannung, TRU macht aus AC DC, Inverter aus DC AC."
+     ],
+     "text": "Fast alle kleinen Hubschrauber haben ein 14-V- oder 28-V-Gleichstromnetz."
+    }
+   },
+   {
+    "quiz": "S-h4-7"
+   },
+   {
+    "quiz": "S-h4-8"
+   },
+   {
+    "card": {
+     "nr": 191,
+     "title": "Verteilung und Überwachung",
+     "fig": "busse",
+     "points": [
+      "Die Sammelschiene (bus bar) verteilt den Strom an die Verbraucher.",
+      "Essential-/Emergency-Bus versorgt das Nötigste.",
+      "Load shedding: Unwichtige Verbraucher abschalten.",
+      "Amperemeter: Entladung heißt, die Last übersteigt die Erzeugung oder der Generator ist ausgefallen.",
+      "Loadmeter auf null: Generator liefert nicht.",
+      "Nach dem Anlassen lädt die Batterie; der Ladestrom geht gegen null zurück."
+     ],
+     "text": "Ein Hubschrauber lässt sich auch ohne Strom sicher fliegen, aber Funk und Instrumente fehlen dann. Vor dem Anlassen die Verbraucher ausschalten."
+    }
+   },
+   {
+    "quiz": "S-h4-9"
+   },
+   {
+    "quiz": "S-h4-10"
+   },
+   {
+    "card": {
+     "nr": 192,
+     "title": "Elektromotor, Spule und Relais",
+     "fig": "motoren",
+     "points": [
+      "Strom erzeugt ein Magnetfeld; seine Stärke wächst mit dem Strom.",
+      "Solenoid: Spule, die einen Anker bewegt.",
+      "Relais: kleiner Steuerstrom schaltet einen großen Laststrom.",
+      "Motor: elektrische in mechanische Energie; Stator und Rotor.",
+      "Blockierter Rotor zieht sehr hohen Strom; durchgehender Rotor kann zerstören.",
+      "Induktion: ändernde Magnetfelder erzeugen Spannung (auch Störungen)."
+     ],
+     "text": "Anlasser, Ventile, Pumpen und Schalter beruhen auf denselben magnetischen Effekten."
+    }
+   },
+   {
+    "quiz": "S-h4-11"
+   },
+   {
+    "quiz": "S-h4-12"
+   }
+  ]
+ },
+ {
+  "id": "h5",
+  "s": "021",
+  "title": "Hydraulik, Zapfluft und Eisschutz",
+  "intro": "Servos, Heizung, Klima und Eis.",
+  "steps": [
+   {
+    "card": {
+     "nr": 193,
+     "title": "Hydraulik: Bauteile",
+     "fig": "hydraulikteile",
+     "points": [
+      "Bauteile: Behälter, Pumpe (meist vom Hauptgetriebe angetrieben), Filter, Überdruckventil, Speicher, Servos an den Steuerungen.",
+      "Speicher (accumulator) hält nach Pumpenausfall kurz Druck.",
+      "Das Schaltventil ist fail-safe: Ohne Strom bleibt die Flüssigkeit in den Servos und die Steuerbarkeit erhalten.",
+      "Große Hubschrauber haben zwei oder mehr unabhängige Systeme.",
+      "Nur die vorgeschriebene Flüssigkeit verwenden, nie mischen; sie reizt Haut und Augen."
+     ],
+     "text": "Die Hydraulik nimmt dir die Steuerkräfte ab, die vom Rotor zurückwirken."
+    }
+   },
+   {
+    "quiz": "S-h5-1"
+   },
+   {
+    "quiz": "S-h5-2"
+   },
+   {
+    "card": {
+     "nr": 194,
+     "title": "Hydraulikausfall",
+     "fig": "hydraulikfehler",
+     "points": [
+      "Anzeichen: HYD-Warnung, schwergängige Steuerung, Geräusche, Rückmeldung.",
+      "Ohne Unterstützung bleibt der Hubschrauber steuerbar, aber mit großen Kräften.",
+      "Empfohlene Fahrt einnehmen und Checkliste abarbeiten.",
+      "Flacher Anflug und Landung mit etwas Vorwärtsfahrt sind üblich.",
+      "Servos können auch klemmen (servo transparency bzw. jack stall) bei hoher Last: Last verringern."
+     ],
+     "text": "Das Verfahren ist typspezifisch. Lerne es für deinen Typ auswendig, soweit das Flughandbuch Sofortmaßnahmen nennt."
+    }
+   },
+   {
+    "quiz": "S-h5-3"
+   },
+   {
+    "quiz": "S-h5-4"
+   },
+   {
+    "card": {
+     "nr": 195,
+     "title": "Zapfluft und Heizung",
+     "fig": "zapfluft",
+     "points": [
+      "Zapfluft (bleed air): heiße Druckluft nach dem Verdichter.",
+      "Nutzung: Kabinenheizung, Einlass-Enteisung, Klimaanlage.",
+      "Heizung der Turbine: Zapfluft mit Frischluft mischen (Mischventil).",
+      "Kolbenmotor: Frischluft wird an einem Wärmetauscher um den Auspuff erwärmt.",
+      "Entnahme kostet Leistung; Leckagen führen zu Überhitzung.",
+      "Defekter Auspuffwärmetauscher: Kohlenmonoxid in der Kabine."
+     ],
+     "text": "Zapfluft ist praktisch, aber nicht gratis. Prüfe im Leistungsdiagramm, ob Heizung oder Anti-Ice berücksichtigt werden müssen."
+    }
+   },
+   {
+    "quiz": "S-h5-5"
+   },
+   {
+    "quiz": "S-h5-6"
+   },
+   {
+    "card": {
+     "nr": 196,
+     "title": "Klimaanlage und Belüftung",
+     "fig": "klima",
+     "points": [
+      "Staudruckbelüftung: einfach, braucht Fahrt, abhängig von der Außentemperatur.",
+      "Kältemittelkreis: Kompressor, Kondensator, Expansionsventil, Verdampfer.",
+      "Zapfluftbetriebene Klimaanlagen kosten Triebwerksleistung.",
+      "Bei Start und Landung oft eingeschränkt.",
+      "Flug ohne Türen nur nach Flughandbuch; lose Gegenstände sichern (Rotor)."
+     ],
+     "text": "Die Klimaanlage verbessert den Komfort, nimmt aber Leistung. Bei knapper Reserve wird sie abgeschaltet."
+    }
+   },
+   {
+    "quiz": "S-h5-7"
+   },
+   {
+    "quiz": "S-h5-8"
+   },
+   {
+    "card": {
+     "nr": 197,
+     "title": "Anti-Icing und De-Icing",
+     "fig": "eisschutz",
+     "points": [
+      "Anti-Icing verhindert Ansatz, De-Icing entfernt Eis.",
+      "Triebwerkseinlass: meist Zapfluft, vor Eisbedingungen einschalten.",
+      "Rotorblattheizung: nur auf einigen größeren Hubschraubern.",
+      "Pitotrohr ist meist elektrisch beheizt.",
+      "Vor dem Anlassen Eis und Schnee entfernen und Freigängigkeit prüfen."
+     ],
+     "text": "Die meisten leichten Hubschrauber sind nicht für Flug in Vereisung zugelassen."
+    }
+   },
+   {
+    "quiz": "S-h5-9"
+   },
+   {
+    "quiz": "S-h5-10"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",
