@@ -132,6 +132,7 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .welcome h2 { font-size:1.2rem; margin:20px 0 8px; }
 .welcome ol, .welcome ul { margin:0; padding-left:22px; }
 .welcome li + li { margin-top:8px; }
+.welcome .tag { font-size:.75rem; margin-left:8px; padding:2px 8px; border:1px solid var(--accent); border-radius:999px; color:var(--accent); vertical-align:middle; }
 .about { margin-bottom:16px; }
 .about .warn { border-left:4px solid var(--accent); padding-left:12px; }
 .about dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 16px; margin:16px 0 0; }
