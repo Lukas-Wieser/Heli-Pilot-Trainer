@@ -4,6 +4,7 @@ import type { Ctx } from '../App'
 import { chapters, questions, cards, subjectName } from '../data'
 import { answer, learned, shuffle, weakest, weakness, withOptions, Shuffled, State } from '../store'
 import type { Chapter } from '../types'
+import { questionFor, type Filter } from '../coverage'
 import { QuestionCard } from './QuestionCard'
 import { Nav } from './history'
 import { useKeys } from './useKeys'
@@ -11,10 +12,10 @@ import { useKeys } from './useKeys'
 const has = (c: Chapter, id: string) => c.steps.some(x => 'quiz' in x && x.quiz === id)
 
 /** Kapitel mit Schwächen, schwächstes zuerst. */
-function weakChapters(state: State) {
+function weakChapters(state: State, licence: Filter) {
   return chapters
     .map(c => {
-      const ids = c.steps.flatMap(x => 'quiz' in x ? [x.quiz] : [])
+      const ids = c.steps.flatMap(x => 'quiz' in x ? [x.quiz] : []).filter(id => questions.some(q => q.id === id && questionFor(q, licence)))
       const weak = ids.filter(id => weakness(state.progress[id]) > 0)
       return { c, weak: weak.length, score: weak.reduce((n, id) => n + weakness(state.progress[id]), 0) }
     })
@@ -23,21 +24,22 @@ function weakChapters(state: State) {
 }
 
 /** Die schwächsten Fragen, aufgefüllt mit unsicheren Fragen aus denselben Kapiteln. */
-function drillSet(state: State, chapter?: Chapter): Shuffled[] {
-  const pool = questions.filter(q => !chapter || has(chapter, q.id))
+function drillSet(state: State, licence: Filter, chapter?: Chapter): Shuffled[] {
+  const own = questions.filter(q => questionFor(q, licence))
+  const pool = own.filter(q => !chapter || has(chapter, q.id))
   const weak = weakest(pool, state).slice(0, 10)
-  const near = shuffle(questions.filter(q =>
+  const near = shuffle(own.filter(q =>
     !weak.includes(q) && (state.progress[q.id]?.box ?? 0) < 3 && weak.some(w => chapters.some(c => has(c, w.id) && has(c, q.id)))))
   return shuffle([...weak, ...near.slice(0, Math.max(0, 8 - weak.length))]).map(withOptions)
 }
 
-export function Weak({ state, update, open }: Ctx) {
+export function Weak({ state, update, open, licence }: Ctx) {
   const [drill, setDrill] = useState<(Shuffled & { chosen?: string })[]>()
   const [i, setI] = useState(0)
   const q = drill?.[i]
   const chosen = q?.chosen
 
-  const start = (c?: Chapter) => { setDrill(drillSet(state, c)); setI(0) }
+  const start = (c?: Chapter) => { setDrill(drillSet(state, licence, c)); setI(0) }
   const choose = (o: string) => {
     if (!q || chosen) return
     const ok = o === q.a[0]
@@ -73,7 +75,7 @@ export function Weak({ state, update, open }: Ctx) {
     )
   }
 
-  const list = weakChapters(state)
+  const list = weakChapters(state, licence)
   const radio = weakest(cards, state)
   return (
     <>

@@ -30,6 +30,8 @@ import { AirspaceView } from './views/Airspace'
 import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Coverage } from './views/Coverage'
+import { LicenceSelect } from './views/LicenceSelect'
+import { licences, type Filter } from './coverage'
 import { Settings } from './views/Settings'
 import logo from '../public/logo.svg?inline'
 
@@ -43,7 +45,7 @@ const groups: [string, (keyof typeof views)[]][] = [
   ['', ['stats', 'coverage', 'settings', 'about']],
 ]
 export type View = keyof typeof views | 'chapter'
-export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; showNews: () => void; sync: Sync }
+export interface Ctx { state: State; update: (f: (s: State) => State) => void; subject: string; go: (v: View, subject?: string) => void; chapter: string; model?: HeadType; showModel: (type: HeadType) => void; open: (id: string) => void; showWelcome: () => void; showNews: () => void; sync: Sync; /** „Lernen für“: nur Stoff dieser Lizenz */ licence: Filter; setLicence: (l: Filter) => void }
 
 export default function App() {
   const [state, setState] = useState(load)
@@ -51,6 +53,7 @@ export default function App() {
   const [chapter, setChapter] = useState('')
   const [model, setModel] = useState<HeadType>()
   const [subject, setSubject] = useStored('fach', 'all', ['all', ...subjects.map(s => s.id)])
+  const [licence, setLicence] = useStored('lizenz', 'all' as Filter, ['all', ...licences])
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   // id des zuletzt gesehenen Versionshinweises, solange das Fenster offen ist
@@ -83,9 +86,9 @@ export default function App() {
     showNews: () => setNewsSeen(lastSeenNews()),
     open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
     update: f => setState(s => stamp(s, f(s), Date.now())),
-    sync,
+    sync, licence, setLicence,
     go: (v, s) => { if (s) setSubject(s); setModel(undefined); setView(v); window.scrollTo(0, 0) },
-  }), [state, subject, chapter, model, sync])
+  }), [state, subject, chapter, model, sync, licence])
 
   return (
     <>
@@ -116,14 +119,15 @@ export default function App() {
             <option value="all">Alle Fächer</option>
             {subjects.map(s => <option key={s.id} value={s.id}>{s.id} {s.name}</option>)}
           </select>}
+        {(view === 'train' || view === 'exam' || view === 'weak') && <LicenceSelect {...ctx} />}
         {view === 'home' && <Home {...ctx} />}
         {view === 'learn' && <Path {...ctx} />}
-        {view === 'chapter' && <ChapterView key={chapter} {...ctx} />}
+        {view === 'chapter' && <ChapterView key={`${chapter}:${licence}`} {...ctx} />}
         {view === 'models' && <Models {...ctx} />}
         {view === 'airspace' && <AirspaceView />}
-        {view === 'weak' && <Weak {...ctx} />}
-        {view === 'train' && <Training key={subject} {...ctx} />}
-        {view === 'exam' && <Exam key={subject} {...ctx} />}
+        {view === 'weak' && <Weak key={licence} {...ctx} />}
+        {view === 'train' && <Training key={`${subject}:${licence}`} {...ctx} />}
+        {view === 'exam' && <Exam key={`${subject}:${licence}`} {...ctx} />}
         {view === 'cards' && <Cards {...ctx} />}
         {view === 'translate' && <Translate {...ctx} />}
         {view === 'calc' && <Calc {...ctx} />}
