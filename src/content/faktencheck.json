@@ -654,6 +654,10 @@
   "phak17": {
    "title": "FAA Pilot’s Handbook of Aeronautical Knowledge, Kapitel 17",
    "url": "https://www.faasafety.gov/files/events/GL/GL09/2017/GL0974893/Pilot's_Handbook_of_Aeronautical_Knowledge_-_Ch_17.pdf"
+  },
+  "faaaim11": {
+   "title": "FAA AIM 1-1, Navigation Aids",
+   "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html"
   }
  },
  "checked": {
@@ -4055,6 +4059,61 @@
   "S-bv1-10": {
    "h": "f1c1a1fc",
    "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "txt:mm2:Sehen": {
+   "h": "d3b42952",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-mm1-8": {
+   "h": "030d9c9c",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-mm1-9": {
+   "h": "f9a46cae",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-mm2-5": {
+   "h": "fdd7a30b",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-mm2-6": {
+   "h": "2b510aaf",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-mm2-7": {
+   "h": "2c6b6519",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "txt:i22b:Variometer (VSI / IVSI)": {
+   "h": "be1d20aa",
+   "src": "phak08",
+   "date": "2026-12-27"
+  },
+  "txt:ae3:Konus und Schlagbewegung": {
+   "h": "3d36b63c",
+   "src": "hfh02",
+   "date": "2026-12-27"
+  },
+  "S-ae3-2": {
+   "h": "e5b40d5d",
+   "src": "hfh02",
+   "date": "2026-12-27"
+  },
+  "S-rn1-11": {
+   "h": "3a14c438",
+   "src": "faaaim11",
+   "date": "2026-12-27"
+  },
+  "S-rn1-12": {
+   "h": "86325425",
+   "src": "faaaim11",
    "date": "2026-12-27"
   }
  }

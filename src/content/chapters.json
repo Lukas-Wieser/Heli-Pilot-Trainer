@@ -963,8 +963,8 @@
      "fig": "m2_lagen",
      "points": [
       "Westlage: rasche Folge von Fronten.",
-      "Nordstau: Niederschlag und tiefe Wolken am Nordrand, Südföhn-Gegenstück im Süden (Nordföhn).",
-      "Südstau: Niederschlag am Südrand, Föhn im Norden.",
+      "Nordstau: Niederschlag und tiefe Wolken am Nordrand, Nordföhn im Süden.",
+      "Südstau: Niederschlag am Südrand, Südföhn im Norden.",
       "Winterhoch: Nebel unten, klar oben.",
       "Sommerhoch: Thermik, Talwind, nachmittags Gewitter.",
       "Rückseitenwetter nach der Kaltfront: gute Sicht, Schauer, böig."
@@ -5575,7 +5575,7 @@
      "points": [
       "Hypoxie: zu wenig Sauerstoff im Gewebe.",
       "Anzeichen: Kopfschmerz, Euphorie, Konzentrationsfehler, blaue Lippen.",
-      "Oft unbemerkt; nachts leidet das Sehen schon ab etwa 5000 ft.",
+      "Oft unbemerkt; nachts leidet das Sehen schon ab etwa 4000 ft.",
       "Time of useful consciousness sinkt rasch mit der Höhe.",
       "Hyperventilation: zu viel CO₂ abgeatmet; Kribbeln, Schwindel; ruhig atmen.",
       "Im Zweifel Sauerstoff geben und absteigen."
