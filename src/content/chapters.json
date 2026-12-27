@@ -697,6 +697,56 @@
   ]
  },
  {
+  "id": "w1",
+  "s": "050",
+  "title": "Niederschlag und Drucksysteme",
+  "intro": "Was aus den Wolken fällt und wie die Druckgebilde heißen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 153,
+     "title": "Niederschlagsarten",
+     "fig": "niederschlag",
+     "points": [
+      "Niederschlag entsteht, wenn Tropfen oder Eiskristalle zu schwer werden, um in der Wolke zu bleiben.",
+      "Sprühregen (drizzle): sehr kleine Tropfen, typisch aus Stratus.",
+      "Regen und Schnee: anhaltend aus Nimbostratus, als Schauer aus Cumulus und Cumulonimbus.",
+      "Hagel (hail): nur aus Cumulonimbus; starke Aufwinde lassen die Körner wachsen.",
+      "Gefrierender Regen (freezing rain): unterkühlte Tropfen gefrieren beim Aufprall; höchste Vereisungsgefahr."
+     ],
+     "text": "Die Niederschlagsart verrät dir, was oben los ist. Schauer kommen aus Quellwolken, Dauerregen aus Schichtwolken. Gefrierender Regen ist für den Hubschrauber besonders gefährlich."
+    }
+   },
+   {
+    "quiz": "S-w1-1"
+   },
+   {
+    "quiz": "S-w1-2"
+   },
+   {
+    "card": {
+     "nr": 154,
+     "title": "Druckgebilde in der Wetterkarte",
+     "fig": "drucksysteme",
+     "points": [
+      "Hoch (high): hoher Druck ringsum abnehmend; Luft sinkt, meist ruhiges Wetter.",
+      "Tief (low): Luft steigt, Wolken und Niederschlag.",
+      "Rücken (ridge): länglicher Ausläufer hohen Drucks.",
+      "Trog (trough): länglicher Ausläufer tiefen Drucks, oft mit Wetter.",
+      "Sattel (col): Bereich zwischen zwei Hochs und zwei Tiefs mit schwachem Wind."
+     ],
+     "text": "Neben Hoch und Tief zeigt die Karte Ausläufer. Im Rücken ist das Wetter meist freundlich, im Trog unbeständig. Im Sattel ist der Wind schwach, im Sommer drohen Gewitter und im Winter Nebel."
+    }
+   },
+   {
+    "quiz": "S-w1-3"
+   },
+   {
+    "quiz": "S-w1-4"
+   }
+  ]
+ },
+ {
   "id": "poh1",
   "s": "082",
   "title": "Auftrieb am Rotor",
@@ -2157,6 +2207,34 @@
   ]
  },
  {
+  "id": "s1",
+  "s": "021",
+  "title": "Vibrationen",
+  "intro": "Was das Schütteln verrät.",
+  "steps": [
+   {
+    "card": {
+     "nr": 155,
+     "title": "Vibrationen erkennen",
+     "fig": "vibrationen",
+     "points": [
+      "Niederfrequent: meist Hauptrotor (Spurlauf/tracking, Auswuchten/balance).",
+      "Mittelfrequent: Rotor oder lose Bauteile an der Zelle.",
+      "Hochfrequent: Heckrotor, Antriebswellen, Triebwerk oder Gebläse.",
+      "Neue oder zunehmende Vibration ist ein Warnzeichen: landen und prüfen lassen."
+     ],
+     "text": "Ein Hubschrauber vibriert immer etwas. Wichtig ist, dass du das normale Gefühl kennst und Veränderungen ernst nimmst."
+    }
+   },
+   {
+    "quiz": "S-s1-1"
+   },
+   {
+    "quiz": "S-s1-2"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",
@@ -2255,6 +2333,56 @@
    },
    {
     "quiz": "P-k6-1"
+   }
+  ]
+ },
+ {
+  "id": "i1",
+  "s": "022",
+  "title": "Triebwerksanzeigen und Warnungen",
+  "intro": "Was Zeiger und Lampen melden.",
+  "steps": [
+   {
+    "card": {
+     "nr": 156,
+     "title": "Triebwerks- und Rotorinstrumente",
+     "fig": "triebwerkinstr",
+     "points": [
+      "Doppeldrehzahlmesser: Triebwerksabtrieb (N2) und Rotor (NR) auf einem Instrument.",
+      "Torque: an das Getriebe abgegebenes Drehmoment.",
+      "N1: Drehzahl des Gaserzeugers; TOT: Turbinentemperatur.",
+      "Öldruck und Öltemperatur für Triebwerk und Getriebe.",
+      "Kolbentriebwerk: Ladedruck (MAP), Zylinderkopf- und Vergasertemperatur."
+     ],
+     "text": "Diese Anzeigen sagen dir, wie viel Leistung du nutzt und wie nah du an den Grenzen bist. Bei der Autorotation siehst du, wie sich die Zeiger für Triebwerk und Rotor trennen."
+    }
+   },
+   {
+    "quiz": "S-i1-1"
+   },
+   {
+    "quiz": "S-i1-2"
+   },
+   {
+    "card": {
+     "nr": 157,
+     "title": "Warnsysteme",
+     "fig": "warnungen",
+     "points": [
+      "Rot: Warnung, sofort handeln. Gelb (amber): Vorsicht, bald handeln.",
+      "Typische Warnungen: niedrige Rotordrehzahl (Licht und Horn), Triebwerksausfall, Feuer, Öldruck, Chip-Detektor, wenig Kraftstoff.",
+      "Master warning/caution lenkt auf die Einzelanzeige.",
+      "Radarhöhenmesser misst die Höhe über Grund; Kollisionswarner und Geländewarnung ergänzen den Ausblick.",
+      "Vor dem Flug Lampentest."
+     ],
+     "text": "Du musst wissen, welche Meldung sofortiges Handeln verlangt. Die Bedeutung jeder Lampe steht im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "S-i1-3"
+   },
+   {
+    "quiz": "S-i1-4"
    }
   ]
  },
@@ -2521,6 +2649,35 @@
   ]
  },
  {
+  "id": "l1",
+  "s": "034",
+  "title": "Leistungsdiagramme",
+  "intro": "Vom Flughandbuch zur Höchstmasse.",
+  "steps": [
+   {
+    "card": {
+     "nr": 158,
+     "title": "Leistungsdiagramm lesen",
+     "fig": "leistungsdiagramm",
+     "points": [
+      "Eingangsgrößen: Druckhöhe, Außentemperatur (OAT), Masse, bei manchen Diagrammen Wind.",
+      "Schwebeflug IGE (im Bodeneffekt) und OGE (außerhalb) haben eigene Diagramme.",
+      "OGE-Höchstmasse ist meist kleiner als die IGE-Höchstmasse.",
+      "Bedingungen im Diagrammkopf beachten (z. B. Kufenhöhe, Enteisung, Drehzahl).",
+      "Nicht über das Diagramm hinaus extrapolieren."
+     ],
+     "text": "Du gehst mit der Druckhöhe ins Diagramm, triffst die Temperaturkurve und liest die höchste Masse ab. Vergleiche sie immer mit deiner geplanten Masse."
+    }
+   },
+   {
+    "quiz": "S-l1-1"
+   },
+   {
+    "quiz": "S-l1-2"
+   }
+  ]
+ },
+ {
   "id": "k10",
   "s": "040",
   "title": "Physiologie",
@@ -2641,6 +2798,55 @@
   ]
  },
  {
+  "id": "p1",
+  "s": "040",
+  "title": "Gedächtnis und Fitness",
+  "intro": "Wie der Kopf arbeitet und was ihn bremst.",
+  "steps": [
+   {
+    "card": {
+     "nr": 159,
+     "title": "Informationsverarbeitung und Gedächtnis",
+     "fig": "gedaechtnis",
+     "points": [
+      "Sensorischer Speicher hält Eindrücke nur sehr kurz.",
+      "Arbeitsgedächtnis: wenige Einheiten, ohne Wiederholen rund 20 Sekunden.",
+      "Langzeitgedächtnis: Wissen, Erlebnisse und motorische Fertigkeiten.",
+      "Aufmerksamkeit ist begrenzt; Wahrnehmung wird von Erwartungen beeinflusst."
+     ],
+     "text": "Du hörst eine Freigabe und hast sie nach wenigen Sekunden schon halb vergessen. Darum schreibst du mit und liest zurück."
+    }
+   },
+   {
+    "quiz": "S-p1-1"
+   },
+   {
+    "quiz": "S-p1-2"
+   },
+   {
+    "card": {
+     "nr": 160,
+     "title": "Alkohol, Medikamente und Schlaf",
+     "fig": "gifte",
+     "points": [
+      "Alkohol: Niemand fliegt unter Einfluss. Gewerblich gilt: 8 Stunden vor Dienstantritt keiner und höchstens 0,2 ‰ bzw. der strengere nationale Wert.",
+      "Restalkohol und Kater beeinträchtigen auch danach.",
+      "Medikamente, auch rezeptfreie, vorher mit dem Fliegerarzt (AME) klären.",
+      "Schlafmangel summiert sich und wird selbst unterschätzt.",
+      "Leistungstief in den frühen Morgenstunden."
+     ],
+     "text": "Die Grenzwerte sind das Minimum, nicht das Ziel. Wenn du dich nicht fit fühlst, fliegst du nicht."
+    }
+   },
+   {
+    "quiz": "S-p1-3"
+   },
+   {
+    "quiz": "S-p1-4"
+   }
+  ]
+ },
+ {
   "id": "k12",
   "s": "061",
   "title": "Grundlagen",
@@ -2712,6 +2918,55 @@
    },
    {
     "quiz": "P-k12-2"
+   }
+  ]
+ },
+ {
+  "id": "v1",
+  "s": "061",
+  "title": "Karten, Koordinaten und Zeit",
+  "intro": "Projektionen, Breite, Länge und UTC.",
+  "steps": [
+   {
+    "card": {
+     "nr": 161,
+     "title": "Luftfahrtkarten",
+     "fig": "karten",
+     "points": [
+      "Winkeltreu (conformal): Winkel auf der Karte stimmen mit der Natur überein.",
+      "Lambert-Kegelprojektion: Maßstab nahezu konstant, Gerade nähert den Großkreis; Grundlage der ICAO-Karte 1:500 000.",
+      "Mercator: Kursgleiche ist eine Gerade, der Maßstab wächst mit der Breite.",
+      "1:500 000: 1 cm entspricht 5 km."
+     ],
+     "text": "Keine Karte bildet die Kugel ganz ohne Verzerrung ab. Für die Sichtnavigation nutzt du die winkeltreue Lambert-Karte."
+    }
+   },
+   {
+    "quiz": "S-v1-1"
+   },
+   {
+    "quiz": "S-v1-2"
+   },
+   {
+    "card": {
+     "nr": 162,
+     "title": "Koordinaten und Zeit",
+     "fig": "zeit",
+     "points": [
+      "Breite (latitude) 0 bis 90° Nord/Süd ab dem Äquator; 1 Breitenminute = 1 NM.",
+      "Länge (longitude) 0 bis 180° Ost/West ab Greenwich.",
+      "15° Länge entsprechen 1 Stunde, 1° sind 4 Minuten.",
+      "Österreich: UTC + 1 h, in der Sommerzeit UTC + 2 h.",
+      "Flugplan, Wetter und Funk verwenden UTC."
+     ],
+     "text": "Jeder Ort ist durch Breite und Länge bestimmt. Weil sich die Erde in 24 Stunden einmal dreht, hängt die Ortszeit an der Länge. In der Luftfahrt rechnest du immer in UTC."
+    }
+   },
+   {
+    "quiz": "S-v1-3"
+   },
+   {
+    "quiz": "S-v1-4"
    }
   ]
  },
@@ -2960,6 +3215,97 @@
   ]
  },
  {
+  "id": "n3",
+  "s": "070",
+  "title": "Betrieb, Lärm und Außenlandung",
+  "intro": "Regeln und Verfahren für den Alltag.",
+  "steps": [
+   {
+    "card": {
+     "nr": 163,
+     "title": "Regeln für den Flugbetrieb",
+     "fig": "annex6",
+     "points": [
+      "ICAO Annex 6 Teil III regelt international den Hubschrauberbetrieb.",
+      "In der EU gilt VO (EU) 965/2012: Part-CAT (gewerblich), Part-NCO (nicht gewerblich, nicht komplex), Part-SPO (Spezialbetrieb).",
+      "Der PIC ist für Vorbereitung und Durchführung verantwortlich.",
+      "Vor jedem Flug: Lufttüchtigkeit, Dokumente, Ausrüstung, Wetter, Kraftstoff und Beladung prüfen."
+     ],
+     "text": "Welche Regeln gelten, hängt von der Art des Betriebs ab. Als Privatpilot fliegst du in der Regel nach Part-NCO."
+    }
+   },
+   {
+    "quiz": "S-n3-1"
+   },
+   {
+    "quiz": "S-n3-2"
+   },
+   {
+    "card": {
+     "nr": 164,
+     "title": "Lärmarm fliegen",
+     "fig": "laerm",
+     "points": [
+      "Höhe ist der beste Lärmschutz; Wohn- und Schutzgebiete möglichst umfliegen.",
+      "Steile An- und Abflüge im Rahmen des H/V-Diagramms.",
+      "Blade-Vortex-Interaction (Blattschlagen) entsteht oft im flachen Sinkflug und in Kurven: Sinkrate und Fahrt anpassen.",
+      "Sanfte Steuereingaben, wenig Schräglage.",
+      "Veröffentlichte Verfahren des Platzes befolgen."
+     ],
+     "text": "Gute Nachbarschaft sichert dem Hubschrauber die Landeplätze. Plane Route und Höhe so, dass möglichst wenige Menschen dich hören."
+    }
+   },
+   {
+    "quiz": "S-n3-3"
+   },
+   {
+    "quiz": "S-n3-4"
+   },
+   {
+    "card": {
+     "nr": 165,
+     "title": "Windscherung und Microburst",
+     "fig": "windscherung",
+     "points": [
+      "Windscherung: plötzliche Änderung von Windrichtung oder -stärke auf kurzer Strecke.",
+      "Ursachen: Gewitter, Fronten, Inversionen, Gelände.",
+      "Microburst: starker Fallwind unter einer Wolke; erst Gegenwind, dann Abwind, dann Rückenwind.",
+      "Typisch 1 bis 2 Meilen Durchmesser, 5 bis 15 Minuten, Abwinde bis 6000 ft/min.",
+      "Vermeiden: warten oder ausweichen; im Anflug rechtzeitig abbrechen."
+     ],
+     "text": "Der Gegenwind am Anfang täuscht gute Leistung vor. Danach fehlen Fahrt und Auftrieb gleichzeitig."
+    }
+   },
+   {
+    "quiz": "S-n3-5"
+   },
+   {
+    "quiz": "S-n3-6"
+   },
+   {
+    "card": {
+     "nr": 166,
+     "title": "Außenlandung: Platz erkunden",
+     "fig": "landung",
+     "points": [
+      "Hohe Erkundung: Wind, Größe, Hindernisse, Lage, An- und Abflug.",
+      "Niedrige Erkundung: Oberfläche, Neigung, Leitungen, Fremdkörper.",
+      "Anflug möglichst gegen den Wind mit Durchstartmöglichkeit.",
+      "Vor dem Aufsetzen Leistungsreserve prüfen; bei Staub oder Schnee Verfahren gegen Brownout/Whiteout.",
+      "Bei Notlage oder vorsorglich: lieber früh landen als weiterfliegen."
+     ],
+     "text": "Ein Hubschrauber kann fast überall landen, aber nicht überall sicher. Erst schauen, dann sinken."
+    }
+   },
+   {
+    "quiz": "S-n3-7"
+   },
+   {
+    "quiz": "S-n3-8"
+   }
+  ]
+ },
+ {
   "id": "k15",
   "s": "090",
   "title": "Sprechfunk",
@@ -2991,6 +3337,35 @@
    },
    {
     "quiz": "090-87"
+   }
+  ]
+ },
+ {
+  "id": "c1",
+  "s": "090",
+  "title": "Funkausfall",
+  "intro": "Was tun, wenn niemand mehr antwortet.",
+  "steps": [
+   {
+    "card": {
+     "nr": 167,
+     "title": "Funkausfall im Sichtflug",
+     "fig": "funkausfall",
+     "points": [
+      "Zuerst prüfen: Lautstärke, Frequenz, Headset, Stecker, Sicherung; vorige Frequenz oder andere Station versuchen.",
+      "Transponder auf 7600.",
+      "Meldungen blind senden („transmitting blind“).",
+      "In Sichtwetterbedingungen bleiben, am nächsten geeigneten Platz landen und die Ankunft rasch melden.",
+      "Am Flugplatz auf Lichtsignale und andere Luftfahrzeuge achten; Verfahren der AIP gelten."
+     ],
+     "text": "Ein Funkausfall ist beherrschbar, wenn du die Reihenfolge kennst. Flieg weiter sauber, sende deine Absichten blind und lande, sobald es geeignet ist."
+    }
+   },
+   {
+    "quiz": "S-c1-1"
+   },
+   {
+    "quiz": "S-c1-2"
    }
   ]
  },
@@ -3085,6 +3460,97 @@
    },
    {
     "quiz": "QG-9"
+   }
+  ]
+ },
+ {
+  "id": "f1",
+  "s": "062",
+  "title": "Wellen, Radar und Funknavigation",
+  "intro": "Wie Funk sich ausbreitet und was die Geräte messen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 168,
+     "title": "Wellenausbreitung und VHF",
+     "fig": "wellen",
+     "points": [
+      "Bodenwelle: folgt der Erdkrümmung, wichtig bei LF und MF.",
+      "Raumwelle: wird an der Ionosphäre zurückgeworfen (HF, nachts auch MF).",
+      "VHF breitet sich quasioptisch aus: Reichweite hängt von den Höhen ab, Hindernisse schatten ab.",
+      "Faustformel: Reichweite in NM ≈ 1,23 × (√Höhe Sender + √Höhe Empfänger), Höhen in ft.",
+      "Flugfunk VHF: 118 bis 137 MHz; Notfrequenz 121,500 MHz."
+     ],
+     "text": "Je höher die Frequenz, desto mehr verhält sich die Welle wie Licht. Deshalb brauchst du beim Sprechfunk und beim VOR Sichtverbindung."
+    }
+   },
+   {
+    "quiz": "S-f1-1"
+   },
+   {
+    "quiz": "S-f1-2"
+   },
+   {
+    "card": {
+     "nr": 169,
+     "title": "Radar und Transponder",
+     "fig": "radar",
+     "points": [
+      "Primärradar: wertet das Echo aus, braucht nichts an Bord.",
+      "Sekundärradar (SSR): Bodenstation fragt auf 1030 MHz, Transponder antwortet auf 1090 MHz.",
+      "Mode A: vierstelliger Code; Mode C: zusätzlich Druckhöhe; Mode S: eindeutige Adresse und gezielte Abfrage.",
+      "Besondere Codes: 7700 Notfall, 7600 Funkausfall, 7500 Entführung; VFR ohne Zuweisung meist 7000."
+     ],
+     "text": "Mit dem Transponder wirst du für die Flugsicherung zum beschrifteten Punkt mit Höhe. Schalte ihn nach Vorgabe ein und stelle nur den zugewiesenen Code ein."
+    }
+   },
+   {
+    "quiz": "S-f1-3"
+   },
+   {
+    "quiz": "S-f1-4"
+   },
+   {
+    "card": {
+     "nr": 170,
+     "title": "VOR und DME",
+     "fig": "vorgeraet",
+     "points": [
+      "VOR (108,00 bis 117,95 MHz) liefert 360 Radiale, missweisend von der Station weg.",
+      "Vor Gebrauch die Morsekennung prüfen.",
+      "CDI: Zeigerablage zum gewählten Kurs; Vollausschlag 10° oder mehr.",
+      "TO/FROM zeigt, ob der gewählte Kurs zur Station oder von ihr wegführt.",
+      "DME misst die Schrägentfernung (UHF); direkt über der Station zeigt es die Höhe über ihr."
+     ],
+     "text": "Du wählst am Kursrad das Radial oder den Kurs, die Nadel zeigt, auf welcher Seite er liegt. Die Anzeige hängt nur vom Standort ab, nicht vom Steuerkurs."
+    }
+   },
+   {
+    "quiz": "S-f1-5"
+   },
+   {
+    "quiz": "S-f1-6"
+   },
+   {
+    "card": {
+     "nr": 171,
+     "title": "Satellitennavigation (GNSS)",
+     "fig": "gnss",
+     "points": [
+      "Systeme: GPS, GLONASS, Galileo, BeiDou.",
+      "Die Position folgt aus den Signallaufzeiten; für 3D-Position und Zeit braucht es 4 Satelliten.",
+      "RAIM prüft die Integrität: ab 5 Satelliten Fehler erkennen, ab 6 fehlerhaften ausschließen.",
+      "Störungen: Abschattung, Jamming, Spoofing, veraltete Datenbank, Bedienfehler.",
+      "Bei VFR ergänzt GNSS die Sichtnavigation, es ersetzt sie nicht."
+     ],
+     "text": "GNSS ist sehr genau, fällt aber manchmal aus oder zeigt Falsches. Führe deshalb immer Karte und Koppelnavigation mit."
+    }
+   },
+   {
+    "quiz": "S-f1-7"
+   },
+   {
+    "quiz": "S-f1-8"
    }
   ]
  }

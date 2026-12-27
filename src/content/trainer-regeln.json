@@ -158,7 +158,7 @@
  ],
  "radionav": [
   {
-   "nr": 153,
+   "nr": 172,
    "title": "VOR und Radiale",
    "fig": "funknav-vor",
    "points": [
@@ -170,7 +170,7 @@
    "tip": "Dein Steuerkurs ändert am Radial nichts, nur dein Standort."
   },
   {
-   "nr": 154,
+   "nr": 173,
    "title": "CDI, OBS und TO/FROM",
    "fig": "funknav-cdi",
    "points": [
@@ -182,7 +182,7 @@
    "tip": "Standort bestimmen: OBS drehen, bis die Nadel mittig ist und FROM erscheint. Die Zahl am OBS ist dein Radial."
   },
   {
-   "nr": 155,
+   "nr": 174,
    "title": "NDB, ADF und RMI",
    "fig": "funknav-adf",
    "points": [
@@ -195,7 +195,7 @@
    "tip": "Homing (Nadel immer auf 0 halten) ergibt bei Seitenwind eine gekrümmte Bahn. Besser mit Vorhaltewinkel einen festen Peilstrahl halten."
   },
   {
-   "nr": 156,
+   "nr": 175,
    "title": "Radial anschneiden",
    "fig": "funknav-anschneiden",
    "points": [

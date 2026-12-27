@@ -611,6 +611,10 @@
    "title": "EASA Air Ops, SPA.HOFO",
    "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?page=51"
   },
+  "phak12": {
+   "title": "FAA Pilot’s Handbook of Aeronautical Knowledge, Kap. 12",
+   "url": "https://www.faa.gov/sites/faa.gov/files/14_phak_ch12.pdf"
+  },
   "aimnav": {
    "title": "FAA AIM, Kap. 1-1 (Navigationshilfen)",
    "url": "https://www.faa.gov/air_traffic/publications/atpubs/AIM_html/chap1_section_1.html"
@@ -3442,6 +3446,86 @@
   "S-n2-4": {
    "h": "55697451",
    "src": "spahofo",
+   "date": "2026-12-27"
+  },
+  "kap:w1:Niederschlagsarten": {
+   "h": "3afaf7e1",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "txt:w1:Niederschlagsarten": {
+   "h": "bb989e7d",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "S-w1-1": {
+   "h": "39431438",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "S-w1-2": {
+   "h": "fc7697ea",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "kap:w1:Druckgebilde in der Wetterkarte": {
+   "h": "70cb908d",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "txt:w1:Druckgebilde in der Wetterkarte": {
+   "h": "11a651ee",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "S-w1-3": {
+   "h": "acc8f89b",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "S-w1-4": {
+   "h": "b2e2fee7",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "kap:n3:Windscherung und Microburst": {
+   "h": "3288f7d5",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "txt:n3:Windscherung und Microburst": {
+   "h": "65154e62",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "S-n3-5": {
+   "h": "d6a3205e",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "S-n3-6": {
+   "h": "336036fb",
+   "src": "phak12",
+   "date": "2026-12-27"
+  },
+  "kap:l1:Leistungsdiagramm lesen": {
+   "h": "c02365e5",
+   "src": "hfh07",
+   "date": "2026-12-27"
+  },
+  "txt:l1:Leistungsdiagramm lesen": {
+   "h": "8f536e59",
+   "src": "hfh07",
+   "date": "2026-12-27"
+  },
+  "S-l1-1": {
+   "h": "6473885f",
+   "src": "hfh07",
+   "date": "2026-12-27"
+  },
+  "S-l1-2": {
+   "h": "7bd8402a",
+   "src": "hfh07",
    "date": "2026-12-27"
   },
   "regeln:radionav:VOR und Radiale": {
