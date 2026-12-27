@@ -4290,5 +4290,257 @@
    "Keine Pedale nötig"
   ],
   "e": "Ummantelt."
+ },
+ {
+  "nr": 393,
+  "id": "S-h8-1",
+  "s": "021",
+  "t": "Auslegung und Redundanz",
+  "q": "Was bedeutet fail-safe?",
+  "a": [
+   "Ein Ausfall wird durch andere Lastpfade aufgefangen",
+   "Das Teil kann nie ausfallen",
+   "Das Teil wird nach Lust getauscht",
+   "Das System schaltet immer ab"
+  ],
+  "e": "Multiple load paths."
+ },
+ {
+  "nr": 394,
+  "id": "S-h8-2",
+  "s": "021",
+  "t": "Auslegung und Redundanz",
+  "q": "Nach welcher Vorschrift werden kleine Hubschrauber in der EU zugelassen?",
+  "a": [
+   "CS-27",
+   "CS-23",
+   "CS-25",
+   "CS-29"
+  ],
+  "e": "Small rotorcraft."
+ },
+ {
+  "nr": 395,
+  "id": "S-h8-3",
+  "s": "021",
+  "t": "Wartungsprinzipien",
+  "q": "Was ist hard-time maintenance?",
+  "a": [
+   "Tausch nach festen Fristen",
+   "Tausch erst beim Bruch",
+   "Arbeit nur im Winter",
+   "Prüfung durch Hören"
+  ],
+  "e": "Stunden, Zyklen, Jahre."
+ },
+ {
+  "nr": 396,
+  "id": "S-h8-4",
+  "s": "021",
+  "t": "Wartungsprinzipien",
+  "q": "Wo dokumentierst du einen Mangel?",
+  "a": [
+   "Im technischen Bordbuch",
+   "Im Flugplan",
+   "Auf der Karte",
+   "Im Funkspruch allein"
+  ],
+  "e": "Tech log."
+ },
+ {
+  "nr": 397,
+  "id": "S-h8-5",
+  "s": "021",
+  "t": "Verbindungen und Werkstoffschäden",
+  "q": "Was zeigt eine verschobene Sicherungsmarke an?",
+  "a": [
+   "Eine Schraube oder Mutter hat sich verdreht",
+   "Frisch lackiert",
+   "Normale Alterung",
+   "Korrekte Spannung"
+  ],
+  "e": "Torque stripe."
+ },
+ {
+  "nr": 398,
+  "id": "S-h8-6",
+  "s": "021",
+  "t": "Verbindungen und Werkstoffschäden",
+  "q": "Wo ist Korrosion besonders wahrscheinlich?",
+  "a": [
+   "In salzhaltiger Meeresluft",
+   "In trockener Höhenluft",
+   "Im Hangar mit niedriger Feuchte",
+   "Nur am Funkgerät"
+  ],
+  "e": "Salz und Feuchte."
+ },
+ {
+  "nr": 399,
+  "id": "S-h8-7",
+  "s": "021",
+  "t": "Fahrwerk und Schwimmer",
+  "q": "Was bedeutet VLO?",
+  "a": [
+   "Höchstfahrt zum Ein- und Ausfahren",
+   "Höchstfahrt mit offenen Türen",
+   "Geschwindigkeit des besten Steigens",
+   "Mindestfahrt"
+  ],
+  "e": "Landing gear operating."
+ },
+ {
+  "nr": 400,
+  "id": "S-h8-8",
+  "s": "021",
+  "t": "Fahrwerk und Schwimmer",
+  "q": "Wie rollt ein Kufenhubschrauber zum Abstellplatz?",
+  "a": [
+   "Schwebend (hover taxi)",
+   "Auf den Kufen mit Triebwerksschub",
+   "Mit Radbremse",
+   "Gar nicht möglich"
+  ],
+  "e": "Keine Räder."
+ },
+ {
+  "nr": 401,
+  "id": "S-h8-9",
+  "s": "021",
+  "t": "Räder, Bremsen und Bugrad",
+  "q": "Wozu dient die Schmelzsicherung im Rad?",
+  "a": [
+   "Sie lässt bei Überhitzung Luft ab, bevor der Reifen platzt",
+   "Sie schützt die Batterie",
+   "Sie verriegelt das Fahrwerk",
+   "Sie misst den Verschleiß"
+  ],
+  "e": "Fusible plug."
+ },
+ {
+  "nr": 402,
+  "id": "S-h8-10",
+  "s": "021",
+  "t": "Räder, Bremsen und Bugrad",
+  "q": "Was ist Shimmy?",
+  "a": [
+   "Flatterschwingung eines Rads",
+   "Ein Bremsentyp",
+   "Eine Reifenfarbe",
+   "Der Lenkeinschlag"
+  ],
+  "e": "Vor allem am Bugrad."
+ },
+ {
+  "nr": 403,
+  "id": "S-h8-11",
+  "s": "021",
+  "t": "Steuerorgane und Trimmung",
+  "q": "Was verändert das Kollektiv?",
+  "a": [
+   "Den Anstellwinkel aller Blätter gleichzeitig",
+   "Nur ein Blatt je Umlauf",
+   "Den Heckrotorschub allein",
+   "Die Funkfrequenz"
+  ],
+  "e": "Kollektiv."
+ },
+ {
+  "nr": 404,
+  "id": "S-h8-12",
+  "s": "021",
+  "t": "Steuerorgane und Trimmung",
+  "q": "Wozu dient der Force Trim?",
+  "a": [
+   "Er hält den Steuerknüppel in der gewählten Lage",
+   "Er trimmt das Gewicht",
+   "Er regelt das Gemisch",
+   "Er bremst den Rotor"
+  ],
+  "e": "Entlastet die Hand."
+ },
+ {
+  "nr": 405,
+  "id": "S-h8-13",
+  "s": "021",
+  "t": "Taumelscheibe und Phasenverschiebung",
+  "q": "Um wie viel folgt die Schlagbewegung der Anregung etwa?",
+  "a": [
+   "90°",
+   "0°",
+   "180°",
+   "270°"
+  ],
+  "e": "Resonanzsystem."
+ },
+ {
+  "nr": 406,
+  "id": "S-h8-14",
+  "s": "021",
+  "t": "Taumelscheibe und Phasenverschiebung",
+  "q": "Was gleicht die Phasenverschiebung aus?",
+  "a": [
+   "Der Vorsteuerwinkel",
+   "Der Freilauf",
+   "Die Rotorbremse",
+   "Der Coning-Winkel"
+  ],
+  "e": "Advance angle."
+ },
+ {
+  "nr": 407,
+  "id": "S-h8-15",
+  "s": "021",
+  "t": "Rotorbremse und Heckantrieb",
+  "q": "Wozu dient die Rotorbremse?",
+  "a": [
+   "Den Rotor nach dem Abstellen rasch zu stoppen",
+   "Die Fahrt im Flug zu verringern",
+   "Den Heckrotor zu enteisen",
+   "Die Autorotation einzuleiten"
+  ],
+  "e": "Am Boden."
+ },
+ {
+  "nr": 408,
+  "id": "S-h8-16",
+  "s": "021",
+  "t": "Rotorbremse und Heckantrieb",
+  "q": "Wie verhält sich bei gleicher Leistung das Drehmoment zur Drehzahl der Welle?",
+  "a": [
+   "Höhere Drehzahl, weniger Drehmoment",
+   "Höhere Drehzahl, mehr Drehmoment",
+   "Unabhängig",
+   "Immer gleich"
+  ],
+  "e": "P = M × ω."
+ },
+ {
+  "nr": 409,
+  "id": "S-h8-17",
+  "s": "021",
+  "t": "Feuerwarnung und Löschen",
+  "q": "Warum werden oft zwei Melderschleifen verwendet?",
+  "a": [
+   "Um Fehlalarme zu vermeiden und Redundanz zu haben",
+   "Um doppelt so viel zu löschen",
+   "Um Strom zu sparen",
+   "Um die Kabine zu heizen"
+  ],
+  "e": "Double loop."
+ },
+ {
+  "nr": 410,
+  "id": "S-h8-18",
+  "s": "021",
+  "t": "Feuerwarnung und Löschen",
+  "q": "Was tust du vor dem Flug mit der Feuerwarnanlage?",
+  "a": [
+   "Testen",
+   "Deaktivieren",
+   "Überbrücken",
+   "Nichts"
+  ],
+  "e": "Lampen- und Schleifentest."
  }
 ]

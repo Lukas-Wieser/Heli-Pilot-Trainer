@@ -301,4 +301,4 @@ const brand = (
   </Bild>
 )
 
-export const systemBilder: Record<string, ReactNode> = { zelle, antrieb, freilauf, gegendreh, hydraulik, elektrik, kraftstoffsys, freiturbine, sas, limits, vorbereitung, reserven, flugplan, pnr, navlog, heckausfall, drehzahl, hems, offshore, aussenlast, brand }
+export const systemBilder: Record<string, ReactNode> = { zelle, antrieb, freilauf, gegendreh, hydraulik, elektrik, kraftstoffsys, freiturbine, sas, limits, vorbereitung, reserven, flugplan2: flugplan, pnr, navlog, heckausfall, drehzahl, hems, offshore, aussenlast, brand }

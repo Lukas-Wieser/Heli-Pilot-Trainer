@@ -3053,6 +3053,207 @@
   ]
  },
  {
+  "id": "h8",
+  "s": "021",
+  "title": "Zelle, Fahrwerk und Steuerung",
+  "intro": "Konstruktion, Wartung, Fahrwerk, Steuerorgane und Brandschutz.",
+  "steps": [
+   {
+    "card": {
+     "nr": 212,
+     "title": "Auslegung und Redundanz",
+     "fig": "konstruktion",
+     "points": [
+      "Safe life: Bauteil hat eine feste Lebensdauer und wird dann ersetzt.",
+      "Fail-safe: mehrere Lastpfade; der Ausfall eines Elements bleibt tragbar.",
+      "Damage tolerant: Schäden werden durch Inspektionen rechtzeitig erkannt.",
+      "Zulassung in der EU: CS-27 (kleine) und CS-29 (große Hubschrauber).",
+      "Redundanz: wichtige Systeme doppelt oder dreifach."
+     ],
+     "text": "Am Hubschrauber sind viele dynamische Teile safe life, weil ein Versagen kaum zu überbrücken wäre."
+    }
+   },
+   {
+    "quiz": "S-h8-1"
+   },
+   {
+    "quiz": "S-h8-2"
+   },
+   {
+    "card": {
+     "nr": 213,
+     "title": "Wartungsprinzipien",
+     "fig": "wartung",
+     "points": [
+      "Hard time: Tausch oder Überholung nach Stunden, Zyklen oder Kalenderzeit.",
+      "On condition: Zustand wird regelmäßig geprüft.",
+      "Condition monitoring: laufende Auswertung, z. B. Trends und HUMS.",
+      "Mängel ins technische Bordbuch eintragen.",
+      "Vor dem Flug Fristen und Freigabe prüfen."
+     ],
+     "text": "Du bist nicht Mechaniker, aber du entscheidest, ob der Hubschrauber heute fliegt."
+    }
+   },
+   {
+    "quiz": "S-h8-3"
+   },
+   {
+    "quiz": "S-h8-4"
+   },
+   {
+    "card": {
+     "nr": 214,
+     "title": "Verbindungen und Werkstoffschäden",
+     "fig": "verbindungen",
+     "points": [
+      "Verbindungen: Nieten, Schrauben, Schweißen, Kleben.",
+      "Schrauben sind gesichert (Draht, Splint, selbstsichernde Mutter); Sicherungsmarken zeigen Verdrehen.",
+      "Dunkle Spuren an Nieten deuten auf Bewegung.",
+      "Korrosion: Ausblühungen, Verfärbungen; Meeresluft und Chemikalien beschleunigen sie.",
+      "Ermüdung: Risse durch wechselnde Last, ohne Vorwarnung durch Verformung."
+     ],
+     "text": "Ein kleiner Riss oder eine verdrehte Marke ist Grund genug, die Technik zu rufen."
+    }
+   },
+   {
+    "quiz": "S-h8-5"
+   },
+   {
+    "quiz": "S-h8-6"
+   },
+   {
+    "card": {
+     "nr": 215,
+     "title": "Fahrwerk und Schwimmer",
+     "fig": "fahrwerk2",
+     "points": [
+      "Kufen: leicht und einfach; Rollen nur im Schwebeflug.",
+      "Radfahrwerk: Federbeine (oleo), teils einziehbar; Fahrtgrenzen VLO und VLE.",
+      "Notausfahren: entriegeln, ausfahren (Schwerkraft oder Druckgas), verriegeln.",
+      "Schutz gegen unbeabsichtigtes Einfahren am Boden, Positionsanzeige.",
+      "Notschwimmer: Auslösung nach Verfahren, eigene Fahrtgrenzen.",
+      "Dynamisches Überrollen: seitliche Bewegung um eine hängende Kufe."
+     ],
+     "text": "Das Fahrwerk nimmt Landestöße auf. Nach harter Landung gehört es geprüft."
+    }
+   },
+   {
+    "quiz": "S-h8-7"
+   },
+   {
+    "quiz": "S-h8-8"
+   },
+   {
+    "card": {
+     "nr": 216,
+     "title": "Räder, Bremsen und Bugrad",
+     "fig": "bremsen",
+     "points": [
+      "Scheibenbremsen, hydraulisch oder elektrisch betätigt; Stahl oder Carbon.",
+      "Bremsspeicher und Parkbremse; Verschleißanzeiger.",
+      "Freidrehendes Bugrad: Lenken durch einseitiges Bremsen.",
+      "Zentrierung und Shimmy-Dämpfung am Bugrad.",
+      "Reifen: schlauchlos oder mit Schlauch, diagonal oder radial; Schmelzsicherung in der Felge.",
+      "Geschwindigkeitsgrenze der Reifen, Profil und Schäden vor dem Flug prüfen."
+     ],
+     "text": "Bei Radhubschraubern gehört der Blick auf Reifen und Bremsen zur Vorflugkontrolle."
+    }
+   },
+   {
+    "quiz": "S-h8-9"
+   },
+   {
+    "quiz": "S-h8-10"
+   },
+   {
+    "card": {
+     "nr": 217,
+     "title": "Steuerorgane und Trimmung",
+     "fig": "steuerorgane",
+     "points": [
+      "Kollektiv: alle Blattwinkel gleichzeitig.",
+      "Zyklik: Blattwinkel während des Umlaufs, neigt die Rotorscheibe.",
+      "Pedale: Heckrotorschub.",
+      "Gasgriff bzw. Regler hält die Drehzahl.",
+      "Force trim und Magnetbremse halten Steuerkräfte; bei Hydraulik ist künstliches Gefühl nötig.",
+      "Am Boden: Friktion und Sperren; Droop-Anschläge begrenzen das Schlagen."
+     ],
+     "text": "Hydraulik gibt keine Rückmeldung, deshalb erzeugen Federn ein künstliches Steuergefühl."
+    }
+   },
+   {
+    "quiz": "S-h8-11"
+   },
+   {
+    "quiz": "S-h8-12"
+   },
+   {
+    "card": {
+     "nr": 218,
+     "title": "Taumelscheibe und Phasenverschiebung",
+     "fig": "phasenlage",
+     "points": [
+      "Die Taumelscheibe überträgt Eingaben vom festen auf den drehenden Teil.",
+      "Alternative: Spider-System durch die Rotorwelle.",
+      "Phasenverschiebung (phase lag): Die größte Auslenkung folgt etwa 90° nach der größten Verstellung.",
+      "Der Vorsteuerwinkel (advance angle) gleicht das aus.",
+      "Steuerwege: Stangen, Seile, Umlenkhebel; Anschläge begrenzen."
+     ],
+     "text": "Deshalb wird jedes Blatt früher verstellt, als die Wirkung gebraucht wird."
+    }
+   },
+   {
+    "quiz": "S-h8-13"
+   },
+   {
+    "quiz": "S-h8-14"
+   },
+   {
+    "card": {
+     "nr": 219,
+     "title": "Rotorbremse und Heckantrieb",
+     "fig": "rotorbremse",
+     "points": [
+      "Rotorbremse: Scheibenbremse, hydraulisch oder über Seilzug.",
+      "Betätigen nur unter der erlaubten Drehzahl und mit abgestelltem bzw. leerlaufendem Triebwerk laut Flughandbuch.",
+      "Heckantrieb: Welle mit Lagern und flexiblen Kupplungen, ggf. Zwischengetriebe, Heckgetriebe.",
+      "Heckgetriebe ändert Richtung und Drehzahl; eigene Schmierung mit Chip-Detektor.",
+      "Passive Schwingungsdämpfung über die Getriebeaufhängung."
+     ],
+     "text": "Die Heckrotorwelle dreht schnell: hohe Drehzahl erlaubt eine leichte, dünne Welle."
+    }
+   },
+   {
+    "quiz": "S-h8-15"
+   },
+   {
+    "quiz": "S-h8-16"
+   },
+   {
+    "card": {
+     "nr": 220,
+     "title": "Feuerwarnung und Löschen",
+     "fig": "brandschutz2",
+     "points": [
+      "Melder: Bimetall-Schalter oder durchgehende Schleife (Widerstand, Kapazität); oft zwei Schleifen gegen Fehlalarm.",
+      "Warnung: Licht und Ton; Testfunktion vor dem Flug.",
+      "Triebwerksraum: eingebaute Löschflasche je nach Muster.",
+      "Rauchmelder: optisch oder Ionisation.",
+      "Ablauf nach Notverfahren: Kraftstoffzufuhr und Zapfluft schließen, rasch landen.",
+      "Frontscheibe: Scheibenwischer oder Regenschutz."
+     ],
+     "text": "Feuerwarnungen nimmt man ernst, auch wenn man nichts riecht."
+    }
+   },
+   {
+    "quiz": "S-h8-17"
+   },
+   {
+    "quiz": "S-h8-18"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",
@@ -3351,7 +3552,7 @@
     "card": {
      "nr": 144,
      "title": "Flugplan: Abgabe und Schließen",
-     "fig": "flugplan",
+     "fig": "flugplan2",
      "points": [
       "Pflicht unter anderem bei Flügen mit Flugverkehrskontrolldienst, über Staatsgrenzen (soweit nichts anderes gilt) und bei Nacht, wenn die Platzumgebung verlassen wird.",
       "Für internationale Flüge und Flüge mit Kontroll- oder Beratungsdienst: höchstens 120 h vor EOBT, mindestens 60 min vor Abflug, bei möglicher Verkehrsflussregelung mindestens 3 h.",
