@@ -6082,5 +6082,537 @@
    "24 Stunden"
   ],
   "e": "Anhang an den METAR."
+ },
+ {
+  "nr": 521,
+  "id": "S-i22a-1",
+  "s": "022",
+  "t": "Druck- und Temperatursensoren",
+  "q": "Welcher Temperaturfühler braucht keine externe Stromquelle zur Signalerzeugung?",
+  "a": [
+   "Thermoelement",
+   "Widerstandsthermometer",
+   "Thermistor",
+   "Halbleitersensor"
+  ],
+  "e": "Thermospannung."
+ },
+ {
+  "nr": 522,
+  "id": "S-i22a-2",
+  "s": "022",
+  "t": "Druck- und Temperatursensoren",
+  "q": "Ein Bourdonrohr unter Druck …",
+  "a": [
+   "streckt sich",
+   "zieht sich zusammen wie eine Feder ohne Zeiger",
+   "erzeugt Strom",
+   "dreht sich dauernd"
+  ],
+  "e": "Die Biegung öffnet sich."
+ },
+ {
+  "nr": 523,
+  "id": "S-i22a-3",
+  "s": "022",
+  "t": "Kraftstoffmenge und Durchfluss",
+  "q": "Vorteil der kapazitiven Tankanzeige?",
+  "a": [
+   "Kann die Kraftstoffmasse anzeigen",
+   "Braucht keinen Strom",
+   "Ist von der Kraftstoffart völlig unabhängig",
+   "Misst den Durchfluss"
+  ],
+  "e": "Über die Dielektrizität."
+ },
+ {
+  "nr": 524,
+  "id": "S-i22a-4",
+  "s": "022",
+  "t": "Kraftstoffmenge und Durchfluss",
+  "q": "Kraftstoffdurchfluss wird angegeben in …",
+  "a": [
+   "Masse oder Volumen je Zeit",
+   "Druck je Zeit",
+   "Volt",
+   "Kilonewton"
+  ],
+  "e": "z. B. kg/h."
+ },
+ {
+  "nr": 525,
+  "id": "S-i22a-5",
+  "s": "022",
+  "t": "Drehzahl- und Drehmomentmessung",
+  "q": "Leistung ergibt sich aus …",
+  "a": [
+   "Drehmoment mal Winkelgeschwindigkeit",
+   "Drehmoment durch Drehzahl",
+   "Drehzahl plus Druck",
+   "Masse mal Höhe"
+  ],
+  "e": "P = M·ω."
+ },
+ {
+  "nr": 526,
+  "id": "S-i22a-6",
+  "s": "022",
+  "t": "Drehzahl- und Drehmomentmessung",
+  "q": "Was zeigt die Doppelanzeige beim Hubschrauber?",
+  "a": [
+   "Rotordrehzahl und Triebwerksdrehzahl",
+   "Höhe und Fahrt",
+   "Öl- und Kraftstoffdruck",
+   "Kurs und Peilung"
+  ],
+  "e": "NR und N2."
+ },
+ {
+  "nr": 527,
+  "id": "S-i22a-7",
+  "s": "022",
+  "t": "Pitot-Statik und Lufttemperatur",
+  "q": "Welche Größen nutzt der Air Data Computer?",
+  "a": [
+   "Gesamtdruck, statischen Druck, Temperatur",
+   "Nur GPS-Höhe",
+   "Rotordrehzahl und Torque",
+   "Kompasskurs"
+  ],
+  "e": "Luftdaten."
+ },
+ {
+  "nr": 528,
+  "id": "S-i22a-8",
+  "s": "022",
+  "t": "Pitot-Statik und Lufttemperatur",
+  "q": "TAT ist im Flug …",
+  "a": [
+   "gleich oder höher als SAT",
+   "immer niedriger als SAT",
+   "gleich dem Taupunkt",
+   "unabhängig von der Geschwindigkeit"
+  ],
+  "e": "Stauerwärmung."
+ },
+ {
+  "nr": 529,
+  "id": "S-i22b-1",
+  "s": "022",
+  "t": "Höhenmesser im Detail",
+  "q": "Was zeigt der Höhenmesser mit 1013,25 hPa?",
+  "a": [
+   "Pressure Altitude",
+   "Density Altitude",
+   "Radarhöhe",
+   "Höhe über Grund"
+  ],
+  "e": "Druckhöhe."
+ },
+ {
+  "nr": 530,
+  "id": "S-i22b-2",
+  "s": "022",
+  "t": "Höhenmesser im Detail",
+  "q": "Bei sinkendem statischem Druck …",
+  "a": [
+   "dehnen sich die Dosen und die Anzeige steigt",
+   "schrumpfen die Dosen",
+   "bleibt alles gleich",
+   "fällt die Anzeige"
+  ],
+  "e": "Höhenzunahme."
+ },
+ {
+  "nr": 531,
+  "id": "S-i22b-3",
+  "s": "022",
+  "t": "Variometer (VSI / IVSI)",
+  "q": "Warum hinkt das einfache Variometer nach?",
+  "a": [
+   "Der Druckausgleich über die Düse braucht Zeit",
+   "Die Dose ist evakuiert",
+   "Es misst GPS",
+   "Es ist elektrisch gedämpft"
+  ],
+  "e": "Drossel."
+ },
+ {
+  "nr": 532,
+  "id": "S-i22b-4",
+  "s": "022",
+  "t": "Variometer (VSI / IVSI)",
+  "q": "Statikport verstopft: das Variometer zeigt …",
+  "a": [
+   "null",
+   "maximales Steigen",
+   "die Fahrt",
+   "die Höhe"
+  ],
+  "e": "Kein Druckunterschied."
+ },
+ {
+  "nr": 533,
+  "id": "S-i22b-5",
+  "s": "022",
+  "t": "Fahrtmesser und Geschwindigkeiten",
+  "q": "Reihenfolge der Korrekturen?",
+  "a": [
+   "IAS, CAS, EAS, TAS",
+   "TAS, IAS, CAS, EAS",
+   "IAS, TAS, CAS, EAS",
+   "CAS, IAS, TAS, EAS"
+  ],
+  "e": "ICE-T."
+ },
+ {
+  "nr": 534,
+  "id": "S-i22b-6",
+  "s": "022",
+  "t": "Fahrtmesser und Geschwindigkeiten",
+  "q": "Gleiche IAS in größerer Höhe bedeutet …",
+  "a": [
+   "höhere TAS",
+   "niedrigere TAS",
+   "gleiche TAS",
+   "keine TAS"
+  ],
+  "e": "Geringere Dichte."
+ },
+ {
+  "nr": 535,
+  "id": "S-i22c-1",
+  "s": "022",
+  "t": "Erdmagnetfeld, Deviation und Flux Valve",
+  "q": "Wo ist die Horizontalkomponente am schwächsten?",
+  "a": [
+   "Nahe den magnetischen Polen",
+   "Am magnetischen Äquator",
+   "In Mitteleuropa am stärksten von allen Orten",
+   "Überall gleich"
+  ],
+  "e": "Kompass dort unbrauchbar."
+ },
+ {
+  "nr": 536,
+  "id": "S-i22c-2",
+  "s": "022",
+  "t": "Erdmagnetfeld, Deviation und Flux Valve",
+  "q": "Vorteil des Flux Valve?",
+  "a": [
+   "Fern von Störfeldern einbaubar, liefert ein elektrisches Signal",
+   "Braucht keinen Strom",
+   "Misst die Höhe",
+   "Zeigt wahr Nord ohne Variation"
+  ],
+  "e": "Remote compass."
+ },
+ {
+  "nr": 537,
+  "id": "S-i22c-3",
+  "s": "022",
+  "t": "Kreiselgrundlagen",
+  "q": "Eine Kraft auf einen Kreisel wirkt …",
+  "a": [
+   "90° in Drehrichtung versetzt",
+   "am Angriffspunkt",
+   "180° versetzt",
+   "gar nicht"
+  ],
+  "e": "Präzession."
+ },
+ {
+  "nr": 538,
+  "id": "S-i22c-4",
+  "s": "022",
+  "t": "Kreiselgrundlagen",
+  "q": "Scheinbare Drift durch Erddrehung am Pol?",
+  "a": [
+   "15° je Stunde",
+   "0° je Stunde",
+   "4° je Stunde",
+   "360° je Stunde"
+  ],
+  "e": "15 × sin 90°."
+ },
+ {
+  "nr": 539,
+  "id": "S-i22c-5",
+  "s": "022",
+  "t": "Wendeanzeiger und Libelle",
+  "q": "Dauer eines Vollkreises in der Standardkurve?",
+  "a": [
+   "2 Minuten",
+   "1 Minute",
+   "4 Minuten",
+   "30 Sekunden"
+  ],
+  "e": "360 : 3."
+ },
+ {
+  "nr": 540,
+  "id": "S-i22c-6",
+  "s": "022",
+  "t": "Wendeanzeiger und Libelle",
+  "q": "Ungefähre Querneigung bei 90 kt TAS für 3°/s?",
+  "a": [
+   "16°",
+   "9°",
+   "30°",
+   "45°"
+  ],
+  "e": "90/10 + 7."
+ },
+ {
+  "nr": 541,
+  "id": "S-i22c-7",
+  "s": "022",
+  "t": "Horizont und Kurskreisel",
+  "q": "Wann gleicht man den Kurskreisel ab?",
+  "a": [
+   "Im unbeschleunigten Geradeausflug, etwa alle 10 bis 15 min",
+   "Nur am Boden vor dem ersten Flug im Monat",
+   "In der Kurve",
+   "Nie"
+  ],
+  "e": "Kompass ist dann ruhig."
+ },
+ {
+  "nr": 542,
+  "id": "S-i22c-8",
+  "s": "022",
+  "t": "Horizont und Kurskreisel",
+  "q": "Welche Achse hat der Kreisel im Horizont?",
+  "a": [
+   "Lotrecht",
+   "Waagrecht längs",
+   "Waagrecht quer",
+   "Keine"
+  ],
+  "e": "Erdbezogen."
+ },
+ {
+  "nr": 543,
+  "id": "S-i22c-9",
+  "s": "022",
+  "t": "AHRS und Trägheitssysteme",
+  "q": "Was ersetzt ein AHRS?",
+  "a": [
+   "Die klassischen Kreiselinstrumente für Lage und Kurs",
+   "Den Fahrtmesser",
+   "Den Transponder",
+   "Die Tankanzeige"
+  ],
+  "e": "Solid state."
+ },
+ {
+  "nr": 544,
+  "id": "S-i22c-10",
+  "s": "022",
+  "t": "AHRS und Trägheitssysteme",
+  "q": "Wie verhält sich der Positionsfehler eines INS ohne Stützung?",
+  "a": [
+   "Er wächst mit der Zeit",
+   "Er bleibt null",
+   "Er sinkt mit der Zeit",
+   "Er hängt nur vom Wetter ab"
+  ],
+  "e": "Integration."
+ },
+ {
+  "nr": 545,
+  "id": "S-i22d-1",
+  "s": "022",
+  "t": "Stabilisierung: SAS und Trimm",
+  "q": "Merkmal eines Serienaktuators?",
+  "a": [
+   "Schnell, begrenzter Weg, Stick bleibt ruhig",
+   "Langsam, bewegt den Stick über den vollen Weg",
+   "Arbeitet nur am Boden",
+   "Ersetzt die Hydraulik"
+  ],
+  "e": "In der Steuerstange."
+ },
+ {
+  "nr": 546,
+  "id": "S-i22d-2",
+  "s": "022",
+  "t": "Stabilisierung: SAS und Trimm",
+  "q": "Wozu dient der Force Trim?",
+  "a": [
+   "Steuerkräfte halten und neutralisieren",
+   "Treibstoff trimmen",
+   "Rotordrehzahl regeln",
+   "Funk trimmen"
+  ],
+  "e": "Federgefühl."
+ },
+ {
+  "nr": 547,
+  "id": "S-i22d-3",
+  "s": "022",
+  "t": "Autopilot und Modi",
+  "q": "Was ist die 4. Achse?",
+  "a": [
+   "Das Kollektiv",
+   "Die Rollachse",
+   "Die Zeit",
+   "Die Drosselklappe im Leerlauf"
+  ],
+  "e": "Höhe und Leistung."
+ },
+ {
+  "nr": 548,
+  "id": "S-i22d-4",
+  "s": "022",
+  "t": "Autopilot und Modi",
+  "q": "Unterschied Flight Director und Autopilot?",
+  "a": [
+   "Der Flight Director zeigt nur an, der Autopilot steuert",
+   "Umgekehrt",
+   "Kein Unterschied",
+   "Der Flight Director steuert das Kollektiv allein"
+  ],
+  "e": "Kommandoanzeige."
+ },
+ {
+  "nr": 549,
+  "id": "S-i22d-5",
+  "s": "022",
+  "t": "FMS und Datenlink",
+  "q": "Wie oft wird die Navigationsdatenbank aktualisiert?",
+  "a": [
+   "Alle 28 Tage",
+   "Jährlich",
+   "Täglich",
+   "Alle 7 Tage"
+  ],
+  "e": "AIRAC-Zyklus."
+ },
+ {
+  "nr": 550,
+  "id": "S-i22d-6",
+  "s": "022",
+  "t": "FMS und Datenlink",
+  "q": "Was ist das Scratchpad?",
+  "a": [
+   "Die Eingabezeile der CDU",
+   "Ein Notizblock aus Papier",
+   "Der Flugschreiber",
+   "Die Warntafel"
+  ],
+  "e": "Zwischenspeicher."
+ },
+ {
+  "nr": 551,
+  "id": "S-i22d-7",
+  "s": "022",
+  "t": "Warnsysteme und Radarhöhe",
+  "q": "Welche Farbe hat die Master Warning?",
+  "a": [
+   "Rot",
+   "Gelb",
+   "Grün",
+   "Blau"
+  ],
+  "e": "Höchste Dringlichkeit."
+ },
+ {
+  "nr": 552,
+  "id": "S-i22d-8",
+  "s": "022",
+  "t": "Warnsysteme und Radarhöhe",
+  "q": "Was misst der Radarhöhenmesser?",
+  "a": [
+   "Höhe über dem Gelände darunter",
+   "Druckhöhe",
+   "Höhe über MSL",
+   "Dichtehöhe"
+  ],
+  "e": "AGL."
+ },
+ {
+  "nr": 553,
+  "id": "S-i22d-9",
+  "s": "022",
+  "t": "HTAWS und ACAS",
+  "q": "Was liefert ACAS II zusätzlich zur TA?",
+  "a": [
+   "Vertikale Ausweichempfehlungen",
+   "Seitliche Kurskommandos",
+   "Automatischen Funkspruch allein",
+   "Wetterwarnungen"
+  ],
+  "e": "Resolution advisory."
+ },
+ {
+  "nr": 554,
+  "id": "S-i22d-10",
+  "s": "022",
+  "t": "HTAWS und ACAS",
+  "q": "Ein Segelflugzeug ohne Transponder wird von ACAS …",
+  "a": [
+   "nicht erkannt",
+   "immer erkannt",
+   "als RA gemeldet",
+   "per Radar erfasst"
+  ],
+  "e": "Kein Antwortsignal."
+ },
+ {
+  "nr": 555,
+  "id": "S-i22d-11",
+  "s": "022",
+  "t": "Glascockpit und EFB",
+  "q": "Was zeigt der FLI?",
+  "a": [
+   "Den Abstand zur zuerst erreichten Triebwerks- oder Getriebegrenze",
+   "Die Flugzeit",
+   "Die Fahrt",
+   "Den Kraftstoff"
+  ],
+  "e": "Leistungsreserve."
+ },
+ {
+  "nr": 556,
+  "id": "S-i22d-12",
+  "s": "022",
+  "t": "Glascockpit und EFB",
+  "q": "Wozu Standby-Instrumente?",
+  "a": [
+   "Rückfall bei Ausfall der Bildschirme",
+   "Für die Wartung",
+   "Für Nachtflug allein",
+   "Als Zierde"
+  ],
+  "e": "Unabhängig."
+ },
+ {
+  "nr": 557,
+  "id": "S-i22d-13",
+  "s": "022",
+  "t": "Rekorder und Bordrechner",
+  "q": "Wozu dient HFDM?",
+  "a": [
+   "Flugdaten auswerten, um Risiken früh zu erkennen",
+   "Piloten überwachen, um sie zu bestrafen",
+   "Wetter messen",
+   "Funk ersetzen"
+  ],
+  "e": "Sicherheitsprogramm."
+ },
+ {
+  "nr": 558,
+  "id": "S-i22d-14",
+  "s": "022",
+  "t": "Rekorder und Bordrechner",
+  "q": "Welche Farbe haben Flugschreiber?",
+  "a": [
+   "Orange",
+   "Schwarz",
+   "Grün",
+   "Weiß"
+  ],
+  "e": "Auffindbarkeit."
  }
 ]

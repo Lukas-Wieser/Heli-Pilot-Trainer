@@ -4230,6 +4230,444 @@
   ]
  },
  {
+  "id": "i22a",
+  "s": "022",
+  "title": "Sensoren und Luftdaten",
+  "intro": "Wie die Anzeigen zu ihren Werten kommen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 276,
+     "title": "Druck- und Temperatursensoren",
+     "fig": "in_sens",
+     "points": [
+      "Absolutdruck: gegen Vakuum; Überdruck: gegen Umgebung; Differenzdruck: zwischen zwei Drücken.",
+      "Einheiten: Pa, hPa, bar, psi, inHg.",
+      "Bourdonrohr für hohe Drücke, Membran und Druckdose für kleine.",
+      "Thermoelement: erzeugt selbst eine Spannung, für hohe Temperaturen (TOT, EGT).",
+      "Widerstandsthermometer: Widerstand ändert sich mit der Temperatur, braucht Strom.",
+      "Bimetall für einfache Anzeigen."
+     ],
+     "text": "Heute liefern oft elektronische Geber die Signale an die Anzeige."
+    }
+   },
+   {
+    "quiz": "S-i22a-1"
+   },
+   {
+    "quiz": "S-i22a-2"
+   },
+   {
+    "card": {
+     "nr": 277,
+     "title": "Kraftstoffmenge und Durchfluss",
+     "fig": "in_fuel",
+     "points": [
+      "Menge als Volumen (l, US gal) oder Masse (kg, lb).",
+      "Schwimmergeber misst die Füllhöhe und reagiert auf Fluglage.",
+      "Kapazitive Sonden nutzen den Unterschied zwischen Luft und Kraftstoff und können Masse anzeigen.",
+      "Durchflussmesser: Volumen- oder Massenstrom je Zeit.",
+      "Verbrauch und Restflugzeit daraus berechnet, aber gegen die Tankanzeige prüfen."
+     ],
+     "text": "Die Energie steckt in der Masse, nicht im Volumen."
+    }
+   },
+   {
+    "quiz": "S-i22a-3"
+   },
+   {
+    "quiz": "S-i22a-4"
+   },
+   {
+    "card": {
+     "nr": 278,
+     "title": "Drehzahl- und Drehmomentmessung",
+     "fig": "in_rpm",
+     "points": [
+      "Drehzahlmesser: Wirbelstrom (Schleppzeiger), Tachogenerator oder Impulsgeber am Zahnrad.",
+      "Turbine: Ng (N1) und Nf (N2) meist in Prozent; Kolben in rpm.",
+      "Doppelanzeige: Rotor (NR) und Triebwerk (N2) überlagert.",
+      "Drehmoment in Nm oder Prozent, gemessen über Öldruck oder Verdrehung einer Welle.",
+      "Leistung = Drehmoment × Winkelgeschwindigkeit."
+     ],
+     "text": "Bei konstanter Rotordrehzahl ist die Drehmomentanzeige ein Maß für die Leistung."
+    }
+   },
+   {
+    "quiz": "S-i22a-5"
+   },
+   {
+    "quiz": "S-i22a-6"
+   },
+   {
+    "card": {
+     "nr": 279,
+     "title": "Pitot-Statik und Lufttemperatur",
+     "fig": "in_adata",
+     "points": [
+      "Pitotrohr nimmt den Gesamtdruck auf, Statikport den statischen Druck.",
+      "Dynamischer Druck = Gesamtdruck − statischer Druck.",
+      "Pitotheizung gegen Vereisung.",
+      "SAT: statische Lufttemperatur. TAT: mit Stauerwärmung.",
+      "Air Data Computer: verarbeitet Pitot, Statik und Temperatur zu Höhe, CAS, TAS, Variowert und SAT.",
+      "Alternate Static Source bei verstopftem Port."
+     ],
+     "text": "Beim langsamen Hubschrauber ist die Stauerwärmung klein."
+    }
+   },
+   {
+    "quiz": "S-i22a-7"
+   },
+   {
+    "quiz": "S-i22a-8"
+   }
+  ]
+ },
+ {
+  "id": "i22b",
+  "s": "022",
+  "title": "Höhe, Steigen und Fahrt",
+  "intro": "Die drei Druckinstrumente im Detail.",
+  "steps": [
+   {
+    "card": {
+     "nr": 280,
+     "title": "Höhenmesser im Detail",
+     "fig": "in_alt",
+     "points": [
+      "Aneroiddosen dehnen sich bei fallendem statischem Druck.",
+      "Subskala stellt den Bezugsdruck ein: QNH, QFE oder 1013,25 hPa.",
+      "Indicated altitude: angezeigt; true altitude: wahre Höhe über MSL.",
+      "Pressure altitude: Höhe bei 1013,25.",
+      "Density altitude: Druckhöhe, um die Temperatur berichtigt.",
+      "Fehler: Instrument, Einbau, Temperatur, Druck, Nachlauf."
+     ],
+     "text": "Vor dem Flug auf QNH stellen und mit der Platzhöhe vergleichen."
+    }
+   },
+   {
+    "quiz": "S-i22b-1"
+   },
+   {
+    "quiz": "S-i22b-2"
+   },
+   {
+    "card": {
+     "nr": 281,
+     "title": "Variometer (VSI / IVSI)",
+     "fig": "in_vsi",
+     "points": [
+      "Statischer Druck geht direkt in die Dose und verzögert über eine Düse ins Gehäuse.",
+      "Der Druckunterschied entspricht der Steig- oder Sinkrate.",
+      "Anzeige in ft/min oder m/s.",
+      "Nachlauf von einigen Sekunden.",
+      "IVSI: Beschleunigungsgeber verringern den Nachlauf.",
+      "Bei verstopftem Statikport zeigt das Variometer null."
+     ],
+     "text": "Lage zuerst, Variometer als Bestätigung."
+    }
+   },
+   {
+    "quiz": "S-i22b-3"
+   },
+   {
+    "quiz": "S-i22b-4"
+   },
+   {
+    "card": {
+     "nr": 282,
+     "title": "Fahrtmesser und Geschwindigkeiten",
+     "fig": "in_asi",
+     "points": [
+      "Misst den dynamischen Druck.",
+      "IAS → CAS (Einbau und Instrument) → EAS (Kompressibilität) → TAS (Dichte).",
+      "TAS steigt bei gleicher IAS mit der Höhe.",
+      "Im Schwebeflug und bei kleiner Fahrt unzuverlässig (Rotorabwind).",
+      "Markierungen laut Flughandbuch: grüner Bereich, VNE rot, ggf. eigene VNE für Autorotation."
+     ],
+     "text": "Für Grenzwerte zählt die angezeigte Geschwindigkeit, für die Navigation die TAS."
+    }
+   },
+   {
+    "quiz": "S-i22b-5"
+   },
+   {
+    "quiz": "S-i22b-6"
+   }
+  ]
+ },
+ {
+  "id": "i22c",
+  "s": "022",
+  "title": "Kompass und Kreisel",
+  "intro": "Richtung und Lage.",
+  "steps": [
+   {
+    "card": {
+     "nr": 283,
+     "title": "Erdmagnetfeld, Deviation und Flux Valve",
+     "fig": "in_mag",
+     "points": [
+      "Feld mit horizontaler (H) und vertikaler (Z) Komponente.",
+      "Inklination: am magnetischen Äquator null, zu den Polen zunehmend.",
+      "Variation: Winkel zwischen wahr und magnetisch Nord.",
+      "Deviation: Störung durch Eisen und Ströme an Bord; Kompensieren und Deviationstabelle.",
+      "Flux Valve tastet das Erdfeld elektrisch ab und steuert einen Kreiselkompass nach."
+     ],
+     "text": "Lose Gegenstände aus Metall nie neben den Kompass legen."
+    }
+   },
+   {
+    "quiz": "S-i22c-1"
+   },
+   {
+    "quiz": "S-i22c-2"
+   },
+   {
+    "card": {
+     "nr": 284,
+     "title": "Kreiselgrundlagen",
+     "fig": "in_gyro",
+     "points": [
+      "Kreisel: rasch drehende Masse.",
+      "Raumstabilität steigt mit Drehzahl und Trägheit.",
+      "Präzession: Wirkung einer Kraft um 90° in Drehrichtung versetzt.",
+      "Freiheitsgrade ohne die Drehachse gezählt.",
+      "Drift: echte (Reibung) und scheinbare (Erddrehung, Ortsveränderung).",
+      "Antrieb elektrisch oder mit Luft."
+     ],
+     "text": "Auf Präzession beruht auch die Steuerung des Rotors."
+    }
+   },
+   {
+    "quiz": "S-i22c-3"
+   },
+   {
+    "quiz": "S-i22c-4"
+   },
+   {
+    "card": {
+     "nr": 285,
+     "title": "Wendeanzeiger und Libelle",
+     "fig": "in_turn",
+     "points": [
+      "Rate-Kreisel zeigt die Drehgeschwindigkeit.",
+      "Turn Coordinator reagiert auch auf die Rollrate.",
+      "Standardkurve: 3° je Sekunde.",
+      "Libelle zeigt das Verhältnis von Schwer- und Fliehkraft.",
+      "Kugel innen: Slip (zu viel Neigung); Kugel außen: Skid.",
+      "Beim Hubschrauber mit Pedal bzw. zyklisch korrigieren."
+     ],
+     "text": "Im Schwebeflug sagt die Libelle nur die seitliche Neigung."
+    }
+   },
+   {
+    "quiz": "S-i22c-5"
+   },
+   {
+    "quiz": "S-i22c-6"
+   },
+   {
+    "card": {
+     "nr": 286,
+     "title": "Horizont und Kurskreisel",
+     "fig": "in_ai",
+     "points": [
+      "Künstlicher Horizont: Nick- und Rolllage.",
+      "Aufrichtsystem hält die Kreiselachse lotrecht.",
+      "Fehler bei Beschleunigung und langen Kurven.",
+      "Kurskreisel: kurvenstabil, aber driftet.",
+      "Alle 10 bis 15 Minuten im unbeschleunigten Geradeausflug abgleichen."
+     ],
+     "text": "Kompass liefert die Richtung, der Kurskreisel die ruhige Anzeige."
+    }
+   },
+   {
+    "quiz": "S-i22c-7"
+   },
+   {
+    "quiz": "S-i22c-8"
+   },
+   {
+    "card": {
+     "nr": 287,
+     "title": "AHRS und Trägheitssysteme",
+     "fig": "in_ahrs",
+     "points": [
+      "AHRS: Drehraten- und Beschleunigungssensoren in drei Achsen plus Magnetometer.",
+      "Liefert Lage und Kurs an PFD und Autopilot.",
+      "Braucht Initialisierung, ruhig stehen.",
+      "INS/IRS: berechnet auch Position und Geschwindigkeit; Fehler wachsen mit der Zeit.",
+      "Alignment nur am Boden in Ruhe."
+     ],
+     "text": "Fällt das AHRS aus, bleiben Standby-Horizont und Magnetkompass."
+    }
+   },
+   {
+    "quiz": "S-i22c-9"
+   },
+   {
+    "quiz": "S-i22c-10"
+   }
+  ]
+ },
+ {
+  "id": "i22d",
+  "s": "022",
+  "title": "Autopilot und Avionik",
+  "intro": "Stabilisieren, führen, warnen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 288,
+     "title": "Stabilisierung: SAS und Trimm",
+     "fig": "in_sas",
+     "points": [
+      "Der Hubschrauber ist ohne Hilfe nur gering stabil.",
+      "SAS dämpft Störungen mit schnellen Serienaktuatoren mit begrenztem Weg.",
+      "Force Trim / Trimmaktuator liegt parallel, hält und bewegt den Steuerknüppel.",
+      "Sensoren: Kreisel bzw. AHRS, Beschleunigung, Luftdaten.",
+      "Microswitches und Kraftsensoren erkennen den Pilotengriff."
+     ],
+     "text": "Die Hände bleiben am Steuer, das System hilft nur."
+    }
+   },
+   {
+    "quiz": "S-i22d-1"
+   },
+   {
+    "quiz": "S-i22d-2"
+   },
+   {
+    "card": {
+     "nr": 289,
+     "title": "Autopilot und Modi",
+     "fig": "in_ap",
+     "points": [
+      "AFCS-Grundfunktion: Lage halten.",
+      "3-Achsen: Nicken, Rollen, Gieren; 4-Achsen zusätzlich Kollektiv.",
+      "Obere Modi: HDG, NAV, APR, ALT, VS, IAS, teils HOV.",
+      "Geschlossener Regelkreis: Messen, Vergleichen, Stellen.",
+      "Flight Director zeigt Kommandobalken, der Autopilot steuert selbst.",
+      "Aktive Modi immer am Display bestätigen."
+     ],
+     "text": "Automatik entlastet, ersetzt aber die Überwachung nicht."
+    }
+   },
+   {
+    "quiz": "S-i22d-3"
+   },
+   {
+    "quiz": "S-i22d-4"
+   },
+   {
+    "card": {
+     "nr": 290,
+     "title": "FMS und Datenlink",
+     "fig": "in_fms",
+     "points": [
+      "FMS: Navigationsrechner mit Datenbank, Flugplan und Bedienung über CDU.",
+      "Datenbank gilt 28 Tage (AIRAC).",
+      "Scratchpad: Eingabezeile, danach auf das Feld übertragen.",
+      "Fehlerquellen: falscher Wegpunkt, alte Datenbank, falsche Eingabe.",
+      "Data Link überträgt Textnachrichten, z. B. Freigaben und Wetter."
+     ],
+     "text": "Müll rein, Müll raus: immer gegen die Karte prüfen."
+    }
+   },
+   {
+    "quiz": "S-i22d-5"
+   },
+   {
+    "quiz": "S-i22d-6"
+   },
+   {
+    "card": {
+     "nr": 291,
+     "title": "Warnsysteme und Radarhöhe",
+     "fig": "in_warn",
+     "points": [
+      "Warnung rot: sofortiges Handeln. Caution gelb/amber: Aufmerksamkeit, späteres Handeln.",
+      "Master-Leuchte und Ton lenken auf die Einzelanzeige.",
+      "Low Rotor RPM Horn: sofort Kollektiv senken.",
+      "Radarhöhenmesser: Laufzeit eines Funksignals zum Boden, für geringe Höhen.",
+      "Altitude Alerter meldet Annäherung an die gewählte Höhe."
+     ],
+     "text": "Erst fliegen, dann die Meldung quittieren und die Checkliste."
+    }
+   },
+   {
+    "quiz": "S-i22d-7"
+   },
+   {
+    "quiz": "S-i22d-8"
+   },
+   {
+    "card": {
+     "nr": 292,
+     "title": "HTAWS und ACAS",
+     "fig": "in_taws",
+     "points": [
+      "TAWS/HTAWS vergleicht Position mit Gelände- und Hindernisdaten.",
+      "GPWS-Modi: z. B. hohe Sinkrate, Geländeannäherung, Höhenverlust nach dem Start.",
+      "ACAS I / Traffic Advisory: nur Verkehrshinweis.",
+      "ACAS II: zusätzlich Ausweichempfehlung (RA), vertikal.",
+      "Sieht nur Flugzeuge mit arbeitendem Transponder."
+     ],
+     "text": "Luftraumbeobachtung bleibt Pflicht."
+    }
+   },
+   {
+    "quiz": "S-i22d-9"
+   },
+   {
+    "quiz": "S-i22d-10"
+   },
+   {
+    "card": {
+     "nr": 293,
+     "title": "Glascockpit und EFB",
+     "fig": "in_efis",
+     "points": [
+      "PFD: Lage, Fahrt, Höhe, Kurs. ND/MFD: Karte, Route, Verkehr, Gelände.",
+      "Triebwerks- und Systemanzeigen mit Meldungsliste.",
+      "First Limit Indicator fasst Torque, TOT und Ng zur nächsten Grenze zusammen.",
+      "Standby-Instrumente sind unabhängig versorgt.",
+      "EFB: elektronische Flugunterlagen und Berechnungen."
+     ],
+     "text": "Bei Ausfall eines Schirms lassen sich Anzeigen oft umschalten."
+    }
+   },
+   {
+    "quiz": "S-i22d-11"
+   },
+   {
+    "quiz": "S-i22d-12"
+   },
+   {
+    "card": {
+     "nr": 294,
+     "title": "Rekorder und Bordrechner",
+     "fig": "in_rec",
+     "points": [
+      "CVR zeichnet Stimmen, Funk und Geräusche im Cockpit auf.",
+      "FDR zeichnet Flug- und Triebwerksdaten auf.",
+      "Stoß- und feuerfest, auffällig orange, mit Unterwasser-Ortungssender.",
+      "HFDM/HOMP: Auswertung von Flugdaten zur Unfallverhütung.",
+      "Computer: Hardware und Software, Daten über Busse."
+     ],
+     "text": "Ob ein Rekorder vorgeschrieben ist, hängt von Masse und Betriebsart ab."
+    }
+   },
+   {
+    "quiz": "S-i22d-13"
+   },
+   {
+    "quiz": "S-i22d-14"
+   }
+  ]
+ },
+ {
   "id": "k7",
   "s": "031",
   "title": "Grundlagen",
