@@ -10,12 +10,14 @@ type Tile = [View, string, string, string]
 const groups: [string, Tile[]][] = [
   ['Lernen', [
     ['learn', 'Lernpfad', 'Lernkarten mit Bildern, dazwischen passende Fragen.', 'kraefte'],
+    ['audiobook', 'Hörbuch', 'Themen anhören, mit Zwischenzusammenfassungen.', 'schichten'],
     ['models', '3D-Modelle', 'Rotorköpfe zum Drehen, Zerlegen und Steuern.', 'rotorkopf'],
     ['airspace', 'Lufträume 3D', 'Österreichs Lufträume zum Drehen und Antippen.', 'klassen'],
     ['qcodes', 'Q-Gruppen', 'QNH, QDM & Co. sicher erkennen.', 'peilung'],
     ['calc', 'Rechnen', 'Kopfrechnen: Zeit, Strecke, Sprit, Höhe.', 'winddreieck'],
     ['pattern', 'Platzrunde', 'Anflug und Einflug in die Platzrunde üben.', 'platzrunde-winkel'],
     ['semi', 'Halbkreisflug', 'Die richtige Reiseflughöhe zum Kurs finden.', 'halbkreis'],
+    ['radionav', 'VOR / NDB', 'Funknavigation im Simulator fliegen.', 'funknav-vor'],
     ['clouds', 'Wolkenquiz', 'Wolkengattungen auf Fotos erkennen.', ''],
   ]],
   ['Abfragen', [
@@ -68,6 +70,7 @@ export function Home({ state, go, open }: Ctx) {
       ))}
       <div className="row mid">
         <button onClick={() => go('stats')}>Statistik</button>
+        <button onClick={() => go('coverage')}>Abdeckung</button>
         <button onClick={() => go('settings')}>Einstellungen</button>
       </div>
     </div>

@@ -2,6 +2,7 @@ import { en } from '../en'
 import { useEffect, useRef, useState } from 'react'
 import type { Ctx } from '../App'
 import { questions, subjectName } from '../data'
+import { questionFor } from '../coverage'
 import { answer, shuffle, Shuffled, withOptions } from '../store'
 import { QuestionCard } from './QuestionCard'
 import { useKeys } from './useKeys'
@@ -9,8 +10,8 @@ import { useKeys } from './useKeys'
 const SECONDS_PER_QUESTION = 90
 const PASS = 0.75
 
-export function Exam({ update, subject }: Ctx) {
-  const pool = questions.filter(q => subject === 'all' || q.s === subject)
+export function Exam({ update, subject, licence }: Ctx) {
+  const pool = questions.filter(q => (subject === 'all' || q.s === subject) && questionFor(q, licence))
   const max = Math.min(subject === 'all' ? 40 : 20, pool.length)
   const [exam, setExam] = useState<Shuffled[]>()
   const [answers, setAnswers] = useState<Record<string, string>>({})

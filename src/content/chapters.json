@@ -697,6 +697,429 @@
   ]
  },
  {
+  "id": "w1",
+  "s": "050",
+  "title": "Niederschlag und Drucksysteme",
+  "intro": "Was aus den Wolken fällt und wie die Druckgebilde heißen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 153,
+     "title": "Niederschlagsarten",
+     "fig": "niederschlag",
+     "points": [
+      "Niederschlag entsteht, wenn Tropfen oder Eiskristalle zu schwer werden, um in der Wolke zu bleiben.",
+      "Sprühregen (drizzle): sehr kleine Tropfen, typisch aus Stratus.",
+      "Regen und Schnee: anhaltend aus Nimbostratus, als Schauer aus Cumulus und Cumulonimbus.",
+      "Hagel (hail): nur aus Cumulonimbus; starke Aufwinde lassen die Körner wachsen.",
+      "Gefrierender Regen (freezing rain): unterkühlte Tropfen gefrieren beim Aufprall; höchste Vereisungsgefahr."
+     ],
+     "text": "Die Niederschlagsart verrät dir, was oben los ist. Schauer kommen aus Quellwolken, Dauerregen aus Schichtwolken. Gefrierender Regen ist für den Hubschrauber besonders gefährlich."
+    }
+   },
+   {
+    "quiz": "S-w1-1"
+   },
+   {
+    "quiz": "S-w1-2"
+   },
+   {
+    "card": {
+     "nr": 154,
+     "title": "Druckgebilde in der Wetterkarte",
+     "fig": "drucksysteme",
+     "points": [
+      "Hoch (high): hoher Druck ringsum abnehmend; Luft sinkt, meist ruhiges Wetter.",
+      "Tief (low): Luft steigt, Wolken und Niederschlag.",
+      "Rücken (ridge): länglicher Ausläufer hohen Drucks.",
+      "Trog (trough): länglicher Ausläufer tiefen Drucks, oft mit Wetter.",
+      "Sattel (col): Bereich zwischen zwei Hochs und zwei Tiefs mit schwachem Wind."
+     ],
+     "text": "Neben Hoch und Tief zeigt die Karte Ausläufer. Im Rücken ist das Wetter meist freundlich, im Trog unbeständig. Im Sattel ist der Wind schwach, im Sommer drohen Gewitter und im Winter Nebel."
+    }
+   },
+   {
+    "quiz": "S-w1-3"
+   },
+   {
+    "quiz": "S-w1-4"
+   }
+  ]
+ },
+ {
+  "id": "mt1",
+  "s": "050",
+  "title": "Temperatur, Druck und Wind",
+  "intro": "Was die Luft antreibt.",
+  "steps": [
+   {
+    "card": {
+     "nr": 260,
+     "title": "Temperatur und Wärmetransport",
+     "fig": "m2_temp",
+     "points": [
+      "Die Sonne erwärmt den Boden, der Boden die Luft.",
+      "Wärmetransport: Strahlung, Leitung, Konvektion, Advektion, Turbulenz und latente Wärme.",
+      "Tagesgang: Minimum kurz nach Sonnenaufgang, Maximum am frühen Nachmittag.",
+      "Wolken dämpfen den Tagesgang.",
+      "ISA: 15 °C in Meereshöhe, −1,98 °C je 1000 ft bis zur Tropopause.",
+      "Einheiten: °C, K (= °C + 273,15), °F."
+     ],
+     "text": "Aus Temperaturunterschieden entstehen Druckunterschiede, Wind und Wetter."
+    }
+   },
+   {
+    "quiz": "S-mt1-1"
+   },
+   {
+    "quiz": "S-mt1-2"
+   },
+   {
+    "card": {
+     "nr": 261,
+     "title": "Druck, Dichte und Höhenmesserfehler",
+     "fig": "m2_alt",
+     "points": [
+      "Dichte steigt mit Druck und sinkt mit Temperatur und Feuchte.",
+      "Der Höhenmesser rechnet mit ISA.",
+      "Kälter als ISA: tatsächliche Höhe niedriger als angezeigt.",
+      "Faustregel: 4 ft je 1000 ft Höhe über der Station je °C Abweichung.",
+      "1 hPa entspricht in Bodennähe etwa 27 bis 30 ft.",
+      "Starker Wind am Berg kann den Druck lokal senken und die Anzeige verfälschen."
+     ],
+     "text": "Im Winter über Gebirge zählt jede Reserve."
+    }
+   },
+   {
+    "quiz": "S-mt1-3"
+   },
+   {
+    "quiz": "S-mt1-4"
+   },
+   {
+    "card": {
+     "nr": 262,
+     "title": "Entstehung des Windes",
+     "fig": "m2_wind",
+     "points": [
+      "Messung: Richtung, aus der er weht, in Grad und Stärke in Knoten.",
+      "Ursache: Druckgradientkraft vom hohen zum tiefen Druck.",
+      "Corioliskraft lenkt auf der Nordhalbkugel nach rechts, am Äquator null.",
+      "Geostrophischer Wind: Gleichgewicht beider, parallel zu den Isobaren.",
+      "Reibung: am Boden schwächer und ins Tief gerichtet, über Land stärker als über Meer.",
+      "Gradientwind berücksichtigt die Krümmung."
+     ],
+     "text": "METAR-Wind ist rechtweisend, der Wind vom Turm missweisend."
+    }
+   },
+   {
+    "quiz": "S-mt1-5"
+   },
+   {
+    "quiz": "S-mt1-6"
+   },
+   {
+    "card": {
+     "nr": 263,
+     "title": "Globale Zirkulation und Jetstreams",
+     "fig": "m2_zirk",
+     "points": [
+      "Ursache: unterschiedliche Erwärmung und Erddrehung.",
+      "ITCZ nahe dem Äquator mit Aufsteigen und Cb.",
+      "Subtropische Hochgürtel um 30°.",
+      "Passate Richtung Äquator.",
+      "Mittelbreiten: Westwinddrift mit Tiefdruckgebieten.",
+      "Jetstreams nahe der Tropopause, verbunden mit starken Temperaturgegensätzen."
+     ],
+     "text": "Mitteleuropa liegt in der Westwindzone."
+    }
+   },
+   {
+    "quiz": "S-mt1-7"
+   },
+   {
+    "quiz": "S-mt1-8"
+   },
+   {
+    "card": {
+     "nr": 264,
+     "title": "Wasser in der Atmosphäre",
+     "fig": "m2_wasser",
+     "points": [
+      "Zustände: Dampf, Wasser, Eis.",
+      "Kondensation und Resublimation geben latente Wärme frei.",
+      "Verdunstung entzieht Wärme.",
+      "Taupunkt: Temperatur, bei der Sättigung eintritt.",
+      "Relative Feuchte steigt, wenn die Luft abkühlt.",
+      "Kondensation braucht Kondensationskerne."
+     ],
+     "text": "Kleiner Abstand zwischen Temperatur und Taupunkt heißt Nebel- oder Wolkengefahr."
+    }
+   },
+   {
+    "quiz": "S-mt1-9"
+   },
+   {
+    "quiz": "S-mt1-10"
+   }
+  ]
+ },
+ {
+  "id": "mt2",
+  "s": "050",
+  "title": "Luftmassen und Wetterlagen",
+  "intro": "Von der Luftmasse zur Alpenlage.",
+  "steps": [
+   {
+    "card": {
+     "nr": 265,
+     "title": "Luftmassen",
+     "fig": "m2_masse",
+     "points": [
+      "Luftmasse: großes Luftpaket mit ähnlichen Eigenschaften.",
+      "Quellgebiete: große, einheitliche Flächen mit Hochdruck.",
+      "Einteilung: maritim/kontinental und arktisch/polar/tropisch.",
+      "Unterwegs verändert sie sich: über wärmerem Grund labiler, über kälterem stabiler.",
+      "Maritime Luft bringt Feuchte, kontinentale Trockenheit und Dunst."
+     ],
+     "text": "Frage immer: Woher kommt die Luft?"
+    }
+   },
+   {
+    "quiz": "S-mt2-1"
+   },
+   {
+    "quiz": "S-mt2-2"
+   },
+   {
+    "card": {
+     "nr": 266,
+     "title": "Hochs und nicht frontale Tiefs",
+     "fig": "m2_hoch",
+     "points": [
+      "Warme Hochs sind hochreichend, kalte Hochs flach.",
+      "Absinken erzeugt Inversionen mit Dunst.",
+      "Winterhoch: Nebel und Hochnebel im Tal.",
+      "Hitzetiefs, Leetiefs und Höhentiefs haben keine Fronten.",
+      "Leetief im Golf von Genua bringt Südstau."
+     ],
+     "text": "Auch ruhiges Wetter kann VFR verhindern."
+    }
+   },
+   {
+    "quiz": "S-mt2-3"
+   },
+   {
+    "quiz": "S-mt2-4"
+   },
+   {
+    "card": {
+     "nr": 267,
+     "title": "Tropische Wirbelstürme",
+     "fig": "m2_trs",
+     "points": [
+      "Entstehen über warmem Meer (etwa ab 26,5 °C) mit Corioliskraft, also nicht direkt am Äquator.",
+      "Antrieb: Kondensationswärme.",
+      "Auge: absinkende Luft, ruhig.",
+      "Augenwand: stärkste Winde und Niederschläge.",
+      "Abschwächung über Land oder kaltem Wasser.",
+      "Regionale Namen: Hurrikan, Taifun, Zyklon."
+     ],
+     "text": "Prüfungswissen: Entstehungsbedingungen und Aufbau."
+    }
+   },
+   {
+    "quiz": "S-mt2-5"
+   },
+   {
+    "quiz": "S-mt2-6"
+   },
+   {
+    "card": {
+     "nr": 268,
+     "title": "Klimazonen und Tropen",
+     "fig": "m2_klima",
+     "points": [
+      "Klimazonen: tropisch, trocken, gemäßigt, kalt, polar.",
+      "Monsun: jahreszeitlich wechselnder Wind.",
+      "ITCZ wandert mit der Sonne und bringt Regenzeiten.",
+      "Passatgebiet: oft Inversion mit flachen Cumuli.",
+      "Squall Lines und Easterly Waves in den Tropen.",
+      "Staub- und Sandstürme senken die Sicht."
+     ],
+     "text": "Die Tropopause liegt in den Tropen höher (etwa 16 bis 18 km) als an den Polen (etwa 8 km)."
+    }
+   },
+   {
+    "quiz": "S-mt2-7"
+   },
+   {
+    "quiz": "S-mt2-8"
+   },
+   {
+    "card": {
+     "nr": 269,
+     "title": "Wetterlagen im Alpenraum",
+     "fig": "m2_lagen",
+     "points": [
+      "Westlage: rasche Folge von Fronten.",
+      "Nordstau: Niederschlag und tiefe Wolken am Nordrand, Nordföhn im Süden.",
+      "Südstau: Niederschlag am Südrand, Südföhn im Norden.",
+      "Winterhoch: Nebel unten, klar oben.",
+      "Sommerhoch: Thermik, Talwind, nachmittags Gewitter.",
+      "Rückseitenwetter nach der Kaltfront: gute Sicht, Schauer, böig."
+     ],
+     "text": "Die Alpen machen aus jeder Strömung ihr eigenes Wetter."
+    }
+   },
+   {
+    "quiz": "S-mt2-9"
+   },
+   {
+    "quiz": "S-mt2-10"
+   },
+   {
+    "card": {
+     "nr": 270,
+     "title": "Regionale Winde",
+     "fig": "m2_lokal",
+     "points": [
+      "Föhn: warmer, trockener Fallwind.",
+      "Bora: kalter, böiger Fallwind an der Adria.",
+      "Mistral: kalter Nordwind im Rhônetal.",
+      "Scirocco: warmer Südwind aus Afrika.",
+      "Düseneffekt in Tälern und Pässen.",
+      "Staubteufel bei starker Überhitzung."
+     ],
+     "text": "Regionale Winde können weit stärker sein als der Gradient auf der Karte vermuten lässt."
+    }
+   },
+   {
+    "quiz": "S-mt2-11"
+   },
+   {
+    "quiz": "S-mt2-12"
+   }
+  ]
+ },
+ {
+  "id": "mt3",
+  "s": "050",
+  "title": "Gefahren und Wetterberatung",
+  "intro": "Eis, Berge, Sicht und Unterlagen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 271,
+     "title": "Eisarten und Bedingungen",
+     "fig": "m2_eis",
+     "points": [
+      "Vereisung braucht sichtbare Feuchte und Temperaturen um und unter 0 °C.",
+      "Klareis: große unterkühlte Tropfen, schwer und gefährlich.",
+      "Raueis: kleine Tropfen, weiß und porös.",
+      "Höchste Gefahr: gefrierender Regen und Cumulus/Cb zwischen 0 und −15 °C.",
+      "Am Rotor: Auftrieb sinkt, Drehmoment steigt, Unwucht.",
+      "Reif vor dem Start entfernen."
+     ],
+     "text": "Die meisten leichten Hubschrauber dürfen nicht in Vereisung fliegen."
+    }
+   },
+   {
+    "quiz": "S-mt3-1"
+   },
+   {
+    "quiz": "S-mt3-2"
+   },
+   {
+    "card": {
+     "nr": 272,
+     "title": "Gefahren im Gebirge und Tornados",
+     "fig": "m2_berg",
+     "points": [
+      "Luv: Aufwind; Lee: Abwind und Rotoren.",
+      "Grat schräg anfliegen, Fluchtweg zum Tal offen halten.",
+      "Wolken und Nebel können Pässe rasch schließen.",
+      "Abwinde können die Steigleistung übersteigen.",
+      "Tornado: heftiger Wirbel aus Cb; weiträumig meiden.",
+      "Inversionen begrenzen Thermik und Sicht."
+     ],
+     "text": "Im Gebirge entscheidet Reserve: Höhe, Leistung, Platz zum Umdrehen."
+    }
+   },
+   {
+    "quiz": "S-mt3-3"
+   },
+   {
+    "quiz": "S-mt3-4"
+   },
+   {
+    "card": {
+     "nr": 273,
+     "title": "Sicht und Sichtbehinderungen",
+     "fig": "m2_sicht",
+     "points": [
+      "Meteorologische Sicht am Boden, Flugsicht und Schrägsicht unterscheiden.",
+      "RVR: Sichtweite entlang der Piste.",
+      "Behinderungen: Nebel, Dunst, Rauch, Staub, Niederschlag.",
+      "Schnee reduziert die Sicht stärker als Regen.",
+      "Unter einer Inversion sammelt sich Dunst.",
+      "Gegen die tiefe Sonne deutlich schlechter."
+     ],
+     "text": "Von oben sieht man den Platz durch Dunst oft gut, im Endanflug dann nicht mehr."
+    }
+   },
+   {
+    "quiz": "S-mt3-5"
+   },
+   {
+    "quiz": "S-mt3-6"
+   },
+   {
+    "card": {
+     "nr": 274,
+     "title": "Wetterkarten lesen",
+     "fig": "m2_karte",
+     "points": [
+      "Bodenkarte: Isobaren, Hochs, Tiefs, Fronten.",
+      "Warmfront Halbkreise, Kaltfront Dreiecke, Okklusion beides.",
+      "SWC: Wolken, Turbulenz, Vereisung, Tropopause, Nullgradgrenze.",
+      "Höhenwindkarten: Wind und Temperatur auf Flugflächen.",
+      "Gültigkeitszeit beachten."
+     ],
+     "text": "Die Karte zeigt das große Bild, METAR und TAF den Ort."
+    }
+   },
+   {
+    "quiz": "S-mt3-7"
+   },
+   {
+    "quiz": "S-mt3-8"
+   },
+   {
+    "card": {
+     "nr": 275,
+     "title": "Flugwetterdienste",
+     "fig": "m2_dienste",
+     "points": [
+      "Meteorologische Dienste beobachten, sagen vorher und warnen.",
+      "METAR/SPECI Beobachtung, TAF Vorhersage, TREND für 2 Stunden.",
+      "SIGMET: signifikante Gefahren; AIRMET: tiefere Lagen.",
+      "PIREP/AIREP: Meldungen aus dem Cockpit.",
+      "VOLMET und ATIS im Flug.",
+      "GAFOR: Streckenvorhersage für die allgemeine Luftfahrt."
+     ],
+     "text": "Hol dir vor jedem Überlandflug eine vollständige Wetterberatung."
+    }
+   },
+   {
+    "quiz": "S-mt3-9"
+   },
+   {
+    "quiz": "S-mt3-10"
+   }
+  ]
+ },
+ {
   "id": "poh1",
   "s": "082",
   "title": "Auftrieb am Rotor",
@@ -968,6 +1391,352 @@
    },
    {
     "quiz": "082-82"
+   }
+  ]
+ },
+ {
+  "id": "ae1",
+  "s": "082",
+  "title": "Aerodynamik: Grundlagen und Blatt",
+  "intro": "Von Bernoulli bis zur Blattspitze.",
+  "steps": [
+   {
+    "card": {
+     "nr": 295,
+     "title": "Grundgesetze der Strömung",
+     "fig": "ae_bern",
+     "points": [
+      "SI-Einheiten: kg, m, s; Kraft in Newton, Druck in Pascal, Leistung in Watt.",
+      "Kontinuität: in der Verengung strömt die Luft schneller.",
+      "Bernoulli: höhere Geschwindigkeit, niedrigerer statischer Druck.",
+      "Newton 3: der Rotor drückt Luft nach unten, die Luft drückt den Rotor nach oben.",
+      "1 kt = 0,514 m/s; 1 ft = 0,305 m; 1 lb = 0,454 kg."
+     ],
+     "text": "Auftrieb lässt sich mit Druckverteilung und mit Impuls erklären; beides beschreibt dasselbe."
+    }
+   },
+   {
+    "quiz": "S-ae1-1"
+   },
+   {
+    "quiz": "S-ae1-2"
+   },
+   {
+    "card": {
+     "nr": 296,
+     "title": "Profil, Anstellwinkel und Beiwerte",
+     "fig": "ae_profil",
+     "points": [
+      "Profilsehne: Gerade von der Vorder- zur Hinterkante.",
+      "Anstellwinkel α: zwischen Sehne und Anströmung.",
+      "Einstellwinkel (pitch): zwischen Sehne und Rotorebene.",
+      "Auftrieb senkrecht zur Anströmung, Widerstand in Strömungsrichtung.",
+      "CL steigt mit α bis zum Abriss.",
+      "Symmetrische Profile haben eine kaum wandernde Druckpunktlage."
+     ],
+     "text": "Einstellwinkel minus Einströmwinkel ergibt den Anstellwinkel."
+    }
+   },
+   {
+    "quiz": "S-ae1-3"
+   },
+   {
+    "quiz": "S-ae1-4"
+   },
+   {
+    "card": {
+     "nr": 297,
+     "title": "Blattform und Umströmung in 3D",
+     "fig": "ae_blatt",
+     "points": [
+      "Streckung: Blattlänge geteilt durch Blatttiefe.",
+      "Verwindung: innen größerer Einstellwinkel als außen.",
+      "Zuspitzung: außen schmaler.",
+      "Druckausgleich an der Spitze erzeugt Randwirbel.",
+      "Induzierter Widerstand hängt vom erzeugten Auftrieb ab."
+     ],
+     "text": "Am Rotor nimmt die Umfangsgeschwindigkeit nach außen zu; die Verwindung gleicht das aus."
+    }
+   },
+   {
+    "quiz": "S-ae1-5"
+   },
+   {
+    "quiz": "S-ae1-6"
+   },
+   {
+    "card": {
+     "nr": 298,
+     "title": "Schallgeschwindigkeit und Blattspitze",
+     "fig": "ae_schall",
+     "points": [
+      "Die Schallgeschwindigkeit hängt nur von der Temperatur ab (bei Luft).",
+      "In der Höhe mit Kälte sinkt sie.",
+      "Vorlaufendes Blatt: höchste Anströmung, Kompressibilitätseffekte.",
+      "Rücklaufendes Blatt: kleine Anströmung, großer α, Abriss.",
+      "Rückströmgebiet innen auf der rücklaufenden Seite."
+     ],
+     "text": "Diese beiden Grenzen bestimmen die Höchstgeschwindigkeit."
+    }
+   },
+   {
+    "quiz": "S-ae1-7"
+   },
+   {
+    "quiz": "S-ae1-8"
+   },
+   {
+    "card": {
+     "nr": 299,
+     "title": "Bauarten des Drehflüglers",
+     "fig": "ae_bauart",
+     "points": [
+      "Hubschrauber: angetriebener Rotor; Tragschrauber: Rotor dreht frei, Antrieb durch Propeller.",
+      "Drehmomentausgleich: Heckrotor, Fenestron, NOTAR, gegenläufige Rotoren.",
+      "Koaxial und Tandem brauchen keinen Heckrotor.",
+      "Rotorkreisfläche: π·R².",
+      "Flächendichte (solidity): Blattfläche durch Kreisfläche.",
+      "Disc loading: Masse je Kreisfläche."
+     ],
+     "text": "Hohe Flächenbelastung bedeutet starken Abwind und mehr induzierte Leistung."
+    }
+   },
+   {
+    "quiz": "S-ae1-9"
+   },
+   {
+    "quiz": "S-ae1-10"
+   }
+  ]
+ },
+ {
+  "id": "ae2",
+  "s": "082",
+  "title": "Aerodynamik: Flugzustände",
+  "intro": "Schweben, steigen, reisen, autorotieren.",
+  "steps": [
+   {
+    "card": {
+     "nr": 300,
+     "title": "Strahltheorie im Schwebeflug",
+     "fig": "ae_impuls",
+     "points": [
+      "Der Rotor beschleunigt Luft nach unten.",
+      "Schub = Massenstrom × Geschwindigkeitszuwachs.",
+      "Weit unterhalb ist der Abwind etwa doppelt so schnell wie in der Scheibe.",
+      "Induzierte Leistung = Schub × induzierte Geschwindigkeit.",
+      "Große Rotorfläche braucht weniger Leistung.",
+      "Im Schwebeflug muss der Schub etwas über dem Gewicht liegen (Rumpfabwind)."
+     ],
+     "text": "Darum haben Hubschrauber große Rotoren."
+    }
+   },
+   {
+    "quiz": "S-ae2-1"
+   },
+   {
+    "quiz": "S-ae2-2"
+   },
+   {
+    "card": {
+     "nr": 301,
+     "title": "Senkrechter Steigflug",
+     "fig": "ae_steig",
+     "points": [
+      "Zusätzliche Durchströmung von oben verkleinert α.",
+      "Mehr Kollektiv stellt den Schub wieder her.",
+      "Die Steigrate ergibt sich aus der überschüssigen Leistung.",
+      "Senkrechtes Steigen braucht deutlich mehr Leistung als Steigen mit Vorwärtsfahrt.",
+      "Heckrotorbedarf steigt mit dem Drehmoment."
+     ],
+     "text": "Für schwere Starts ist der Übergang in die Fahrt effizienter als senkrecht."
+    }
+   },
+   {
+    "quiz": "S-ae2-3"
+   },
+   {
+    "quiz": "S-ae2-4"
+   },
+   {
+    "card": {
+     "nr": 302,
+     "title": "Leistungsanteile im Vorwärtsflug",
+     "fig": "ae_leist",
+     "points": [
+      "Induzierte Leistung sinkt mit der Fahrt.",
+      "Profilleistung steigt leicht.",
+      "Schädlingsleistung wächst mit der dritten Potenz der Fahrt.",
+      "Minimum der Gesamtkurve: Vy und größte Flugdauer.",
+      "Größte Reichweite: Tangente aus dem Ursprung, schneller als Vy.",
+      "Translational lift und transverse flow beim Beschleunigen."
+     ],
+     "text": "Die Kurve erklärt fast alle Geschwindigkeiten im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "S-ae2-5"
+   },
+   {
+    "quiz": "S-ae2-6"
+   },
+   {
+    "card": {
+     "nr": 303,
+     "title": "Aerodynamik der Autorotation",
+     "fig": "ae_autorot",
+     "points": [
+      "Die Luft strömt von unten durch den Rotor.",
+      "Antreibender Bereich: resultierende Kraft nach vorn geneigt.",
+      "Angetriebener Bereich außen bremst.",
+      "Abrissbereich innen.",
+      "Im Vorwärtsflug verschieben sich die Bereiche zur rücklaufenden Seite.",
+      "Drehzahl hängt von Kollektiv, Masse und Dichtehöhe ab."
+     ],
+     "text": "Hohe Masse und hohe Dichtehöhe erhöhen die Rotordrehzahl."
+    }
+   },
+   {
+    "quiz": "S-ae2-7"
+   },
+   {
+    "quiz": "S-ae2-8"
+   }
+  ]
+ },
+ {
+  "id": "ae3",
+  "s": "082",
+  "title": "Aerodynamik: Rotormechanik und Grenzen",
+  "intro": "Schlagen, Schwenken, Stabilität.",
+  "steps": [
+   {
+    "card": {
+     "nr": 304,
+     "title": "Konus und Schlagbewegung",
+     "fig": "ae_schlag",
+     "points": [
+      "Konuswinkel: Gleichgewicht aus Auftrieb und Fliehkraft.",
+      "Weniger Drehzahl oder mehr Last: größerer Konus.",
+      "Schlagen gleicht die Auftriebsunterschiede im Vorwärtsflug aus.",
+      "Phasenverschiebung: Wirkung etwa 90° nach der Ursache.",
+      "Flapback wird durch zyklisches Drücken ausgeglichen."
+     ],
+     "text": "Zu großer Konus bei niedriger Drehzahl ist nicht mehr rückholbar."
+    }
+   },
+   {
+    "quiz": "S-ae3-1"
+   },
+   {
+    "quiz": "S-ae3-2"
+   },
+   {
+    "card": {
+     "nr": 305,
+     "title": "Schwenken und Rotorsysteme",
+     "fig": "ae_schwenk",
+     "points": [
+      "Beim Schlagen ändert sich der Schwerpunktsradius: Corioliskraft will das Blatt beschleunigen oder bremsen.",
+      "Vollgelenkig: Schlag-, Schwenk- und Verstellgelenk; Dämpfer nötig.",
+      "Halbstarr: zwei Blätter auf Wippgelenk.",
+      "Gelenklos/lagerlos: elastische Elemente.",
+      "Größerer Schlaggelenkabstand: mehr Steuerwirkung."
+     ],
+     "text": "Jedes System hat eigene Grenzen, etwa Bodenresonanz oder Mast Bumping."
+    }
+   },
+   {
+    "quiz": "S-ae3-3"
+   },
+   {
+    "quiz": "S-ae3-4"
+   },
+   {
+    "card": {
+     "nr": 306,
+     "title": "Blade Sailing",
+     "fig": "ae_sail",
+     "points": [
+      "Tritt bei niedriger Drehzahl auf: wenig Fliehkraft.",
+      "Böen oder Rotorabwind anderer Hubschrauber heben ein Blatt an, danach fällt es tief.",
+      "Gefahr für Heckausleger und Personen.",
+      "Droop Stops begrenzen den Weg nach unten.",
+      "Windgrenzen für Anlassen und Abstellen einhalten, Stellung zum Wind wählen."
+     ],
+     "text": "Besonders nahe Gebäuden, Bergkanten und Schiffsdecks."
+    }
+   },
+   {
+    "quiz": "S-ae3-5"
+   },
+   {
+    "quiz": "S-ae3-6"
+   },
+   {
+    "card": {
+     "nr": 307,
+     "title": "Heckrotor und Wind",
+     "fig": "ae_heck",
+     "points": [
+      "Heckrotorschub gleicht das Drehmoment aus und verursacht seitliche Drift (translating tendency).",
+      "Wetterfahneneffekt: Wind aus 120–240°.",
+      "Wirbel des Hauptrotors: 285–315°.",
+      "Vortex Ring am Heckrotor: 210–330°.",
+      "Sektoren gelten für gegen den Uhrzeigersinn drehende Hauptrotoren.",
+      "Besonders kritisch: hohe Leistung, wenig Fahrt."
+     ],
+     "text": "Bei französischen Rotoren (im Uhrzeigersinn) sind die Sektoren gespiegelt."
+    }
+   },
+   {
+    "quiz": "S-ae3-7"
+   },
+   {
+    "quiz": "S-ae3-8"
+   },
+   {
+    "card": {
+     "nr": 308,
+     "title": "Gleichgewicht, Stabilität, Steuerung",
+     "fig": "ae_stab",
+     "points": [
+      "Trimmzustand: Summe aller Kräfte und Momente null.",
+      "Statische Stabilität: erste Reaktion; dynamische: Verlauf der Schwingung.",
+      "Speed stability: mehr Fahrt kippt den Rotor nach hinten.",
+      "Höhenleitwerk verbessert die Nickstabilität in Fahrt.",
+      "Steuerwirkung hängt vom Rotorsystem ab.",
+      "Schwerpunktlage begrenzt den zyklischen Weg."
+     ],
+     "text": "Schwerpunkt außerhalb der Grenzen kann die Steuerung erschöpfen."
+    }
+   },
+   {
+    "quiz": "S-ae3-9"
+   },
+   {
+    "quiz": "S-ae3-10"
+   },
+   {
+    "card": {
+     "nr": 309,
+     "title": "Flugbereichsgrenzen",
+     "fig": "ae_grenz",
+     "points": [
+      "VNE sinkt mit Höhe, Temperatur und Masse (Tabelle im Flughandbuch).",
+      "Lastvielfaches in der Kurve: 1/cos(Querneigung).",
+      "60° Querneigung: 2 g.",
+      "Low-G bei Wipprotoren vermeiden.",
+      "H/V-Diagramm, Rotordrehzahl- und Triebwerksgrenzen beachten."
+     ],
+     "text": "Grenzen sind keine Zielwerte."
+    }
+   },
+   {
+    "quiz": "S-ae3-11"
+   },
+   {
+    "quiz": "S-ae3-12"
    }
   ]
  },
@@ -1844,6 +2613,457 @@
   ]
  },
  {
+  "id": "lw1",
+  "s": "010",
+  "title": "Sichtflugregeln im Detail",
+  "intro": "SERA: Minima, Höhen, Lichter, Flugplan, Codes und Abfangen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 221,
+     "title": "VMC-Mindestwerte",
+     "fig": "lr_vmc",
+     "points": [
+      "Ab 10 000 ft (FL 100): 8 km Sicht, Wolkenabstand 1500 m waagrecht und 1000 ft senkrecht.",
+      "Darunter bis 3000 ft AMSL bzw. 1000 ft AGL (höherer Wert): 5 km, gleiche Wolkenabstände.",
+      "Darunter in A bis E: 5 km, 1500 m / 1000 ft.",
+      "Darunter in F und G: 5 km, frei von Wolken mit Erdsicht.",
+      "In F und G kann die Behörde für Hubschrauber bis 800 m Flugsicht zulassen, wenn langsam genug geflogen wird."
+     ],
+     "text": "Die Werte entscheiden, ob du überhaupt nach Sicht fliegen darfst. Nationale Ausnahmen stehen in der AIP."
+    }
+   },
+   {
+    "quiz": "S-lw1-1"
+   },
+   {
+    "quiz": "S-lw1-2"
+   },
+   {
+    "card": {
+     "nr": 222,
+     "title": "Mindesthöhen im Sichtflug",
+     "fig": "lr_hoehe",
+     "points": [
+      "Über dicht besiedeltem Gebiet und Menschenansammlungen: 1000 ft über dem höchsten Hindernis im Umkreis von 600 m.",
+      "Sonst: 500 ft über Grund oder Wasser bzw. über Hindernissen im Umkreis von 500 ft.",
+      "Über Städten und Menschenansammlungen zusätzlich so hoch, dass im Notfall eine Landung ohne unnötige Gefährdung möglich ist.",
+      "Ausnahmen: Start und Landung, Genehmigung der Behörde.",
+      "Reiseflughöhen: Flugflächen oberhalb der Übergangshöhe, sonst Höhen über Meer."
+     ],
+     "text": "Die Zahlen sind Untergrenzen. Beim Hubschrauber bestimmt auch das H/V-Diagramm, wie hoch du sinnvoll fliegst."
+    }
+   },
+   {
+    "quiz": "S-lw1-3"
+   },
+   {
+    "quiz": "S-lw1-4"
+   },
+   {
+    "card": {
+     "nr": 223,
+     "title": "Lichter am Luftfahrzeug",
+     "fig": "lr_lichter",
+     "points": [
+      "Nachts im Flug: Zusammenstoßwarnlicht und Navigationslichter.",
+      "Rot links (110°), grün rechts (110°), weiß nach hinten (140°).",
+      "Vorhandene Anti-Collision-Lichter auch am Tag einschalten.",
+      "Am Boden nachts: Navigationslichter, Umrisse, Anzeige laufender Triebwerke.",
+      "Blinklichter dürfen bei Blendung oder Störung der Aufgaben abgeschaltet oder gedimmt werden."
+     ],
+     "text": "Aus der Farbkombination erkennst du nachts die Flugrichtung des anderen."
+    }
+   },
+   {
+    "quiz": "S-lw1-5"
+   },
+   {
+    "quiz": "S-lw1-6"
+   },
+   {
+    "card": {
+     "nr": 224,
+     "title": "Flugplan: Pflicht und Fristen",
+     "fig": "lr_fpl",
+     "points": [
+      "Pflicht u. a. für Flüge mit Flugverkehrskontrolldienst, über Staatsgrenzen (sofern nichts anderes gilt) und Nachtflüge, die die Flugplatzumgebung verlassen.",
+      "Frühestens 120 h vor EOBT; mindestens 60 min vor Abflug, bei ATFM-Flügen 3 h.",
+      "Im Flug: so, dass er 10 min vor Einflug in Kontrollbezirk oder Kreuzen eines Airways vorliegt.",
+      "Verspätung melden: ab 30 min (kontrolliert) bzw. 1 h (unkontrolliert).",
+      "Ankunftsmeldung nach der Landung; entfällt, wo der Flugverkehrsdienst die Landung erkennt."
+     ],
+     "text": "Der Flugplan ist auch deine Lebensversicherung: Ohne Ankunftsmeldung wird gesucht."
+    }
+   },
+   {
+    "quiz": "S-lw1-7"
+   },
+   {
+    "quiz": "S-lw1-8"
+   },
+   {
+    "card": {
+     "nr": 225,
+     "title": "Abfangen von Luftfahrzeugen",
+     "fig": "lr_abfangen",
+     "points": [
+      "Sofort den Anweisungen und Sichtzeichen folgen.",
+      "Flugverkehrsdienst informieren, falls möglich.",
+      "Funkkontakt auf 121,500 MHz versuchen, wenn praktikabel auch 243 MHz.",
+      "Transponder Mode A 7700, sofern der Flugverkehrsdienst nichts anderes anweist.",
+      "„Folgen“: Wackeln und unregelmäßiges Blinken; beim Hubschrauber führt der Abfangende rechts voraus.",
+      "„Weiterfliegen“: steiles Wegkurven des Abfangenden."
+     ],
+     "text": "Ein Abfangmanöver ist selten, aber die Signale musst du ohne Nachschlagen erkennen."
+    }
+   },
+   {
+    "quiz": "S-lw1-9"
+   },
+   {
+    "quiz": "S-lw1-10"
+   },
+   {
+    "card": {
+     "nr": 226,
+     "title": "Transponderbetrieb und Codes",
+     "fig": "lr_codes",
+     "points": [
+      "Betriebsbereiten Transponder während des ganzen Fluges betreiben.",
+      "IDENT nur auf Aufforderung.",
+      "7700 Notfall, 7600 Funkausfall, 7500 widerrechtlicher Eingriff.",
+      "Sonst zugewiesenen Code; ohne Anweisung 2000 bzw. den vorgeschriebenen; ohne Flugverkehrsdienst 7000.",
+      "Abweichung des angezeigten Codes: auf Aufforderung prüfen und neu setzen."
+     ],
+     "text": "Die Codes für Sonderfälle kennt jede Flugsicherung sofort."
+    }
+   },
+   {
+    "quiz": "S-lw1-11"
+   },
+   {
+    "quiz": "S-lw1-12"
+   },
+   {
+    "card": {
+     "nr": 227,
+     "title": "Freigaben, Flugplantreue und Meldungen",
+     "fig": "lr_freigabe",
+     "points": [
+      "Kontrollierte Flüge halten den gültigen Flugplan ein; Änderungen brauchen eine Freigabe.",
+      "Sicherheitsrelevante Teile zurücklesen.",
+      "Notfall: abweichen erlaubt, danach so bald wie möglich melden.",
+      "Zeitschätzung ändert sich um mehr als 2 min: melden.",
+      "Positionsmeldung: Kennung, Position, Zeit, ggf. zugewiesene Fahrt, weitere verlangte Angaben.",
+      "Unpassende Freigabe: Änderung verlangen."
+     ],
+     "text": "Nach einer Freigabe bleibst du verantwortlich, dass du sie sicher ausführen kannst."
+    }
+   },
+   {
+    "quiz": "S-lw1-13"
+   },
+   {
+    "quiz": "S-lw1-14"
+   }
+  ]
+ },
+ {
+  "id": "lw2",
+  "s": "010",
+  "title": "ATC: Staffelung und Dienste",
+  "intro": "Staffelung, Radar, Information, Wirbel und Höhenmesser.",
+  "steps": [
+   {
+    "card": {
+     "nr": 228,
+     "title": "Staffelung",
+     "fig": "lr_staffel",
+     "points": [
+      "Vertikal: nominal mindestens 1000 ft bis einschließlich FL 410, darüber 2000 ft.",
+      "Horizontal: seitlich (Routen, Navigationspunkte) oder längs (Zeit, Entfernung).",
+      "Mit ATS-Überwachung typisch 5 NM, unter Bedingungen 3 NM.",
+      "Sichtstaffelung ist unter Bedingungen möglich.",
+      "Wen ATC staffelt, hängt von der Luftraumklasse ab."
+     ],
+     "text": "Staffelung ist Aufgabe der Flugverkehrskontrolle, Ausweichen bleibt aber immer auch deine."
+    }
+   },
+   {
+    "quiz": "S-lw2-1"
+   },
+   {
+    "quiz": "S-lw2-2"
+   },
+   {
+    "card": {
+     "nr": 229,
+     "title": "Überwachungsdienst (Radar)",
+     "fig": "lr_radar",
+     "points": [
+      "Vor dem Dienst wird das Luftfahrzeug identifiziert.",
+      "Vectoring: ATC gibt Steuerkurse vor.",
+      "Verkehrsinformation mit Uhrzeigerrichtung, Entfernung, Bewegung und Höhe.",
+      "Ende des Dienstes wird mitgeteilt.",
+      "Transponderausfall sofort melden; in Lufträumen mit Pflicht kann der Einflug verweigert werden."
+     ],
+     "text": "Radarführung nimmt dir nicht die Verantwortung für Wetter und Hindernisse im Sichtflug: Sag, wenn ein Kurs dich in Wolken führen würde."
+    }
+   },
+   {
+    "quiz": "S-lw2-3"
+   },
+   {
+    "quiz": "S-lw2-4"
+   },
+   {
+    "card": {
+     "nr": 230,
+     "title": "ATIS, FIS und Alarmdienst",
+     "fig": "lr_atis",
+     "points": [
+      "ATIS: automatische Platzinformation mit Kennbuchstaben.",
+      "Fluginformationsdienst (FIS): Wetter, NOTAM, bekannter Verkehr, ohne Staffelung.",
+      "Alarmdienst: benachrichtigt SAR; Phasen INCERFA, ALERFA, DETRESFA.",
+      "Flugverkehrsflussregelung (ATFM) vergibt Slots.",
+      "Kontaktfrequenz und Übergabe von Stelle zu Stelle erfolgen auf Anweisung."
+     ],
+     "text": "Den ATIS vor dem ersten Anruf abhören und den Buchstaben nennen."
+    }
+   },
+   {
+    "quiz": "S-lw2-5"
+   },
+   {
+    "quiz": "S-lw2-6"
+   },
+   {
+    "card": {
+     "nr": 231,
+     "title": "Wirbelschleppen",
+     "fig": "lr_wirbel",
+     "points": [
+      "Randwirbel entstehen mit dem Auftrieb; am stärksten bei schwer, langsam, Klappen eingefahren.",
+      "Sie sinken und driften mit dem Wind.",
+      "Hinter einem startenden Flugzeug vor dessen Abhebepunkt abheben, hinter einem landenden hinter dessen Aufsetzpunkt aufsetzen.",
+      "Hubschrauber erzeugen starken Abwind: im Schweben Abstand von etwa 3 Rotordurchmessern.",
+      "ATC wendet Wirbelschleppenstaffelung nach Gewichtsklassen an; im Sichtanflug ist der Pilot selbst verantwortlich."
+     ],
+     "text": "Leichte Hubschrauber sind durch Wirbel großer Flugzeuge besonders gefährdet."
+    }
+   },
+   {
+    "quiz": "S-lw2-7"
+   },
+   {
+    "quiz": "S-lw2-8"
+   },
+   {
+    "card": {
+     "nr": 232,
+     "title": "Höhenmesserverfahren",
+     "fig": "lr_alt",
+     "points": [
+      "Bis zur Übergangshöhe (TA): QNH, Höhe als altitude.",
+      "Ab der Übergangsfläche (TL) aufwärts: 1013,25 hPa, Flugflächen.",
+      "Umstellen: im Steigen an der TA, im Sinken an der TL.",
+      "TL ist die niedrigste nutzbare Flugfläche oberhalb der TA und hängt vom QNH ab.",
+      "QFE zeigt am Platz die Höhe über dem Bezugspunkt (null am Boden).",
+      "Ziele: sichere Hindernisfreiheit und vertikale Staffelung."
+     ],
+     "text": "Falsche Einstellung ist eine klassische Ursache für Höhenabweichungen. QNH immer zurücklesen."
+    }
+   },
+   {
+    "quiz": "S-lw2-9"
+   },
+   {
+    "quiz": "S-lw2-10"
+   },
+   {
+    "card": {
+     "nr": 233,
+     "title": "Parallele Instrumentenpisten",
+     "fig": "lr_parallel",
+     "points": [
+      "Unabhängige Anflüge: keine Staffelung zu Luftfahrzeugen am Nachbaranflug erforderlich, Überwachung je Anflug.",
+      "Abhängige Anflüge: vorgeschriebene diagonale Staffelung.",
+      "NOZ: normale Betriebszone je Anflug; NTZ: Zone dazwischen, in die nicht eingeflogen werden darf.",
+      "Eindrehen auf den Localizer mit höchstens 30°.",
+      "Segregierter Betrieb: eine Piste für Start, die andere für Landung.",
+      "Voraussetzung: geeignete Avionik (ILS) und Überwachungsradar."
+     ],
+     "text": "Für dich als VFR-Hubschrauberpilot vor allem Prüfungswissen: Die Begriffe NOZ und NTZ solltest du kennen."
+    }
+   },
+   {
+    "quiz": "S-lw2-11"
+   },
+   {
+    "quiz": "S-lw2-12"
+   }
+  ]
+ },
+ {
+  "id": "lw3",
+  "s": "010",
+  "title": "Flugplatzdetails, Grenzen und Sicherheit",
+  "intro": "Strecken, Feuer, Ein- und Ausreise, Security, EU-Recht.",
+  "steps": [
+   {
+    "card": {
+     "nr": 234,
+     "title": "Pistenstrecken und Flächen",
+     "fig": "lr_strecken",
+     "points": [
+      "TORA: verfügbare Startlaufstrecke.",
+      "TODA: TORA plus Freifläche (clearway).",
+      "ASDA: TORA plus Stoppbahn (stopway).",
+      "LDA: verfügbare Landestrecke, ab der Schwelle.",
+      "Runway strip umgibt die Piste; RESA liegt am Ende.",
+      "Tragfähigkeit als PCN bzw. neu PCR in der AIP; Verunreinigungen (Wasser, Schnee, Eis) werden gemeldet."
+     ],
+     "text": "Die Werte stehen in der AIP und im NOTAM."
+    }
+   },
+   {
+    "quiz": "S-lw3-1"
+   },
+   {
+    "quiz": "S-lw3-2"
+   },
+   {
+    "card": {
+     "nr": 235,
+     "title": "Anflugbefeuerung",
+     "fig": "lr_anflug",
+     "points": [
+      "Einfaches System: Mittellinie mit einem Querbalken, üblich 420 m.",
+      "Präzisionssysteme: längere Mittellinie und Querbalken, CAT I bis III.",
+      "Barrettes und Querbalken helfen, Entfernung und Querlage zu beurteilen.",
+      "Schwellenfeuer grün, Pistenende rot.",
+      "Helligkeit wird von der Platzkontrolle geregelt."
+     ],
+     "text": "Am Querbalken bei 300 m erkennst du beim Durchbrechen der Wolken sofort, ob du schräg liegst."
+    }
+   },
+   {
+    "quiz": "S-lw3-3"
+   },
+   {
+    "quiz": "S-lw3-4"
+   },
+   {
+    "card": {
+     "nr": 236,
+     "title": "Hindernisse und gesperrte Flächen",
+     "fig": "lr_hindernis",
+     "points": [
+      "Feste Hindernisse: farbig (z. B. rot-weiß), mit Markierern oder Flaggen und Hindernisfeuern.",
+      "Leitungen: Markierungskugeln.",
+      "Feuer niedriger, mittlerer oder hoher Intensität je nach Höhe.",
+      "Gesperrte Pisten: weißes Kreuz; gesperrte Rollwege: gelbes Kreuz.",
+      "Flächen vor der Schwelle, die nicht benutzbar sind: gelbe Winkel."
+     ],
+     "text": "Nicht jede Leitung ist markiert. Überflieg Leitungen an den Masten."
+    }
+   },
+   {
+    "quiz": "S-lw3-5"
+   },
+   {
+    "quiz": "S-lw3-6"
+   },
+   {
+    "card": {
+     "nr": 237,
+     "title": "Rettung, Feuerwehr und Vorfeld",
+     "fig": "lr_rff",
+     "points": [
+      "Hauptziel des RFF-Dienstes: Leben retten.",
+      "Die Kategorie richtet sich nach Größe der verkehrenden Luftfahrzeuge (Länge, Rumpfbreite).",
+      "Reaktionszeit höchstens 3 Minuten, angestrebt 2.",
+      "Am Vorfeld haben Rettungsfahrzeuge im Einsatz Vorrang; andere Fahrzeuge weichen rollenden Luftfahrzeugen.",
+      "Beim Betanken: Erdung, Fluchtwege, Rauchverbot."
+     ],
+     "text": "An kleinen Plätzen ist die Ausstattung gering. Plane das mit."
+    }
+   },
+   {
+    "quiz": "S-lw3-7"
+   },
+   {
+    "quiz": "S-lw3-8"
+   },
+   {
+    "card": {
+     "nr": 238,
+     "title": "Ein- und Ausreise",
+     "fig": "lr_einreise",
+     "points": [
+      "Ziel von Annex 9: Abfertigung erleichtern (facilitation).",
+      "Allgemeine Erklärung (general declaration) für das Luftfahrzeug, soweit verlangt.",
+      "Besatzung: Lizenz und Ausweis; Crew Member Certificate kann als Ausweis dienen.",
+      "Passagiere: Reisedokumente, ggf. Visum.",
+      "Abgewiesene Personen (inadmissible) muss der Betreiber zurückbefördern.",
+      "Zollflugplätze, Voranmeldung und AIP GEN beachten."
+     ],
+     "text": "Vor Auslandsflügen in die AIP des Ziellandes schauen: Schengen, Zoll und Voranmeldung sind unterschiedlich geregelt."
+    }
+   },
+   {
+    "quiz": "S-lw3-9"
+   },
+   {
+    "quiz": "S-lw3-10"
+   },
+   {
+    "card": {
+     "nr": 239,
+     "title": "Luftsicherheit (Security)",
+     "fig": "lr_security",
+     "points": [
+      "Annex 17 schützt die Zivilluftfahrt vor widerrechtlichen Eingriffen.",
+      "Staaten und Betreiber haben Sicherheitsprogramme.",
+      "Waffen, Sprengstoffe und gefährliche Gegenstände sind verboten bzw. geregelt.",
+      "PIC kann gegenüber störenden Personen erforderliche Maßnahmen ergreifen (Tokio-Abkommen).",
+      "Bei Entführung: 7500, ATS informieren; das Luftfahrzeug am Boden auf abgesonderter Position, mindestens 100 m Abstand."
+     ],
+     "text": "Security schützt vor Absicht, Safety vor Unfällen: Die Prüfung unterscheidet beides."
+    }
+   },
+   {
+    "quiz": "S-lw3-11"
+   },
+   {
+    "quiz": "S-lw3-12"
+   },
+   {
+    "card": {
+     "nr": 240,
+     "title": "EASA und das EU-Regelwerk",
+     "fig": "lr_easa",
+     "points": [
+      "EASA: Agentur der EU für Flugsicherheit mit Sitz in Köln.",
+      "Grundverordnung (EU) 2018/1139; darunter Durchführungs- und delegierte Verordnungen.",
+      "AMC sind anerkannte Nachweisverfahren, GM Erläuterungen, CS Zulassungsspezifikationen.",
+      "Air OPS: Verordnung (EU) 965/2012; Aircrew: 1178/2011; SERA: 923/2012.",
+      "Single European Sky: gemeinsame Organisation des Luftraums.",
+      "Lufttüchtigkeitszeugnis (CofA) stellt der Eintragungsstaat aus; es gilt mit gültiger ARC."
+     ],
+     "text": "Verordnungen gelten unmittelbar; AMC zeigen einen anerkannten Weg, sie zu erfüllen."
+    }
+   },
+   {
+    "quiz": "S-lw3-13"
+   },
+   {
+    "quiz": "S-lw3-14"
+   }
+  ]
+ },
+ {
   "id": "k3",
   "s": "021",
   "title": "Rotorsystem",
@@ -1887,8 +3107,7 @@
   "id": "k4",
   "s": "021",
   "title": "Triebwerk und Kraftstoff",
-  "short": true,
-  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "intro": "Turbine, Kolbentriebwerk und der Weg des Kraftstoffs.",
   "steps": [
    {
     "card": {
@@ -1932,6 +3151,1275 @@
    },
    {
     "quiz": "P-k4-1"
+   },
+   {
+    "card": {
+     "nr": 132,
+     "title": "Wellenturbine und Freiturbine",
+     "fig": "freiturbine",
+     "points": [
+      "Vier Stufen der Arbeit: ansaugen, verdichten, verbrennen, entspannen; die Verbrennung läuft kontinuierlich.",
+      "Gaserzeuger (N1/Ng) treibt Verdichter und Hilfsgeräte; die Arbeitsturbine (N2/Np) treibt das Getriebe.",
+      "Nur ein Teil der Luft wird verbrannt, der größte Teil kühlt.",
+      "Verdichterpumpen (compressor stall, surge): Vibration, Leistungsverlust, steigende TOT.",
+      "Temperaturanzeigen heißen je nach Hersteller TOT, ITT, MGT oder EGT."
+     ],
+     "text": "Bei der Freiturbine sitzen Gaserzeuger und Arbeitsturbine auf getrennten Wellen. Du überwachst N1 als Maß für die Leistung, N2 für den Antrieb und die Turbinentemperatur als Grenze."
+    }
+   },
+   {
+    "quiz": "S-k4-1"
+   },
+   {
+    "quiz": "S-k4-2"
+   },
+   {
+    "card": {
+     "nr": 133,
+     "title": "Kraftstoffsystem",
+     "fig": "kraftstoffsys",
+     "points": [
+      "Tank, Anzeige, Absperrventil, Filter, Leitungen und Pumpen; Tanks liegen nahe am Schwerpunkt.",
+      "Vor dem Flug Probe am Ablassventil (drain): Wasser und Schmutz erkennen.",
+      "Entlüftung (vent) verhindert Unterdruck im Tank.",
+      "Elektrische Pumpe als Reserve und für Vordruck, mechanische Pumpe am Triebwerk.",
+      "Nur den im Flughandbuch zugelassenen Kraftstoff tanken."
+     ],
+     "text": "Der Kraftstoff muss sauber und ohne Unterbrechung ankommen. Deshalb gibt es Entlüftung, Ablassventil, Filter und meist zwei Pumpen."
+    }
+   },
+   {
+    "quiz": "S-k4-3"
+   },
+   {
+    "quiz": "S-k4-4"
+   }
+  ]
+ },
+ {
+  "id": "h1",
+  "s": "021",
+  "title": "Zelle und Antriebsstrang",
+  "intro": "Was den Hubschrauber trägt und wie die Kraft zu den Rotoren kommt.",
+  "steps": [
+   {
+    "card": {
+     "nr": 134,
+     "title": "Zelle und Werkstoffe",
+     "fig": "zelle",
+     "points": [
+      "Die Zelle (airframe) nimmt Kräfte aus Rotor, Triebwerk, Landegestell und Zuladung auf.",
+      "Halbschale (semi-monocoque): Haut, Spanten und Stringer tragen gemeinsam.",
+      "Fachwerk (truss): Rohre tragen, die Verkleidung nicht.",
+      "Faserverbund (composites): hohe Festigkeit bei wenig Masse, Schäden sind aber oft von außen schwer zu erkennen.",
+      "Materialermüdung (fatigue) entsteht durch wechselnde Lasten; viele Bauteile haben deshalb eine begrenzte Lebensdauer."
+     ],
+     "text": "Die Zelle trägt alles zusammen. Meist ist sie als Halbschale gebaut: Die Haut trägt mit, Spanten geben die Form und Stringer versteifen längs. Weil der Rotor ständig wechselnde Lasten erzeugt, ist Materialermüdung beim Hubschrauber besonders wichtig."
+    }
+   },
+   {
+    "quiz": "S-h1-1"
+   },
+   {
+    "quiz": "S-h1-2"
+   },
+   {
+    "card": {
+     "nr": 135,
+     "title": "Hauptgetriebe und Antriebsstrang",
+     "fig": "antrieb",
+     "points": [
+      "Das Hauptgetriebe (main rotor transmission) untersetzt die hohe Triebwerksdrehzahl auf die niedrige Rotordrehzahl und treibt auch den Heckrotor an.",
+      "Es lenkt bei liegendem Triebwerk den Kraftfluss in den senkrechten Rotormast um.",
+      "Eigener Ölkreislauf; Öldruck und Öltemperatur werden überwacht.",
+      "Chip-Detektoren: Magnete sammeln Metallspäne und lösen eine Warnung aus.",
+      "Die Heckrotorwelle hängt am Getriebe: Der Heckrotor dreht sich auch in der Autorotation."
+     ],
+     "text": "Zwischen Triebwerk und Rotor sitzt das Hauptgetriebe. Es macht aus hoher Drehzahl niedrige Drehzahl mit viel Drehmoment. Es treibt auch die Heckrotorwelle und Zusatzgeräte an. Ein Chip-Detektor warnt dich, wenn sich Metallspäne im Öl sammeln."
+    }
+   },
+   {
+    "quiz": "S-h1-3"
+   },
+   {
+    "quiz": "S-h1-4"
+   },
+   {
+    "card": {
+     "nr": 136,
+     "title": "Freilauf, Kupplung und Rotorbremse",
+     "fig": "freilauf",
+     "points": [
+      "Der Freilauf (freewheeling unit, meist sprag clutch) sitzt zwischen Triebwerk und Getriebe.",
+      "Fällt die Triebwerksdrehzahl unter die Rotordrehzahl, trennt er: Autorotation ist möglich.",
+      "Kolbentriebwerke und Turbinen mit fester Welle brauchen eine Kupplung (clutch) zum Anlassen ohne Rotorlast; Freiturbinen nicht.",
+      "Eine Rotorbremse (rotor brake), falls vorhanden, bremst den Rotor nach dem Abstellen."
+     ],
+     "text": "Der Freilauf überträgt Drehmoment nur in eine Richtung. So kann der Rotor weiterdrehen, wenn das Triebwerk ausfällt. Beim Anlassen darf der schwere Rotor das Triebwerk nicht belasten, deshalb haben Kolbentriebwerke eine Kupplung. Bei der Freiturbine übernimmt das der Gasstrom."
+    }
+   },
+   {
+    "quiz": "S-h1-5"
+   },
+   {
+    "quiz": "S-h1-6"
+   },
+   {
+    "card": {
+     "nr": 137,
+     "title": "Heckrotor, Fenestron und NOTAR",
+     "fig": "gegendreh",
+     "points": [
+      "Der Heckrotor (tail rotor) gleicht das Drehmoment aus; Pedale verstellen den Blattwinkel.",
+      "Antrieb über Wellen mit Zwischen- und 90°-Getriebe.",
+      "Fenestron: ummantelter Fan im Seitenleitwerk, weniger Verletzungs- und Beschädigungsgefahr.",
+      "NOTAR: Gebläse im Heckausleger; Luft aus Schlitzen (Coandă-Effekt) und eine steuerbare Düse ersetzen den Heckrotor."
+     ],
+     "text": "Ohne Ausgleich würde sich der Rumpf gegen den Rotor drehen. Meist macht das ein Heckrotor, den du mit den Pedalen steuerst. Der Fenestron ist ein ummantelter Fan. NOTAR nutzt Luft aus Schlitzen am Heckausleger und eine drehbare Düse."
+    }
+   },
+   {
+    "quiz": "S-h1-7"
+   },
+   {
+    "quiz": "S-h1-8"
+   }
+  ]
+ },
+ {
+  "id": "h2",
+  "s": "021",
+  "title": "Steuerhilfen und Bordsysteme",
+  "intro": "Hydraulik, Elektrik, Stabilisierung und Grenzwerte.",
+  "steps": [
+   {
+    "card": {
+     "nr": 138,
+     "title": "Hydraulik",
+     "fig": "hydraulik",
+     "points": [
+      "Hydraulische Servos (servo actuators) verringern die Steuerkräfte.",
+      "Bestandteile: Behälter, Pumpe (meist vom Getriebe angetrieben), Filter, Druckregler, Ventile, teils Druckspeicher (accumulator).",
+      "Ausfall: Steuerung wird schwergängig, der Hubschrauber bleibt in der Regel steuerbar; Verfahren nach Flughandbuch.",
+      "Größere Hubschrauber haben oft zwei unabhängige Systeme."
+     ],
+     "text": "Die Rotorkräfte wären ohne Hilfe anstrengend oder gar nicht zu halten. Die Hydraulik verstärkt deine Eingaben. Weil die Pumpe meist am Getriebe hängt, arbeitet sie auch in der Autorotation."
+    }
+   },
+   {
+    "quiz": "S-h2-1"
+   },
+   {
+    "quiz": "S-h2-2"
+   },
+   {
+    "card": {
+     "nr": 139,
+     "title": "Elektrisches System",
+     "fig": "elektrik",
+     "points": [
+      "Meist 14 oder 28 V Gleichstrom (DC).",
+      "Turbine: Starter-Generator; kleiner Kolbenhubschrauber: riemengetriebene Lichtmaschine (alternator).",
+      "Batterie vor allem zum Anlassen und als Notreserve.",
+      "Sammelschiene (bus bar) verteilt den Strom; Sicherungsautomaten (circuit breakers) schützen die Leitungen.",
+      "Triebwerk und Flugsteuerung funktionieren in vielen Mustern auch ohne Bordstrom; Verfahren nach Flughandbuch."
+     ],
+     "text": "Der Generator versorgt das Bordnetz und lädt die Batterie. Fällt er aus, lebt alles aus der Batterie. Schalte dann unnötige Verbraucher ab und handle nach Checkliste."
+    }
+   },
+   {
+    "quiz": "S-h2-3"
+   },
+   {
+    "quiz": "S-h2-4"
+   },
+   {
+    "card": {
+     "nr": 140,
+     "title": "Stabilisierung und Autopilot",
+     "fig": "sas",
+     "points": [
+      "Force Trim: Federn und Magnetkupplung halten den Stick in der eingestellten Lage (passiv).",
+      "SAS (stability augmentation system): Computer und Stellglieder dämpfen Störungen.",
+      "Autopilot: hält Lage, Höhe, Kurs oder Fahrt; 2 Achsen (Nick, Roll), 3 (plus Gier), 4 (plus Kollektiv).",
+      "Der Pilot kann übersteuern bzw. trennen."
+     ],
+     "text": "Ein Hubschrauber ist von Natur aus wenig stabil. Force Trim nimmt dir das Halten ab, das SAS dämpft, und der Autopilot führt. Du musst wissen, wie du jedes System sofort trennst."
+    }
+   },
+   {
+    "quiz": "S-h2-5"
+   },
+   {
+    "quiz": "S-h2-6"
+   },
+   {
+    "card": {
+     "nr": 141,
+     "title": "Grenzwerte und Markierungen",
+     "fig": "limits",
+     "points": [
+      "Das Flughandbuch (rotorcraft flight manual, RFM) enthält die verbindlichen Grenzen und gehört zu genau einem Hubschrauber.",
+      "Grün: Normalbetrieb. Gelb: Vorsichtsbereich. Rot: Höchst- oder Mindestwert.",
+      "VNE (never exceed speed) kann von Höhe, Masse und Konfiguration abhängen.",
+      "Rotordrehzahl hat Grenzen mit und ohne Antrieb; der Bereich ohne Antrieb ist weiter.",
+      "Höchstleistungen sind oft zeitlich begrenzt."
+     ],
+     "text": "Die Farben helfen dir auf einen Blick. Entscheidend ist aber das Flughandbuch deines Hubschraubers, denn dort stehen auch Zeitlimits und Bedingungen."
+    }
+   },
+   {
+    "quiz": "S-h2-7"
+   },
+   {
+    "quiz": "S-h2-8"
+   }
+  ]
+ },
+ {
+  "id": "s1",
+  "s": "021",
+  "title": "Vibrationen",
+  "intro": "Was das Schütteln verrät.",
+  "steps": [
+   {
+    "card": {
+     "nr": 155,
+     "title": "Vibrationen erkennen",
+     "fig": "vibrationen",
+     "points": [
+      "Niederfrequent: meist Hauptrotor (Spurlauf/tracking, Auswuchten/balance).",
+      "Mittelfrequent: Rotor oder lose Bauteile an der Zelle.",
+      "Hochfrequent: Heckrotor, Antriebswellen, Triebwerk oder Gebläse.",
+      "Neue oder zunehmende Vibration ist ein Warnzeichen: landen und prüfen lassen."
+     ],
+     "text": "Ein Hubschrauber vibriert immer etwas. Wichtig ist, dass du das normale Gefühl kennst und Veränderungen ernst nimmst."
+    }
+   },
+   {
+    "quiz": "S-s1-1"
+   },
+   {
+    "quiz": "S-s1-2"
+   }
+  ]
+ },
+ {
+  "id": "h3",
+  "s": "021",
+  "title": "Kolbentriebwerk",
+  "intro": "Vom Viertakt bis zur Leistungssetzung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 176,
+     "title": "Viertaktprinzip und Bauarten",
+     "fig": "viertakt",
+     "points": [
+      "Takte: Ansaugen (intake), Verdichten (compression), Arbeiten (power), Ausstoßen (exhaust); 2 Kurbelwellenumdrehungen.",
+      "Bauteile: Zylinder, Kolben, Pleuel, Kurbelwelle, Nockenwelle, Ein- und Auslassventil, Zündkerzen.",
+      "Bauarten: Boxer (horizontal gegenüberliegend), Reihen-, V- und Sternmotor.",
+      "Verdichtungsverhältnis: Volumen bei Kolben unten zu Volumen bei Kolben oben.",
+      "Diesel: verdichtet nur Luft, der eingespritzte Kraftstoff zündet von selbst.",
+      "Leistung = Drehmoment × Winkelgeschwindigkeit."
+     ],
+     "text": "Der Kolbenmotor wandelt Verbrennungsdruck über Pleuel und Kurbelwelle in Drehbewegung um. Bei leichten Hubschraubern ist meist ein luftgekühlter Boxermotor eingebaut."
+    }
+   },
+   {
+    "quiz": "S-h3-1"
+   },
+   {
+    "quiz": "S-h3-2"
+   },
+   {
+    "card": {
+     "nr": 177,
+     "title": "Vergaser",
+     "fig": "vergaser",
+     "points": [
+      "Im Venturi steigt die Geschwindigkeit, der Druck sinkt und saugt Kraftstoff aus der Düse.",
+      "Der Schwimmer hält den Stand in der Schwimmerkammer.",
+      "Die Drosselklappe (throttle) bestimmt die Gemischmenge und damit die Leistung.",
+      "Der Gemischregler (mixture) passt die Kraftstoffmenge an.",
+      "Beschleunigerpumpe gegen das Abmagern beim Gasgeben; Anreicherung bei hoher Leistung kühlt.",
+      "Primer spritzt vor dem Kaltstart Kraftstoff in den Ansaugtrakt; zu viel erhöht die Brandgefahr."
+     ],
+     "text": "Der Vergaser ist einfach und bewährt, dosiert aber weniger genau als eine Einspritzung. Bei einem Vergaserbrand beim Anlassen gilt das Verfahren im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "S-h3-3"
+   },
+   {
+    "quiz": "S-h3-4"
+   },
+   {
+    "card": {
+     "nr": 178,
+     "title": "Vergaservereisung",
+     "fig": "vergasereis",
+     "points": [
+      "Ursache: Abkühlung durch Verdunstung und Druckabfall, um 60 bis 70 °F (ca. 35 bis 40 °C).",
+      "Am wahrscheinlichsten unter 70 °F (21 °C) bei über 80 % Feuchte, möglich bis 100 °F (38 °C) ab 50 %.",
+      "Vergaserlufttemperatur (CAT): gelber Bereich −15 bis +5 °C.",
+      "Hubschrauber: der Drehzahlregler verdeckt den Leistungsverlust; fallender MAP und CAT beachten.",
+      "Vergaservorwärmung nach Flughandbuch, oft so, dass die CAT außerhalb des gelben Bereichs bleibt.",
+      "Vorwärmung kostet Leistung (bis etwa 15 %) und macht das Gemisch fetter."
+     ],
+     "text": "Vergasereis entsteht auch an warmen Tagen ohne sichtbare Feuchte. Ist Eis vorhanden, läuft der Motor nach dem Einschalten der Vorwärmung zunächst eher rauer und erholt sich dann."
+    }
+   },
+   {
+    "quiz": "S-h3-5"
+   },
+   {
+    "quiz": "S-h3-6"
+   },
+   {
+    "card": {
+     "nr": 179,
+     "title": "Einspritzung und Kraftstoffpumpen",
+     "fig": "einspritzung",
+     "points": [
+      "Die Regeleinheit dosiert nach Luftmenge; Düsen spritzen vor jedes Einlassventil.",
+      "Vorteile: keine Vergaservereisung, gleichmäßige Verteilung, spontanes Ansprechen.",
+      "Nachteil: Heißstart schwieriger durch Dampfblasen (vapour lock).",
+      "Die motorgetriebene Pumpe sorgt im Flug für Druck; die elektrische Zusatzpumpe dient zum Anlassen und als Reserve.",
+      "Alternate air versorgt den Motor bei verstopftem oder vereistem Filter."
+     ],
+     "text": "Ohne Venturi mit Kraftstoffverdunstung entfällt die typische Vergaservereisung. Der Lufteinlass selbst kann trotzdem durch Eis oder Schnee blockieren."
+    }
+   },
+   {
+    "quiz": "S-h3-7"
+   },
+   {
+    "quiz": "S-h3-8"
+   },
+   {
+    "card": {
+     "nr": 180,
+     "title": "Gemisch und Leaning",
+     "fig": "gemisch",
+     "points": [
+      "Fett (rich): mehr Kraftstoff; arm (lean): weniger.",
+      "Mit der Höhe sinkt die Luftdichte, das Gemisch wird fetter: Kraftstoff reduzieren.",
+      "Zu fett: Rußablagerungen, rauer Lauf, Leistungsverlust.",
+      "Zu arm: Überhitzung, Klopfen, Leistungsverlust.",
+      "Die EGT zeigt, wo man steht; im Sinkflug wieder anreichern.",
+      "Nur so ablehnen, wie das Flughandbuch es erlaubt."
+     ],
+     "text": "Das Gemisch beeinflusst Leistung, Verbrauch und Temperatur. Viele Hubschrauber-Flughandbücher schreiben in geringer Höhe voll reich vor."
+    }
+   },
+   {
+    "quiz": "S-h3-9"
+   },
+   {
+    "quiz": "S-h3-10"
+   },
+   {
+    "card": {
+     "nr": 181,
+     "title": "Kraftstoff, Klopfen und Glühzündung",
+     "fig": "klopfen",
+     "points": [
+      "Oktanzahl: Widerstand gegen Klopfen.",
+      "Klopfen (detonation): Restgemisch explodiert; Ursachen: zu niedrige Oktanzahl, hoher MAP bei niedriger Drehzahl, mageres Gemisch bei hoher Leistung, schlechte Kühlung.",
+      "Glühzündung (pre-ignition): heiße Stelle (Ablagerung, defekte Kerze) zündet vor dem Funken.",
+      "AVGAS 100 grün, 100LL blau; Dichte etwa 0,72 kg/l.",
+      "Niemals niedrigere Sorte; keinen Turbinenkraftstoff in den Ottomotor.",
+      "Vor dem Flug drainen: Wasser ist schwerer und sammelt sich unten."
+     ],
+     "text": "Klopfen kann den Motor in kurzer Zeit zerstören. Abhilfe: Leistung verringern, anreichern, besser kühlen."
+    }
+   },
+   {
+    "quiz": "S-h3-11"
+   },
+   {
+    "quiz": "S-h3-12"
+   },
+   {
+    "card": {
+     "nr": 182,
+     "title": "Schmierung",
+     "fig": "schmierung",
+     "points": [
+      "Aufgaben: schmieren, kühlen, dichten, reinigen, vor Korrosion schützen.",
+      "Viskosität: Zähigkeit; kaltes Öl ist dick, heißes dünn.",
+      "Nasssumpf: Vorrat in der Ölwanne; Trockensumpf: eigener Tank mit Rückförderpumpe.",
+      "Überwachung: Öldruck und Öltemperatur, vor dem Flug Ölmenge.",
+      "Hohe Temperatur: wenig Öl, verstopfter Kühler oder Leitung, defekte Anzeige.",
+      "Verbrauch hängt von Ölsorte, Verschleiß, Temperatur und Leistung ab."
+     ],
+     "text": "Öldruck und Temperatur gehören zusammen: Fällt der Druck und steigt gleichzeitig die Temperatur, ist das sehr wahrscheinlich kein Anzeigefehler."
+    }
+   },
+   {
+    "quiz": "S-h3-13"
+   },
+   {
+    "quiz": "S-h3-14"
+   },
+   {
+    "card": {
+     "nr": 183,
+     "title": "Kühlung",
+     "fig": "kuehlung",
+     "points": [
+      "Überschüssige Verbrennungswärme muss abgeführt werden.",
+      "Luftkühlung über Kühlrippen und Leitbleche; beim Hubschrauber mit Gebläse.",
+      "Flüssigkühlung: gleichmäßiger, aber schwerer und mit Kühlmittelkreis.",
+      "Überwachung mit Zylinderkopftemperatur (CHT).",
+      "Hilfe bei Überhitzung: Leistung senken, anreichern, mehr Fahrt, Flughandbuch.",
+      "Flächenflugzeuge regeln zusätzlich mit Kühlluftklappen (cowl flaps)."
+     ],
+     "text": "Im Schwebeflug fehlt der Fahrtwind. Ein vom Motor angetriebenes Gebläse sorgt dafür, dass trotzdem genug Luft durch die Rippen strömt."
+    }
+   },
+   {
+    "quiz": "S-h3-15"
+   },
+   {
+    "quiz": "S-h3-16"
+   },
+   {
+    "card": {
+     "nr": 184,
+     "title": "Zündanlage",
+     "fig": "zuendung",
+     "points": [
+      "Magnetzünder erzeugen den Zündstrom selbst, unabhängig vom Bordnetz.",
+      "Zwei Magnete und zwei Kerzen je Zylinder: Redundanz und bessere Verbrennung.",
+      "Anlasshilfe: Schnappkupplung (impulse coupling) oder Vibrator für starken, späten Funken.",
+      "Magnet-Check: kleiner Drehzahlabfall je Seite ist normal, Grenze im Flughandbuch.",
+      "Kein Abfall kann auf eine nicht abschaltende Zündung hinweisen: Verletzungsgefahr.",
+      "Dieselmotoren brauchen keine Zündanlage."
+     ],
+     "text": "Der Zündschalter verbindet die abzuschaltende Seite mit Masse. Bricht diese Leitung, bleibt der Magnet aktiv, auch bei OFF."
+    }
+   },
+   {
+    "quiz": "S-h3-17"
+   },
+   {
+    "quiz": "S-h3-18"
+   },
+   {
+    "card": {
+     "nr": 185,
+     "title": "Aufladung",
+     "fig": "aufladung",
+     "points": [
+      "Saugmotor: MAP höchstens etwa Außendruck, Leistung sinkt mit der Höhe.",
+      "Kompressor (supercharger): mechanisch vom Motor angetrieben.",
+      "Turbolader: vom Abgas angetrieben; das Wastegate regelt den Ladedruck.",
+      "Ladeluftkühler senkt die Temperatur der verdichteten Luft.",
+      "Kritische Höhe: höchste Höhe, in der die Nennleistung erreicht wird.",
+      "Überladen (overboost) vermeiden."
+     ],
+     "text": "Aufladung hält die Leistung in der Höhe. Verdichtete Luft wird warm, was die Klopfneigung erhöht."
+    }
+   },
+   {
+    "quiz": "S-h3-19"
+   },
+   {
+    "quiz": "S-h3-20"
+   },
+   {
+    "card": {
+     "nr": 186,
+     "title": "Leistung und Motorbedienung",
+     "fig": "bedienung",
+     "points": [
+      "Leistung beim Kolbenmotor: MAP und Drehzahl; Grenzen als rote Striche und Tabellen.",
+      "Dichtehöhe: heiß, hoch und feucht verringern die Leistung.",
+      "Korrelator und Regler führen die Drossel beim Ziehen des Kollektivs nach.",
+      "Anlassen: Kupplung getrennt, wenig Gas, Öldruck sofort prüfen, warmlaufen.",
+      "Überdrehzahl und Überschreiten der MAP-Grenze eintragen und prüfen lassen.",
+      "Vor dem Abstellen abkühlen lassen."
+     ],
+     "text": "Beim Hubschrauber bestimmt das Kollektiv den Leistungsbedarf, der Gasgriff bzw. der Regler hält die Drehzahl."
+    }
+   },
+   {
+    "quiz": "S-h3-21"
+   },
+   {
+    "quiz": "S-h3-22"
+   }
+  ]
+ },
+ {
+  "id": "h4",
+  "s": "021",
+  "title": "Elektrik",
+  "intro": "Vom Ohmschen Gesetz bis zur Sammelschiene.",
+  "steps": [
+   {
+    "card": {
+     "nr": 187,
+     "title": "Stromkreis, Ohm und Leistung",
+     "fig": "stromkreis",
+     "points": [
+      "Spannung U (Volt) treibt den Strom I (Ampere) gegen den Widerstand R (Ohm): U = R × I.",
+      "Leistung P = U × I (Watt).",
+      "Reihenschaltung: Widerstände addieren sich. Parallelschaltung: Gesamtwiderstand kleiner als der kleinste.",
+      "Gleichstrom (DC) fließt in eine Richtung, Wechselstrom (AC) wechselt mit der Frequenz in Hertz; dreiphasig: drei um 120° versetzte Spannungen.",
+      "Leiter, Halbleiter, Isolatoren; PTC/NTC: Widerstand steigt bzw. sinkt mit der Temperatur."
+     ],
+     "text": "Mit diesen Grundgesetzen verstehst du jede Störung: zu wenig Widerstand heißt zu viel Strom."
+    }
+   },
+   {
+    "quiz": "S-h4-1"
+   },
+   {
+    "quiz": "S-h4-2"
+   },
+   {
+    "card": {
+     "nr": 188,
+     "title": "Sicherungen, Kurzschluss und Statik",
+     "fig": "schutz",
+     "points": [
+      "Sicherung (fuse) schmilzt bei Überstrom und wird ersetzt.",
+      "Sicherungsautomat (circuit breaker) löst aus und kann rückgestellt werden.",
+      "Löst er wieder aus: nicht erneut drücken, Fehler suchen.",
+      "Kurzschluss: fast kein Widerstand, sehr hoher Strom, Brandgefahr.",
+      "Statik: Entlader am Luftfahrzeug, Erdung vor dem Tanken, Masseverbindungen."
+     ],
+     "text": "Schutzelemente verhindern, dass Leitungen überhitzen. Mehrfaches Rückstellen kann einen Kabelbrand auslösen."
+    }
+   },
+   {
+    "quiz": "S-h4-3"
+   },
+   {
+    "quiz": "S-h4-4"
+   },
+   {
+    "card": {
+     "nr": 189,
+     "title": "Batterien",
+     "fig": "batterie",
+     "points": [
+      "Aufgaben: Anlassen, Verbraucher bei stehendem Triebwerk, Reserve bei Generatorausfall.",
+      "Typen: Blei-Säure, Nickel-Cadmium, Lithium.",
+      "Kapazität in Amperestunden (Ah); Kälte und Alter verringern sie.",
+      "Zellen in Reihe ergeben die Batteriespannung; geladen wird mit etwas höherer Spannung.",
+      "Thermal Runaway bei NiCd und Lithium: Temperatur überwachen, im Brandfall Verfahren befolgen."
+     ],
+     "text": "Die Batterie ist dein Notvorrat. Wie lange sie reicht, hängt davon ab, wie viel du abschaltest."
+    }
+   },
+   {
+    "quiz": "S-h4-5"
+   },
+   {
+    "quiz": "S-h4-6"
+   },
+   {
+    "card": {
+     "nr": 190,
+     "title": "Stromerzeugung",
+     "fig": "erzeugung",
+     "points": [
+      "Kolbenhubschrauber: Alternator mit Riemenantrieb, leicht und auch bei niedriger Drehzahl ergiebig.",
+      "Turbinenhubschrauber: Starter-Generator am Hilfsgetriebe, erst Anlasser, dann Generator.",
+      "Spannungsregler hält die Spannung konstant, ggf. mit Überspannungsschutz.",
+      "Rückstromschutz verhindert, dass die Batterie den stehenden Generator speist.",
+      "Trafo ändert AC-Spannung, TRU macht aus AC DC, Inverter aus DC AC."
+     ],
+     "text": "Fast alle kleinen Hubschrauber haben ein 14-V- oder 28-V-Gleichstromnetz."
+    }
+   },
+   {
+    "quiz": "S-h4-7"
+   },
+   {
+    "quiz": "S-h4-8"
+   },
+   {
+    "card": {
+     "nr": 191,
+     "title": "Verteilung und Überwachung",
+     "fig": "busse",
+     "points": [
+      "Die Sammelschiene (bus bar) verteilt den Strom an die Verbraucher.",
+      "Essential-/Emergency-Bus versorgt das Nötigste.",
+      "Load shedding: Unwichtige Verbraucher abschalten.",
+      "Amperemeter: Entladung heißt, die Last übersteigt die Erzeugung oder der Generator ist ausgefallen.",
+      "Loadmeter auf null: Generator liefert nicht.",
+      "Nach dem Anlassen lädt die Batterie; der Ladestrom geht gegen null zurück."
+     ],
+     "text": "Ein Hubschrauber lässt sich auch ohne Strom sicher fliegen, aber Funk und Instrumente fehlen dann. Vor dem Anlassen die Verbraucher ausschalten."
+    }
+   },
+   {
+    "quiz": "S-h4-9"
+   },
+   {
+    "quiz": "S-h4-10"
+   },
+   {
+    "card": {
+     "nr": 192,
+     "title": "Elektromotor, Spule und Relais",
+     "fig": "motoren",
+     "points": [
+      "Strom erzeugt ein Magnetfeld; seine Stärke wächst mit dem Strom.",
+      "Solenoid: Spule, die einen Anker bewegt.",
+      "Relais: kleiner Steuerstrom schaltet einen großen Laststrom.",
+      "Motor: elektrische in mechanische Energie; Stator und Rotor.",
+      "Blockierter Rotor zieht sehr hohen Strom; durchgehender Rotor kann zerstören.",
+      "Induktion: ändernde Magnetfelder erzeugen Spannung (auch Störungen)."
+     ],
+     "text": "Anlasser, Ventile, Pumpen und Schalter beruhen auf denselben magnetischen Effekten."
+    }
+   },
+   {
+    "quiz": "S-h4-11"
+   },
+   {
+    "quiz": "S-h4-12"
+   }
+  ]
+ },
+ {
+  "id": "h5",
+  "s": "021",
+  "title": "Hydraulik, Zapfluft und Eisschutz",
+  "intro": "Servos, Heizung, Klima und Eis.",
+  "steps": [
+   {
+    "card": {
+     "nr": 193,
+     "title": "Hydraulik: Bauteile",
+     "fig": "hydraulikteile",
+     "points": [
+      "Bauteile: Behälter, Pumpe (meist vom Hauptgetriebe angetrieben), Filter, Überdruckventil, Speicher, Servos an den Steuerungen.",
+      "Speicher (accumulator) hält nach Pumpenausfall kurz Druck.",
+      "Das Schaltventil ist fail-safe: Ohne Strom bleibt die Flüssigkeit in den Servos und die Steuerbarkeit erhalten.",
+      "Große Hubschrauber haben zwei oder mehr unabhängige Systeme.",
+      "Nur die vorgeschriebene Flüssigkeit verwenden, nie mischen; sie reizt Haut und Augen."
+     ],
+     "text": "Die Hydraulik nimmt dir die Steuerkräfte ab, die vom Rotor zurückwirken."
+    }
+   },
+   {
+    "quiz": "S-h5-1"
+   },
+   {
+    "quiz": "S-h5-2"
+   },
+   {
+    "card": {
+     "nr": 194,
+     "title": "Hydraulikausfall",
+     "fig": "hydraulikfehler",
+     "points": [
+      "Anzeichen: HYD-Warnung, schwergängige Steuerung, Geräusche, Rückmeldung.",
+      "Ohne Unterstützung bleibt der Hubschrauber steuerbar, aber mit großen Kräften.",
+      "Empfohlene Fahrt einnehmen und Checkliste abarbeiten.",
+      "Flacher Anflug und Landung mit etwas Vorwärtsfahrt sind üblich.",
+      "Servos können auch klemmen (servo transparency bzw. jack stall) bei hoher Last: Last verringern."
+     ],
+     "text": "Das Verfahren ist typspezifisch. Lerne es für deinen Typ auswendig, soweit das Flughandbuch Sofortmaßnahmen nennt."
+    }
+   },
+   {
+    "quiz": "S-h5-3"
+   },
+   {
+    "quiz": "S-h5-4"
+   },
+   {
+    "card": {
+     "nr": 195,
+     "title": "Zapfluft und Heizung",
+     "fig": "zapfluft",
+     "points": [
+      "Zapfluft (bleed air): heiße Druckluft nach dem Verdichter.",
+      "Nutzung: Kabinenheizung, Einlass-Enteisung, Klimaanlage.",
+      "Heizung der Turbine: Zapfluft mit Frischluft mischen (Mischventil).",
+      "Kolbenmotor: Frischluft wird an einem Wärmetauscher um den Auspuff erwärmt.",
+      "Entnahme kostet Leistung; Leckagen führen zu Überhitzung.",
+      "Defekter Auspuffwärmetauscher: Kohlenmonoxid in der Kabine."
+     ],
+     "text": "Zapfluft ist praktisch, aber nicht gratis. Prüfe im Leistungsdiagramm, ob Heizung oder Anti-Ice berücksichtigt werden müssen."
+    }
+   },
+   {
+    "quiz": "S-h5-5"
+   },
+   {
+    "quiz": "S-h5-6"
+   },
+   {
+    "card": {
+     "nr": 196,
+     "title": "Klimaanlage und Belüftung",
+     "fig": "klima",
+     "points": [
+      "Staudruckbelüftung: einfach, braucht Fahrt, abhängig von der Außentemperatur.",
+      "Kältemittelkreis: Kompressor, Kondensator, Expansionsventil, Verdampfer.",
+      "Zapfluftbetriebene Klimaanlagen kosten Triebwerksleistung.",
+      "Bei Start und Landung oft eingeschränkt.",
+      "Flug ohne Türen nur nach Flughandbuch; lose Gegenstände sichern (Rotor)."
+     ],
+     "text": "Die Klimaanlage verbessert den Komfort, nimmt aber Leistung. Bei knapper Reserve wird sie abgeschaltet."
+    }
+   },
+   {
+    "quiz": "S-h5-7"
+   },
+   {
+    "quiz": "S-h5-8"
+   },
+   {
+    "card": {
+     "nr": 197,
+     "title": "Anti-Icing und De-Icing",
+     "fig": "eisschutz",
+     "points": [
+      "Anti-Icing verhindert Ansatz, De-Icing entfernt Eis.",
+      "Triebwerkseinlass: meist Zapfluft, vor Eisbedingungen einschalten.",
+      "Rotorblattheizung: nur auf einigen größeren Hubschraubern.",
+      "Pitotrohr ist meist elektrisch beheizt.",
+      "Vor dem Anlassen Eis und Schnee entfernen und Freigängigkeit prüfen."
+     ],
+     "text": "Die meisten leichten Hubschrauber sind nicht für Flug in Vereisung zugelassen."
+    }
+   },
+   {
+    "quiz": "S-h5-9"
+   },
+   {
+    "quiz": "S-h5-10"
+   }
+  ]
+ },
+ {
+  "id": "h6",
+  "s": "021",
+  "title": "Gasturbine",
+  "intro": "Von der Einlassluft zum Drehmoment.",
+  "steps": [
+   {
+    "card": {
+     "nr": 198,
+     "title": "Freie Turbine und Arbeitsweise",
+     "fig": "freiturbine2",
+     "points": [
+      "Vier Vorgänge laufen ständig und gleichzeitig ab: Ansaugen, Verdichten, Verbrennen, Ausströmen.",
+      "Gaserzeuger (N1): Verdichter und erste Turbinenstufe(n) auf einer Welle.",
+      "Arbeitsturbine (N2): eigene Welle, treibt über Getriebe den Rotor.",
+      "Freie Turbine: keine mechanische Verbindung, keine Kupplung nötig.",
+      "Feste Turbine: eine Welle für beides, Kupplung nötig."
+     ],
+     "text": "Beim Hubschrauber wird fast die ganze Gasenergie an der Welle genutzt; man spricht vom Turboshaft."
+    }
+   },
+   {
+    "quiz": "S-h6-1"
+   },
+   {
+    "quiz": "S-h6-2"
+   },
+   {
+    "card": {
+     "nr": 199,
+     "title": "Lufteinlass und Filter",
+     "fig": "einlass",
+     "points": [
+      "Der Einlass führt dem Verdichter gleichmäßige Luft zu.",
+      "Gefahren: Fremdkörper (FOD), Sand, Gras, Schnee, Eis.",
+      "Schutz: Gitter, Wirbelrohrfilter (swirl tubes), Barrierefilter.",
+      "Filter und Gitter verursachen Leistungsverlust.",
+      "Höchste FOD-Gefahr am Boden und im Schwebeflug."
+     ],
+     "text": "Halte den Landeplatz frei von losem Material und befolge die Verfahren bei Schnee und Staub."
+    }
+   },
+   {
+    "quiz": "S-h6-3"
+   },
+   {
+    "quiz": "S-h6-4"
+   },
+   {
+    "card": {
+     "nr": 200,
+     "title": "Verdichter",
+     "fig": "verdichter",
+     "points": [
+      "Aufgabe: Luftdruck erhöhen.",
+      "Radialverdichter: Impeller, Diffusor; robust, hoher Druck je Stufe.",
+      "Axialverdichter: Stufen aus Rotor und Stator; hoher Durchsatz, empfindlicher gegen FOD.",
+      "Kombinationen (axial plus radial) sind häufig.",
+      "Statoren bzw. Diffusor wandeln Geschwindigkeit in Druck."
+     ],
+     "text": "Kleine Hubschrauberturbinen nutzen oft einen Radialverdichter als letzte oder einzige Stufe."
+    }
+   },
+   {
+    "quiz": "S-h6-5"
+   },
+   {
+    "quiz": "S-h6-6"
+   },
+   {
+    "card": {
+     "nr": 201,
+     "title": "Verdichterstall und Pumpen",
+     "fig": "pumpen",
+     "points": [
+      "Compressor stall: Strömungsabriss an Verdichterschaufeln.",
+      "Surge: Die Strömung bricht im ganzen Verdichter zusammen oder kehrt um.",
+      "Anzeichen: Knallen, Vibration, Leistungsverlust, steigende TOT.",
+      "Ursachen: gestörte Zuströmung, FOD, Verschmutzung, rasche Laständerung.",
+      "Gegenmaßnahmen der Konstruktion: Abblasventil, verstellbare Leitschaufeln."
+     ],
+     "text": "Melde jedes Pumpen, das Triebwerk muss geprüft werden."
+    }
+   },
+   {
+    "quiz": "S-h6-7"
+   },
+   {
+    "quiz": "S-h6-8"
+   },
+   {
+    "card": {
+     "nr": 202,
+     "title": "Brennkammer",
+     "fig": "brennkammer",
+     "points": [
+      "Verdichtete Luft wird mit eingespritztem Kraftstoff dauernd verbrannt.",
+      "Primärluft dient der Verbrennung, Sekundärluft kühlt Wände und mischt das Gas.",
+      "Drallschaufeln stabilisieren die Flamme bei niedriger Geschwindigkeit.",
+      "Der Zünder ist nur zum Starten (und Wiederzünden) nötig.",
+      "Flame-out bei Unterbrechung von Luft oder Kraftstoff; manche Muster haben Auto-Relight.",
+      "Ablassventil entfernt Restkraftstoff nach Fehlstart."
+     ],
+     "text": "Nur ein kleiner Teil der Luft nimmt an der Verbrennung teil; der Rest hält die Temperaturen erträglich."
+    }
+   },
+   {
+    "quiz": "S-h6-9"
+   },
+   {
+    "quiz": "S-h6-10"
+   },
+   {
+    "card": {
+     "nr": 203,
+     "title": "Turbine und Abgas",
+     "fig": "turbinenstufe",
+     "points": [
+      "Leitschaufeln (Stator) beschleunigen und lenken das Gas auf die Laufschaufeln.",
+      "Die Turbine entnimmt Energie: Druck und Temperatur sinken.",
+      "Gaserzeugerturbine treibt den Verdichter, Arbeitsturbine den Rotor.",
+      "Turbinenschaufeln sind durch Hitze und Fliehkraft höchst belastet (Kriechen).",
+      "Die zulässige Turbineneintrittstemperatur begrenzt die Leistung.",
+      "Das Abgas trägt beim Hubschrauber kaum zum Vortrieb bei."
+     ],
+     "text": "Gemessen wird die Temperatur je nach Muster als TOT, ITT, MGT oder EGT."
+    }
+   },
+   {
+    "quiz": "S-h6-11"
+   },
+   {
+    "quiz": "S-h6-12"
+   },
+   {
+    "card": {
+     "nr": 204,
+     "title": "Kraftstoffregelung und FADEC",
+     "fig": "fadec",
+     "points": [
+      "Kraftstoffsystem: Pumpen, Filter, Regel-/Dosiereinheit, Absperrventil, Düsen.",
+      "Die Regelung dosiert je nach Leistungsbedarf und schützt vor Grenzwerten.",
+      "FCU: hydromechanisch; FADEC: digital, meist zweikanalig.",
+      "FADEC braucht eine eigene Stromquelle und Reserve.",
+      "Beide Kanäle prüfen Ein- und Ausgangsdaten; bei Ausfall eines Sensors oder Kanals übernimmt der andere.",
+      "Jet A-1 ist der übliche Kraftstoff; Frostschutzadditive nach Flughandbuch."
+     ],
+     "text": "Mit FADEC ist das Anlassen automatisiert, die Überwachung bleibt trotzdem Aufgabe des Piloten."
+    }
+   },
+   {
+    "quiz": "S-h6-13"
+   },
+   {
+    "quiz": "S-h6-14"
+   },
+   {
+    "card": {
+     "nr": 205,
+     "title": "Schmierung und Hilfsgetriebe",
+     "fig": "turbinenoel",
+     "points": [
+      "Öl schmiert und kühlt Lager und Getriebe.",
+      "Bauteile: Tank, Druck- und Rückförderpumpen, Filter, Kühler, Anzeigen.",
+      "Hilfsgetriebe: vom Gaserzeuger angetrieben, mit Ölpumpe, Kraftstoffpumpe, Starter-Generator.",
+      "Chip-Detektor meldet Metallteilchen.",
+      "Verstopfter Filter: Bypass und Anzeige je nach Muster.",
+      "Öl nur in vorgeschriebener Sorte."
+     ],
+     "text": "Ölstand, Lecks und Chip-Anzeigen gehören zu jeder Vorflugkontrolle und Überwachung."
+    }
+   },
+   {
+    "quiz": "S-h6-15"
+   },
+   {
+    "quiz": "S-h6-16"
+   },
+   {
+    "card": {
+     "nr": 206,
+     "title": "Anlassen und Fehlstarts",
+     "fig": "startkurve",
+     "points": [
+      "Starter dreht den Gaserzeuger, dann Zündung und Kraftstoff.",
+      "Selbsterhaltende Drehzahl: darüber läuft die Turbine ohne Starter.",
+      "Hot start: TOT über der Grenze.",
+      "Hung start: Drehzahl bleibt unter Leerlauf stehen.",
+      "Wet start: Kraftstoff ohne Zündung; vor neuem Versuch ablaufen lassen und ventilieren.",
+      "Schwache Batterie begünstigt Hot und Hung Start."
+     ],
+     "text": "Beim Anlassen liegt der Blick auf TOT und N1. Bricht man rechtzeitig ab, bleibt das Triebwerk meist heil."
+    }
+   },
+   {
+    "quiz": "S-h6-17"
+   },
+   {
+    "quiz": "S-h6-18"
+   },
+   {
+    "card": {
+     "nr": 207,
+     "title": "Grenzwerte und Leistung",
+     "fig": "grenzen",
+     "points": [
+      "Grenzen: Drehmoment (Getriebe), TOT und N1 (Triebwerk), jeweils mit Zeitlimits.",
+      "Hohe Dichtehöhe: weniger Leistung, TOT/N1 begrenzen früher.",
+      "Zapfluft (Heizung, Anti-Ice) und Anbaugeräte senken die Leistung.",
+      "Auf manchen Mustern steigt die TOT beim Schweben mit Rückenwind.",
+      "Overtorque belastet Getriebe und Antrieb; melden und prüfen lassen.",
+      "Wird die TOT-Grenze erreicht, kann die Rotordrehzahl absinken."
+     ],
+     "text": "Flat rated: Die Leistung ist bis zu einer bestimmten Temperatur und Höhe konstant begrenzt und fällt erst darüber ab."
+    }
+   },
+   {
+    "quiz": "S-h6-19"
+   },
+   {
+    "quiz": "S-h6-20"
+   }
+  ]
+ },
+ {
+  "id": "h7",
+  "s": "021",
+  "title": "Rotorblätter und Heckrotor",
+  "intro": "Aufbau, Kräfte, Schwingungen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 208,
+     "title": "Aufbau des Rotorblatts",
+     "fig": "blatt",
+     "points": [
+      "Bauteile: Holm (spar), Kern (Waben), Haut, Erosionsschutz an der Nase, Gewichte, Trimmkante, Blattwurzel.",
+      "Werkstoffe: Metall oder Faserverbund.",
+      "Hohe Verdrehsteifigkeit, damit sich das Blatt nicht verwindet.",
+      "Masse vorne verhindert Flattern.",
+      "Manche Blätter haben Heizelemente gegen Eis.",
+      "Verschiedene Spitzenformen mindern Lärm und Kompressibilität."
+     ],
+     "text": "Rotorblätter sind lebensdauerbegrenzte Teile. Schon kleine Schäden gehören begutachtet."
+    }
+   },
+   {
+    "quiz": "S-h7-1"
+   },
+   {
+    "quiz": "S-h7-2"
+   },
+   {
+    "card": {
+     "nr": 209,
+     "title": "Kräfte am Blatt und Gelenke",
+     "fig": "belastung",
+     "points": [
+      "Fliehkraft zieht das Blatt nach außen und versteift es.",
+      "Am Boden hängt das Blatt; Droop-Anschläge begrenzen den Ausschlag.",
+      "Auftrieb und Fliehkraft bestimmen den Coning-Winkel.",
+      "Schlag- und Schwenkgelenk verhindern große Biegemomente an der Wurzel.",
+      "Gelenklose Rotoren: biegsame Elemente statt Gelenke.",
+      "Schwenkdämpfer begrenzen Schwenkbewegungen und helfen gegen Bodenresonanz."
+     ],
+     "text": "Die Drehzahl ist lebenswichtig: Ohne Fliehkraft klappt das Blatt unter dem Auftrieb nach oben."
+    }
+   },
+   {
+    "quiz": "S-h7-3"
+   },
+   {
+    "quiz": "S-h7-4"
+   },
+   {
+    "card": {
+     "nr": 210,
+     "title": "Spurlauf, Unwucht und Frequenzen",
+     "fig": "vibfrequenz",
+     "points": [
+      "Jedes Blatt erzeugt je Umdrehung schwankenden Schub.",
+      "Bei N Blättern wirkt am Rumpf vor allem N je Umdrehung.",
+      "1 je Umdrehung: Unwucht (meist seitlich) oder Spurfehler (meist senkrecht).",
+      "Tracking: Blattspitzen auf eine Ebene; Balancing: Massenausgleich.",
+      "Heckrotor: hohe Frequenzen."
+     ],
+     "text": "Aus Richtung und Frequenz einer Vibration kann die Technik die Ursache eingrenzen."
+    }
+   },
+   {
+    "quiz": "S-h7-5"
+   },
+   {
+    "quiz": "S-h7-6"
+   },
+   {
+    "card": {
+     "nr": 211,
+     "title": "Heckrotor, Fenestron und NOTAR",
+     "fig": "heckarten",
+     "points": [
+      "Aufgabe: Drehmoment ausgleichen und Richtung steuern.",
+      "Heckrotorblätter: oft halbstarr mit Schaukelgelenk (zwei Blätter) oder mehrblättrig.",
+      "Fenestron: ummantelter Rotor, besser geschützt und leiser, braucht im Schweben mehr Leistung.",
+      "NOTAR: Gebläse, Coanda-Strömung am Heckausleger (bis ca. 60 % im Schweben) und Schubdüse.",
+      "NOTAR hat keine lange Welle und kein Winkelgetriebe.",
+      "Blattspitzen vor dem Flug auf Schäden prüfen."
+     ],
+     "text": "Gemeinsam ist allen: Die Pedale verstellen den Gegenschub."
+    }
+   },
+   {
+    "quiz": "S-h7-7"
+   },
+   {
+    "quiz": "S-h7-8"
+   }
+  ]
+ },
+ {
+  "id": "h8",
+  "s": "021",
+  "title": "Zelle, Fahrwerk und Steuerung",
+  "intro": "Konstruktion, Wartung, Fahrwerk, Steuerorgane und Brandschutz.",
+  "steps": [
+   {
+    "card": {
+     "nr": 212,
+     "title": "Auslegung und Redundanz",
+     "fig": "konstruktion",
+     "points": [
+      "Safe life: Bauteil hat eine feste Lebensdauer und wird dann ersetzt.",
+      "Fail-safe: mehrere Lastpfade; der Ausfall eines Elements bleibt tragbar.",
+      "Damage tolerant: Schäden werden durch Inspektionen rechtzeitig erkannt.",
+      "Zulassung in der EU: CS-27 (kleine) und CS-29 (große Hubschrauber).",
+      "Redundanz: wichtige Systeme doppelt oder dreifach."
+     ],
+     "text": "Am Hubschrauber sind viele dynamische Teile safe life, weil ein Versagen kaum zu überbrücken wäre."
+    }
+   },
+   {
+    "quiz": "S-h8-1"
+   },
+   {
+    "quiz": "S-h8-2"
+   },
+   {
+    "card": {
+     "nr": 213,
+     "title": "Wartungsprinzipien",
+     "fig": "wartung",
+     "points": [
+      "Hard time: Tausch oder Überholung nach Stunden, Zyklen oder Kalenderzeit.",
+      "On condition: Zustand wird regelmäßig geprüft.",
+      "Condition monitoring: laufende Auswertung, z. B. Trends und HUMS.",
+      "Mängel ins technische Bordbuch eintragen.",
+      "Vor dem Flug Fristen und Freigabe prüfen."
+     ],
+     "text": "Du bist nicht Mechaniker, aber du entscheidest, ob der Hubschrauber heute fliegt."
+    }
+   },
+   {
+    "quiz": "S-h8-3"
+   },
+   {
+    "quiz": "S-h8-4"
+   },
+   {
+    "card": {
+     "nr": 214,
+     "title": "Verbindungen und Werkstoffschäden",
+     "fig": "verbindungen",
+     "points": [
+      "Verbindungen: Nieten, Schrauben, Schweißen, Kleben.",
+      "Schrauben sind gesichert (Draht, Splint, selbstsichernde Mutter); Sicherungsmarken zeigen Verdrehen.",
+      "Dunkle Spuren an Nieten deuten auf Bewegung.",
+      "Korrosion: Ausblühungen, Verfärbungen; Meeresluft und Chemikalien beschleunigen sie.",
+      "Ermüdung: Risse durch wechselnde Last, ohne Vorwarnung durch Verformung."
+     ],
+     "text": "Ein kleiner Riss oder eine verdrehte Marke ist Grund genug, die Technik zu rufen."
+    }
+   },
+   {
+    "quiz": "S-h8-5"
+   },
+   {
+    "quiz": "S-h8-6"
+   },
+   {
+    "card": {
+     "nr": 215,
+     "title": "Fahrwerk und Schwimmer",
+     "fig": "fahrwerk2",
+     "points": [
+      "Kufen: leicht und einfach; Rollen nur im Schwebeflug.",
+      "Radfahrwerk: Federbeine (oleo), teils einziehbar; Fahrtgrenzen VLO und VLE.",
+      "Notausfahren: entriegeln, ausfahren (Schwerkraft oder Druckgas), verriegeln.",
+      "Schutz gegen unbeabsichtigtes Einfahren am Boden, Positionsanzeige.",
+      "Notschwimmer: Auslösung nach Verfahren, eigene Fahrtgrenzen.",
+      "Dynamisches Überrollen: seitliche Bewegung um eine hängende Kufe."
+     ],
+     "text": "Das Fahrwerk nimmt Landestöße auf. Nach harter Landung gehört es geprüft."
+    }
+   },
+   {
+    "quiz": "S-h8-7"
+   },
+   {
+    "quiz": "S-h8-8"
+   },
+   {
+    "card": {
+     "nr": 216,
+     "title": "Räder, Bremsen und Bugrad",
+     "fig": "bremsen",
+     "points": [
+      "Scheibenbremsen, hydraulisch oder elektrisch betätigt; Stahl oder Carbon.",
+      "Bremsspeicher und Parkbremse; Verschleißanzeiger.",
+      "Freidrehendes Bugrad: Lenken durch einseitiges Bremsen.",
+      "Zentrierung und Shimmy-Dämpfung am Bugrad.",
+      "Reifen: schlauchlos oder mit Schlauch, diagonal oder radial; Schmelzsicherung in der Felge.",
+      "Geschwindigkeitsgrenze der Reifen, Profil und Schäden vor dem Flug prüfen."
+     ],
+     "text": "Bei Radhubschraubern gehört der Blick auf Reifen und Bremsen zur Vorflugkontrolle."
+    }
+   },
+   {
+    "quiz": "S-h8-9"
+   },
+   {
+    "quiz": "S-h8-10"
+   },
+   {
+    "card": {
+     "nr": 217,
+     "title": "Steuerorgane und Trimmung",
+     "fig": "steuerorgane",
+     "points": [
+      "Kollektiv: alle Blattwinkel gleichzeitig.",
+      "Zyklik: Blattwinkel während des Umlaufs, neigt die Rotorscheibe.",
+      "Pedale: Heckrotorschub.",
+      "Gasgriff bzw. Regler hält die Drehzahl.",
+      "Force trim und Magnetbremse halten Steuerkräfte; bei Hydraulik ist künstliches Gefühl nötig.",
+      "Am Boden: Friktion und Sperren; Droop-Anschläge begrenzen das Schlagen."
+     ],
+     "text": "Hydraulik gibt keine Rückmeldung, deshalb erzeugen Federn ein künstliches Steuergefühl."
+    }
+   },
+   {
+    "quiz": "S-h8-11"
+   },
+   {
+    "quiz": "S-h8-12"
+   },
+   {
+    "card": {
+     "nr": 218,
+     "title": "Taumelscheibe und Phasenverschiebung",
+     "fig": "phasenlage",
+     "points": [
+      "Die Taumelscheibe überträgt Eingaben vom festen auf den drehenden Teil.",
+      "Alternative: Spider-System durch die Rotorwelle.",
+      "Phasenverschiebung (phase lag): Die größte Auslenkung folgt etwa 90° nach der größten Verstellung.",
+      "Der Vorsteuerwinkel (advance angle) gleicht das aus.",
+      "Steuerwege: Stangen, Seile, Umlenkhebel; Anschläge begrenzen."
+     ],
+     "text": "Deshalb wird jedes Blatt früher verstellt, als die Wirkung gebraucht wird."
+    }
+   },
+   {
+    "quiz": "S-h8-13"
+   },
+   {
+    "quiz": "S-h8-14"
+   },
+   {
+    "card": {
+     "nr": 219,
+     "title": "Rotorbremse und Heckantrieb",
+     "fig": "rotorbremse",
+     "points": [
+      "Rotorbremse: Scheibenbremse, hydraulisch oder über Seilzug.",
+      "Betätigen nur unter der erlaubten Drehzahl und mit abgestelltem bzw. leerlaufendem Triebwerk laut Flughandbuch.",
+      "Heckantrieb: Welle mit Lagern und flexiblen Kupplungen, ggf. Zwischengetriebe, Heckgetriebe.",
+      "Heckgetriebe ändert Richtung und Drehzahl; eigene Schmierung mit Chip-Detektor.",
+      "Passive Schwingungsdämpfung über die Getriebeaufhängung."
+     ],
+     "text": "Die Heckrotorwelle dreht schnell: hohe Drehzahl erlaubt eine leichte, dünne Welle."
+    }
+   },
+   {
+    "quiz": "S-h8-15"
+   },
+   {
+    "quiz": "S-h8-16"
+   },
+   {
+    "card": {
+     "nr": 220,
+     "title": "Feuerwarnung und Löschen",
+     "fig": "brandschutz2",
+     "points": [
+      "Melder: Bimetall-Schalter oder durchgehende Schleife (Widerstand, Kapazität); oft zwei Schleifen gegen Fehlalarm.",
+      "Warnung: Licht und Ton; Testfunktion vor dem Flug.",
+      "Triebwerksraum: eingebaute Löschflasche je nach Muster.",
+      "Rauchmelder: optisch oder Ionisation.",
+      "Ablauf nach Notverfahren: Kraftstoffzufuhr und Zapfluft schließen, rasch landen.",
+      "Frontscheibe: Scheibenwischer oder Regenschutz."
+     ],
+     "text": "Feuerwarnungen nimmt man ernst, auch wenn man nichts riecht."
+    }
+   },
+   {
+    "quiz": "S-h8-17"
+   },
+   {
+    "quiz": "S-h8-18"
    }
   ]
  },
@@ -2038,6 +4526,494 @@
   ]
  },
  {
+  "id": "i1",
+  "s": "022",
+  "title": "Triebwerksanzeigen und Warnungen",
+  "intro": "Was Zeiger und Lampen melden.",
+  "steps": [
+   {
+    "card": {
+     "nr": 156,
+     "title": "Triebwerks- und Rotorinstrumente",
+     "fig": "triebwerkinstr",
+     "points": [
+      "Doppeldrehzahlmesser: Triebwerksabtrieb (N2) und Rotor (NR) auf einem Instrument.",
+      "Torque: an das Getriebe abgegebenes Drehmoment.",
+      "N1: Drehzahl des Gaserzeugers; TOT: Turbinentemperatur.",
+      "Öldruck und Öltemperatur für Triebwerk und Getriebe.",
+      "Kolbentriebwerk: Ladedruck (MAP), Zylinderkopf- und Vergasertemperatur."
+     ],
+     "text": "Diese Anzeigen sagen dir, wie viel Leistung du nutzt und wie nah du an den Grenzen bist. Bei der Autorotation siehst du, wie sich die Zeiger für Triebwerk und Rotor trennen."
+    }
+   },
+   {
+    "quiz": "S-i1-1"
+   },
+   {
+    "quiz": "S-i1-2"
+   },
+   {
+    "card": {
+     "nr": 157,
+     "title": "Warnsysteme",
+     "fig": "warnungen",
+     "points": [
+      "Rot: Warnung, sofort handeln. Gelb (amber): Vorsicht, bald handeln.",
+      "Typische Warnungen: niedrige Rotordrehzahl (Licht und Horn), Triebwerksausfall, Feuer, Öldruck, Chip-Detektor, wenig Kraftstoff.",
+      "Master warning/caution lenkt auf die Einzelanzeige.",
+      "Radarhöhenmesser misst die Höhe über Grund; Kollisionswarner und Geländewarnung ergänzen den Ausblick.",
+      "Vor dem Flug Lampentest."
+     ],
+     "text": "Du musst wissen, welche Meldung sofortiges Handeln verlangt. Die Bedeutung jeder Lampe steht im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "S-i1-3"
+   },
+   {
+    "quiz": "S-i1-4"
+   }
+  ]
+ },
+ {
+  "id": "i22a",
+  "s": "022",
+  "title": "Sensoren und Luftdaten",
+  "intro": "Wie die Anzeigen zu ihren Werten kommen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 276,
+     "title": "Druck- und Temperatursensoren",
+     "fig": "in_sens",
+     "points": [
+      "Absolutdruck: gegen Vakuum; Überdruck: gegen Umgebung; Differenzdruck: zwischen zwei Drücken.",
+      "Einheiten: Pa, hPa, bar, psi, inHg.",
+      "Bourdonrohr für hohe Drücke, Membran und Druckdose für kleine.",
+      "Thermoelement: erzeugt selbst eine Spannung, für hohe Temperaturen (TOT, EGT).",
+      "Widerstandsthermometer: Widerstand ändert sich mit der Temperatur, braucht Strom.",
+      "Bimetall für einfache Anzeigen."
+     ],
+     "text": "Heute liefern oft elektronische Geber die Signale an die Anzeige."
+    }
+   },
+   {
+    "quiz": "S-i22a-1"
+   },
+   {
+    "quiz": "S-i22a-2"
+   },
+   {
+    "card": {
+     "nr": 277,
+     "title": "Kraftstoffmenge und Durchfluss",
+     "fig": "in_fuel",
+     "points": [
+      "Menge als Volumen (l, US gal) oder Masse (kg, lb).",
+      "Schwimmergeber misst die Füllhöhe und reagiert auf Fluglage.",
+      "Kapazitive Sonden nutzen den Unterschied zwischen Luft und Kraftstoff und können Masse anzeigen.",
+      "Durchflussmesser: Volumen- oder Massenstrom je Zeit.",
+      "Verbrauch und Restflugzeit daraus berechnet, aber gegen die Tankanzeige prüfen."
+     ],
+     "text": "Die Energie steckt in der Masse, nicht im Volumen."
+    }
+   },
+   {
+    "quiz": "S-i22a-3"
+   },
+   {
+    "quiz": "S-i22a-4"
+   },
+   {
+    "card": {
+     "nr": 278,
+     "title": "Drehzahl- und Drehmomentmessung",
+     "fig": "in_rpm",
+     "points": [
+      "Drehzahlmesser: Wirbelstrom (Schleppzeiger), Tachogenerator oder Impulsgeber am Zahnrad.",
+      "Turbine: Ng (N1) und Nf (N2) meist in Prozent; Kolben in rpm.",
+      "Doppelanzeige: Rotor (NR) und Triebwerk (N2) überlagert.",
+      "Drehmoment in Nm oder Prozent, gemessen über Öldruck oder Verdrehung einer Welle.",
+      "Leistung = Drehmoment × Winkelgeschwindigkeit."
+     ],
+     "text": "Bei konstanter Rotordrehzahl ist die Drehmomentanzeige ein Maß für die Leistung."
+    }
+   },
+   {
+    "quiz": "S-i22a-5"
+   },
+   {
+    "quiz": "S-i22a-6"
+   },
+   {
+    "card": {
+     "nr": 279,
+     "title": "Pitot-Statik und Lufttemperatur",
+     "fig": "in_adata",
+     "points": [
+      "Pitotrohr nimmt den Gesamtdruck auf, Statikport den statischen Druck.",
+      "Dynamischer Druck = Gesamtdruck − statischer Druck.",
+      "Pitotheizung gegen Vereisung.",
+      "SAT: statische Lufttemperatur. TAT: mit Stauerwärmung.",
+      "Air Data Computer: verarbeitet Pitot, Statik und Temperatur zu Höhe, CAS, TAS, Variowert und SAT.",
+      "Alternate Static Source bei verstopftem Port."
+     ],
+     "text": "Beim langsamen Hubschrauber ist die Stauerwärmung klein."
+    }
+   },
+   {
+    "quiz": "S-i22a-7"
+   },
+   {
+    "quiz": "S-i22a-8"
+   }
+  ]
+ },
+ {
+  "id": "i22b",
+  "s": "022",
+  "title": "Höhe, Steigen und Fahrt",
+  "intro": "Die drei Druckinstrumente im Detail.",
+  "steps": [
+   {
+    "card": {
+     "nr": 280,
+     "title": "Höhenmesser im Detail",
+     "fig": "in_alt",
+     "points": [
+      "Aneroiddosen dehnen sich bei fallendem statischem Druck.",
+      "Subskala stellt den Bezugsdruck ein: QNH, QFE oder 1013,25 hPa.",
+      "Indicated altitude: angezeigt; true altitude: wahre Höhe über MSL.",
+      "Pressure altitude: Höhe bei 1013,25.",
+      "Density altitude: Druckhöhe, um die Temperatur berichtigt.",
+      "Fehler: Instrument, Einbau, Temperatur, Druck, Nachlauf."
+     ],
+     "text": "Vor dem Flug auf QNH stellen und mit der Platzhöhe vergleichen."
+    }
+   },
+   {
+    "quiz": "S-i22b-1"
+   },
+   {
+    "quiz": "S-i22b-2"
+   },
+   {
+    "card": {
+     "nr": 281,
+     "title": "Variometer (VSI / IVSI)",
+     "fig": "in_vsi",
+     "points": [
+      "Statischer Druck geht direkt in die Dose und verzögert über eine Düse ins Gehäuse.",
+      "Der Druckunterschied entspricht der Steig- oder Sinkrate.",
+      "Anzeige in ft/min oder m/s.",
+      "Nachlauf von einigen Sekunden.",
+      "IVSI: Beschleunigungsgeber verringern den Nachlauf.",
+      "Bei verstopftem Statikport zeigt das Variometer null."
+     ],
+     "text": "Lage zuerst, Variometer als Bestätigung."
+    }
+   },
+   {
+    "quiz": "S-i22b-3"
+   },
+   {
+    "quiz": "S-i22b-4"
+   },
+   {
+    "card": {
+     "nr": 282,
+     "title": "Fahrtmesser und Geschwindigkeiten",
+     "fig": "in_asi",
+     "points": [
+      "Misst den dynamischen Druck.",
+      "IAS → CAS (Einbau und Instrument) → EAS (Kompressibilität) → TAS (Dichte).",
+      "TAS steigt bei gleicher IAS mit der Höhe.",
+      "Im Schwebeflug und bei kleiner Fahrt unzuverlässig (Rotorabwind).",
+      "Markierungen laut Flughandbuch: grüner Bereich, VNE rot, ggf. eigene VNE für Autorotation."
+     ],
+     "text": "Für Grenzwerte zählt die angezeigte Geschwindigkeit, für die Navigation die TAS."
+    }
+   },
+   {
+    "quiz": "S-i22b-5"
+   },
+   {
+    "quiz": "S-i22b-6"
+   }
+  ]
+ },
+ {
+  "id": "i22c",
+  "s": "022",
+  "title": "Kompass und Kreisel",
+  "intro": "Richtung und Lage.",
+  "steps": [
+   {
+    "card": {
+     "nr": 283,
+     "title": "Erdmagnetfeld, Deviation und Flux Valve",
+     "fig": "in_mag",
+     "points": [
+      "Feld mit horizontaler (H) und vertikaler (Z) Komponente.",
+      "Inklination: am magnetischen Äquator null, zu den Polen zunehmend.",
+      "Variation: Winkel zwischen wahr und magnetisch Nord.",
+      "Deviation: Störung durch Eisen und Ströme an Bord; Kompensieren und Deviationstabelle.",
+      "Flux Valve tastet das Erdfeld elektrisch ab und steuert einen Kreiselkompass nach."
+     ],
+     "text": "Lose Gegenstände aus Metall nie neben den Kompass legen."
+    }
+   },
+   {
+    "quiz": "S-i22c-1"
+   },
+   {
+    "quiz": "S-i22c-2"
+   },
+   {
+    "card": {
+     "nr": 284,
+     "title": "Kreiselgrundlagen",
+     "fig": "in_gyro",
+     "points": [
+      "Kreisel: rasch drehende Masse.",
+      "Raumstabilität steigt mit Drehzahl und Trägheit.",
+      "Präzession: Wirkung einer Kraft um 90° in Drehrichtung versetzt.",
+      "Freiheitsgrade ohne die Drehachse gezählt.",
+      "Drift: echte (Reibung) und scheinbare (Erddrehung, Ortsveränderung).",
+      "Antrieb elektrisch oder mit Luft."
+     ],
+     "text": "Auf Präzession beruht auch die Steuerung des Rotors."
+    }
+   },
+   {
+    "quiz": "S-i22c-3"
+   },
+   {
+    "quiz": "S-i22c-4"
+   },
+   {
+    "card": {
+     "nr": 285,
+     "title": "Wendeanzeiger und Libelle",
+     "fig": "in_turn",
+     "points": [
+      "Rate-Kreisel zeigt die Drehgeschwindigkeit.",
+      "Turn Coordinator reagiert auch auf die Rollrate.",
+      "Standardkurve: 3° je Sekunde.",
+      "Libelle zeigt das Verhältnis von Schwer- und Fliehkraft.",
+      "Kugel innen: Slip (zu viel Neigung); Kugel außen: Skid.",
+      "Beim Hubschrauber mit Pedal bzw. zyklisch korrigieren."
+     ],
+     "text": "Im Schwebeflug sagt die Libelle nur die seitliche Neigung."
+    }
+   },
+   {
+    "quiz": "S-i22c-5"
+   },
+   {
+    "quiz": "S-i22c-6"
+   },
+   {
+    "card": {
+     "nr": 286,
+     "title": "Horizont und Kurskreisel",
+     "fig": "in_ai",
+     "points": [
+      "Künstlicher Horizont: Nick- und Rolllage.",
+      "Aufrichtsystem hält die Kreiselachse lotrecht.",
+      "Fehler bei Beschleunigung und langen Kurven.",
+      "Kurskreisel: kurvenstabil, aber driftet.",
+      "Alle 10 bis 15 Minuten im unbeschleunigten Geradeausflug abgleichen."
+     ],
+     "text": "Kompass liefert die Richtung, der Kurskreisel die ruhige Anzeige."
+    }
+   },
+   {
+    "quiz": "S-i22c-7"
+   },
+   {
+    "quiz": "S-i22c-8"
+   },
+   {
+    "card": {
+     "nr": 287,
+     "title": "AHRS und Trägheitssysteme",
+     "fig": "in_ahrs",
+     "points": [
+      "AHRS: Drehraten- und Beschleunigungssensoren in drei Achsen plus Magnetometer.",
+      "Liefert Lage und Kurs an PFD und Autopilot.",
+      "Braucht Initialisierung, ruhig stehen.",
+      "INS/IRS: berechnet auch Position und Geschwindigkeit; Fehler wachsen mit der Zeit.",
+      "Alignment nur am Boden in Ruhe."
+     ],
+     "text": "Fällt das AHRS aus, bleiben Standby-Horizont und Magnetkompass."
+    }
+   },
+   {
+    "quiz": "S-i22c-9"
+   },
+   {
+    "quiz": "S-i22c-10"
+   }
+  ]
+ },
+ {
+  "id": "i22d",
+  "s": "022",
+  "title": "Autopilot und Avionik",
+  "intro": "Stabilisieren, führen, warnen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 288,
+     "title": "Stabilisierung: SAS und Trimm",
+     "fig": "in_sas",
+     "points": [
+      "Der Hubschrauber ist ohne Hilfe nur gering stabil.",
+      "SAS dämpft Störungen mit schnellen Serienaktuatoren mit begrenztem Weg.",
+      "Force Trim / Trimmaktuator liegt parallel, hält und bewegt den Steuerknüppel.",
+      "Sensoren: Kreisel bzw. AHRS, Beschleunigung, Luftdaten.",
+      "Microswitches und Kraftsensoren erkennen den Pilotengriff."
+     ],
+     "text": "Die Hände bleiben am Steuer, das System hilft nur."
+    }
+   },
+   {
+    "quiz": "S-i22d-1"
+   },
+   {
+    "quiz": "S-i22d-2"
+   },
+   {
+    "card": {
+     "nr": 289,
+     "title": "Autopilot und Modi",
+     "fig": "in_ap",
+     "points": [
+      "AFCS-Grundfunktion: Lage halten.",
+      "3-Achsen: Nicken, Rollen, Gieren; 4-Achsen zusätzlich Kollektiv.",
+      "Obere Modi: HDG, NAV, APR, ALT, VS, IAS, teils HOV.",
+      "Geschlossener Regelkreis: Messen, Vergleichen, Stellen.",
+      "Flight Director zeigt Kommandobalken, der Autopilot steuert selbst.",
+      "Aktive Modi immer am Display bestätigen."
+     ],
+     "text": "Automatik entlastet, ersetzt aber die Überwachung nicht."
+    }
+   },
+   {
+    "quiz": "S-i22d-3"
+   },
+   {
+    "quiz": "S-i22d-4"
+   },
+   {
+    "card": {
+     "nr": 290,
+     "title": "FMS und Datenlink",
+     "fig": "in_fms",
+     "points": [
+      "FMS: Navigationsrechner mit Datenbank, Flugplan und Bedienung über CDU.",
+      "Datenbank gilt 28 Tage (AIRAC).",
+      "Scratchpad: Eingabezeile, danach auf das Feld übertragen.",
+      "Fehlerquellen: falscher Wegpunkt, alte Datenbank, falsche Eingabe.",
+      "Data Link überträgt Textnachrichten, z. B. Freigaben und Wetter."
+     ],
+     "text": "Müll rein, Müll raus: immer gegen die Karte prüfen."
+    }
+   },
+   {
+    "quiz": "S-i22d-5"
+   },
+   {
+    "quiz": "S-i22d-6"
+   },
+   {
+    "card": {
+     "nr": 291,
+     "title": "Warnsysteme und Radarhöhe",
+     "fig": "in_warn",
+     "points": [
+      "Warnung rot: sofortiges Handeln. Caution gelb/amber: Aufmerksamkeit, späteres Handeln.",
+      "Master-Leuchte und Ton lenken auf die Einzelanzeige.",
+      "Low Rotor RPM Horn: sofort Kollektiv senken.",
+      "Radarhöhenmesser: Laufzeit eines Funksignals zum Boden, für geringe Höhen.",
+      "Altitude Alerter meldet Annäherung an die gewählte Höhe."
+     ],
+     "text": "Erst fliegen, dann die Meldung quittieren und die Checkliste."
+    }
+   },
+   {
+    "quiz": "S-i22d-7"
+   },
+   {
+    "quiz": "S-i22d-8"
+   },
+   {
+    "card": {
+     "nr": 292,
+     "title": "HTAWS und ACAS",
+     "fig": "in_taws",
+     "points": [
+      "TAWS/HTAWS vergleicht Position mit Gelände- und Hindernisdaten.",
+      "GPWS-Modi: z. B. hohe Sinkrate, Geländeannäherung, Höhenverlust nach dem Start.",
+      "ACAS I / Traffic Advisory: nur Verkehrshinweis.",
+      "ACAS II: zusätzlich Ausweichempfehlung (RA), vertikal.",
+      "Sieht nur Flugzeuge mit arbeitendem Transponder."
+     ],
+     "text": "Luftraumbeobachtung bleibt Pflicht."
+    }
+   },
+   {
+    "quiz": "S-i22d-9"
+   },
+   {
+    "quiz": "S-i22d-10"
+   },
+   {
+    "card": {
+     "nr": 293,
+     "title": "Glascockpit und EFB",
+     "fig": "in_efis",
+     "points": [
+      "PFD: Lage, Fahrt, Höhe, Kurs. ND/MFD: Karte, Route, Verkehr, Gelände.",
+      "Triebwerks- und Systemanzeigen mit Meldungsliste.",
+      "First Limit Indicator fasst Torque, TOT und Ng zur nächsten Grenze zusammen.",
+      "Standby-Instrumente sind unabhängig versorgt.",
+      "EFB: elektronische Flugunterlagen und Berechnungen."
+     ],
+     "text": "Bei Ausfall eines Schirms lassen sich Anzeigen oft umschalten."
+    }
+   },
+   {
+    "quiz": "S-i22d-11"
+   },
+   {
+    "quiz": "S-i22d-12"
+   },
+   {
+    "card": {
+     "nr": 294,
+     "title": "Rekorder und Bordrechner",
+     "fig": "in_rec",
+     "points": [
+      "CVR zeichnet Stimmen, Funk und Geräusche im Cockpit auf.",
+      "FDR zeichnet Flug- und Triebwerksdaten auf.",
+      "Stoß- und feuerfest, auffällig orange, mit Unterwasser-Ortungssender.",
+      "HFDM/HOMP: Auswertung von Flugdaten zur Unfallverhütung.",
+      "Computer: Hardware und Software, Daten über Busse."
+     ],
+     "text": "Ob ein Rekorder vorgeschrieben ist, hängt von Masse und Betriebsart ab."
+    }
+   },
+   {
+    "quiz": "S-i22d-13"
+   },
+   {
+    "quiz": "S-i22d-14"
+   }
+  ]
+ },
+ {
   "id": "k7",
   "s": "031",
   "title": "Grundlagen",
@@ -2111,9 +5087,8 @@
  {
   "id": "k8",
   "s": "033",
-  "title": "Treibstoff und Zeit",
-  "short": true,
-  "intro": "Kurzfassung, wird noch ausgebaut.",
+  "title": "Kraftstoff und Flugzeit",
+  "intro": "Rechnen, Reserven und Flugvorbereitung.",
   "steps": [
    {
     "card": {
@@ -2139,6 +5114,108 @@
    },
    {
     "quiz": "033-35"
+   },
+   {
+    "card": {
+     "nr": 142,
+     "title": "Ablauf der Flugvorbereitung",
+     "fig": "vorbereitung",
+     "points": [
+      "Wetter, NOTAM und AIP prüfen, dann Route, Höhen und Ausweichmöglichkeiten festlegen.",
+      "Masse, Schwerpunkt und Leistung für Start, Strecke und Landung rechnen.",
+      "Kraftstoff einschließlich Reserven rechnen.",
+      "Flugdurchführungsplan (navigation log) mit Kursen, Zeiten und Kraftstoff anlegen."
+     ],
+     "text": "Gute Vorbereitung entscheidet am Boden, was du in der Luft nicht mehr in Ruhe entscheiden kannst. Arbeite immer in derselben Reihenfolge, dann vergisst du nichts."
+    }
+   },
+   {
+    "quiz": "S-k8-1"
+   },
+   {
+    "card": {
+     "nr": 143,
+     "title": "Kraftstoffreserven (gewerblich)",
+     "fig": "reserven",
+     "points": [
+      "Geplant werden Trip-Kraftstoff, Zuschlag (contingency), Ausweichkraftstoff und Endreserve (final reserve).",
+      "Endreserve VFR am Tag nach Bodenmerkmalen: 20 min bei Geschwindigkeit für größte Reichweite.",
+      "Endreserve IFR sowie VFR nachts oder ohne Bodenmerkmale: 30 min (IFR: Warteflug in 1500 ft über dem Ziel).",
+      "Contingency: 10 % des Trip-Kraftstoffs bei IFR oder VFR in feindlicher Umgebung (hostile environment), sonst VFR 5 %.",
+      "Maßgebend sind die aktuelle Vorschrift und das Betriebshandbuch."
+     ],
+     "text": "Die Werte stammen aus den EASA-Regeln für den gewerblichen Hubschrauberbetrieb. Die Endreserve ist deine letzte Sicherheit und wird nicht verplant."
+    }
+   },
+   {
+    "quiz": "S-k8-2"
+   },
+   {
+    "quiz": "S-k8-3"
+   },
+   {
+    "quiz": "S-k8-4"
+   },
+   {
+    "card": {
+     "nr": 144,
+     "title": "Flugplan: Abgabe und Schließen",
+     "fig": "flugplan2",
+     "points": [
+      "Pflicht unter anderem bei Flügen mit Flugverkehrskontrolldienst, über Staatsgrenzen (soweit nichts anderes gilt) und bei Nacht, wenn die Platzumgebung verlassen wird.",
+      "Für internationale Flüge und Flüge mit Kontroll- oder Beratungsdienst: höchstens 120 h vor EOBT, mindestens 60 min vor Abflug, bei möglicher Verkehrsflussregelung mindestens 3 h.",
+      "Inhalt unter anderem: Kennung, Flugregeln, Ausrüstung, Route, Ausweichplätze, Kraftstoff als Flugdauer, Personen an Bord.",
+      "Nach der Landung so früh wie möglich die Ankunftsmeldung (arrival report) abgeben."
+     ],
+     "text": "Der Flugplan sagt dem Flugverkehrsdienst, wo du hinwillst und wann man dich suchen muss. Vergiss das Schließen nicht, sonst läuft die Suche an."
+    }
+   },
+   {
+    "quiz": "S-k8-5"
+   },
+   {
+    "quiz": "S-k8-6"
+   },
+   {
+    "card": {
+     "nr": 145,
+     "title": "PET und PNR",
+     "fig": "pnr",
+     "points": [
+      "PET (point of equal time): Von hier dauert es gleich lang zum Ziel wie zurück.",
+      "PET-Strecke ab Start = D × GSheim / (GShin + GSheim).",
+      "PNR (point of no return): letzter Punkt, von dem du mit dem verfügbaren Kraftstoff zum Start zurückkommst.",
+      "PNR-Zeit = E × GSheim / (GShin + GSheim), E = Flugdauer ohne Reserve.",
+      "Gegenwind auf dem Hinweg verschiebt den PET Richtung Ziel."
+     ],
+     "text": "Beide Punkte berechnest du vor Flügen ohne Landemöglichkeit, etwa über Wasser. Der PET hilft bei der Entscheidung nach einem Problem, der PNR sagt, bis wann Umkehren noch geht."
+    }
+   },
+   {
+    "quiz": "S-k8-7"
+   },
+   {
+    "quiz": "S-k8-8"
+   },
+   {
+    "card": {
+     "nr": 146,
+     "title": "Überwachung im Flug",
+     "fig": "navlog",
+     "points": [
+      "An Wegpunkten Zeit und Kraftstoff mit dem Plan vergleichen.",
+      "Groundspeed aus Strecke und Zeit prüfen und die Ankunftszeit anpassen.",
+      "Reicht es nicht mehr sicher: früh umplanen oder zwischenlanden.",
+      "„MINIMUM FUEL“: Du bist auf einen Landeplatz festgelegt, jede Änderung der Freigabe könnte dazu führen, mit weniger als der Endreserve zu landen; „MAYDAY MAYDAY MAYDAY FUEL“, wenn die Endreserve beim Landen unterschritten würde."
+     ],
+     "text": "Der Plan ist eine Vorhersage. Erst der Vergleich unterwegs zeigt, ob Wind und Verbrauch passen."
+    }
+   },
+   {
+    "quiz": "S-k8-9"
+   },
+   {
+    "quiz": "S-k8-10"
    }
   ]
  },
@@ -2195,6 +5272,35 @@
    },
    {
     "quiz": "P-k9-1"
+   }
+  ]
+ },
+ {
+  "id": "l1",
+  "s": "034",
+  "title": "Leistungsdiagramme",
+  "intro": "Vom Flughandbuch zur Höchstmasse.",
+  "steps": [
+   {
+    "card": {
+     "nr": 158,
+     "title": "Leistungsdiagramm lesen",
+     "fig": "leistungsdiagramm",
+     "points": [
+      "Eingangsgrößen: Druckhöhe, Außentemperatur (OAT), Masse, bei manchen Diagrammen Wind.",
+      "Schwebeflug IGE (im Bodeneffekt) und OGE (außerhalb) haben eigene Diagramme.",
+      "OGE-Höchstmasse ist meist kleiner als die IGE-Höchstmasse.",
+      "Bedingungen im Diagrammkopf beachten (z. B. Kufenhöhe, Enteisung, Drehzahl).",
+      "Nicht über das Diagramm hinaus extrapolieren."
+     ],
+     "text": "Du gehst mit der Druckhöhe ins Diagramm, triffst die Temperaturkurve und liest die höchste Masse ab. Vergleiche sie immer mit deiner geplanten Masse."
+    }
+   },
+   {
+    "quiz": "S-l1-1"
+   },
+   {
+    "quiz": "S-l1-2"
    }
   ]
  },
@@ -2319,6 +5425,493 @@
   ]
  },
  {
+  "id": "p1",
+  "s": "040",
+  "title": "Gedächtnis und Fitness",
+  "intro": "Wie der Kopf arbeitet und was ihn bremst.",
+  "steps": [
+   {
+    "card": {
+     "nr": 159,
+     "title": "Informationsverarbeitung und Gedächtnis",
+     "fig": "gedaechtnis",
+     "points": [
+      "Sensorischer Speicher hält Eindrücke nur sehr kurz.",
+      "Arbeitsgedächtnis: wenige Einheiten, ohne Wiederholen rund 20 Sekunden.",
+      "Langzeitgedächtnis: Wissen, Erlebnisse und motorische Fertigkeiten.",
+      "Aufmerksamkeit ist begrenzt; Wahrnehmung wird von Erwartungen beeinflusst."
+     ],
+     "text": "Du hörst eine Freigabe und hast sie nach wenigen Sekunden schon halb vergessen. Darum schreibst du mit und liest zurück."
+    }
+   },
+   {
+    "quiz": "S-p1-1"
+   },
+   {
+    "quiz": "S-p1-2"
+   },
+   {
+    "card": {
+     "nr": 160,
+     "title": "Alkohol, Medikamente und Schlaf",
+     "fig": "gifte",
+     "points": [
+      "Alkohol: Niemand fliegt unter Einfluss. Gewerblich gilt: 8 Stunden vor Dienstantritt keiner und höchstens 0,2 ‰ bzw. der strengere nationale Wert.",
+      "Restalkohol und Kater beeinträchtigen auch danach.",
+      "Medikamente, auch rezeptfreie, vorher mit dem Fliegerarzt (AME) klären.",
+      "Schlafmangel summiert sich und wird selbst unterschätzt.",
+      "Leistungstief in den frühen Morgenstunden."
+     ],
+     "text": "Die Grenzwerte sind das Minimum, nicht das Ziel. Wenn du dich nicht fit fühlst, fliegst du nicht."
+    }
+   },
+   {
+    "quiz": "S-p1-3"
+   },
+   {
+    "quiz": "S-p1-4"
+   }
+  ]
+ },
+ {
+  "id": "mm1",
+  "s": "040",
+  "title": "Sicherheit und Körper",
+  "intro": "TEM, Sicherheitskultur, Atmung, Kreislauf und Hypoxie.",
+  "steps": [
+   {
+    "card": {
+     "nr": 241,
+     "title": "Threat and Error Management",
+     "fig": "hf_tem",
+     "points": [
+      "Threats: Ereignisse oder Umstände außerhalb der Crew, die die Komplexität erhöhen.",
+      "Errors: Handlungen oder Unterlassungen der Crew, die zu Abweichungen führen.",
+      "Undesired aircraft state: unsichere Lage, noch vor dem Unfall korrigierbar.",
+      "Latente Bedrohungen sind verborgen (Organisation, Design, Verfahren).",
+      "Gegenmittel: Planung, SOP, Checklisten, Monitoring, CRM.",
+      "Competency-based training fördert diese Fähigkeiten."
+     ],
+     "text": "TEM ist ein Denkwerkzeug: Was kann mich heute überraschen, und wie fange ich es ab?"
+    }
+   },
+   {
+    "quiz": "S-mm1-1"
+   },
+   {
+    "quiz": "S-mm1-2"
+   },
+   {
+    "card": {
+     "nr": 242,
+     "title": "Sicherheitskultur",
+     "fig": "hf_kultur",
+     "points": [
+      "Sicherheit entsteht aus Werten und Verhalten der ganzen Organisation.",
+      "Meldekultur: Ereignisse und Gefahren werden gemeldet.",
+      "Just Culture: ehrliche Fehler werden nicht bestraft, grobe Fahrlässigkeit und Vorsatz schon.",
+      "Lernkultur: Erkenntnisse führen zu Änderungen.",
+      "Flugsicherheit nutzt reaktive, proaktive und vorhersagende Daten.",
+      "SMS: systematisches Management von Gefahren und Risiken."
+     ],
+     "text": "Ohne Vertrauen wird nicht gemeldet, und ohne Meldungen lernt niemand."
+    }
+   },
+   {
+    "quiz": "S-mm1-3"
+   },
+   {
+    "quiz": "S-mm1-4"
+   },
+   {
+    "card": {
+     "nr": 243,
+     "title": "Atmosphäre und Atmung",
+     "fig": "hf_atmung",
+     "points": [
+      "Luft: rund 78 % Stickstoff, 21 % Sauerstoff, etwa 0,04 % CO₂.",
+      "Gasaustausch in den Alveolen durch Diffusion entlang des Partialdruckgefälles.",
+      "Atemantrieb vor allem durch den CO₂-Gehalt des Blutes.",
+      "Dalton: Partialdrücke addieren sich; Boyle: Gasvolumen wächst bei sinkendem Druck.",
+      "Henry: Gelöstes Gas perlt bei Druckabfall aus (Dekompressionskrankheit).",
+      "Tauchen vor dem Flug erhöht dieses Risiko."
+     ],
+     "text": "In der Höhe sinkt der Sauerstoffpartialdruck, nicht der Prozentanteil."
+    }
+   },
+   {
+    "quiz": "S-mm1-5"
+   },
+   {
+    "quiz": "S-mm1-6"
+   },
+   {
+    "card": {
+     "nr": 244,
+     "title": "Herz, Kreislauf und Blut",
+     "fig": "hf_kreislauf",
+     "points": [
+      "Lungen- und Körperkreislauf.",
+      "Herzzeitvolumen = Schlagvolumen × Frequenz.",
+      "Hämoglobin in den roten Blutkörperchen transportiert Sauerstoff.",
+      "CO bindet rund 200-mal stärker an Hämoglobin als Sauerstoff.",
+      "Hoher Blutdruck, Übergewicht und Rauchen erhöhen das Herzrisiko.",
+      "Nach Blutspende Wartezeit einhalten."
+     ],
+     "text": "Der Kreislauf liefert, was die Lunge holt. Beides begrenzt deine Höhenverträglichkeit."
+    }
+   },
+   {
+    "quiz": "S-mm1-7"
+   },
+   {
+    "quiz": "S-mm1-8"
+   },
+   {
+    "card": {
+     "nr": 245,
+     "title": "Hypoxie und Hyperventilation",
+     "fig": "hf_hypoxie",
+     "points": [
+      "Hypoxie: zu wenig Sauerstoff im Gewebe.",
+      "Anzeichen: Kopfschmerz, Euphorie, Konzentrationsfehler, blaue Lippen.",
+      "Oft unbemerkt; nachts leidet das Sehen schon ab etwa 4000 ft.",
+      "Time of useful consciousness sinkt rasch mit der Höhe.",
+      "Hyperventilation: zu viel CO₂ abgeatmet; Kribbeln, Schwindel; ruhig atmen.",
+      "Im Zweifel Sauerstoff geben und absteigen."
+     ],
+     "text": "Der Hubschrauber fliegt meist tief, im Gebirge aber schnell in kritische Höhen."
+    }
+   },
+   {
+    "quiz": "S-mm1-9"
+   },
+   {
+    "quiz": "S-mm1-10"
+   }
+  ]
+ },
+ {
+  "id": "mm2",
+  "s": "040",
+  "title": "Sinne und Gesundheit",
+  "intro": "Sehen, Hören, Gleichgewicht, Täuschungen, Rhythmus und Fitness.",
+  "steps": [
+   {
+    "card": {
+     "nr": 246,
+     "title": "Sehen",
+     "fig": "hf_auge",
+     "points": [
+      "Zapfen: Farbe und Schärfe bei Helligkeit, in der Fovea.",
+      "Stäbchen: Sehen bei Dämmerung, außerhalb der Mitte.",
+      "Dunkeladaptation rund 30 Minuten; helles Licht zerstört sie.",
+      "Blinder Fleck am Sehnerv.",
+      "Luftraumbeobachtung: Blick in Abschnitten anhalten.",
+      "Leeres Blickfeld: Auge stellt auf kurze Distanz (empty field myopia)."
+     ],
+     "text": "Das Auge ist dein wichtigster Sensor und lässt sich leicht täuschen."
+    }
+   },
+   {
+    "quiz": "S-mm2-1"
+   },
+   {
+    "quiz": "S-mm2-2"
+   },
+   {
+    "card": {
+     "nr": 247,
+     "title": "Hören und Gleichgewicht",
+     "fig": "hf_ohr",
+     "points": [
+      "Schall: Außenohr, Trommelfell, Gehörknöchelchen, Schnecke.",
+      "Bogengänge melden Drehbeschleunigungen.",
+      "Otolithen melden lineare Beschleunigung und Neigung.",
+      "Lärm schädigt das Gehör dauerhaft: Gehörschutz bzw. Headset.",
+      "Druckausgleich über die Eustachische Röhre; bei Erkältung nicht fliegen.",
+      "Das Innenohr ist im Instrumentenflug unzuverlässig."
+     ],
+     "text": "Das Gleichgewichtsorgan ist für den Boden gebaut, nicht für das Fliegen ohne Sicht."
+    }
+   },
+   {
+    "quiz": "S-mm2-3"
+   },
+   {
+    "quiz": "S-mm2-4"
+   },
+   {
+    "card": {
+     "nr": 248,
+     "title": "Optische Täuschungen",
+     "fig": "hf_illusion",
+     "points": [
+      "Schmale oder breite Pisten verfälschen die Höhenschätzung.",
+      "Geländeneigung verändert den scheinbaren Anflugwinkel.",
+      "Schräge Wolkenkanten täuschen einen falschen Horizont vor.",
+      "Autokinese: ruhendes Licht scheint sich zu bewegen.",
+      "Whiteout/Brownout: Verlust aller Referenzen beim Schweben.",
+      "Vection: scheinbare Eigenbewegung durch bewegte Umgebung."
+     ],
+     "text": "Beim Schweben über Schnee, Staub, Wasser oder hohem Gras fehlen feste Bezugspunkte."
+    }
+   },
+   {
+    "quiz": "S-mm2-5"
+   },
+   {
+    "quiz": "S-mm2-6"
+   },
+   {
+    "card": {
+     "nr": 249,
+     "title": "Reisekrankheit",
+     "fig": "hf_kinetose",
+     "points": [
+      "Ursache: Widerspruch zwischen Auge, Gleichgewichtsorgan und Körpergefühl.",
+      "Anzeichen: Blässe, Schwitzen, Übelkeit.",
+      "Hilfe: Horizont ansehen, frische Luft, wenig Kopfbewegung.",
+      "Ruhig und koordiniert fliegen.",
+      "Übliche Medikamente machen müde."
+     ],
+     "text": "Passagieren hilft ein Platz mit Sicht nach vorne und ein ruhiger Flugstil."
+    }
+   },
+   {
+    "quiz": "S-mm2-7"
+   },
+   {
+    "quiz": "S-mm2-8"
+   },
+   {
+    "card": {
+     "nr": 250,
+     "title": "Biorhythmus und Schlaf",
+     "fig": "hf_rhythmus",
+     "points": [
+      "Circadianer Rhythmus: etwa 24 h, ohne Zeitgeber eher 25 h.",
+      "Körpertemperatur tief am frühen Morgen, dort Leistungstief (WOCL).",
+      "Schlaf in Zyklen von rund 90 min mit Tief- und REM-Schlaf.",
+      "Schlafschuld summiert sich.",
+      "Zeitzonen: etwa 1 Tag Anpassung je Stunde, ostwärts schwerer.",
+      "Kurzschlaf 10 bis 20 min hilft; danach Anlaufzeit."
+     ],
+     "text": "Müdigkeit bemerkt man an sich selbst schlecht. Plane Pausen."
+    }
+   },
+   {
+    "quiz": "S-mm2-9"
+   },
+   {
+    "quiz": "S-mm2-10"
+   },
+   {
+    "card": {
+     "nr": 251,
+     "title": "Gesundheit und Fitness",
+     "fig": "hf_fitness",
+     "points": [
+      "Regelmäßig essen und trinken; Unterzucker und Austrocknung mindern Leistung.",
+      "Bewegung senkt Herzrisiko und Stress.",
+      "Nach Tauchgängen 12 h warten, nach Dekompressionstauchgängen 24 h.",
+      "Akute Erkrankung: nicht fliegen.",
+      "Medical: bei Änderungen der Gesundheit den AME informieren.",
+      "Koffein hilft kurz, ersetzt keinen Schlaf."
+     ],
+     "text": "Tauglichkeit ist vor jedem Flug deine eigene Entscheidung, nicht nur ein Stempel."
+    }
+   },
+   {
+    "quiz": "S-mm2-11"
+   },
+   {
+    "quiz": "S-mm2-12"
+   }
+  ]
+ },
+ {
+  "id": "mm3",
+  "s": "040",
+  "title": "Kopf und Cockpit",
+  "intro": "Aufmerksamkeit, Fehler, Entscheiden, Zusammenarbeit, Stress und Automation.",
+  "steps": [
+   {
+    "card": {
+     "nr": 252,
+     "title": "Aufmerksamkeit und Vigilanz",
+     "fig": "hf_aufmerk",
+     "points": [
+      "Selektive Aufmerksamkeit filtert.",
+      "Geteilte Aufmerksamkeit kostet Leistung je Aufgabe.",
+      "Vigilanz: Wachsamkeit über längere Zeit.",
+      "Hypovigilanz bei Monotonie, Müdigkeit, Wärme.",
+      "Tunnelblick bei Stress.",
+      "Perzeption wird durch Erwartung geprägt."
+     ],
+     "text": "Ein bewusster Instrumentenscan schützt davor, an einer Sache hängen zu bleiben."
+    }
+   },
+   {
+    "quiz": "S-mm3-1"
+   },
+   {
+    "quiz": "S-mm3-2"
+   },
+   {
+    "card": {
+     "nr": 253,
+     "title": "Menschliche Fehler",
+     "fig": "hf_fehler",
+     "points": [
+      "Slip: richtige Absicht, falsche Ausführung.",
+      "Lapse: Gedächtnisfehler, etwas ausgelassen.",
+      "Mistake: falscher Plan.",
+      "Violation: absichtliches Abweichen.",
+      "Fertigkeits-, regel- und wissensbasiertes Verhalten.",
+      "Reason-Modell: mehrere Schwachstellen müssen zusammentreffen."
+     ],
+     "text": "Fehler sind normal; entscheidend ist, sie früh zu bemerken."
+    }
+   },
+   {
+    "quiz": "S-mm3-3"
+   },
+   {
+    "quiz": "S-mm3-4"
+   },
+   {
+    "card": {
+     "nr": 254,
+     "title": "Situationsbewusstsein",
+     "fig": "hf_situation",
+     "points": [
+      "Stufen: wahrnehmen, verstehen, vorausdenken.",
+      "Beeinflusst durch Erfahrung, Arbeitslast, Müdigkeit, Ablenkung.",
+      "Mentales Modell regelmäßig prüfen.",
+      "Confirmation bias: nur Bestätigendes sehen.",
+      "Verlustzeichen: Verwirrung, unerledigte Punkte, Fixierung.",
+      "Dann: Grundfluglage sichern, Informationen holen, ansprechen."
+     ],
+     "text": "Gute Piloten sind gedanklich vor dem Hubschrauber."
+    }
+   },
+   {
+    "quiz": "S-mm3-5"
+   },
+   {
+    "quiz": "S-mm3-6"
+   },
+   {
+    "card": {
+     "nr": 255,
+     "title": "Entscheiden",
+     "fig": "hf_entscheid",
+     "points": [
+      "Entscheidungen beruhen auf Informationen, Erfahrung, Zeit und Ziel.",
+      "FOR-DEC strukturiert: Facts, Options, Risks and benefits, Decide, Execute, Check.",
+      "Verzerrungen: Bestätigung, Gruppendruck, Weiterfliegen um jeden Preis.",
+      "Zeitdruck führt zu vorschnellen Lösungen.",
+      "Entscheidungsgrenzen (Umkehrpunkt, Wetter) vorab festlegen."
+     ],
+     "text": "Eine vorher festgelegte Grenze hält auch unter Druck."
+    }
+   },
+   {
+    "quiz": "S-mm3-7"
+   },
+   {
+    "quiz": "S-mm3-8"
+   },
+   {
+    "card": {
+     "nr": 256,
+     "title": "Kommunikation und Crew",
+     "fig": "hf_crm",
+     "points": [
+      "Sender, Botschaft, Kanal, Empfänger, Rückmeldung.",
+      "Ein großer Teil läuft nonverbal.",
+      "Closed loop: bestätigen und zurücklesen.",
+      "Briefing: Plan, Aufgaben, Notfälle.",
+      "SOP und Checklisten schaffen gemeinsames Verständnis; „sterile cockpit“ in kritischen Phasen.",
+      "CRM nutzt alle Ressourcen, auch Passagiere und ATC."
+     ],
+     "text": "Auch allein im Cockpit bist du Teil eines Teams mit Flugsicherung, Technik und Einsatzpartnern."
+    }
+   },
+   {
+    "quiz": "S-mm3-9"
+   },
+   {
+    "quiz": "S-mm3-10"
+   },
+   {
+    "card": {
+     "nr": 257,
+     "title": "Persönlichkeit und Haltungen",
+     "fig": "hf_haltung",
+     "points": [
+      "Persönlichkeit, Einstellung und Verhalten unterscheiden.",
+      "Fünf gefährliche Haltungen: Anti-Authority, Impulsivity, Invulnerability, Macho, Resignation.",
+      "Zu jeder ein Gegenmittel.",
+      "Gewohnheiten entstehen durch Wiederholung, gute wie schlechte.",
+      "Selbstkritik und Feedback helfen."
+     ],
+     "text": "Die Haltungen treten unter Druck deutlicher hervor."
+    }
+   },
+   {
+    "quiz": "S-mm3-11"
+   },
+   {
+    "quiz": "S-mm3-12"
+   },
+   {
+    "card": {
+     "nr": 258,
+     "title": "Arbeitslast und Stress",
+     "fig": "hf_stress",
+     "points": [
+      "Arousal und Leistung: umgekehrte U-Kurve (Yerkes-Dodson).",
+      "Überlastung: Aufgaben werden ausgelassen; Unterforderung: Unaufmerksamkeit.",
+      "Stress: Reaktion auf wahrgenommene Anforderung gegenüber eigenen Mitteln.",
+      "Körper: Adrenalin, Puls, Atmung.",
+      "Selye: Alarm, Widerstand, Erschöpfung.",
+      "Gegenmittel: Priorisieren (aviate, navigate, communicate), delegieren, vorbereiten."
+     ],
+     "text": "Stress aus dem Privatleben fliegt mit."
+    }
+   },
+   {
+    "quiz": "S-mm3-13"
+   },
+   {
+    "quiz": "S-mm3-14"
+   },
+   {
+    "card": {
+     "nr": 259,
+     "title": "Automation im Cockpit",
+     "fig": "hf_auto",
+     "points": [
+      "Automation entlastet bei Routine.",
+      "Risiken: Nachlassen der manuellen Fertigkeit, Überwachungsschwäche, Modusverwechslung.",
+      "Ironie: Gerade im schwierigen Fall muss der Mensch übernehmen.",
+      "Modus und nächste Aktion kennen.",
+      "Bei Unklarheit auf niedrigere Stufe oder von Hand."
+     ],
+     "text": "Ein Autopilot ist ein Helfer, kein zweiter Pilot."
+    }
+   },
+   {
+    "quiz": "S-mm3-15"
+   },
+   {
+    "quiz": "S-mm3-16"
+   }
+  ]
+ },
+ {
   "id": "k12",
   "s": "061",
   "title": "Grundlagen",
@@ -2390,6 +5983,55 @@
    },
    {
     "quiz": "P-k12-2"
+   }
+  ]
+ },
+ {
+  "id": "v1",
+  "s": "061",
+  "title": "Karten, Koordinaten und Zeit",
+  "intro": "Projektionen, Breite, Länge und UTC.",
+  "steps": [
+   {
+    "card": {
+     "nr": 161,
+     "title": "Luftfahrtkarten",
+     "fig": "karten",
+     "points": [
+      "Winkeltreu (conformal): Winkel auf der Karte stimmen mit der Natur überein.",
+      "Lambert-Kegelprojektion: Maßstab nahezu konstant, Gerade nähert den Großkreis; Grundlage der ICAO-Karte 1:500 000.",
+      "Mercator: Kursgleiche ist eine Gerade, der Maßstab wächst mit der Breite.",
+      "1:500 000: 1 cm entspricht 5 km."
+     ],
+     "text": "Keine Karte bildet die Kugel ganz ohne Verzerrung ab. Für die Sichtnavigation nutzt du die winkeltreue Lambert-Karte."
+    }
+   },
+   {
+    "quiz": "S-v1-1"
+   },
+   {
+    "quiz": "S-v1-2"
+   },
+   {
+    "card": {
+     "nr": 162,
+     "title": "Koordinaten und Zeit",
+     "fig": "zeit",
+     "points": [
+      "Breite (latitude) 0 bis 90° Nord/Süd ab dem Äquator; 1 Breitenminute = 1 NM.",
+      "Länge (longitude) 0 bis 180° Ost/West ab Greenwich.",
+      "15° Länge entsprechen 1 Stunde, 1° sind 4 Minuten.",
+      "Österreich: UTC + 1 h, in der Sommerzeit UTC + 2 h.",
+      "Flugplan, Wetter und Funk verwenden UTC."
+     ],
+     "text": "Jeder Ort ist durch Breite und Länge bestimmt. Weil sich die Erde in 24 Stunden einmal dreht, hängt die Ortszeit an der Länge. In der Luftfahrt rechnest du immer in UTC."
+    }
+   },
+   {
+    "quiz": "S-v1-3"
+   },
+   {
+    "quiz": "S-v1-4"
    }
   ]
  },
@@ -2502,6 +6144,390 @@
   ]
  },
  {
+  "id": "n1",
+  "s": "070",
+  "title": "Notfälle am Hubschrauber",
+  "intro": "Heckrotor, Rotordrehzahl und Feuer.",
+  "steps": [
+   {
+    "card": {
+     "nr": 147,
+     "title": "Heckrotorausfall",
+     "fig": "heckausfall",
+     "points": [
+      "Antriebsausfall (z. B. Wellenbruch): sofortiges Drehen des Rumpfs, stärker bei viel Leistung und wenig Fahrt.",
+      "Im Schweben: Drosseln und Schwebeflug-Autorotation; im Vorwärtsflug: Kollektiv senken, drosseln, autorotieren.",
+      "Steuerungsausfall (Gestänge, Seil): Schub bleibt stehen; eine Autorotation ist meist nicht nötig.",
+      "LTE (loss of tail rotor effectiveness) ist aerodynamisch: Gegenpedal, Fahrt aufnehmen, Leistung verringern, soweit die Höhe es erlaubt.",
+      "Verbindlich sind die Verfahren im Flughandbuch."
+     ],
+     "text": "Unterscheide zuerst: Dreht sich der Heckrotor noch? Ohne Antrieb musst du das Drehmoment wegnehmen. Bei blockierter Steuerung suchst du die Fahrt und Leistung, bei der der feste Schub passt."
+    }
+   },
+   {
+    "quiz": "S-n1-1"
+   },
+   {
+    "quiz": "S-n1-2"
+   },
+   {
+    "card": {
+     "nr": 148,
+     "title": "Niedrige Rotordrehzahl",
+     "fig": "drehzahl",
+     "points": [
+      "Sofort: Kollektiv senken, Gas geben (falls möglich), im Vorwärtsflug zyklisch leicht ziehen.",
+      "Häufige Ursache: zu viel Kollektiv bei hoher Dichtehöhe (overpitching).",
+      "Sinkt die Drehzahl zu weit, droht Rotor Stall; in geringer Höhe ist er praktisch nicht zu beheben.",
+      "Bricht die Antriebswelle oder Kupplung, wie bei Triebwerksausfall autorotieren."
+     ],
+     "text": "Die Rotordrehzahl ist die wichtigste Größe im Hubschrauber. Reagiere auf das Warnhorn sofort und ohne nachzudenken mit Kollektiv nach unten."
+    }
+   },
+   {
+    "quiz": "S-n1-3"
+   },
+   {
+    "quiz": "S-n1-4"
+   },
+   {
+    "card": {
+     "nr": 149,
+     "title": "Brand an Bord",
+     "fig": "brand",
+     "points": [
+      "Zuerst fliegen: Flugzustand sichern, dann Checkliste.",
+      "Triebwerksbrand: Kraftstoffzufuhr unterbrechen, autorotieren bzw. sofort landen, Löschanlage nach Flughandbuch.",
+      "Elektrischer Brand: betroffene Stromquellen und Verbraucher abschalten, lüften, Feuerlöscher, so bald wie möglich landen.",
+      "Rauch in der Kabine: Lüftung nach Flughandbuch, an Löschmitteldämpfe denken."
+     ],
+     "text": "Die Reihenfolge und die Schalter sind von Muster zu Muster verschieden. Merke dir die Idee: dem Feuer die Nahrung nehmen und schnell auf den Boden."
+    }
+   },
+   {
+    "quiz": "S-n1-5"
+   }
+  ]
+ },
+ {
+  "id": "n2",
+  "s": "070",
+  "title": "Besondere Einsatzarten",
+  "intro": "Rettungsflug, Offshore und Außenlast.",
+  "steps": [
+   {
+    "card": {
+     "nr": 150,
+     "title": "HEMS: Rettungsflüge",
+     "fig": "hems",
+     "points": [
+      "HEMS (helicopter emergency medical service) braucht eine besondere Genehmigung (SPA.HEMS) zusätzlich zum AOC.",
+      "Mindestbesatzung am Tag: 1 Pilot und 1 HEMS technical crew member (Reduktion nur in geregelten Fällen).",
+      "Nacht: 2 Piloten, oder 1 Pilot und 1 HEMS technical crew member in Gebieten, die im Betriebshandbuch festgelegt sind.",
+      "Für Spitals-FATOs in dicht bebauter, feindlicher Umgebung gelten strenge Vorgaben zur Leistungsklasse."
+     ],
+     "text": "Rettungsflüge dürfen manches, was normal nicht erlaubt ist, dafür sind Genehmigung, Ausbildung und Besatzung genau geregelt."
+    }
+   },
+   {
+    "quiz": "S-n2-1"
+   },
+   {
+    "quiz": "S-n2-2"
+   },
+   {
+    "card": {
+     "nr": 151,
+     "title": "Offshore-Betrieb",
+     "fig": "offshore",
+     "points": [
+      "HOFO (helicopter offshore operations) ist genehmigungspflichtig (SPA.HOFO).",
+      "Alle an Bord tragen Rettungswesten und führen ein Notatemsystem (emergency breathing system) mit.",
+      "Passagiere tragen Überlebensanzüge u. a. bei vorhergesagter Wassertemperatur unter 10 °C, wenn die Rettung länger dauert als die Überlebenszeit, oder nachts.",
+      "Notschwimmer werden bei An- und Abflügen über Wasser scharf geschaltet, wenn es sicher möglich ist.",
+      "Die Crew trainiert Wassereinstieg und Überleben auf See."
+     ],
+     "text": "Über kaltem Wasser entscheidet die Ausrüstung über das Überleben. Deshalb sind Weste, Anzug, Atemsystem und Rettungsinsel genau geregelt."
+    }
+   },
+   {
+    "quiz": "S-n2-3"
+   },
+   {
+    "quiz": "S-n2-4"
+   },
+   {
+    "card": {
+     "nr": 152,
+     "title": "Außenlast",
+     "fig": "aussenlast",
+     "points": [
+      "Vor dem Flug Lasthaken und Notabwurf prüfen.",
+      "Masse und Schwerpunkt mit Last rechnen; Grenzen des Flughandbuch-Anhangs beachten.",
+      "Sanft steuern; beginnt die Last zu pendeln, Fahrt und Steuereingaben verringern.",
+      "Statische Aufladung: Die Last bzw. der Haken wird vor dem Anfassen geerdet.",
+      "Nicht unnötig über Menschen und Gebäude fliegen."
+     ],
+     "text": "Die Last verhält sich wie ein Pendel und verändert, wie der Hubschrauber reagiert. Plane Anflug und Abflug so, dass du die Last jederzeit sicher abwerfen kannst."
+    }
+   },
+   {
+    "quiz": "S-n2-5"
+   },
+   {
+    "quiz": "S-n2-6"
+   }
+  ]
+ },
+ {
+  "id": "n3",
+  "s": "070",
+  "title": "Betrieb, Lärm und Außenlandung",
+  "intro": "Regeln und Verfahren für den Alltag.",
+  "steps": [
+   {
+    "card": {
+     "nr": 163,
+     "title": "Regeln für den Flugbetrieb",
+     "fig": "annex6",
+     "points": [
+      "ICAO Annex 6 Teil III regelt international den Hubschrauberbetrieb.",
+      "In der EU gilt VO (EU) 965/2012: Part-CAT (gewerblich), Part-NCO (nicht gewerblich, nicht komplex), Part-SPO (Spezialbetrieb).",
+      "Der PIC ist für Vorbereitung und Durchführung verantwortlich.",
+      "Vor jedem Flug: Lufttüchtigkeit, Dokumente, Ausrüstung, Wetter, Kraftstoff und Beladung prüfen."
+     ],
+     "text": "Welche Regeln gelten, hängt von der Art des Betriebs ab. Als Privatpilot fliegst du in der Regel nach Part-NCO."
+    }
+   },
+   {
+    "quiz": "S-n3-1"
+   },
+   {
+    "quiz": "S-n3-2"
+   },
+   {
+    "card": {
+     "nr": 164,
+     "title": "Lärmarm fliegen",
+     "fig": "laerm",
+     "points": [
+      "Höhe ist der beste Lärmschutz; Wohn- und Schutzgebiete möglichst umfliegen.",
+      "Steile An- und Abflüge im Rahmen des H/V-Diagramms.",
+      "Blade-Vortex-Interaction (Blattschlagen) entsteht oft im flachen Sinkflug und in Kurven: Sinkrate und Fahrt anpassen.",
+      "Sanfte Steuereingaben, wenig Schräglage.",
+      "Veröffentlichte Verfahren des Platzes befolgen."
+     ],
+     "text": "Gute Nachbarschaft sichert dem Hubschrauber die Landeplätze. Plane Route und Höhe so, dass möglichst wenige Menschen dich hören."
+    }
+   },
+   {
+    "quiz": "S-n3-3"
+   },
+   {
+    "quiz": "S-n3-4"
+   },
+   {
+    "card": {
+     "nr": 165,
+     "title": "Windscherung und Microburst",
+     "fig": "windscherung",
+     "points": [
+      "Windscherung: plötzliche Änderung von Windrichtung oder -stärke auf kurzer Strecke.",
+      "Ursachen: Gewitter, Fronten, Inversionen, Gelände.",
+      "Microburst: starker Fallwind unter einer Wolke; erst Gegenwind, dann Abwind, dann Rückenwind.",
+      "Typisch 1 bis 2 Meilen Durchmesser, 5 bis 15 Minuten, Abwinde bis 6000 ft/min.",
+      "Vermeiden: warten oder ausweichen; im Anflug rechtzeitig abbrechen."
+     ],
+     "text": "Der Gegenwind am Anfang täuscht gute Leistung vor. Danach fehlen Fahrt und Auftrieb gleichzeitig."
+    }
+   },
+   {
+    "quiz": "S-n3-5"
+   },
+   {
+    "quiz": "S-n3-6"
+   },
+   {
+    "card": {
+     "nr": 166,
+     "title": "Außenlandung: Platz erkunden",
+     "fig": "landung",
+     "points": [
+      "Hohe Erkundung: Wind, Größe, Hindernisse, Lage, An- und Abflug.",
+      "Niedrige Erkundung: Oberfläche, Neigung, Leitungen, Fremdkörper.",
+      "Anflug möglichst gegen den Wind mit Durchstartmöglichkeit.",
+      "Vor dem Aufsetzen Leistungsreserve prüfen; bei Staub oder Schnee Verfahren gegen Brownout/Whiteout.",
+      "Bei Notlage oder vorsorglich: lieber früh landen als weiterfliegen."
+     ],
+     "text": "Ein Hubschrauber kann fast überall landen, aber nicht überall sicher. Erst schauen, dann sinken."
+    }
+   },
+   {
+    "quiz": "S-n3-7"
+   },
+   {
+    "quiz": "S-n3-8"
+   }
+  ]
+ },
+ {
+  "id": "bv1",
+  "s": "070",
+  "title": "Regelwerk und Betrieb",
+  "intro": "Zulassung, Handbuch und Gefahren.",
+  "steps": [
+   {
+    "card": {
+     "nr": 310,
+     "title": "ICAO Annex 6",
+     "fig": "fb_annex",
+     "points": [
+      "Annex 6 regelt den Betrieb von Luftfahrzeugen.",
+      "Teil III betrifft Hubschrauber.",
+      "Inhalte: Flugvorbereitung, Betriebsstoffreserven, Ausrüstung, Besatzung, Handbücher.",
+      "Standards sind verbindlich anzustreben, Abweichungen melden die Staaten."
+     ],
+     "text": "Die EU setzt das in der Air-Ops-Verordnung um."
+    }
+   },
+   {
+    "quiz": "S-bv1-1"
+   },
+   {
+    "quiz": "S-bv1-2"
+   },
+   {
+    "card": {
+     "nr": 311,
+     "title": "Gewerblicher Betrieb und AOC",
+     "fig": "fb_aoc",
+     "points": [
+      "Gewerblicher Luftverkehr braucht ein Air Operator Certificate (AOC).",
+      "Betreiber braucht Betriebshandbuch, Sicherheitsmanagement und verantwortliche Personen.",
+      "Operational Control: Betreiber entscheidet über Beginn, Fortsetzung, Abbruch.",
+      "Kommandant hat im Flug die letzte Entscheidung.",
+      "Flug- und Dienstzeitbegrenzungen, Masse und Schwerpunkt, Flugunterlagen an Bord."
+     ],
+     "text": "Die Verantwortung teilt sich klar auf."
+    }
+   },
+   {
+    "quiz": "S-bv1-3"
+   },
+   {
+    "quiz": "S-bv1-4"
+   },
+   {
+    "card": {
+     "nr": 312,
+     "title": "Betriebshandbuch und MEL",
+     "fig": "fb_om",
+     "points": [
+      "OM A: Allgemeines; B: Luftfahrzeug; C: Strecken und Plätze; D: Schulung.",
+      "MEL: Liste der Ausrüstung, die unter Bedingungen ausgefallen sein darf.",
+      "MEL beruht auf der MMEL und darf nicht weniger streng sein.",
+      "Checklisten und Verfahren sind Teil des Handbuchs.",
+      "Flug- und Wartungsaufzeichnungen (Tech Log)."
+     ],
+     "text": "Was nicht in der MEL steht, muss im Allgemeinen funktionieren."
+    }
+   },
+   {
+    "quiz": "S-bv1-5"
+   },
+   {
+    "quiz": "S-bv1-6"
+   },
+   {
+    "card": {
+     "nr": 313,
+     "title": "Vogelschlag und Gefahrgut",
+     "fig": "fb_vogel",
+     "points": [
+      "Vögel häufen sich an Gewässern, Deponien und zur Zugzeit.",
+      "Vögel weichen oft nach unten aus: eher hochziehen.",
+      "Geringere Fahrt mindert die Aufprallenergie; Visier und Brille nutzen.",
+      "Gefahrgut nur nach ICAO-Regeln, mit Kennzeichnung und Information des Kommandanten.",
+      "Ausnahmen u. a. für medizinische Güter und persönliche Gegenstände.",
+      "Lithiumbatterien: Brandrisiko."
+     ],
+     "text": "Ersatzbatterien gehören ins Handgepäck, nicht in den Frachtraum."
+    }
+   },
+   {
+    "quiz": "S-bv1-7"
+   },
+   {
+    "quiz": "S-bv1-8"
+   },
+   {
+    "card": {
+     "nr": 314,
+     "title": "Luftsicherheit",
+     "fig": "fb_sec",
+     "points": [
+      "Security: Schutz vor unrechtmäßigen Eingriffen.",
+      "Luftfahrzeug und Ladung vor Zugriff sichern.",
+      "Kontrolle auf verdächtige Gegenstände.",
+      "Bombendrohung: Verfahren des Betreibers, Landung, Räumung.",
+      "Vorfälle melden."
+     ],
+     "text": "Safety schützt vor Unfällen, Security vor Absicht."
+    }
+   },
+   {
+    "quiz": "S-bv1-9"
+   },
+   {
+    "quiz": "S-bv1-10"
+   },
+   {
+    "card": {
+     "nr": 315,
+     "title": "Notlandung und Notwasserung",
+     "fig": "fb_ditch",
+     "points": [
+      "Fläche wählen, gegen den Wind, Fahrt abbauen.",
+      "Notruf und Code 7700, Passagiere vorbereiten.",
+      "Überwasser: Schwimmer, Westen, Rettungsinsel.",
+      "Weste erst außerhalb aufblasen.",
+      "Warten, bis der Rotor steht; Bezugspunkt festhalten und dann aussteigen.",
+      "ELT aktivieren."
+     ],
+     "text": "Hubschrauber kippen im Wasser oft, weil der Schwerpunkt oben liegt."
+    }
+   },
+   {
+    "quiz": "S-bv1-11"
+   },
+   {
+    "quiz": "S-bv1-12"
+   },
+   {
+    "card": {
+     "nr": 316,
+     "title": "Vereisung, Schnee und kontaminierte Flächen",
+     "fig": "fb_winter",
+     "points": [
+      "Vor dem Start Eis, Reif und Schnee entfernen.",
+      "Nicht in Vereisung fliegen, wenn das Muster nicht dafür zugelassen ist.",
+      "Schneewirbel kann die Sicht vollständig nehmen.",
+      "Triebwerkseinlauf schützen (Snow Deflector, Anti-Ice).",
+      "Kufen auf Festfrieren prüfen.",
+      "Nasse oder verschmutzte Flächen: Rutschen, aufgewirbelte Teile."
+     ],
+     "text": "Referenzpunkt wählen, bevor der Schnee hochkommt."
+    }
+   },
+   {
+    "quiz": "S-bv1-13"
+   },
+   {
+    "quiz": "S-bv1-14"
+   }
+  ]
+ },
+ {
   "id": "k15",
   "s": "090",
   "title": "Sprechfunk",
@@ -2533,6 +6559,35 @@
    },
    {
     "quiz": "090-87"
+   }
+  ]
+ },
+ {
+  "id": "c1",
+  "s": "090",
+  "title": "Funkausfall",
+  "intro": "Was tun, wenn niemand mehr antwortet.",
+  "steps": [
+   {
+    "card": {
+     "nr": 167,
+     "title": "Funkausfall im Sichtflug",
+     "fig": "funkausfall",
+     "points": [
+      "Zuerst prüfen: Lautstärke, Frequenz, Headset, Stecker, Sicherung; vorige Frequenz oder andere Station versuchen.",
+      "Transponder auf 7600.",
+      "Meldungen blind senden („transmitting blind“).",
+      "In Sichtwetterbedingungen bleiben, am nächsten geeigneten Platz landen und die Ankunft rasch melden.",
+      "Am Flugplatz auf Lichtsignale und andere Luftfahrzeuge achten; Verfahren der AIP gelten."
+     ],
+     "text": "Ein Funkausfall ist beherrschbar, wenn du die Reihenfolge kennst. Flieg weiter sauber, sende deine Absichten blind und lande, sobald es geeignet ist."
+    }
+   },
+   {
+    "quiz": "S-c1-1"
+   },
+   {
+    "quiz": "S-c1-2"
    }
   ]
  },
@@ -2627,6 +6682,298 @@
    },
    {
     "quiz": "QG-9"
+   }
+  ]
+ },
+ {
+  "id": "f1",
+  "s": "062",
+  "title": "Wellen, Radar und Funknavigation",
+  "intro": "Wie Funk sich ausbreitet und was die Geräte messen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 168,
+     "title": "Wellenausbreitung und VHF",
+     "fig": "wellen",
+     "points": [
+      "Bodenwelle: folgt der Erdkrümmung, wichtig bei LF und MF.",
+      "Raumwelle: wird an der Ionosphäre zurückgeworfen (HF, nachts auch MF).",
+      "VHF breitet sich quasioptisch aus: Reichweite hängt von den Höhen ab, Hindernisse schatten ab.",
+      "Faustformel: Reichweite in NM ≈ 1,23 × (√Höhe Sender + √Höhe Empfänger), Höhen in ft.",
+      "Flugfunk VHF: 118 bis 137 MHz; Notfrequenz 121,500 MHz."
+     ],
+     "text": "Je höher die Frequenz, desto mehr verhält sich die Welle wie Licht. Deshalb brauchst du beim Sprechfunk und beim VOR Sichtverbindung."
+    }
+   },
+   {
+    "quiz": "S-f1-1"
+   },
+   {
+    "quiz": "S-f1-2"
+   },
+   {
+    "card": {
+     "nr": 169,
+     "title": "Radar und Transponder",
+     "fig": "radar",
+     "points": [
+      "Primärradar: wertet das Echo aus, braucht nichts an Bord.",
+      "Sekundärradar (SSR): Bodenstation fragt auf 1030 MHz, Transponder antwortet auf 1090 MHz.",
+      "Mode A: vierstelliger Code; Mode C: zusätzlich Druckhöhe; Mode S: eindeutige Adresse und gezielte Abfrage.",
+      "Besondere Codes: 7700 Notfall, 7600 Funkausfall, 7500 Entführung; VFR ohne Zuweisung meist 7000."
+     ],
+     "text": "Mit dem Transponder wirst du für die Flugsicherung zum beschrifteten Punkt mit Höhe. Schalte ihn nach Vorgabe ein und stelle nur den zugewiesenen Code ein."
+    }
+   },
+   {
+    "quiz": "S-f1-3"
+   },
+   {
+    "quiz": "S-f1-4"
+   },
+   {
+    "card": {
+     "nr": 170,
+     "title": "VOR und DME",
+     "fig": "vorgeraet",
+     "points": [
+      "VOR (108,00 bis 117,95 MHz) liefert 360 Radiale, missweisend von der Station weg.",
+      "Vor Gebrauch die Morsekennung prüfen.",
+      "CDI: Zeigerablage zum gewählten Kurs; Vollausschlag 10° oder mehr.",
+      "TO/FROM zeigt, ob der gewählte Kurs zur Station oder von ihr wegführt.",
+      "DME misst die Schrägentfernung (UHF); direkt über der Station zeigt es die Höhe über ihr."
+     ],
+     "text": "Du wählst am Kursrad das Radial oder den Kurs, die Nadel zeigt, auf welcher Seite er liegt. Die Anzeige hängt nur vom Standort ab, nicht vom Steuerkurs."
+    }
+   },
+   {
+    "quiz": "S-f1-5"
+   },
+   {
+    "quiz": "S-f1-6"
+   },
+   {
+    "card": {
+     "nr": 171,
+     "title": "Satellitennavigation (GNSS)",
+     "fig": "gnss",
+     "points": [
+      "Systeme: GPS, GLONASS, Galileo, BeiDou.",
+      "Die Position folgt aus den Signallaufzeiten; für 3D-Position und Zeit braucht es 4 Satelliten.",
+      "RAIM prüft die Integrität: ab 5 Satelliten Fehler erkennen, ab 6 fehlerhaften ausschließen.",
+      "Störungen: Abschattung, Jamming, Spoofing, veraltete Datenbank, Bedienfehler.",
+      "Bei VFR ergänzt GNSS die Sichtnavigation, es ersetzt sie nicht."
+     ],
+     "text": "GNSS ist sehr genau, fällt aber manchmal aus oder zeigt Falsches. Führe deshalb immer Karte und Koppelnavigation mit."
+    }
+   },
+   {
+    "quiz": "S-f1-7"
+   },
+   {
+    "quiz": "S-f1-8"
+   }
+  ]
+ },
+ {
+  "id": "rn1",
+  "s": "062",
+  "title": "Funkwellen und Anlagen",
+  "intro": "Grundlagen der Funknavigation.",
+  "steps": [
+   {
+    "card": {
+     "nr": 317,
+     "title": "Wellen, Frequenz, Modulation",
+     "fig": "fb_welle",
+     "points": [
+      "c ≈ 300 000 km/s = Frequenz × Wellenlänge.",
+      "Bänder: LF 30–300 kHz, MF 300 kHz–3 MHz, HF 3–30 MHz, VHF 30–300 MHz, UHF 300 MHz–3 GHz.",
+      "Amplitude, Frequenz und Phase können moduliert werden.",
+      "Sprechfunk im Luftverkehr: AM auf VHF 118–136,975 MHz.",
+      "Die VOR vergleicht die Phase zweier 30-Hz-Signale."
+     ],
+     "text": "Höhere Frequenz: kürzere Welle."
+    }
+   },
+   {
+    "quiz": "S-rn1-1"
+   },
+   {
+    "quiz": "S-rn1-2"
+   },
+   {
+    "card": {
+     "nr": 318,
+     "title": "Antennen",
+     "fig": "fb_ant",
+     "points": [
+      "Dipol: Länge etwa halbe Wellenlänge.",
+      "Stabantenne: Viertelwelle mit leitender Gegenfläche.",
+      "Stärkste Abstrahlung quer zum Stab, keine in Achsrichtung.",
+      "Sende- und Empfangsantenne gleich polarisieren.",
+      "Richtantennen bündeln die Leistung (Radar).",
+      "Rahmenantennen dienen zum Peilen."
+     ],
+     "text": "Antennenposition am Rumpf kann in bestimmten Lagen abschatten."
+    }
+   },
+   {
+    "quiz": "S-rn1-3"
+   },
+   {
+    "quiz": "S-rn1-4"
+   },
+   {
+    "card": {
+     "nr": 319,
+     "title": "Ausbreitung und Reichweite",
+     "fig": "fb_ausbr",
+     "points": [
+      "Bodenwelle: folgt der Erdkrümmung, v. a. LF und MF.",
+      "Raumwelle: Reflexion an der Ionosphäre (HF, nachts auch MF).",
+      "VHF und höher: quasi optisch, Sichtlinie.",
+      "Reichweite in NM ≈ 1,23 × (√Senderhöhe + √Empfängerhöhe), Höhen in ft.",
+      "Berge schatten VHF ab.",
+      "Niedrig fliegend hat der Hubschrauber oft keinen Funkkontakt."
+     ],
+     "text": "Höhe gewinnt Reichweite."
+    }
+   },
+   {
+    "quiz": "S-rn1-5"
+   },
+   {
+    "quiz": "S-rn1-6"
+   },
+   {
+    "card": {
+     "nr": 320,
+     "title": "NDB und ADF",
+     "fig": "fb_ndb",
+     "points": [
+      "NDB sendet rundum auf LF/MF; ADF im Luftfahrzeug zeigt die Richtung zur Station.",
+      "Relative Bearing von der Längsachse aus.",
+      "QDM = missweisender Steuerkurs + Relative Bearing.",
+      "Fehler: Nachteffekt, Küsteneffekt, Geländeeffekt, Gewitter, Querneigung.",
+      "Keine Fehlerflagge: Kennung abhören."
+     ],
+     "text": "Gewitter ziehen die Nadel an."
+    }
+   },
+   {
+    "quiz": "S-rn1-7"
+   },
+   {
+    "quiz": "S-rn1-8"
+   },
+   {
+    "card": {
+     "nr": 321,
+     "title": "VOR, DME und Peiler im Detail",
+     "fig": "fb_vor",
+     "points": [
+      "VOR: Radiale sind missweisende Peilungen von der Station.",
+      "CDI: volle Ablage etwa 10°; FROM/TO-Anzeige.",
+      "Kegel über der Station ohne Signal.",
+      "DME: Bordgerät fragt ab, Station antwortet, misst Schrägentfernung.",
+      "Schrägfehler am größten nahe und hoch über der Station.",
+      "VDF am Flugplatz: QDM, QDR auf Anfrage über Funk."
+     ],
+     "text": "Kennung vor Gebrauch prüfen."
+    }
+   },
+   {
+    "quiz": "S-rn1-9"
+   },
+   {
+    "quiz": "S-rn1-10"
+   },
+   {
+    "card": {
+     "nr": 322,
+     "title": "GNSS: Funktionsweise und Fehler",
+     "fig": "fb_gnss",
+     "points": [
+      "Systeme: GPS, GLONASS, Galileo, BeiDou.",
+      "Raum-, Kontroll- und Nutzersegment.",
+      "Entfernung aus Signallaufzeit; vier Satelliten für Position und Zeit.",
+      "Fehler: Ionosphäre (größter natürlicher Anteil), Uhren, Ephemeriden, Mehrwege, Geometrie (DOP).",
+      "Abschattung in Tälern, Störsender und Spoofing.",
+      "Kartenbezug WGS 84."
+     ],
+     "text": "GNSS ist genau, aber nicht unfehlbar."
+    }
+   },
+   {
+    "quiz": "S-rn1-11"
+   },
+   {
+    "quiz": "S-rn1-12"
+   },
+   {
+    "card": {
+     "nr": 323,
+     "title": "Ergänzungssysteme ABAS, SBAS, GBAS",
+     "fig": "fb_gbas",
+     "points": [
+      "ABAS: Überwachung an Bord, z. B. RAIM.",
+      "RAIM braucht 5 Satelliten zum Erkennen, 6 zum Ausschließen eines Fehlers.",
+      "SBAS (EGNOS, WAAS): Korrekturen über geostationäre Satelliten, Anflüge mit Höhenführung (LPV).",
+      "GBAS: Bodenstation am Flughafen, Korrekturen per VHF, Präzisionsanflüge."
+     ],
+     "text": "Integrität heißt: rechtzeitig gewarnt werden."
+    }
+   },
+   {
+    "quiz": "S-rn1-13"
+   },
+   {
+    "quiz": "S-rn1-14"
+   },
+   {
+    "card": {
+     "nr": 324,
+     "title": "Radar und Transponder im Detail",
+     "fig": "fb_ssr",
+     "points": [
+      "Primärradar: Echo vom Ziel, Richtung und Entfernung.",
+      "Sekundärradar: Abfrage 1030 MHz, Antwort 1090 MHz.",
+      "Mode A Code, Mode C Druckhöhe, Mode S mit eigener Adresse.",
+      "Ident nur auf Anweisung.",
+      "ADS-B sendet die Position selbsttätig.",
+      "Notcodes 7500, 7600, 7700."
+     ],
+     "text": "ALT eingeschaltet lassen, wenn vorgeschrieben oder verlangt."
+    }
+   },
+   {
+    "quiz": "S-rn1-15"
+   },
+   {
+    "quiz": "S-rn1-16"
+   },
+   {
+    "card": {
+     "nr": 325,
+     "title": "Impulstechnik",
+     "fig": "fb_puls",
+     "points": [
+      "Radar sendet kurze Impulse und wartet auf das Echo.",
+      "Entfernung = Lichtgeschwindigkeit × Laufzeit / 2.",
+      "Pulswiederholfrequenz begrenzt die eindeutige Reichweite.",
+      "Pulsbreite bestimmt die kleinste Entfernung und Auflösung.",
+      "DME und SSR arbeiten mit Impulspaaren."
+     ],
+     "text": "Bündelung durch die Antenne gibt die Richtung."
+    }
+   },
+   {
+    "quiz": "S-rn1-17"
+   },
+   {
+    "quiz": "S-rn1-18"
    }
   ]
  }

@@ -40,7 +40,7 @@ export function readable(answers = true, menus = true): string[] {
   // Gibt es einen Erklärtext, ersetzt er Stichpunkte und Merksatz
   const skip = (el: Element) => el.matches('.points li, .tip') && !!(el.closest('article') ?? panel).querySelector('.lead')
   return [...panel.querySelectorAll<HTMLElement>('h1, h2, .points li, .tip, .option, .answer, p:not(.answer):not(.tip)')]
-    .filter(el => !el.matches('.fact') && !skip(el) && (answers || !el.classList.contains('option'))).map(el => {
+    .filter(el => !el.closest('.fact') && !skip(el) && (answers || !el.classList.contains('option'))).map(el => {
     if (el.classList.contains('option')) return `${el.querySelector('kbd')?.textContent}. ${label(el)}`
     const text = el.textContent ?? ''
     return text && el.lang === 'en' ? ENGLISH + text : text

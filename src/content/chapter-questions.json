@@ -2176,5 +2176,5311 @@
    "30 Tage"
   ],
   "e": "Art. 4."
+ },
+ {
+  "nr": 242,
+  "id": "S-h1-1",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Was trägt bei der Halbschalenbauweise die Lasten?",
+  "a": [
+   "Haut, Spanten und Stringer gemeinsam",
+   "Nur die Haut",
+   "Nur ein Rohrfachwerk",
+   "Nur die Spanten"
+  ],
+  "e": "Semi-monocoque: die Beplankung ist Teil der tragenden Struktur."
+ },
+ {
+  "nr": 243,
+  "id": "S-h1-2",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Warum haben viele Hubschrauberbauteile eine begrenzte Lebensdauer?",
+  "a": [
+   "Wegen Materialermüdung durch wechselnde Lasten",
+   "Wegen der UV-Strahlung allein",
+   "Weil Kraftstoff sie angreift",
+   "Weil die Versicherung das verlangt"
+  ],
+  "e": "Der Rotor erzeugt ständig Lastwechsel."
+ },
+ {
+  "nr": 244,
+  "id": "S-h1-3",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Was zeigt eine Chip-Warnung am Getriebe an?",
+  "a": [
+   "Metallspäne im Öl",
+   "Zu niedrigen Kraftstoffstand",
+   "Vereisung am Einlauf",
+   "Zu hohe Rotordrehzahl"
+  ],
+  "e": "Der magnetische Detektor fängt Abrieb."
+ },
+ {
+  "nr": 245,
+  "id": "S-h1-4",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Warum bleibt der Heckrotor beim Triebwerksausfall wirksam?",
+  "a": [
+   "Er wird vom Hauptgetriebe und damit vom drehenden Hauptrotor angetrieben",
+   "Er hat einen eigenen Elektromotor",
+   "Er dreht nur durch den Fahrtwind",
+   "Er wird hydraulisch angetrieben"
+  ],
+  "e": "Die Welle hängt rotorseitig vom Freilauf."
+ },
+ {
+  "nr": 246,
+  "id": "S-h1-5",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Wann trennt der Freilauf?",
+  "a": [
+   "Wenn die Triebwerksdrehzahl unter die Rotordrehzahl fällt",
+   "Wenn die Rotorbremse gezogen wird",
+   "Ab einer bestimmten Flughöhe",
+   "Wenn der Pilot den Kollektivhebel hebt"
+  ],
+  "e": "Dann kann der Rotor frei weiterdrehen."
+ },
+ {
+  "nr": 247,
+  "id": "S-h1-6",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Welches Triebwerk braucht keine Kupplung zum Anlassen?",
+  "a": [
+   "Freiturbine",
+   "Kolbentriebwerk",
+   "Turbine mit fester Welle",
+   "Jedes braucht eine"
+  ],
+  "e": "Gaserzeuger und Arbeitsturbine sind nur gasdynamisch gekoppelt."
+ },
+ {
+  "nr": 248,
+  "id": "S-h1-7",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Welche Wirkung nutzt das NOTAR-System am Heckausleger?",
+  "a": [
+   "Coandă-Effekt",
+   "Bodeneffekt",
+   "Magnus-Effekt eines rotierenden Auslegers",
+   "Venturi-Effekt im Vergaser"
+  ],
+  "e": "Die Schlitzluft lässt den Ausleger im Rotorabwind wie einen Flügel wirken."
+ },
+ {
+  "nr": 249,
+  "id": "S-h1-8",
+  "s": "021",
+  "t": "Zelle und Antriebsstrang",
+  "q": "Was ist ein Fenestron?",
+  "a": [
+   "Ein ummantelter Fan im Seitenleitwerk",
+   "Ein zweiter Hauptrotor",
+   "Eine Schubdüse ohne Gebläse",
+   "Eine Kupplung für die Heckrotorwelle"
+  ],
+  "e": "Fan-in-fin."
+ },
+ {
+  "nr": 250,
+  "id": "S-h2-1",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Wovon wird die Hydraulikpumpe meist angetrieben?",
+  "a": [
+   "Vom Hauptgetriebe",
+   "Von der Batterie",
+   "Vom Fahrtwind",
+   "Vom Heckrotorblatt"
+  ],
+  "e": "So läuft sie, solange der Rotor dreht."
+ },
+ {
+  "nr": 251,
+  "id": "S-h2-2",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Wozu dient ein Druckspeicher?",
+  "a": [
+   "Er hält nach einem Pumpenausfall kurz Druck bereit",
+   "Er speichert Kraftstoff",
+   "Er lädt die Batterie",
+   "Er kühlt das Getriebeöl"
+  ],
+  "e": "Kurze Reserve."
+ },
+ {
+  "nr": 252,
+  "id": "S-h2-3",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Du siehst im Flug eine anhaltende Entladung. Was ist wahrscheinlich?",
+  "a": [
+   "Der Generator liefert nicht genug",
+   "Die Batterie wird gerade voll geladen",
+   "Der Transponder sendet Ident",
+   "Die Pitotheizung ist aus"
+  ],
+  "e": "Die Last wird aus der Batterie gedeckt."
+ },
+ {
+  "nr": 253,
+  "id": "S-h2-4",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Wofür ist die Batterie vor allem da?",
+  "a": [
+   "Anlassen und Notversorgung",
+   "Dauerversorgung im Reiseflug",
+   "Antrieb der Hydraulikpumpe",
+   "Zündung der Turbine im Reiseflug"
+  ],
+  "e": "Im Normalbetrieb versorgt der Generator."
+ },
+ {
+  "nr": 254,
+  "id": "S-h2-5",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Was steuert die vierte Achse eines Autopiloten?",
+  "a": [
+   "Das Kollektiv",
+   "Die Rotorbremse",
+   "Die Trimmklappe des Heckauslegers",
+   "Das Fahrwerk"
+  ],
+  "e": "Nick, Roll, Gier, Kollektiv."
+ },
+ {
+  "nr": 255,
+  "id": "S-h2-6",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Was ist Force Trim?",
+  "a": [
+   "Ein passives System aus Federn und Magnetkupplung",
+   "Ein Computer, der die Höhe hält",
+   "Eine Pumpe im Hydrauliksystem",
+   "Ein zweiter Regler der Turbine"
+  ],
+  "e": "Keine Sensoren, keine Regelung."
+ },
+ {
+  "nr": 256,
+  "id": "S-h2-7",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Welche Rotordrehzahl-Grenzen sind enger?",
+  "a": [
+   "Die mit Antrieb (power on)",
+   "Die in der Autorotation (power off)",
+   "Beide sind immer gleich",
+   "Es gibt nur eine Höchstgrenze"
+  ],
+  "e": "Ohne Antrieb ist ein weiterer Bereich zulässig."
+ },
+ {
+  "nr": 257,
+  "id": "S-h2-8",
+  "s": "021",
+  "t": "Steuerhilfen und Bordsysteme",
+  "q": "Was bedeutet der gelbe Bereich?",
+  "a": [
+   "Vorsichtsbereich",
+   "Verbotener Bereich",
+   "Normalbetrieb ohne Einschränkung",
+   "Instrument defekt"
+  ],
+  "e": "Oft mit Zeit- oder Betriebsbedingung."
+ },
+ {
+  "nr": 258,
+  "id": "S-k4-1",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Was treibt die N2-Turbine an?",
+  "a": [
+   "Getriebe und damit die Rotoren",
+   "Den Verdichter",
+   "Nur die Kraftstoffpumpe",
+   "Nichts, sie dreht frei ohne Last"
+  ],
+  "e": "N1 treibt den Verdichter."
+ },
+ {
+  "nr": 259,
+  "id": "S-k4-2",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Woran erkennst du Verdichterpumpen?",
+  "a": [
+   "Vibration, Leistungsverlust und steigende TOT",
+   "Sinkende TOT bei mehr Leistung",
+   "Steigende Rotordrehzahl ohne Geräusch",
+   "Nur am Kraftstoffdruck"
+  ],
+  "e": "Die Strömung im Verdichter reißt ab."
+ },
+ {
+  "nr": 260,
+  "id": "S-k4-3",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Wozu dient die Tankentlüftung?",
+  "a": [
+   "Sie verhindert, dass beim Verbrauch Unterdruck entsteht",
+   "Sie entfernt Wasser aus dem Kraftstoff",
+   "Sie kühlt den Kraftstoff",
+   "Sie misst die Restmenge"
+  ],
+  "e": "Sonst könnte der Zufluss stocken."
+ },
+ {
+  "nr": 261,
+  "id": "S-k4-4",
+  "s": "021",
+  "t": "Triebwerk und Kraftstoff",
+  "q": "Warum liegen die Tanks nahe am Schwerpunkt?",
+  "a": [
+   "Damit der Verbrauch den Schwerpunkt wenig verschiebt",
+   "Damit der Kraftstoff warm bleibt",
+   "Damit keine Pumpe nötig ist",
+   "Damit der Heckrotor entlastet wird"
+  ],
+  "e": "CG-Wanderung klein halten."
+ },
+ {
+  "nr": 262,
+  "id": "S-k8-1",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Was musst du tun, wenn sich vor dem Start die Beladung ändert?",
+  "a": [
+   "Masse, Schwerpunkt, Leistung und Kraftstoff neu prüfen",
+   "Nur den Flugplan neu aufgeben",
+   "Nichts, wenn die Route gleich bleibt",
+   "Nur das TAF neu lesen"
+  ],
+  "e": "Alle abhängigen Werte können sich ändern."
+ },
+ {
+  "nr": 263,
+  "id": "S-k8-2",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Wie groß ist die Endreserve bei VFR am Tag nach Bodenmerkmalen?",
+  "a": [
+   "20 Minuten",
+   "10 Minuten",
+   "30 Minuten",
+   "45 Minuten"
+  ],
+  "e": "Bei Geschwindigkeit für größte Reichweite."
+ },
+ {
+  "nr": 264,
+  "id": "S-k8-3",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Trip-Kraftstoff 200 kg, VFR in nicht feindlicher Umgebung. Wie viel Contingency?",
+  "a": [
+   "10 kg",
+   "20 kg",
+   "5 kg",
+   "40 kg"
+  ],
+  "e": "5 % von 200 kg."
+ },
+ {
+  "nr": 265,
+  "id": "S-k8-4",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Welche Endreserve gilt für VFR bei Nacht?",
+  "a": [
+   "30 Minuten",
+   "20 Minuten",
+   "15 Minuten",
+   "60 Minuten"
+  ],
+  "e": "Nachts gelten 30 Minuten."
+ },
+ {
+  "nr": 266,
+  "id": "S-k8-5",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Wie früh darf ein Flugplan höchstens aufgegeben werden?",
+  "a": [
+   "120 Stunden vor EOBT",
+   "24 Stunden vor EOBT",
+   "7 Tage vor EOBT",
+   "3 Stunden vor EOBT"
+  ],
+  "e": "SERA.4001."
+ },
+ {
+  "nr": 267,
+  "id": "S-k8-6",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Flug mit Verkehrsflussregelung (ATFM). Wann spätestens aufgeben?",
+  "a": [
+   "3 Stunden vorher",
+   "60 Minuten vorher",
+   "30 Minuten vorher",
+   "Beim Anlassen"
+  ],
+  "e": "SERA.4001."
+ },
+ {
+  "nr": 268,
+  "id": "S-k8-7",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "D = 100 NM, GS hin 80 kt, GS zurück 120 kt. Wo liegt der PET?",
+  "a": [
+   "60 NM nach dem Start",
+   "40 NM nach dem Start",
+   "50 NM nach dem Start",
+   "75 NM nach dem Start"
+  ],
+  "e": "100 × 120 / 200 = 60 NM."
+ },
+ {
+  "nr": 269,
+  "id": "S-k8-8",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "E = 2 h, GS hin 80 kt, GS zurück 120 kt. Nach welcher Zeit ist der PNR erreicht?",
+  "a": [
+   "1 h 12 min",
+   "48 min",
+   "1 h",
+   "1 h 30 min"
+  ],
+  "e": "2 h × 120 / 200 = 1,2 h."
+ },
+ {
+  "nr": 270,
+  "id": "S-k8-9",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "Wann erklärst du MAYDAY FUEL?",
+  "a": [
+   "Wenn bei der Landung voraussichtlich weniger als die Endreserve bleibt",
+   "Sobald du 5 Minuten hinter dem Plan bist",
+   "Wenn der Tank halb leer ist",
+   "Nur wenn das Triebwerk bereits steht"
+  ],
+  "e": "MINIMUM FUEL ist die Stufe davor."
+ },
+ {
+  "nr": 271,
+  "id": "S-k8-10",
+  "s": "033",
+  "t": "Kraftstoff und Flugzeit",
+  "q": "45 NM in 30 Minuten. Wie groß ist die Groundspeed?",
+  "a": [
+   "90 kt",
+   "45 kt",
+   "75 kt",
+   "135 kt"
+  ],
+  "e": "45 NM / 0,5 h."
+ },
+ {
+  "nr": 272,
+  "id": "S-n1-1",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Heckrotorwelle bricht im Schweben. Was tust du?",
+  "a": [
+   "Drosseln und autorotieren",
+   "Kollektiv voll ziehen",
+   "Fahrt aufholen und weiterfliegen",
+   "Nur das Gegenpedal halten"
+  ],
+  "e": "Ohne Motorleistung verschwindet das Drehmoment."
+ },
+ {
+  "nr": 273,
+  "id": "S-n1-2",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Was ist LTE?",
+  "a": [
+   "Ein aerodynamischer Zustand mit ungewolltem Gieren",
+   "Ein Bruch der Heckrotorwelle",
+   "Ein Ausfall der Pedalhydraulik",
+   "Ein Schaden am Heckrotorgetriebe"
+  ],
+  "e": "Kein Bauteil ist defekt."
+ },
+ {
+  "nr": 274,
+  "id": "S-n1-3",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Erste Reaktion auf LOW RPM?",
+  "a": [
+   "Kollektiv senken",
+   "Kollektiv heben",
+   "Stark drücken",
+   "Rotorbremse ziehen"
+  ],
+  "e": "Widerstand verringern, Drehzahl erholen."
+ },
+ {
+  "nr": 275,
+  "id": "S-n1-4",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Wobei tritt Overpitching besonders leicht auf?",
+  "a": [
+   "Bei hoher Dichtehöhe",
+   "Bei sehr kalter Luft auf Meereshöhe",
+   "Bei leerem Hubschrauber am Boden",
+   "Beim Sinkflug mit Vorwärtsfahrt"
+  ],
+  "e": "Wenig Leistungsreserve."
+ },
+ {
+  "nr": 276,
+  "id": "S-n1-5",
+  "s": "070",
+  "t": "Notfälle am Hubschrauber",
+  "q": "Was ist bei einem Triebwerksbrand das Grundprinzip?",
+  "a": [
+   "Kraftstoffzufuhr unterbrechen und landen",
+   "Weiterfliegen bis zum Heimatplatz",
+   "Mehr Leistung zum Ausblasen",
+   "Zuerst den Flugplan schließen"
+  ],
+  "e": "Brennstoff wegnehmen, schnell landen."
+ },
+ {
+  "nr": 277,
+  "id": "S-n2-1",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Mindestbesatzung eines HEMS-Flugs am Tag?",
+  "a": [
+   "1 Pilot und 1 HEMS technical crew member",
+   "2 Piloten und 1 Arzt",
+   "1 Pilot allein",
+   "2 Piloten immer"
+  ],
+  "e": "SPA.HEMS.130(e)."
+ },
+ {
+  "nr": 278,
+  "id": "S-n2-2",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Was braucht ein Betreiber zusätzlich zum AOC für HEMS?",
+  "a": [
+   "Eine besondere Genehmigung der Behörde (SPA)",
+   "Nichts weiter",
+   "Nur eine Versicherung",
+   "Eine Funklizenz für Sanitäter"
+  ],
+  "e": "SPA.HEMS.100."
+ },
+ {
+  "nr": 279,
+  "id": "S-n2-3",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Unter welcher Wassertemperatur brauchen Passagiere u. a. einen Überlebensanzug?",
+  "a": [
+   "10 °C",
+   "0 °C",
+   "20 °C",
+   "25 °C"
+  ],
+  "e": "Vorhergesagte Temperatur unter +10 °C."
+ },
+ {
+  "nr": 280,
+  "id": "S-n2-4",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Was müssen alle an Bord im HOFO-Betrieb tragen?",
+  "a": [
+   "Eine Rettungsweste",
+   "Einen Fallschirm",
+   "Eine Sauerstoffmaske",
+   "Einen Helm mit Nachtsichtgerät"
+  ],
+  "e": "SPA.HOFO.165(a)."
+ },
+ {
+  "nr": 281,
+  "id": "S-n2-5",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Was tut man gegen die statische Aufladung, bevor die Last angefasst wird?",
+  "a": [
+   "Erden",
+   "Den Rotor abstellen",
+   "Die Last nass machen",
+   "Die Funkgeräte ausschalten"
+  ],
+  "e": "Die Ladung wird zum Boden abgeleitet."
+ },
+ {
+  "nr": 282,
+  "id": "S-n2-6",
+  "s": "070",
+  "t": "Besondere Einsatzarten",
+  "q": "Die Last beginnt zu pendeln. Was ist richtig?",
+  "a": [
+   "Sanft steuern und Fahrt verringern",
+   "Schnell gegensteuern und beschleunigen",
+   "Sofort steil kurven",
+   "Nichts ändern, egal wie stark"
+  ],
+  "e": "Hektik verstärkt das Pendeln."
+ },
+ {
+  "nr": 283,
+  "id": "S-w1-1",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Aus welcher Wolke fällt Hagel?",
+  "a": [
+   "Cumulonimbus",
+   "Stratus",
+   "Cirrostratus",
+   "Altostratus"
+  ],
+  "e": "Nur im Cb sind die Aufwinde stark genug."
+ },
+ {
+  "nr": 284,
+  "id": "S-w1-2",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Was ist Virga?",
+  "a": [
+   "Niederschlag, der vor dem Boden verdunstet",
+   "Gefrierender Regen",
+   "Eine Art Hagel",
+   "Nebel am Hang"
+  ],
+  "e": "Sichtbar als Fallstreifen."
+ },
+ {
+  "nr": 285,
+  "id": "S-w1-3",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Was ist ein Trog?",
+  "a": [
+   "Ein länglicher Ausläufer tiefen Drucks",
+   "Ein länglicher Ausläufer hohen Drucks",
+   "Die Mitte eines Hochs",
+   "Eine Inversion"
+  ],
+  "e": "Trough."
+ },
+ {
+  "nr": 286,
+  "id": "S-w1-4",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Wie weht der Wind auf der Nordhalbkugel um ein Tief?",
+  "a": [
+   "Gegen den Uhrzeigersinn",
+   "Im Uhrzeigersinn",
+   "Radial nach außen",
+   "Gar nicht"
+  ],
+  "e": "Corioliskraft."
+ },
+ {
+  "nr": 287,
+  "id": "S-v1-1",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Wie lang sind 4 cm auf einer Karte 1:500 000?",
+  "a": [
+   "20 km",
+   "2 km",
+   "200 km",
+   "8 km"
+  ],
+  "e": "1 cm = 5 km."
+ },
+ {
+  "nr": 288,
+  "id": "S-v1-2",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Welche Linie ist auf der Mercatorkarte eine Gerade?",
+  "a": [
+   "Die Kursgleiche (rhumb line)",
+   "Der Großkreis",
+   "Jede Funkpeilung",
+   "Die Flugroute mit Wind"
+  ],
+  "e": "Alle Meridiane sind parallel."
+ },
+ {
+  "nr": 289,
+  "id": "S-v1-3",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Es ist 14:00 Sommerzeit in Österreich. Wie viel UTC?",
+  "a": [
+   "12:00",
+   "13:00",
+   "15:00",
+   "16:00"
+  ],
+  "e": "MESZ = UTC + 2."
+ },
+ {
+  "nr": 290,
+  "id": "S-v1-4",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Wie viel Zeit entspricht 30° Längenunterschied?",
+  "a": [
+   "2 Stunden",
+   "1 Stunde",
+   "30 Minuten",
+   "4 Stunden"
+  ],
+  "e": "15° je Stunde."
+ },
+ {
+  "nr": 291,
+  "id": "S-f1-1",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Station auf 100 ft, du auf 900 ft. VHF-Reichweite etwa?",
+  "a": [
+   "49 NM",
+   "12 NM",
+   "100 NM",
+   "1230 NM"
+  ],
+  "e": "1,23 × (10 + 30) = 49 NM."
+ },
+ {
+  "nr": 292,
+  "id": "S-f1-2",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Welche Ausbreitung nutzt VHF vor allem?",
+  "a": [
+   "Quasioptisch, entlang der Sichtlinie",
+   "Raumwelle über die Ionosphäre",
+   "Bodenwelle",
+   "Leitung im Erdreich"
+  ],
+  "e": "Line of sight."
+ },
+ {
+  "nr": 293,
+  "id": "S-f1-3",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Was überträgt Mode C zusätzlich zum Code?",
+  "a": [
+   "Die Druckhöhe",
+   "Die Geschwindigkeit über Grund",
+   "Das Rufzeichen als Sprache",
+   "Den Kraftstoffvorrat"
+  ],
+  "e": "Bezug 1013,25 hPa."
+ },
+ {
+  "nr": 294,
+  "id": "S-f1-4",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Auf welcher Frequenz antwortet der Transponder?",
+  "a": [
+   "1090 MHz",
+   "1030 MHz",
+   "121,5 MHz",
+   "108 MHz"
+  ],
+  "e": "Abfrage 1030, Antwort 1090."
+ },
+ {
+  "nr": 295,
+  "id": "S-f1-5",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Du bist östlich einer VOR auf Radial 090. Welcher Kurs führt zur Station?",
+  "a": [
+   "270°",
+   "090°",
+   "180°",
+   "000°"
+  ],
+  "e": "Gegenrichtung des Radials."
+ },
+ {
+  "nr": 296,
+  "id": "S-f1-6",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Was zeigt das DME 6000 ft genau über der Station?",
+  "a": [
+   "Etwa 1 NM",
+   "0 NM",
+   "6 NM",
+   "Nichts"
+  ],
+  "e": "Schrägentfernung = Höhe, 6000 ft ≈ 1 NM."
+ },
+ {
+  "nr": 297,
+  "id": "S-f1-7",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Wie viele Satelliten braucht man für eine 3D-Position?",
+  "a": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  "e": "Drei Koordinaten und die Uhrzeit."
+ },
+ {
+  "nr": 298,
+  "id": "S-f1-8",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Was ist Spoofing?",
+  "a": [
+   "Vortäuschen falscher Satellitensignale",
+   "Abschattung durch Berge",
+   "Eine veraltete Datenbank",
+   "Ausfall der Bordbatterie"
+  ],
+  "e": "Das Gerät zeigt eine falsche Position."
+ },
+ {
+  "nr": 299,
+  "id": "S-c1-1",
+  "s": "090",
+  "t": "Funkausfall",
+  "q": "Welcher Transpondercode bei Funkausfall?",
+  "a": [
+   "7600",
+   "7500",
+   "7700",
+   "7000"
+  ],
+  "e": "7600."
+ },
+ {
+  "nr": 300,
+  "id": "S-c1-2",
+  "s": "090",
+  "t": "Funkausfall",
+  "q": "Was tust du im VFR-Flug nach bestätigtem Funkausfall?",
+  "a": [
+   "In VMC bleiben und am nächsten geeigneten Platz landen",
+   "In die Wolken steigen",
+   "Den Transponder ausschalten",
+   "Stundenlang über dem Zielplatz kreisen"
+  ],
+  "e": "Und die Ankunft melden."
+ },
+ {
+  "nr": 301,
+  "id": "S-p1-1",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Wie lange hält das Arbeitsgedächtnis ohne Wiederholen etwa?",
+  "a": [
+   "Rund 20 Sekunden",
+   "Rund 20 Minuten",
+   "Einen Tag",
+   "Eine Stunde"
+  ],
+  "e": "Darum mitschreiben."
+ },
+ {
+  "nr": 302,
+  "id": "S-p1-2",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Wo sind eingeübte Handgriffe gespeichert?",
+  "a": [
+   "Im Langzeitgedächtnis (motorisch)",
+   "Im sensorischen Speicher",
+   "Im Arbeitsgedächtnis",
+   "Im Innenohr"
+  ],
+  "e": "Motor memory."
+ },
+ {
+  "nr": 303,
+  "id": "S-p1-3",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Gewerblicher Betrieb: Wie lange vor dem Dienst darf mindestens kein Alkohol getrunken werden?",
+  "a": [
+   "8 Stunden",
+   "2 Stunden",
+   "4 Stunden",
+   "30 Minuten"
+  ],
+  "e": "Plus Promillegrenze."
+ },
+ {
+  "nr": 304,
+  "id": "S-p1-4",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Was gilt für rezeptfreie Medikamente?",
+  "a": [
+   "Vorher fliegerärztlich klären",
+   "Immer unbedenklich",
+   "Nur nachts verboten",
+   "Nur für Berufspiloten relevant"
+  ],
+  "e": "Viele machen müde."
+ },
+ {
+  "nr": 305,
+  "id": "S-s1-1",
+  "s": "021",
+  "t": "Vibrationen",
+  "q": "Eine hochfrequente Vibration kommt am ehesten von …",
+  "a": [
+   "Heckrotor, Antrieb oder Triebwerk",
+   "dem langsam drehenden Hauptrotor",
+   "der Taumelscheibe im Stillstand",
+   "dem Funkgerät"
+  ],
+  "e": "Schnell drehende Teile."
+ },
+ {
+  "nr": 306,
+  "id": "S-s1-2",
+  "s": "021",
+  "t": "Vibrationen",
+  "q": "Was tust du bei plötzlich neuer starker Vibration?",
+  "a": [
+   "Bald sicher landen und prüfen lassen",
+   "Ignorieren",
+   "Schneller fliegen",
+   "Rotordrehzahl über die Grenze erhöhen"
+  ],
+  "e": "Möglicher Schaden."
+ },
+ {
+  "nr": 307,
+  "id": "S-i1-1",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Die Zeiger N2 und NR trennen sich, N2 fällt. Was bedeutet das?",
+  "a": [
+   "Das Triebwerk treibt den Rotor nicht mehr",
+   "Normaler Reiseflug",
+   "Der Heckrotor ist blockiert",
+   "Der Tank ist voll"
+  ],
+  "e": "Freilauf hat getrennt."
+ },
+ {
+  "nr": 308,
+  "id": "S-i1-2",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Was misst das Torquemeter?",
+  "a": [
+   "Das an das Getriebe übertragene Drehmoment",
+   "Die Turbinentemperatur",
+   "Die Fluggeschwindigkeit",
+   "Den Öldruck"
+  ],
+  "e": "Leistungsmaß."
+ },
+ {
+  "nr": 309,
+  "id": "S-i1-3",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Was verlangt eine rote Warnung?",
+  "a": [
+   "Sofortiges Handeln",
+   "Eintrag nach dem Flug",
+   "Nichts",
+   "Nur Beobachten bis zum Ziel"
+  ],
+  "e": "Gelb ist die Stufe darunter."
+ },
+ {
+  "nr": 310,
+  "id": "S-i1-4",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Wozu dient der Lampentest vor dem Flug?",
+  "a": [
+   "Um defekte Warnlampen zu erkennen",
+   "Um die Batterie zu laden",
+   "Um den Funk zu prüfen",
+   "Um den Höhenmesser zu stellen"
+  ],
+  "e": "Eine dunkle Lampe warnt nicht."
+ },
+ {
+  "nr": 311,
+  "id": "S-l1-1",
+  "s": "034",
+  "t": "Leistungsdiagramme",
+  "q": "Welche zwei Größen brauchst du mindestens für das Schwebeflugdiagramm?",
+  "a": [
+   "Druckhöhe und Außentemperatur",
+   "QFF und Taupunkt",
+   "Fahrt und Kurs",
+   "Uhrzeit und Sicht"
+  ],
+  "e": "Daraus folgt die Höchstmasse."
+ },
+ {
+  "nr": 312,
+  "id": "S-l1-2",
+  "s": "034",
+  "t": "Leistungsdiagramme",
+  "q": "Welche Höchstmasse ist üblicherweise kleiner?",
+  "a": [
+   "OGE",
+   "IGE",
+   "Beide immer gleich",
+   "Keine Aussage möglich"
+  ],
+  "e": "Außerhalb des Bodeneffekts braucht man mehr Leistung."
+ },
+ {
+  "nr": 313,
+  "id": "S-n3-1",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Welcher Teil gilt typischerweise für den Privatflug mit leichtem Hubschrauber?",
+  "a": [
+   "Part-NCO",
+   "Part-CAT",
+   "Part-145",
+   "Part-66"
+  ],
+  "e": "Non-commercial other than complex."
+ },
+ {
+  "nr": 314,
+  "id": "S-n3-2",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Welcher ICAO-Annex behandelt den Flugbetrieb?",
+  "a": [
+   "Annex 6",
+   "Annex 2",
+   "Annex 12",
+   "Annex 14"
+  ],
+  "e": "Operation of Aircraft."
+ },
+ {
+  "nr": 315,
+  "id": "S-n3-3",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Was mindert den Lärm am Boden am wirksamsten?",
+  "a": [
+   "Mehr Höhe und Abstand",
+   "Tief und schnell fliegen",
+   "Steile Kurven über Orten",
+   "Langes Schweben über Wohngebiet"
+  ],
+  "e": "Abstand dämpft."
+ },
+ {
+  "nr": 316,
+  "id": "S-n3-4",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Wann entsteht Blattschlagen besonders leicht?",
+  "a": [
+   "Im Sinkflug, wenn Blätter durch eigene Wirbel laufen",
+   "Beim Abstellen",
+   "Nur im Steigflug",
+   "Bei stehendem Rotor"
+  ],
+  "e": "Blade-vortex interaction."
+ },
+ {
+  "nr": 317,
+  "id": "S-n3-5",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Reihenfolge beim Durchflug eines Microbursts?",
+  "a": [
+   "Gegenwind, Abwind, Rückenwind",
+   "Rückenwind, Aufwind, Gegenwind",
+   "Nur Aufwind",
+   "Seitenwind, Windstille, Aufwind"
+  ],
+  "e": "Erst Gewinn, dann doppelter Verlust."
+ },
+ {
+  "nr": 318,
+  "id": "S-n3-6",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Wie lange dauert ein Microburst typischerweise?",
+  "a": [
+   "5 bis 15 Minuten",
+   "1 bis 2 Stunden",
+   "Einen ganzen Tag",
+   "Unter 10 Sekunden"
+  ],
+  "e": "Kurz, aber heftig."
+ },
+ {
+  "nr": 319,
+  "id": "S-n3-7",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Was suchst du vor allem bei der niedrigen Erkundung?",
+  "a": [
+   "Oberfläche, Neigung, Leitungen und lose Gegenstände",
+   "Die nächste VOR-Frequenz",
+   "Den Sonnenstand allein",
+   "Das QFF"
+  ],
+  "e": "Details, die von oben nicht sichtbar sind."
+ },
+ {
+  "nr": 320,
+  "id": "S-n3-8",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Wie fliegst du den Endanflug nach Möglichkeit?",
+  "a": [
+   "Gegen den Wind mit Fluchtweg",
+   "Mit Rückenwind",
+   "Senkrecht aus großer Höhe",
+   "Immer quer zur Sonne"
+  ],
+  "e": "Weniger Leistungsbedarf, mehr Reserve."
+ },
+ {
+  "nr": 321,
+  "id": "S-h3-1",
+  "s": "021",
+  "t": "Viertaktprinzip und Bauarten",
+  "q": "Wie viele Kurbelwellenumdrehungen braucht ein Viertakt-Arbeitsspiel?",
+  "a": [
+   "Zwei",
+   "Eine",
+   "Vier",
+   "Eine halbe"
+  ],
+  "e": "Vier Kolbenhübe."
+ },
+ {
+  "nr": 322,
+  "id": "S-h3-2",
+  "s": "021",
+  "t": "Viertaktprinzip und Bauarten",
+  "q": "Womit zündet ein Dieselmotor?",
+  "a": [
+   "Durch die Hitze der verdichteten Luft",
+   "Mit Magnetzündkerzen",
+   "Mit offener Flamme",
+   "Durch den Vergaser"
+  ],
+  "e": "Selbstzündung."
+ },
+ {
+  "nr": 323,
+  "id": "S-h3-3",
+  "s": "021",
+  "t": "Vergaser",
+  "q": "Wodurch wird im Schwimmervergaser der Kraftstoff angesaugt?",
+  "a": [
+   "Druckabfall im Venturi",
+   "Druck des Abgases",
+   "Die Zündmagnete",
+   "Fliehkraft der Kurbelwelle"
+  ],
+  "e": "Bernoulli."
+ },
+ {
+  "nr": 324,
+  "id": "S-h3-4",
+  "s": "021",
+  "t": "Vergaser",
+  "q": "Wozu dient die Beschleunigerpumpe?",
+  "a": [
+   "Sie verhindert das Abmagern beim raschen Gasgeben",
+   "Sie fördert Öl",
+   "Sie kühlt die Zylinder",
+   "Sie lädt die Batterie"
+  ],
+  "e": "Die Luft reagiert schneller als der Kraftstoff."
+ },
+ {
+  "nr": 325,
+  "id": "S-h3-5",
+  "s": "021",
+  "t": "Vergaservereisung",
+  "q": "Bei welchen Bedingungen ist Vergasereis besonders wahrscheinlich?",
+  "a": [
+   "Unter 21 °C und hoher Feuchte",
+   "Nur unter −30 °C",
+   "Nur bei trockener Hitze über 40 °C",
+   "Nur im Regen"
+  ],
+  "e": "PHAK: unter 70 °F, über 80 % Feuchte."
+ },
+ {
+  "nr": 326,
+  "id": "S-h3-6",
+  "s": "021",
+  "t": "Vergaservereisung",
+  "q": "Was bewirkt die Vergaservorwärmung auf das Gemisch?",
+  "a": [
+   "Es wird fetter",
+   "Es wird magerer",
+   "Keine Wirkung",
+   "Es wird abgeschaltet"
+  ],
+  "e": "Warme Luft ist weniger dicht."
+ },
+ {
+  "nr": 327,
+  "id": "S-h3-7",
+  "s": "021",
+  "t": "Einspritzung und Kraftstoffpumpen",
+  "q": "Welcher Vorteil hat die Einspritzung?",
+  "a": [
+   "Kein Vergasereis",
+   "Kein Kraftstofffilter nötig",
+   "Kein Öl nötig",
+   "Keine Zündung nötig"
+  ],
+  "e": "Kein Venturi mit Verdunstung."
+ },
+ {
+  "nr": 328,
+  "id": "S-h3-8",
+  "s": "021",
+  "t": "Einspritzung und Kraftstoffpumpen",
+  "q": "Warum braucht es eine motorgetriebene Kraftstoffpumpe?",
+  "a": [
+   "Damit der Druck unabhängig vom Bordnetz gesichert ist",
+   "Um die Batterie zu laden",
+   "Um den Rotor zu bremsen",
+   "Um die Kabine zu heizen"
+  ],
+  "e": "Läuft, solange der Motor dreht."
+ },
+ {
+  "nr": 329,
+  "id": "S-h3-9",
+  "s": "021",
+  "t": "Gemisch und Leaning",
+  "q": "Was passiert beim Steigen ohne Gemischkorrektur?",
+  "a": [
+   "Das Gemisch wird zu fett",
+   "Das Gemisch wird zu arm",
+   "Nichts",
+   "Der Motor lädt stärker auf"
+  ],
+  "e": "Weniger Luftmasse, gleich viel Kraftstoff."
+ },
+ {
+  "nr": 330,
+  "id": "S-h3-10",
+  "s": "021",
+  "t": "Gemisch und Leaning",
+  "q": "Was droht bei zu magerem Gemisch unter hoher Leistung?",
+  "a": [
+   "Klopfen und Überhitzung",
+   "Vereisung des Tanks",
+   "Zu hoher Öldruck",
+   "Rußende Kerzen"
+  ],
+  "e": "Verbrennung zu heiß."
+ },
+ {
+  "nr": 331,
+  "id": "S-h3-11",
+  "s": "021",
+  "t": "Kraftstoff, Klopfen und Glühzündung",
+  "q": "Welche Farbe hat AVGAS 100LL?",
+  "a": [
+   "Blau",
+   "Grün",
+   "Rot",
+   "Farblos"
+  ],
+  "e": "100 ist grün."
+ },
+ {
+  "nr": 332,
+  "id": "S-h3-12",
+  "s": "021",
+  "t": "Kraftstoff, Klopfen und Glühzündung",
+  "q": "Was ist eine Glühzündung?",
+  "a": [
+   "Zündung durch eine heiße Stelle vor dem Funken",
+   "Zündung durch zwei Magnete",
+   "Eine Explosion im Auspuff nach dem Abstellen",
+   "Zündausfall"
+  ],
+  "e": "Pre-ignition."
+ },
+ {
+  "nr": 333,
+  "id": "S-h3-13",
+  "s": "021",
+  "t": "Schmierung",
+  "q": "Was kennzeichnet die Trockensumpfschmierung?",
+  "a": [
+   "Ein separater Öltank mit Rückförderpumpe",
+   "Kein Öl",
+   "Öl wird dem Benzin beigemischt",
+   "Öl liegt nur in der Ölwanne"
+  ],
+  "e": "Dry sump."
+ },
+ {
+  "nr": 334,
+  "id": "S-h3-14",
+  "s": "021",
+  "t": "Schmierung",
+  "q": "Welche Anzeige deutet auf echten Ölverlust?",
+  "a": [
+   "Öldruck fällt und Öltemperatur steigt",
+   "Öldruck und Temperatur normal",
+   "Nur die Außentemperatur sinkt",
+   "MAP steigt"
+  ],
+  "e": "Beide Anzeigen zusammen."
+ },
+ {
+  "nr": 335,
+  "id": "S-h3-15",
+  "s": "021",
+  "t": "Kühlung",
+  "q": "Wie wird ein luftgekühlter Hubschraubermotor im Schweben gekühlt?",
+  "a": [
+   "Durch ein Gebläse",
+   "Nur durch den Fahrtwind",
+   "Durch die Vergaservorwärmung",
+   "Gar nicht"
+  ],
+  "e": "Cooling fan."
+ },
+ {
+  "nr": 336,
+  "id": "S-h3-16",
+  "s": "021",
+  "t": "Kühlung",
+  "q": "Welche Anzeige überwacht die Kühlung?",
+  "a": [
+   "CHT",
+   "ASI",
+   "VSI",
+   "ADF"
+  ],
+  "e": "Cylinder head temperature."
+ },
+ {
+  "nr": 337,
+  "id": "S-h3-17",
+  "s": "021",
+  "t": "Zündanlage",
+  "q": "Fällt das Bordnetz aus, dann …",
+  "a": [
+   "läuft die Magnetzündung weiter",
+   "stirbt der Motor sofort ab",
+   "zündet nur noch eine Kerze je Motor",
+   "muss der Primer benutzt werden"
+  ],
+  "e": "Magnete sind autark."
+ },
+ {
+  "nr": 338,
+  "id": "S-h3-18",
+  "s": "021",
+  "t": "Zündanlage",
+  "q": "Was tust du, wenn der Motor auf einem Magnet stehen bleibt?",
+  "a": [
+   "Nicht fliegen, prüfen lassen",
+   "Normal starten",
+   "Gemisch ablehnen und losfliegen",
+   "Nur im Schweben bleiben"
+  ],
+  "e": "Defekt."
+ },
+ {
+  "nr": 339,
+  "id": "S-h3-19",
+  "s": "021",
+  "t": "Aufladung",
+  "q": "Was regelt beim Turbolader den Ladedruck?",
+  "a": [
+   "Das Wastegate",
+   "Der Primer",
+   "Die Schnappkupplung",
+   "Der Freilauf"
+  ],
+  "e": "Es leitet Abgas an der Turbine vorbei."
+ },
+ {
+  "nr": 340,
+  "id": "S-h3-20",
+  "s": "021",
+  "t": "Aufladung",
+  "q": "Was ist die kritische Höhe?",
+  "a": [
+   "Höchste Höhe, in der die Nennleistung verfügbar ist",
+   "Die Dienstgipfelhöhe",
+   "Die Mindestsicherheitshöhe",
+   "Die Höhe der Tropopause"
+  ],
+  "e": "Darüber fällt der MAP."
+ },
+ {
+  "nr": 341,
+  "id": "S-h3-21",
+  "s": "021",
+  "t": "Leistung und Motorbedienung",
+  "q": "Welche zwei Anzeigen beschreiben die Leistungssetzung beim Kolbenmotor?",
+  "a": [
+   "MAP und Drehzahl",
+   "TOT und N1",
+   "QNH und Höhe",
+   "CHT und Fahrt"
+  ],
+  "e": "Manifold pressure und rpm."
+ },
+ {
+  "nr": 342,
+  "id": "S-h3-22",
+  "s": "021",
+  "t": "Leistung und Motorbedienung",
+  "q": "Wie wirkt hohe Dichtehöhe auf den Saugmotor?",
+  "a": [
+   "Weniger Leistung",
+   "Mehr Leistung",
+   "Keine Wirkung",
+   "Höherer Öldruck"
+  ],
+  "e": "Weniger Luftmasse."
+ },
+ {
+  "nr": 343,
+  "id": "S-h4-1",
+  "s": "021",
+  "t": "Stromkreis, Ohm und Leistung",
+  "q": "Zwei gleiche Widerstände parallel ergeben …",
+  "a": [
+   "den halben Widerstand",
+   "den doppelten Widerstand",
+   "denselben Widerstand",
+   "null Widerstand"
+  ],
+  "e": "1/R = 2/R1."
+ },
+ {
+  "nr": 344,
+  "id": "S-h4-2",
+  "s": "021",
+  "t": "Stromkreis, Ohm und Leistung",
+  "q": "Ein Verbraucher zieht 5 A bei 28 V. Leistung?",
+  "a": [
+   "140 W",
+   "5,6 W",
+   "33 W",
+   "23 W"
+  ],
+  "e": "P = U × I."
+ },
+ {
+  "nr": 345,
+  "id": "S-h4-3",
+  "s": "021",
+  "t": "Sicherungen, Kurzschluss und Statik",
+  "q": "Ein Sicherungsautomat springt wiederholt heraus. Was heißt das?",
+  "a": [
+   "Es liegt ein Fehler vor",
+   "Er ist nur etwas locker",
+   "Die Batterie ist zu voll",
+   "Das ist normal"
+  ],
+  "e": "Nicht festhalten."
+ },
+ {
+  "nr": 346,
+  "id": "S-h4-4",
+  "s": "021",
+  "t": "Sicherungen, Kurzschluss und Statik",
+  "q": "Was passiert mit einer durchgebrannten Schmelzsicherung?",
+  "a": [
+   "Sie wird durch eine gleichwertige ersetzt",
+   "Sie wird rückgestellt",
+   "Sie wird überbrückt",
+   "Sie erholt sich beim Abkühlen"
+  ],
+  "e": "Ersatzsicherungen mitführen."
+ },
+ {
+  "nr": 347,
+  "id": "S-h4-5",
+  "s": "021",
+  "t": "Batterien",
+  "q": "Was ist eine Hauptaufgabe der Batterie?",
+  "a": [
+   "Triebwerk anlassen und Reserve bei Generatorausfall",
+   "Dauerversorgung im Flug",
+   "Hydraulikdruck erzeugen",
+   "Rotor antreiben"
+  ],
+  "e": "Im Flug versorgt der Generator."
+ },
+ {
+  "nr": 348,
+  "id": "S-h4-6",
+  "s": "021",
+  "t": "Batterien",
+  "q": "In welcher Einheit wird die Kapazität angegeben?",
+  "a": [
+   "Amperestunden",
+   "Volt",
+   "Ohm",
+   "Hertz"
+  ],
+  "e": "Ah."
+ },
+ {
+  "nr": 349,
+  "id": "S-h4-7",
+  "s": "021",
+  "t": "Stromerzeugung",
+  "q": "Was ist ein Starter-Generator?",
+  "a": [
+   "Er lässt das Triebwerk an und liefert danach Strom",
+   "Ein Zweitmotor für den Rotor",
+   "Eine Ersatzbatterie",
+   "Ein Spannungswandler AC zu DC"
+  ],
+  "e": "Typisch für Turbinen."
+ },
+ {
+  "nr": 350,
+  "id": "S-h4-8",
+  "s": "021",
+  "t": "Stromerzeugung",
+  "q": "Wozu dient der Spannungsregler?",
+  "a": [
+   "Er hält die Netzspannung konstant",
+   "Er erhöht die Kapazität der Batterie",
+   "Er ersetzt die Sicherungen",
+   "Er regelt die Rotordrehzahl"
+  ],
+  "e": "Unabhängig von Drehzahl und Last."
+ },
+ {
+  "nr": 351,
+  "id": "S-h4-9",
+  "s": "021",
+  "t": "Verteilung und Überwachung",
+  "q": "Das Amperemeter zeigt im Flug dauernd Entladung. Ursache?",
+  "a": [
+   "Generator liefert zu wenig oder ist ausgefallen",
+   "Batterie ist übervoll",
+   "Normaler Zustand",
+   "Die Sicherungen sind zu groß"
+  ],
+  "e": "Die Batterie versorgt das Netz."
+ },
+ {
+  "nr": 352,
+  "id": "S-h4-10",
+  "s": "021",
+  "t": "Verteilung und Überwachung",
+  "q": "Warum vor dem Anlassen elektrische Geräte ausschalten?",
+  "a": [
+   "Um sie vor Spannungsspitzen zu schützen",
+   "Damit der Rotor schneller dreht",
+   "Weil sie Kraftstoff verbrauchen",
+   "Um die Hydraulik zu entlasten"
+  ],
+  "e": "Besonders Funkgeräte."
+ },
+ {
+  "nr": 353,
+  "id": "S-h4-11",
+  "s": "021",
+  "t": "Elektromotor, Spule und Relais",
+  "q": "Wozu dient ein Relais?",
+  "a": [
+   "Mit kleinem Strom einen großen schalten",
+   "Spannung speichern",
+   "AC in DC umwandeln",
+   "Widerstand messen"
+  ],
+  "e": "Kurze dicke Leitungen."
+ },
+ {
+  "nr": 354,
+  "id": "S-h4-12",
+  "s": "021",
+  "t": "Elektromotor, Spule und Relais",
+  "q": "Was passiert bei blockiertem Elektromotor?",
+  "a": [
+   "Der Strom steigt stark an",
+   "Der Strom wird null",
+   "Die Spannung verdoppelt sich",
+   "Nichts"
+  ],
+  "e": "Keine Gegenspannung."
+ },
+ {
+  "nr": 355,
+  "id": "S-h5-1",
+  "s": "021",
+  "t": "Hydraulik: Bauteile",
+  "q": "Wovon wird die Hydraulikpumpe meist angetrieben?",
+  "a": [
+   "Vom Hauptgetriebe",
+   "Vom Heckrotorblatt",
+   "Von der Staudruckturbine",
+   "Von Hand"
+  ],
+  "e": "So läuft sie auch in der Autorotation."
+ },
+ {
+  "nr": 356,
+  "id": "S-h5-2",
+  "s": "021",
+  "t": "Hydraulik: Bauteile",
+  "q": "Wozu dient der Hydraulikspeicher?",
+  "a": [
+   "Er hält kurzzeitig Druck bei Pumpenausfall",
+   "Er filtert die Flüssigkeit",
+   "Er kühlt das Getriebe",
+   "Er speichert Strom"
+  ],
+  "e": "Accumulator."
+ },
+ {
+  "nr": 357,
+  "id": "S-h5-3",
+  "s": "021",
+  "t": "Hydraulikausfall",
+  "q": "Was gilt bei Ausfall der Hydraulik?",
+  "a": [
+   "Steuerbar, aber mit deutlich höheren Kräften",
+   "Keine Steuerung mehr möglich",
+   "Sofort Autorotation",
+   "Nur der Heckrotor fällt aus"
+  ],
+  "e": "Verfahren nach Flughandbuch."
+ },
+ {
+  "nr": 358,
+  "id": "S-h5-4",
+  "s": "021",
+  "t": "Hydraulikausfall",
+  "q": "Welche Landung ist beim Hydraulikausfall üblich?",
+  "a": [
+   "Flach mit etwas Vorwärtsfahrt",
+   "Senkrecht aus 500 ft",
+   "Mit Rückwärtsfahrt",
+   "Mit abgestelltem Triebwerk"
+  ],
+  "e": "Weniger feine Eingaben nötig."
+ },
+ {
+  "nr": 359,
+  "id": "S-h5-5",
+  "s": "021",
+  "t": "Zapfluft und Heizung",
+  "q": "Woher kommt die Heizluft bei Turbinenhubschraubern?",
+  "a": [
+   "Zapfluft aus dem Verdichter",
+   "Direkt aus dem Abgas",
+   "Von der Batterie",
+   "Aus dem Getriebeöl"
+  ],
+  "e": "Mit Umgebungsluft gemischt."
+ },
+ {
+  "nr": 360,
+  "id": "S-h5-6",
+  "s": "021",
+  "t": "Zapfluft und Heizung",
+  "q": "Welche Gefahr hat ein undichter Auspuffwärmetauscher?",
+  "a": [
+   "Kohlenmonoxid in der Kabine",
+   "Vergaserbrand",
+   "Überladen der Batterie",
+   "Hydraulikverlust"
+  ],
+  "e": "Geruchlos."
+ },
+ {
+  "nr": 361,
+  "id": "S-h5-7",
+  "s": "021",
+  "t": "Klimaanlage und Belüftung",
+  "q": "Wovon hängt die Kühlung durch Staudruckluft ab?",
+  "a": [
+   "Von Fahrt und Außentemperatur",
+   "Von der Batterie",
+   "Vom Hydraulikdruck",
+   "Von der Rotorbremse"
+  ],
+  "e": "Kühler als außen geht nicht."
+ },
+ {
+  "nr": 362,
+  "id": "S-h5-8",
+  "s": "021",
+  "t": "Klimaanlage und Belüftung",
+  "q": "Welches Bauteil gibt im Kältekreis die Wärme nach außen ab?",
+  "a": [
+   "Kondensator",
+   "Verdampfer",
+   "Expansionsventil",
+   "Filter"
+  ],
+  "e": "Condenser."
+ },
+ {
+  "nr": 363,
+  "id": "S-h5-9",
+  "s": "021",
+  "t": "Anti-Icing und De-Icing",
+  "q": "Wann soll Triebwerks-Anti-Ice eingeschaltet werden?",
+  "a": [
+   "Vor dem Einflug in Vereisungsbedingungen",
+   "Erst bei sichtbarem starken Eis",
+   "Nur am Boden",
+   "Nach dem Verlassen der Wolke"
+  ],
+  "e": "Vorbeugen."
+ },
+ {
+  "nr": 364,
+  "id": "S-h5-10",
+  "s": "021",
+  "t": "Anti-Icing und De-Icing",
+  "q": "Warum ist ungleiches Eis auf Rotorblättern gefährlich?",
+  "a": [
+   "Unwucht und wegfliegende Stücke",
+   "Es erhöht die Batteriespannung",
+   "Es schmiert die Blätter",
+   "Es senkt den Verbrauch"
+  ],
+  "e": "Besonders der Heckrotor ist gefährdet."
+ },
+ {
+  "nr": 365,
+  "id": "S-h6-1",
+  "s": "021",
+  "t": "Freie Turbine und Arbeitsweise",
+  "q": "Was kennzeichnet eine freie Turbine?",
+  "a": [
+   "Arbeitsturbine und Gaserzeuger sind nicht mechanisch verbunden",
+   "Sie hat keinen Verdichter",
+   "Sie braucht eine Fliehkraftkupplung",
+   "Sie hat Zündkerzen im Dauerbetrieb"
+  ],
+  "e": "Gaskopplung."
+ },
+ {
+  "nr": 366,
+  "id": "S-h6-2",
+  "s": "021",
+  "t": "Freie Turbine und Arbeitsweise",
+  "q": "Was zeigt N1 bzw. Ng an?",
+  "a": [
+   "Drehzahl des Gaserzeugers",
+   "Rotordrehzahl",
+   "Heckrotordrehzahl",
+   "Öldruck"
+  ],
+  "e": "Gas producer."
+ },
+ {
+  "nr": 367,
+  "id": "S-h6-3",
+  "s": "021",
+  "t": "Lufteinlass und Filter",
+  "q": "Welche zwei Filterarten sind bei Turbinenhubschraubern üblich?",
+  "a": [
+   "Wirbelrohr- und Barrierefilter",
+   "Ölfilter und Vergaserfilter",
+   "HEPA und Aktivkohle",
+   "Keine Filter sind möglich"
+  ],
+  "e": "Centrifugal swirl tubes und barrier filter."
+ },
+ {
+  "nr": 368,
+  "id": "S-h6-4",
+  "s": "021",
+  "t": "Lufteinlass und Filter",
+  "q": "Wofür steht FOD?",
+  "a": [
+   "Fremdkörperschaden",
+   "Flugbetriebsanweisung",
+   "Kraftstoffmangel",
+   "Triebwerksbrand"
+  ],
+  "e": "Foreign object damage."
+ },
+ {
+  "nr": 369,
+  "id": "S-h6-5",
+  "s": "021",
+  "t": "Verdichter",
+  "q": "Aus was besteht eine Axialverdichterstufe?",
+  "a": [
+   "Rotor- und Statorschaufeln",
+   "Impeller und Ventil",
+   "Kolben und Pleuel",
+   "Düse und Schwimmer"
+  ],
+  "e": "Stator bremst und erhöht den Druck."
+ },
+ {
+  "nr": 370,
+  "id": "S-h6-6",
+  "s": "021",
+  "t": "Verdichter",
+  "q": "Welcher Verdichter ist gegen Fremdkörper robuster?",
+  "a": [
+   "Der Radialverdichter",
+   "Der Axialverdichter",
+   "Beide überhaupt nicht empfindlich",
+   "Der Axialverdichter mit vielen Stufen"
+  ],
+  "e": "Kräftige Schaufeln."
+ },
+ {
+  "nr": 371,
+  "id": "S-h6-7",
+  "s": "021",
+  "t": "Verdichterstall und Pumpen",
+  "q": "Typische Anzeichen eines Verdichterpumpens?",
+  "a": [
+   "Vibration, Leistungsverlust und steigende TOT",
+   "Sinkende TOT und ruhiger Lauf",
+   "Nur steigender Öldruck",
+   "Schwächeres Funksignal"
+  ],
+  "e": "HFH Kap. 4."
+ },
+ {
+  "nr": 372,
+  "id": "S-h6-8",
+  "s": "021",
+  "t": "Verdichterstall und Pumpen",
+  "q": "Wie wird Pumpen konstruktiv begegnet?",
+  "a": [
+   "Durch Abblasen von Verdichterluft",
+   "Durch Gemischregelung",
+   "Durch Vergaservorwärmung",
+   "Durch die Rotorbremse"
+  ],
+  "e": "Bleed valve."
+ },
+ {
+  "nr": 373,
+  "id": "S-h6-9",
+  "s": "021",
+  "t": "Brennkammer",
+  "q": "Wann arbeitet der Zünder einer Turbine?",
+  "a": [
+   "Beim Anlassen und gegebenenfalls zum Wiederzünden",
+   "Bei jedem Arbeitstakt",
+   "Nur im Reiseflug",
+   "Nie"
+  ],
+  "e": "Die Flamme brennt selbst weiter."
+ },
+ {
+  "nr": 374,
+  "id": "S-h6-10",
+  "s": "021",
+  "t": "Brennkammer",
+  "q": "Was ist ein Flame-out?",
+  "a": [
+   "Erlöschen der Flamme",
+   "Ein Brand im Triebwerksraum",
+   "Überdrehzahl",
+   "Ölverlust"
+  ],
+  "e": "Luft oder Kraftstoff fehlt."
+ },
+ {
+  "nr": 375,
+  "id": "S-h6-11",
+  "s": "021",
+  "t": "Turbine und Abgas",
+  "q": "Welche Bezeichnung ist eine Gastemperaturanzeige?",
+  "a": [
+   "TOT",
+   "TAS",
+   "TRU",
+   "TAF"
+  ],
+  "e": "Turbine outlet temperature."
+ },
+ {
+  "nr": 376,
+  "id": "S-h6-12",
+  "s": "021",
+  "t": "Turbine und Abgas",
+  "q": "Wozu dient die erste Turbinenstufe bei freier Turbine?",
+  "a": [
+   "Sie treibt den Verdichter",
+   "Sie treibt nur den Heckrotor",
+   "Sie bremst den Rotor",
+   "Sie erzeugt Kabinendruck"
+  ],
+  "e": "Gas producer turbine."
+ },
+ {
+  "nr": 377,
+  "id": "S-h6-13",
+  "s": "021",
+  "t": "Kraftstoffregelung und FADEC",
+  "q": "Was braucht eine FADEC zwingend?",
+  "a": [
+   "Eine gesicherte Stromversorgung",
+   "Einen Vergaser",
+   "Magnetzünder",
+   "Eine Fliehkraftkupplung"
+  ],
+  "e": "Mit Reserve."
+ },
+ {
+  "nr": 378,
+  "id": "S-h6-14",
+  "s": "021",
+  "t": "Kraftstoffregelung und FADEC",
+  "q": "Wie wird bei der FADEC Redundanz erreicht?",
+  "a": [
+   "Durch mehrere Kanäle",
+   "Durch zwei Vergaser",
+   "Durch doppelte Rotorblätter",
+   "Durch eine zweite Batterie allein"
+  ],
+  "e": "Dual channel."
+ },
+ {
+  "nr": 379,
+  "id": "S-h6-15",
+  "s": "021",
+  "t": "Schmierung und Hilfsgetriebe",
+  "q": "Was meldet ein Chip-Detektor?",
+  "a": [
+   "Metallteilchen im Öl",
+   "Zu wenig Kraftstoff",
+   "Eis im Einlass",
+   "Überdrehzahl"
+  ],
+  "e": "Magnetstopfen."
+ },
+ {
+  "nr": 380,
+  "id": "S-h6-16",
+  "s": "021",
+  "t": "Schmierung und Hilfsgetriebe",
+  "q": "Wovon wird das Hilfsgetriebe angetrieben?",
+  "a": [
+   "Vom Gaserzeuger (N1)",
+   "Vom Heckrotor",
+   "Von der Batterie",
+   "Vom Fahrtwind"
+  ],
+  "e": "Kompressor, Pumpen, Starter-Generator."
+ },
+ {
+  "nr": 381,
+  "id": "S-h6-17",
+  "s": "021",
+  "t": "Anlassen und Fehlstarts",
+  "q": "Was ist ein Hot Start?",
+  "a": [
+   "Anlassen mit Überschreiten der Temperaturgrenze",
+   "Anlassen bei hoher Außentemperatur",
+   "Anlassen mit Fremdstrom",
+   "Anlassen ohne Kraftstoff"
+  ],
+  "e": "TOT zu hoch."
+ },
+ {
+  "nr": 382,
+  "id": "S-h6-18",
+  "s": "021",
+  "t": "Anlassen und Fehlstarts",
+  "q": "Was ist ein Hung Start?",
+  "a": [
+   "Die Drehzahl bleibt vor dem Leerlauf hängen",
+   "Die Flamme erlischt im Reiseflug",
+   "Der Rotor ist blockiert",
+   "Die Batterie ist überladen"
+  ],
+  "e": "Zu wenig Beschleunigung."
+ },
+ {
+  "nr": 383,
+  "id": "S-h6-19",
+  "s": "021",
+  "t": "Grenzwerte und Leistung",
+  "q": "Was begrenzt die Leistung an einem kalten Tag in Meereshöhe meist?",
+  "a": [
+   "Das Drehmomentlimit des Getriebes",
+   "Die Taupunktdifferenz",
+   "Die Vergasertemperatur",
+   "Die Batteriespannung"
+  ],
+  "e": "Triebwerk hätte Reserve."
+ },
+ {
+  "nr": 384,
+  "id": "S-h6-20",
+  "s": "021",
+  "t": "Grenzwerte und Leistung",
+  "q": "Wie wirkt Zapfluftentnahme?",
+  "a": [
+   "Sie verringert die verfügbare Leistung",
+   "Sie erhöht die Leistung",
+   "Sie hat keine Wirkung",
+   "Sie senkt die TOT stark"
+  ],
+  "e": "Mehr Temperatur bei gleicher Leistung."
+ },
+ {
+  "nr": 385,
+  "id": "S-h7-1",
+  "s": "021",
+  "t": "Aufbau des Rotorblatts",
+  "q": "Welches Bauteil trägt die Hauptlast im Rotorblatt?",
+  "a": [
+   "Der Holm",
+   "Der Erosionsschutz",
+   "Die Trimmkante",
+   "Die Lackierung"
+  ],
+  "e": "Spar."
+ },
+ {
+  "nr": 386,
+  "id": "S-h7-2",
+  "s": "021",
+  "t": "Aufbau des Rotorblatts",
+  "q": "Wozu dient die Trimmkante?",
+  "a": [
+   "Zum Einstellen von Spurlauf und Steuerkräften",
+   "Zum Enteisen",
+   "Als Blitzableiter allein",
+   "Zum Festbinden"
+  ],
+  "e": "Trim tab."
+ },
+ {
+  "nr": 387,
+  "id": "S-h7-3",
+  "s": "021",
+  "t": "Kräfte am Blatt und Gelenke",
+  "q": "Welche Kraft versteift das drehende Rotorblatt?",
+  "a": [
+   "Die Fliehkraft",
+   "Die Corioliskraft",
+   "Der Bodeneffekt",
+   "Der Seitenschub"
+  ],
+  "e": "Wächst mit der Drehzahl im Quadrat."
+ },
+ {
+  "nr": 388,
+  "id": "S-h7-4",
+  "s": "021",
+  "t": "Kräfte am Blatt und Gelenke",
+  "q": "Welches Rotorsystem hat getrennte Schlag-, Schwenk- und Verstellbewegungen je Blatt?",
+  "a": [
+   "Das vollgelenkige",
+   "Das halbstarre Zweiblattsystem",
+   "Der Heckausleger",
+   "NOTAR"
+  ],
+  "e": "Fully articulated."
+ },
+ {
+  "nr": 389,
+  "id": "S-h7-5",
+  "s": "021",
+  "t": "Spurlauf, Unwucht und Frequenzen",
+  "q": "Ein Blatt läuft aus der Spur. Welche Frequenz dominiert?",
+  "a": [
+   "1 je Umdrehung",
+   "N je Umdrehung",
+   "Die Funkfrequenz",
+   "Keine Vibration"
+  ],
+  "e": "Ein Blatt, einmal je Umdrehung."
+ },
+ {
+  "nr": 390,
+  "id": "S-h7-6",
+  "s": "021",
+  "t": "Spurlauf, Unwucht und Frequenzen",
+  "q": "Was bedeutet Tracking?",
+  "a": [
+   "Die Blattspitzen laufen in derselben Ebene",
+   "Den Kurs über Grund halten",
+   "Die Drehzahl regeln",
+   "Den Schwerpunkt berechnen"
+  ],
+  "e": "Spurlauf."
+ },
+ {
+  "nr": 391,
+  "id": "S-h7-7",
+  "s": "021",
+  "t": "Heckrotor, Fenestron und NOTAR",
+  "q": "Wie erzeugt NOTAR im Schweben einen großen Teil des Gegenmoments?",
+  "a": [
+   "Durch den Coanda-Effekt am Heckausleger",
+   "Durch einen offenen Heckrotor",
+   "Durch die Hydraulik",
+   "Durch Gewichte"
+  ],
+  "e": "Bis etwa 60 %."
+ },
+ {
+  "nr": 392,
+  "id": "S-h7-8",
+  "s": "021",
+  "t": "Heckrotor, Fenestron und NOTAR",
+  "q": "Welcher Vorteil gilt für das Fenestron?",
+  "a": [
+   "Geringeres Verletzungs- und Schlagrisiko",
+   "Kein Antrieb nötig",
+   "Weniger Gewicht in jedem Fall",
+   "Keine Pedale nötig"
+  ],
+  "e": "Ummantelt."
+ },
+ {
+  "nr": 393,
+  "id": "S-h8-1",
+  "s": "021",
+  "t": "Auslegung und Redundanz",
+  "q": "Was bedeutet fail-safe?",
+  "a": [
+   "Ein Ausfall wird durch andere Lastpfade aufgefangen",
+   "Das Teil kann nie ausfallen",
+   "Das Teil wird nach Lust getauscht",
+   "Das System schaltet immer ab"
+  ],
+  "e": "Multiple load paths."
+ },
+ {
+  "nr": 394,
+  "id": "S-h8-2",
+  "s": "021",
+  "t": "Auslegung und Redundanz",
+  "q": "Nach welcher Vorschrift werden kleine Hubschrauber in der EU zugelassen?",
+  "a": [
+   "CS-27",
+   "CS-23",
+   "CS-25",
+   "CS-29"
+  ],
+  "e": "Small rotorcraft."
+ },
+ {
+  "nr": 395,
+  "id": "S-h8-3",
+  "s": "021",
+  "t": "Wartungsprinzipien",
+  "q": "Was ist hard-time maintenance?",
+  "a": [
+   "Tausch nach festen Fristen",
+   "Tausch erst beim Bruch",
+   "Arbeit nur im Winter",
+   "Prüfung durch Hören"
+  ],
+  "e": "Stunden, Zyklen, Jahre."
+ },
+ {
+  "nr": 396,
+  "id": "S-h8-4",
+  "s": "021",
+  "t": "Wartungsprinzipien",
+  "q": "Wo dokumentierst du einen Mangel?",
+  "a": [
+   "Im technischen Bordbuch",
+   "Im Flugplan",
+   "Auf der Karte",
+   "Im Funkspruch allein"
+  ],
+  "e": "Tech log."
+ },
+ {
+  "nr": 397,
+  "id": "S-h8-5",
+  "s": "021",
+  "t": "Verbindungen und Werkstoffschäden",
+  "q": "Was zeigt eine verschobene Sicherungsmarke an?",
+  "a": [
+   "Eine Schraube oder Mutter hat sich verdreht",
+   "Frisch lackiert",
+   "Normale Alterung",
+   "Korrekte Spannung"
+  ],
+  "e": "Torque stripe."
+ },
+ {
+  "nr": 398,
+  "id": "S-h8-6",
+  "s": "021",
+  "t": "Verbindungen und Werkstoffschäden",
+  "q": "Wo ist Korrosion besonders wahrscheinlich?",
+  "a": [
+   "In salzhaltiger Meeresluft",
+   "In trockener Höhenluft",
+   "Im Hangar mit niedriger Feuchte",
+   "Nur am Funkgerät"
+  ],
+  "e": "Salz und Feuchte."
+ },
+ {
+  "nr": 399,
+  "id": "S-h8-7",
+  "s": "021",
+  "t": "Fahrwerk und Schwimmer",
+  "q": "Was bedeutet VLO?",
+  "a": [
+   "Höchstfahrt zum Ein- und Ausfahren",
+   "Höchstfahrt mit offenen Türen",
+   "Geschwindigkeit des besten Steigens",
+   "Mindestfahrt"
+  ],
+  "e": "Landing gear operating."
+ },
+ {
+  "nr": 400,
+  "id": "S-h8-8",
+  "s": "021",
+  "t": "Fahrwerk und Schwimmer",
+  "q": "Wie rollt ein Kufenhubschrauber zum Abstellplatz?",
+  "a": [
+   "Schwebend (hover taxi)",
+   "Auf den Kufen mit Triebwerksschub",
+   "Mit Radbremse",
+   "Gar nicht möglich"
+  ],
+  "e": "Keine Räder."
+ },
+ {
+  "nr": 401,
+  "id": "S-h8-9",
+  "s": "021",
+  "t": "Räder, Bremsen und Bugrad",
+  "q": "Wozu dient die Schmelzsicherung im Rad?",
+  "a": [
+   "Sie lässt bei Überhitzung Luft ab, bevor der Reifen platzt",
+   "Sie schützt die Batterie",
+   "Sie verriegelt das Fahrwerk",
+   "Sie misst den Verschleiß"
+  ],
+  "e": "Fusible plug."
+ },
+ {
+  "nr": 402,
+  "id": "S-h8-10",
+  "s": "021",
+  "t": "Räder, Bremsen und Bugrad",
+  "q": "Was ist Shimmy?",
+  "a": [
+   "Flatterschwingung eines Rads",
+   "Ein Bremsentyp",
+   "Eine Reifenfarbe",
+   "Der Lenkeinschlag"
+  ],
+  "e": "Vor allem am Bugrad."
+ },
+ {
+  "nr": 403,
+  "id": "S-h8-11",
+  "s": "021",
+  "t": "Steuerorgane und Trimmung",
+  "q": "Was verändert das Kollektiv?",
+  "a": [
+   "Den Anstellwinkel aller Blätter gleichzeitig",
+   "Nur ein Blatt je Umlauf",
+   "Den Heckrotorschub allein",
+   "Die Funkfrequenz"
+  ],
+  "e": "Kollektiv."
+ },
+ {
+  "nr": 404,
+  "id": "S-h8-12",
+  "s": "021",
+  "t": "Steuerorgane und Trimmung",
+  "q": "Wozu dient der Force Trim?",
+  "a": [
+   "Er hält den Steuerknüppel in der gewählten Lage",
+   "Er trimmt das Gewicht",
+   "Er regelt das Gemisch",
+   "Er bremst den Rotor"
+  ],
+  "e": "Entlastet die Hand."
+ },
+ {
+  "nr": 405,
+  "id": "S-h8-13",
+  "s": "021",
+  "t": "Taumelscheibe und Phasenverschiebung",
+  "q": "Um wie viel folgt die Schlagbewegung der Anregung etwa?",
+  "a": [
+   "90°",
+   "0°",
+   "180°",
+   "270°"
+  ],
+  "e": "Resonanzsystem."
+ },
+ {
+  "nr": 406,
+  "id": "S-h8-14",
+  "s": "021",
+  "t": "Taumelscheibe und Phasenverschiebung",
+  "q": "Was gleicht die Phasenverschiebung aus?",
+  "a": [
+   "Der Vorsteuerwinkel",
+   "Der Freilauf",
+   "Die Rotorbremse",
+   "Der Coning-Winkel"
+  ],
+  "e": "Advance angle."
+ },
+ {
+  "nr": 407,
+  "id": "S-h8-15",
+  "s": "021",
+  "t": "Rotorbremse und Heckantrieb",
+  "q": "Wozu dient die Rotorbremse?",
+  "a": [
+   "Den Rotor nach dem Abstellen rasch zu stoppen",
+   "Die Fahrt im Flug zu verringern",
+   "Den Heckrotor zu enteisen",
+   "Die Autorotation einzuleiten"
+  ],
+  "e": "Am Boden."
+ },
+ {
+  "nr": 408,
+  "id": "S-h8-16",
+  "s": "021",
+  "t": "Rotorbremse und Heckantrieb",
+  "q": "Wie verhält sich bei gleicher Leistung das Drehmoment zur Drehzahl der Welle?",
+  "a": [
+   "Höhere Drehzahl, weniger Drehmoment",
+   "Höhere Drehzahl, mehr Drehmoment",
+   "Unabhängig",
+   "Immer gleich"
+  ],
+  "e": "P = M × ω."
+ },
+ {
+  "nr": 409,
+  "id": "S-h8-17",
+  "s": "021",
+  "t": "Feuerwarnung und Löschen",
+  "q": "Warum werden oft zwei Melderschleifen verwendet?",
+  "a": [
+   "Um Fehlalarme zu vermeiden und Redundanz zu haben",
+   "Um doppelt so viel zu löschen",
+   "Um Strom zu sparen",
+   "Um die Kabine zu heizen"
+  ],
+  "e": "Double loop."
+ },
+ {
+  "nr": 410,
+  "id": "S-h8-18",
+  "s": "021",
+  "t": "Feuerwarnung und Löschen",
+  "q": "Was tust du vor dem Flug mit der Feuerwarnanlage?",
+  "a": [
+   "Testen",
+   "Deaktivieren",
+   "Überbrücken",
+   "Nichts"
+  ],
+  "e": "Lampen- und Schleifentest."
+ },
+ {
+  "nr": 411,
+  "id": "S-lw1-1",
+  "s": "010",
+  "t": "VMC-Mindestwerte",
+  "q": "VMC-Mindestflugsicht unter FL 100 oberhalb von 3000 ft AMSL?",
+  "a": [
+   "5 km",
+   "8 km",
+   "1500 m",
+   "800 m"
+  ],
+  "e": "Tabelle S5-1."
+ },
+ {
+  "nr": 412,
+  "id": "S-lw1-2",
+  "s": "010",
+  "t": "VMC-Mindestwerte",
+  "q": "Wolkenabstand in Klasse D unterhalb von FL 100?",
+  "a": [
+   "1500 m horizontal, 1000 ft vertikal",
+   "Frei von Wolken",
+   "600 m horizontal, 500 ft vertikal",
+   "1000 m horizontal, 100 ft vertikal"
+  ],
+  "e": "SERA.5001."
+ },
+ {
+  "nr": 413,
+  "id": "S-lw1-3",
+  "s": "010",
+  "t": "Mindesthöhen im Sichtflug",
+  "q": "Mindesthöhe über einer Stadt im VFR-Flug?",
+  "a": [
+   "1000 ft über dem höchsten Hindernis im Umkreis von 600 m",
+   "500 ft über Grund",
+   "2000 ft über Grund",
+   "300 ft über den Dächern"
+  ],
+  "e": "SERA.5005(f)."
+ },
+ {
+  "nr": 414,
+  "id": "S-lw1-4",
+  "s": "010",
+  "t": "Mindesthöhen im Sichtflug",
+  "q": "Wann darf die Mindesthöhe unterschritten werden?",
+  "a": [
+   "Bei Start und Landung oder mit Genehmigung",
+   "Immer bei guter Sicht",
+   "Nur nachts",
+   "Nie"
+  ],
+  "e": "SERA.3105."
+ },
+ {
+  "nr": 415,
+  "id": "S-lw1-5",
+  "s": "010",
+  "t": "Lichter am Luftfahrzeug",
+  "q": "Du siehst nachts voraus ein rotes Licht rechts und ein grünes links. Was gilt?",
+  "a": [
+   "Das Luftfahrzeug kommt auf dich zu",
+   "Es fliegt von dir weg",
+   "Es steht am Boden",
+   "Es ist ein Heißluftballon"
+  ],
+  "e": "Sein linkes (rotes) Licht liegt auf deiner rechten Seite."
+ },
+ {
+  "nr": 416,
+  "id": "S-lw1-6",
+  "s": "010",
+  "t": "Lichter am Luftfahrzeug",
+  "q": "Müssen Anti-Collision-Lichter am Tag leuchten, wenn vorhanden?",
+  "a": [
+   "Ja, im Flug",
+   "Nein, nur nachts",
+   "Nur in Kontrollzonen",
+   "Nur im IFR-Flug"
+  ],
+  "e": "SERA.3215(c)."
+ },
+ {
+  "nr": 417,
+  "id": "S-lw1-7",
+  "s": "010",
+  "t": "Flugplan: Pflicht und Fristen",
+  "q": "Wie früh vor der Abflugzeit muss der Flugplan sonst spätestens vorliegen?",
+  "a": [
+   "60 Minuten",
+   "10 Minuten",
+   "6 Stunden",
+   "24 Stunden"
+  ],
+  "e": "SERA.4001(d)."
+ },
+ {
+  "nr": 418,
+  "id": "S-lw1-8",
+  "s": "010",
+  "t": "Flugplan: Pflicht und Fristen",
+  "q": "Ab welcher Verspätung ist bei unkontrolliertem Flug zu ändern?",
+  "a": [
+   "1 Stunde",
+   "10 Minuten",
+   "3 Stunden",
+   "15 Minuten"
+  ],
+  "e": "SERA.4015(b)."
+ },
+ {
+  "nr": 419,
+  "id": "S-lw1-9",
+  "s": "010",
+  "t": "Abfangen von Luftfahrzeugen",
+  "q": "Welche Frequenz rufst du beim Abfangen zuerst?",
+  "a": [
+   "121,500 MHz",
+   "118,000 MHz",
+   "123,450 MHz",
+   "108,000 MHz"
+  ],
+  "e": "Notfrequenz."
+ },
+ {
+  "nr": 420,
+  "id": "S-lw1-10",
+  "s": "010",
+  "t": "Abfangen von Luftfahrzeugen",
+  "q": "Welchen Code wählst du, wenn du abgefangen wirst und nichts anderes angewiesen ist?",
+  "a": [
+   "7700",
+   "7500",
+   "7000",
+   "2000"
+  ],
+  "e": "SERA.11015(b)."
+ },
+ {
+  "nr": 421,
+  "id": "S-lw1-11",
+  "s": "010",
+  "t": "Transponderbetrieb und Codes",
+  "q": "Welcher Code gilt ohne Flugverkehrsdienst, wenn nichts anderes vorgeschrieben ist?",
+  "a": [
+   "7000",
+   "2000",
+   "7600",
+   "1200"
+  ],
+  "e": "SERA.13005(b)(3)."
+ },
+ {
+  "nr": 422,
+  "id": "S-lw1-12",
+  "s": "010",
+  "t": "Transponderbetrieb und Codes",
+  "q": "Wann wird IDENT gedrückt?",
+  "a": [
+   "Nur auf Aufforderung der Flugsicherung",
+   "Alle 10 Minuten",
+   "Bei jedem Frequenzwechsel",
+   "Beim Start immer"
+  ],
+  "e": "SERA.13001(b)."
+ },
+ {
+  "nr": 423,
+  "id": "S-lw1-13",
+  "s": "010",
+  "t": "Freigaben, Flugplantreue und Meldungen",
+  "q": "Ab welcher Änderung der Zeitschätzung ist eine Meldung nötig?",
+  "a": [
+   "Mehr als 2 Minuten",
+   "Mehr als 15 Minuten",
+   "Mehr als 30 Minuten",
+   "Gar nicht"
+  ],
+  "e": "SERA.8020(b)(4)."
+ },
+ {
+  "nr": 424,
+  "id": "S-lw1-14",
+  "s": "010",
+  "t": "Freigaben, Flugplantreue und Meldungen",
+  "q": "Was gehört in eine Positionsmeldung?",
+  "a": [
+   "Kennung, Position und Zeit",
+   "Kraftstoffpreis",
+   "Lizenznummer",
+   "Geburtsdatum"
+  ],
+  "e": "SERA.8025(b)."
+ },
+ {
+  "nr": 425,
+  "id": "S-lw2-1",
+  "s": "010",
+  "t": "Staffelung",
+  "q": "Übliche vertikale Mindeststaffelung unterhalb FL 290?",
+  "a": [
+   "1000 ft",
+   "500 ft",
+   "2000 ft",
+   "100 ft"
+  ],
+  "e": "Doc 4444."
+ },
+ {
+  "nr": 426,
+  "id": "S-lw2-2",
+  "s": "010",
+  "t": "Staffelung",
+  "q": "In welcher Luftraumklasse wird VFR von IFR gestaffelt, VFR aber nicht von VFR?",
+  "a": [
+   "C",
+   "D",
+   "E",
+   "G"
+  ],
+  "e": "D und E nur Information."
+ },
+ {
+  "nr": 427,
+  "id": "S-lw2-3",
+  "s": "010",
+  "t": "Überwachungsdienst (Radar)",
+  "q": "„Traffic, 3 o’clock“ bedeutet …",
+  "a": [
+   "Verkehr rechts querab",
+   "Verkehr genau voraus",
+   "Verkehr links querab",
+   "Verkehr um 3 Uhr Ortszeit"
+  ],
+  "e": "Uhrzeigersystem."
+ },
+ {
+  "nr": 428,
+  "id": "S-lw2-4",
+  "s": "010",
+  "t": "Überwachungsdienst (Radar)",
+  "q": "Was tust du, wenn ein zugewiesener Kurs in Wolken führt (VFR)?",
+  "a": [
+   "ATC informieren und in VMC bleiben",
+   "Einfach hineinfliegen",
+   "Transponder ausschalten",
+   "Sofort landen ohne Meldung"
+  ],
+  "e": "VFR bleibt VMC."
+ },
+ {
+  "nr": 429,
+  "id": "S-lw2-5",
+  "s": "010",
+  "t": "ATIS, FIS und Alarmdienst",
+  "q": "Was ist der Kennbuchstabe im ATIS?",
+  "a": [
+   "Die Ausgabe der aktuellen Information",
+   "Die Pistenrichtung",
+   "Das Rufzeichen",
+   "Die Luftraumklasse"
+  ],
+  "e": "Er wechselt bei jeder neuen Meldung."
+ },
+ {
+  "nr": 430,
+  "id": "S-lw2-6",
+  "s": "010",
+  "t": "ATIS, FIS und Alarmdienst",
+  "q": "Staffelt der Fluginformationsdienst Luftfahrzeuge?",
+  "a": [
+   "Nein, er informiert nur",
+   "Ja, immer",
+   "Nur nachts",
+   "Nur Hubschrauber"
+  ],
+  "e": "Kein ATC-Dienst."
+ },
+ {
+  "nr": 431,
+  "id": "S-lw2-7",
+  "s": "010",
+  "t": "Wirbelschleppen",
+  "q": "Wann sind Wirbelschleppen am stärksten?",
+  "a": [
+   "Schweres, langsames Luftfahrzeug in sauberer Konfiguration",
+   "Leichtes, schnelles Luftfahrzeug",
+   "Stehendes Luftfahrzeug",
+   "Bei Regen"
+  ],
+  "e": "Hoher Auftriebsbeiwert, große Masse."
+ },
+ {
+  "nr": 432,
+  "id": "S-lw2-8",
+  "s": "010",
+  "t": "Wirbelschleppen",
+  "q": "Wohin bewegen sich die Wirbel?",
+  "a": [
+   "Sie sinken und treiben mit dem Wind",
+   "Sie steigen stets",
+   "Sie bleiben ortsfest",
+   "Nur gegen den Wind"
+  ],
+  "e": "Daher Abstand unterhalb und dahinter."
+ },
+ {
+  "nr": 433,
+  "id": "S-lw2-9",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Wann stellst du im Steigflug auf 1013,25 hPa?",
+  "a": [
+   "Beim Durchsteigen der Übergangshöhe",
+   "Gleich nach dem Abheben",
+   "Erst im Sinkflug",
+   "Bei 500 ft AGL"
+  ],
+  "e": "Darüber Flugflächen."
+ },
+ {
+  "nr": 434,
+  "id": "S-lw2-10",
+  "s": "010",
+  "t": "Höhenmesserverfahren",
+  "q": "Was zeigt der Höhenmesser mit QFE am Platz?",
+  "a": [
+   "Null",
+   "Die Platzhöhe über dem Meer",
+   "FL 0",
+   "Die Dichtehöhe"
+  ],
+  "e": "Höhe über dem Bezugspunkt."
+ },
+ {
+  "nr": 435,
+  "id": "S-lw2-11",
+  "s": "010",
+  "t": "Parallele Instrumentenpisten",
+  "q": "Was ist die NTZ?",
+  "a": [
+   "Eine Zone zwischen den Anflügen, in die nicht eingeflogen werden darf",
+   "Die normale Betriebszone",
+   "Die Aufsetzzone",
+   "Der Wartebereich"
+  ],
+  "e": "No transgression zone."
+ },
+ {
+  "nr": 436,
+  "id": "S-lw2-12",
+  "s": "010",
+  "t": "Parallele Instrumentenpisten",
+  "q": "Größter Anschneidewinkel für den Localizer bei Parallelbetrieb?",
+  "a": [
+   "30°",
+   "45°",
+   "90°",
+   "15°"
+  ],
+  "e": "Doc 4444."
+ },
+ {
+  "nr": 437,
+  "id": "S-lw3-1",
+  "s": "010",
+  "t": "Pistenstrecken und Flächen",
+  "q": "Was ist in TODA zusätzlich zur TORA enthalten?",
+  "a": [
+   "Die Clearway",
+   "Die Stopway",
+   "Der Rollweg",
+   "Das Vorfeld"
+  ],
+  "e": "Takeoff distance available."
+ },
+ {
+  "nr": 438,
+  "id": "S-lw3-2",
+  "s": "010",
+  "t": "Pistenstrecken und Flächen",
+  "q": "Welche Strecke nutzt du für einen Startabbruch?",
+  "a": [
+   "ASDA",
+   "TODA",
+   "LDA",
+   "Nur TORA minus Stopway"
+  ],
+  "e": "Accelerate-stop."
+ },
+ {
+  "nr": 439,
+  "id": "S-lw3-3",
+  "s": "010",
+  "t": "Anflugbefeuerung",
+  "q": "Welche Farbe haben Schwellenfeuer?",
+  "a": [
+   "Grün",
+   "Rot",
+   "Gelb",
+   "Blau"
+  ],
+  "e": "Blau sind Rollwegränder."
+ },
+ {
+  "nr": 440,
+  "id": "S-lw3-4",
+  "s": "010",
+  "t": "Anflugbefeuerung",
+  "q": "Wozu dient der Querbalken der Anflugbefeuerung?",
+  "a": [
+   "Als Hilfe für Querlage und Entfernung",
+   "Als Haltebalken",
+   "Zur Kennzeichnung gesperrter Flächen",
+   "Als Windrichtungsanzeige"
+  ],
+  "e": "Horizontbezug."
+ },
+ {
+  "nr": 441,
+  "id": "S-lw3-5",
+  "s": "010",
+  "t": "Hindernisse und gesperrte Flächen",
+  "q": "Was bedeutet ein großes Kreuz auf einer Piste?",
+  "a": [
+   "Gesperrt",
+   "Hubschrauberlandeplatz",
+   "Schwelle",
+   "Haltepunkt"
+  ],
+  "e": "Closed marking."
+ },
+ {
+  "nr": 442,
+  "id": "S-lw3-6",
+  "s": "010",
+  "t": "Hindernisse und gesperrte Flächen",
+  "q": "Wie sind Hochspannungsleitungen oft markiert?",
+  "a": [
+   "Mit Kugeln",
+   "Mit blauen Feuern",
+   "Gar nie",
+   "Mit PAPI"
+  ],
+  "e": "Auffällige Farben."
+ },
+ {
+  "nr": 443,
+  "id": "S-lw3-7",
+  "s": "010",
+  "t": "Rettung, Feuerwehr und Vorfeld",
+  "q": "Was ist das Hauptziel des Rettungs- und Feuerwehrdienstes?",
+  "a": [
+   "Leben retten",
+   "Flugzeuge bergen",
+   "Lärm messen",
+   "Gebühren erheben"
+  ],
+  "e": "Annex 14."
+ },
+ {
+  "nr": 444,
+  "id": "S-lw3-8",
+  "s": "010",
+  "t": "Rettung, Feuerwehr und Vorfeld",
+  "q": "Wonach richtet sich die RFF-Kategorie?",
+  "a": [
+   "Länge und Rumpfbreite der Luftfahrzeuge",
+   "Zahl der Parkplätze",
+   "Höhe des Turms",
+   "Zahl der Pisten allein"
+  ],
+  "e": "Größte regelmäßig verkehrende."
+ },
+ {
+  "nr": 445,
+  "id": "S-lw3-9",
+  "s": "010",
+  "t": "Ein- und Ausreise",
+  "q": "Welcher Annex behandelt die Abfertigungserleichterung?",
+  "a": [
+   "Annex 9",
+   "Annex 13",
+   "Annex 17",
+   "Annex 6"
+  ],
+  "e": "Facilitation."
+ },
+ {
+  "nr": 446,
+  "id": "S-lw3-10",
+  "s": "010",
+  "t": "Ein- und Ausreise",
+  "q": "Wo findest du die Einreisebestimmungen eines Staates?",
+  "a": [
+   "In der AIP, Teil GEN",
+   "Im METAR",
+   "Im Flughandbuch",
+   "Im Funkspruch"
+  ],
+  "e": "General."
+ },
+ {
+  "nr": 447,
+  "id": "S-lw3-11",
+  "s": "010",
+  "t": "Luftsicherheit (Security)",
+  "q": "Was regelt Annex 17?",
+  "a": [
+   "Luftsicherheit gegen widerrechtliche Eingriffe",
+   "Unfalluntersuchung",
+   "Flugplätze",
+   "Lizenzen"
+  ],
+  "e": "Security."
+ },
+ {
+  "nr": 448,
+  "id": "S-lw3-12",
+  "s": "010",
+  "t": "Luftsicherheit (Security)",
+  "q": "Welcher Code signalisiert einen widerrechtlichen Eingriff?",
+  "a": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "e": "SERA.13005."
+ },
+ {
+  "nr": 449,
+  "id": "S-lw3-13",
+  "s": "010",
+  "t": "EASA und das EU-Regelwerk",
+  "q": "Was sind AMC?",
+  "a": [
+   "Anerkannte Nachweisverfahren zur Erfüllung der Regeln",
+   "Verbindliche Gesetze eines Staates",
+   "Funkverfahren",
+   "Wetterkarten"
+  ],
+  "e": "Acceptable means of compliance."
+ },
+ {
+  "nr": 450,
+  "id": "S-lw3-14",
+  "s": "010",
+  "t": "EASA und das EU-Regelwerk",
+  "q": "Wer stellt das Lufttüchtigkeitszeugnis aus?",
+  "a": [
+   "Der Eintragungsstaat",
+   "ICAO",
+   "Der Hersteller",
+   "Die Flugschule"
+  ],
+  "e": "State of registry."
+ },
+ {
+  "nr": 451,
+  "id": "S-mm1-1",
+  "s": "040",
+  "t": "Threat and Error Management",
+  "q": "Was ist im TEM eine Bedrohung (threat)?",
+  "a": [
+   "Ein Umstand außerhalb der Crew, der das Risiko erhöht",
+   "Ein absichtlicher Regelverstoß der Crew",
+   "Ein Triebwerkstyp",
+   "Eine Lizenz"
+  ],
+  "e": "Zum Beispiel Wetter oder Zeitdruck."
+ },
+ {
+  "nr": 452,
+  "id": "S-mm1-2",
+  "s": "040",
+  "t": "Threat and Error Management",
+  "q": "Was ist eine latente Bedrohung?",
+  "a": [
+   "Eine verborgene, z. B. organisatorische Schwäche",
+   "Ein sichtbares Gewitter",
+   "Ein Funkspruch",
+   "Ein Notsinkflug"
+  ],
+  "e": "Latent heißt verborgen."
+ },
+ {
+  "nr": 453,
+  "id": "S-mm1-3",
+  "s": "040",
+  "t": "Sicherheitskultur",
+  "q": "Was bedeutet Just Culture?",
+  "a": [
+   "Ehrliche Fehler werden nicht bestraft, grobe Fahrlässigkeit schon",
+   "Alles bleibt straffrei",
+   "Jeder Fehler wird bestraft",
+   "Nur Vorgesetzte dürfen melden"
+  ],
+  "e": "Verordnung (EU) 376/2014."
+ },
+ {
+  "nr": 454,
+  "id": "S-mm1-4",
+  "s": "040",
+  "t": "Sicherheitskultur",
+  "q": "Wozu dienen Meldungen?",
+  "a": [
+   "Um Gefahren zu erkennen und zu beseitigen",
+   "Um Schuldige zu finden",
+   "Für die Steuer",
+   "Zur Lärmmessung"
+  ],
+  "e": "Lernen."
+ },
+ {
+  "nr": 455,
+  "id": "S-mm1-5",
+  "s": "040",
+  "t": "Atmosphäre und Atmung",
+  "q": "Was steuert den Atemantrieb vor allem?",
+  "a": [
+   "Der CO₂-Gehalt des Blutes",
+   "Der Stickstoff",
+   "Die Lufttemperatur allein",
+   "Der Blutzucker"
+  ],
+  "e": "Chemorezeptoren."
+ },
+ {
+  "nr": 456,
+  "id": "S-mm1-6",
+  "s": "040",
+  "t": "Atmosphäre und Atmung",
+  "q": "Wie ändert sich der Sauerstoffanteil der Luft mit der Höhe (unterhalb 80 km)?",
+  "a": [
+   "Er bleibt etwa 21 %",
+   "Er sinkt auf 5 %",
+   "Er steigt",
+   "Er ist null ab 10 000 ft"
+  ],
+  "e": "Nur der Druck sinkt."
+ },
+ {
+  "nr": 457,
+  "id": "S-mm1-7",
+  "s": "040",
+  "t": "Herz, Kreislauf und Blut",
+  "q": "Womit wird Sauerstoff im Blut hauptsächlich transportiert?",
+  "a": [
+   "Mit dem Hämoglobin",
+   "Frei im Plasma allein",
+   "Mit weißen Blutkörperchen",
+   "Mit Blutplättchen"
+  ],
+  "e": "Rote Blutkörperchen."
+ },
+ {
+  "nr": 458,
+  "id": "S-mm1-8",
+  "s": "040",
+  "t": "Herz, Kreislauf und Blut",
+  "q": "Warum ist Kohlenmonoxid gefährlich?",
+  "a": [
+   "Es bindet viel stärker an Hämoglobin als Sauerstoff",
+   "Es riecht stark",
+   "Es erhöht den Blutdruck auf null",
+   "Es löst sich nicht im Blut"
+  ],
+  "e": "Geruchlos."
+ },
+ {
+  "nr": 459,
+  "id": "S-mm1-9",
+  "s": "040",
+  "t": "Hypoxie und Hyperventilation",
+  "q": "Typisches Zeichen der Hypoxie?",
+  "a": [
+   "Euphorie und Fehleinschätzung",
+   "Gesteigertes Urteilsvermögen",
+   "Sehr scharfes Nachtsehen",
+   "Kälte nur in den Füßen"
+  ],
+  "e": "Selbstwahrnehmung sinkt."
+ },
+ {
+  "nr": 460,
+  "id": "S-mm1-10",
+  "s": "040",
+  "t": "Hypoxie und Hyperventilation",
+  "q": "Was passiert bei Hyperventilation?",
+  "a": [
+   "Zu viel CO₂ wird abgeatmet",
+   "Zu viel CO₂ sammelt sich an",
+   "Der Sauerstoff wird null",
+   "Die Temperatur steigt"
+  ],
+  "e": "Ruhig und langsam atmen."
+ },
+ {
+  "nr": 461,
+  "id": "S-mm2-1",
+  "s": "040",
+  "t": "Sehen",
+  "q": "Welche Sinneszellen ermöglichen das Sehen in der Dämmerung?",
+  "a": [
+   "Stäbchen",
+   "Zapfen",
+   "Otolithen",
+   "Haarzellen der Schnecke"
+  ],
+  "e": "Rods."
+ },
+ {
+  "nr": 462,
+  "id": "S-mm2-2",
+  "s": "040",
+  "t": "Sehen",
+  "q": "Wie lange dauert die Dunkeladaptation etwa?",
+  "a": [
+   "30 Minuten",
+   "10 Sekunden",
+   "1 Minute",
+   "6 Stunden"
+  ],
+  "e": "Stäbchen brauchen Zeit."
+ },
+ {
+  "nr": 463,
+  "id": "S-mm2-3",
+  "s": "040",
+  "t": "Hören und Gleichgewicht",
+  "q": "Was registrieren die Bogengänge?",
+  "a": [
+   "Drehbeschleunigungen",
+   "Schalldruck",
+   "Luftdruck",
+   "Farben"
+  ],
+  "e": "Semicircular canals."
+ },
+ {
+  "nr": 464,
+  "id": "S-mm2-4",
+  "s": "040",
+  "t": "Hören und Gleichgewicht",
+  "q": "Warum nicht mit starker Erkältung fliegen?",
+  "a": [
+   "Der Druckausgleich im Ohr kann versagen",
+   "Die Sehkraft steigt",
+   "Die Funkreichweite sinkt",
+   "Die Batterie entlädt"
+  ],
+  "e": "Barotrauma."
+ },
+ {
+  "nr": 465,
+  "id": "S-mm2-5",
+  "s": "040",
+  "t": "Optische Täuschungen",
+  "q": "Eine ungewohnt schmale Piste führt leicht zu …",
+  "a": [
+   "einem zu tiefen Anflug",
+   "einem zu hohen Anflug",
+   "keiner Veränderung",
+   "einer harten Funkstörung"
+  ],
+  "e": "Man wähnt sich zu hoch."
+ },
+ {
+  "nr": 466,
+  "id": "S-mm2-6",
+  "s": "040",
+  "t": "Optische Täuschungen",
+  "q": "Was ist Autokinese?",
+  "a": [
+   "Ein ruhendes Licht scheint zu wandern",
+   "Der Autopilot steuert",
+   "Schwindel durch Lärm",
+   "Ein Muskelreflex"
+  ],
+  "e": "Dunkler Hintergrund."
+ },
+ {
+  "nr": 467,
+  "id": "S-mm2-7",
+  "s": "040",
+  "t": "Reisekrankheit",
+  "q": "Wodurch entsteht Reisekrankheit?",
+  "a": [
+   "Widersprüchliche Sinnesinformationen",
+   "Sauerstoffüberschuss",
+   "Zu viel Licht",
+   "Lärm allein"
+  ],
+  "e": "Sensory conflict."
+ },
+ {
+  "nr": 468,
+  "id": "S-mm2-8",
+  "s": "040",
+  "t": "Reisekrankheit",
+  "q": "Was hilft?",
+  "a": [
+   "Blick auf den Horizont",
+   "Lesen",
+   "Heftige Kopfbewegungen",
+   "Kabine stark heizen"
+  ],
+  "e": "Auge und Ohr stimmen wieder überein."
+ },
+ {
+  "nr": 469,
+  "id": "S-mm2-9",
+  "s": "040",
+  "t": "Biorhythmus und Schlaf",
+  "q": "Wann ist das circadiane Leistungstief?",
+  "a": [
+   "Etwa 2 bis 6 Uhr",
+   "12 bis 14 Uhr allein",
+   "18 bis 20 Uhr",
+   "Es gibt keines"
+  ],
+  "e": "Window of circadian low."
+ },
+ {
+  "nr": 470,
+  "id": "S-mm2-10",
+  "s": "040",
+  "t": "Biorhythmus und Schlaf",
+  "q": "Welche Zeitverschiebung wird meist schwerer verkraftet?",
+  "a": [
+   "Nach Osten",
+   "Nach Westen",
+   "Nach Süden",
+   "Keine"
+  ],
+  "e": "Der Tag wird kürzer."
+ },
+ {
+  "nr": 471,
+  "id": "S-mm2-11",
+  "s": "040",
+  "t": "Gesundheit und Fitness",
+  "q": "Was ist bei Austrocknung zu erwarten?",
+  "a": [
+   "Müdigkeit und schlechtere Konzentration",
+   "Bessere Höhenverträglichkeit",
+   "Schärferes Sehen",
+   "Keine Wirkung"
+  ],
+  "e": "Früh trinken."
+ },
+ {
+  "nr": 472,
+  "id": "S-mm2-12",
+  "s": "040",
+  "t": "Gesundheit und Fitness",
+  "q": "Warum nach dem Tauchen nicht sofort fliegen?",
+  "a": [
+   "Gefahr der Dekompressionskrankheit",
+   "Gefahr von Sonnenbrand",
+   "Das Headset wird nass",
+   "Die Lizenz ruht"
+  ],
+  "e": "Gelöster Stickstoff."
+ },
+ {
+  "nr": 473,
+  "id": "S-mm3-1",
+  "s": "040",
+  "t": "Aufmerksamkeit und Vigilanz",
+  "q": "Was fördert Hypovigilanz?",
+  "a": [
+   "Monotonie und Müdigkeit",
+   "Abwechslung",
+   "Kurze Pausen",
+   "Frische Luft"
+  ],
+  "e": "Wachsamkeit sinkt."
+ },
+ {
+  "nr": 474,
+  "id": "S-mm3-2",
+  "s": "040",
+  "t": "Aufmerksamkeit und Vigilanz",
+  "q": "Was ist kanalisierte Aufmerksamkeit?",
+  "a": [
+   "Fixierung auf eine Sache unter Vernachlässigung des Rests",
+   "Gleichmäßiger Scan",
+   "Funkdisziplin",
+   "Schlafphase"
+  ],
+  "e": "Tunnel vision."
+ },
+ {
+  "nr": 475,
+  "id": "S-mm3-3",
+  "s": "040",
+  "t": "Menschliche Fehler",
+  "q": "Du willst das Licht schalten und erwischst den Nachbarschalter. Das ist ein …",
+  "a": [
+   "Slip",
+   "Mistake",
+   "Violation",
+   "Threat"
+  ],
+  "e": "Ausführungsfehler."
+ },
+ {
+  "nr": 476,
+  "id": "S-mm3-4",
+  "s": "040",
+  "t": "Menschliche Fehler",
+  "q": "Was zeigt das Schweizer-Käse-Modell?",
+  "a": [
+   "Unfälle entstehen, wenn Lücken mehrerer Barrieren zusammenfallen",
+   "Ein einzelner Fehler führt immer zum Unfall",
+   "Technik versagt nie",
+   "Nur Piloten machen Fehler"
+  ],
+  "e": "James Reason."
+ },
+ {
+  "nr": 477,
+  "id": "S-mm3-5",
+  "s": "040",
+  "t": "Situationsbewusstsein",
+  "q": "Welche ist die dritte Stufe des Situationsbewusstseins?",
+  "a": [
+   "Vorausdenken",
+   "Wahrnehmen",
+   "Vergessen",
+   "Funken"
+  ],
+  "e": "Projection."
+ },
+ {
+  "nr": 478,
+  "id": "S-mm3-6",
+  "s": "040",
+  "t": "Situationsbewusstsein",
+  "q": "Was ist confirmation bias?",
+  "a": [
+   "Man bevorzugt Informationen, die die eigene Annahme stützen",
+   "Man prüft alles doppelt",
+   "Man vergisst die Checkliste",
+   "Man sieht schlecht"
+  ],
+  "e": "Bestätigungsfehler."
+ },
+ {
+  "nr": 479,
+  "id": "S-mm3-7",
+  "s": "040",
+  "t": "Entscheiden",
+  "q": "Wofür steht das C in FOR-DEC?",
+  "a": [
+   "Check",
+   "Climb",
+   "Call",
+   "Crew"
+  ],
+  "e": "Ergebnis prüfen."
+ },
+ {
+  "nr": 480,
+  "id": "S-mm3-8",
+  "s": "040",
+  "t": "Entscheiden",
+  "q": "Was hilft gegen „get-there-itis“?",
+  "a": [
+   "Vorab festgelegte Abbruchkriterien",
+   "Schneller fliegen",
+   "Funk abschalten",
+   "Die Karte weglegen"
+  ],
+  "e": "Plan continuation bias."
+ },
+ {
+  "nr": 481,
+  "id": "S-mm3-9",
+  "s": "040",
+  "t": "Kommunikation und Crew",
+  "q": "Was ist closed-loop-Kommunikation?",
+  "a": [
+   "Die Botschaft wird bestätigt und kontrolliert",
+   "Funk ohne Antwort",
+   "Nur Handzeichen",
+   "Selbstgespräch"
+  ],
+  "e": "Readback."
+ },
+ {
+  "nr": 482,
+  "id": "S-mm3-10",
+  "s": "040",
+  "t": "Kommunikation und Crew",
+  "q": "Wozu dient ein sterile cockpit?",
+  "a": [
+   "Keine ablenkenden Gespräche in kritischen Phasen",
+   "Reinigung der Kabine",
+   "Desinfektion der Headsets",
+   "Funkstille im Reiseflug"
+  ],
+  "e": "Start, Anflug, Landung."
+ },
+ {
+  "nr": 483,
+  "id": "S-mm3-11",
+  "s": "040",
+  "t": "Persönlichkeit und Haltungen",
+  "q": "„Mir passiert das nicht“ entspricht welcher Haltung?",
+  "a": [
+   "Invulnerability",
+   "Resignation",
+   "Impulsivity",
+   "Anti-Authority"
+  ],
+  "e": "Unverwundbarkeit."
+ },
+ {
+  "nr": 484,
+  "id": "S-mm3-12",
+  "s": "040",
+  "t": "Persönlichkeit und Haltungen",
+  "q": "Gegenmittel zu Impulsivität?",
+  "a": [
+   "Nicht so hastig, erst denken",
+   "Mehr Risiko",
+   "Aufgeben",
+   "Regeln ignorieren"
+  ],
+  "e": "Think first."
+ },
+ {
+  "nr": 485,
+  "id": "S-mm3-13",
+  "s": "040",
+  "t": "Arbeitslast und Stress",
+  "q": "Wann ist die Leistung am höchsten?",
+  "a": [
+   "Bei mittlerer Aktivierung",
+   "Bei maximalem Stress",
+   "Im Halbschlaf",
+   "Bei völliger Langeweile"
+  ],
+  "e": "Yerkes-Dodson."
+ },
+ {
+  "nr": 486,
+  "id": "S-mm3-14",
+  "s": "040",
+  "t": "Arbeitslast und Stress",
+  "q": "Richtige Priorität bei hoher Last?",
+  "a": [
+   "Aviate, navigate, communicate",
+   "Communicate, navigate, aviate",
+   "Navigate, communicate, aviate",
+   "Zuerst die Checkliste zu Ende lesen"
+  ],
+  "e": "Erst fliegen."
+ },
+ {
+  "nr": 487,
+  "id": "S-mm3-15",
+  "s": "040",
+  "t": "Automation im Cockpit",
+  "q": "Was ist mode awareness?",
+  "a": [
+   "Zu wissen, in welchem Modus die Automation arbeitet",
+   "Die Kleiderordnung",
+   "Die Kenntnis der Frequenzen",
+   "Wetterbewusstsein"
+  ],
+  "e": "Anzeigen lesen."
+ },
+ {
+  "nr": 488,
+  "id": "S-mm3-16",
+  "s": "040",
+  "t": "Automation im Cockpit",
+  "q": "Eine typische Gefahr der Automation?",
+  "a": [
+   "Manuelle Fertigkeiten lassen nach",
+   "Sie erhöht immer die Arbeitslast im Reiseflug",
+   "Sie verbraucht Kraftstoff",
+   "Sie ersetzt das Medical"
+  ],
+  "e": "Üben."
+ },
+ {
+  "nr": 489,
+  "id": "S-mt1-1",
+  "s": "050",
+  "t": "Temperatur und Wärmetransport",
+  "q": "Wann ist die Lufttemperatur meist am niedrigsten?",
+  "a": [
+   "Kurz nach Sonnenaufgang",
+   "Um Mitternacht",
+   "Mittags",
+   "Bei Sonnenuntergang"
+  ],
+  "e": "Ausstrahlung bis dahin."
+ },
+ {
+  "nr": 490,
+  "id": "S-mt1-2",
+  "s": "050",
+  "t": "Temperatur und Wärmetransport",
+  "q": "Wie heißt waagrechter Wärmetransport durch Luftbewegung?",
+  "a": [
+   "Advektion",
+   "Konvektion",
+   "Leitung",
+   "Sublimation"
+  ],
+  "e": "Horizontal."
+ },
+ {
+  "nr": 491,
+  "id": "S-mt1-3",
+  "s": "050",
+  "t": "Druck, Dichte und Höhenmesserfehler",
+  "q": "Die Luft ist deutlich kälter als ISA. Deine wahre Höhe ist …",
+  "a": [
+   "niedriger als angezeigt",
+   "höher als angezeigt",
+   "gleich",
+   "nicht messbar"
+  ],
+  "e": "From high to low, look out below."
+ },
+ {
+  "nr": 492,
+  "id": "S-mt1-4",
+  "s": "050",
+  "t": "Druck, Dichte und Höhenmesserfehler",
+  "q": "4000 ft über der Station, ISA −15 °C: Fehler etwa?",
+  "a": [
+   "240 ft",
+   "24 ft",
+   "60 ft",
+   "2400 ft"
+  ],
+  "e": "4 × 4 × 15."
+ },
+ {
+  "nr": 493,
+  "id": "S-mt1-5",
+  "s": "050",
+  "t": "Entstehung des Windes",
+  "q": "Geostrophischer Wind weht …",
+  "a": [
+   "parallel zu den Isobaren",
+   "senkrecht zu den Isobaren",
+   "immer nach Norden",
+   "vom Tief zum Hoch"
+  ],
+  "e": "Gleichgewicht."
+ },
+ {
+  "nr": 494,
+  "id": "S-mt1-6",
+  "s": "050",
+  "t": "Entstehung des Windes",
+  "q": "Was bewirkt die Bodenreibung?",
+  "a": [
+   "Schwächeren Wind, der etwas ins Tief weht",
+   "Stärkeren Wind als in der Höhe",
+   "Keine Änderung",
+   "Wind nur aus Norden"
+  ],
+  "e": "Coriolis wird kleiner."
+ },
+ {
+  "nr": 495,
+  "id": "S-mt1-7",
+  "s": "050",
+  "t": "Globale Zirkulation und Jetstreams",
+  "q": "Welche Winde herrschen in den mittleren Breiten vor?",
+  "a": [
+   "Westwinde",
+   "Passate",
+   "Polare Ostwinde",
+   "Monsun"
+  ],
+  "e": "Westwinddrift."
+ },
+ {
+  "nr": 496,
+  "id": "S-mt1-8",
+  "s": "050",
+  "t": "Globale Zirkulation und Jetstreams",
+  "q": "Wo entsteht Aufsteigen mit Gewittern weltweit häufig?",
+  "a": [
+   "In der ITCZ",
+   "Im subtropischen Hoch",
+   "Am Pol",
+   "In der Stratosphäre"
+  ],
+  "e": "Konvergenz der Passate."
+ },
+ {
+  "nr": 497,
+  "id": "S-mt1-9",
+  "s": "050",
+  "t": "Wasser in der Atmosphäre",
+  "q": "Was passiert bei der Kondensation mit der Wärme?",
+  "a": [
+   "Sie wird freigesetzt",
+   "Sie wird aufgenommen",
+   "Nichts",
+   "Sie verschwindet"
+  ],
+  "e": "Latente Wärme."
+ },
+ {
+  "nr": 498,
+  "id": "S-mt1-10",
+  "s": "050",
+  "t": "Wasser in der Atmosphäre",
+  "q": "Temperatur gleich Taupunkt bedeutet …",
+  "a": [
+   "gesättigte Luft",
+   "sehr trockene Luft",
+   "starken Wind",
+   "hohen Druck"
+  ],
+  "e": "100 % Feuchte."
+ },
+ {
+  "nr": 499,
+  "id": "S-mt2-1",
+  "s": "050",
+  "t": "Luftmassen",
+  "q": "Kalte Meeresluft strömt über wärmeres Land. Sie wird …",
+  "a": [
+   "labiler mit Schauern",
+   "stabiler mit Nebel",
+   "wasserfrei",
+   "zur Tropikluft"
+  ],
+  "e": "Von unten erwärmt."
+ },
+ {
+  "nr": 500,
+  "id": "S-mt2-2",
+  "s": "050",
+  "t": "Luftmassen",
+  "q": "Was bedeutet cP?",
+  "a": [
+   "Kontinentale Polarluft",
+   "Maritime Tropikluft",
+   "Kaltfront",
+   "Kondensationspunkt"
+  ],
+  "e": "Continental polar."
+ },
+ {
+  "nr": 501,
+  "id": "S-mt2-3",
+  "s": "050",
+  "t": "Hochs und nicht frontale Tiefs",
+  "q": "Typische Winterwetterlage im Hoch in Tälern?",
+  "a": [
+   "Nebel oder Hochnebel",
+   "Tornados",
+   "Monsunregen",
+   "Starke Schauer"
+  ],
+  "e": "Inversion."
+ },
+ {
+  "nr": 502,
+  "id": "S-mt2-4",
+  "s": "050",
+  "t": "Hochs und nicht frontale Tiefs",
+  "q": "Wo entsteht ein Leetief?",
+  "a": [
+   "Auf der windabgewandten Seite eines Gebirges",
+   "Über dem Pol",
+   "Im Zentrum eines Hochs",
+   "Nur über dem Ozean am Äquator"
+  ],
+  "e": "Lee."
+ },
+ {
+  "nr": 503,
+  "id": "S-mt2-5",
+  "s": "050",
+  "t": "Tropische Wirbelstürme",
+  "q": "Wo sind die Winde eines Wirbelsturms am stärksten?",
+  "a": [
+   "In der Augenwand",
+   "Im Auge",
+   "Weit außen",
+   "In der Stratosphäre"
+  ],
+  "e": "Eyewall."
+ },
+ {
+  "nr": 504,
+  "id": "S-mt2-6",
+  "s": "050",
+  "t": "Tropische Wirbelstürme",
+  "q": "Warum entstehen sie nicht direkt am Äquator?",
+  "a": [
+   "Die Corioliskraft ist dort null",
+   "Das Wasser ist zu kalt",
+   "Es gibt keine Feuchte",
+   "Der Druck ist zu hoch"
+  ],
+  "e": "Keine Rotation."
+ },
+ {
+  "nr": 505,
+  "id": "S-mt2-7",
+  "s": "050",
+  "t": "Klimazonen und Tropen",
+  "q": "Wann bringt der Monsun in Indien Regen?",
+  "a": [
+   "Im Sommer, mit Wind vom Meer",
+   "Im Winter, mit Wind vom Land",
+   "Nie",
+   "Ganzjährig gleich"
+  ],
+  "e": "Südwestmonsun."
+ },
+ {
+  "nr": 506,
+  "id": "S-mt2-8",
+  "s": "050",
+  "t": "Klimazonen und Tropen",
+  "q": "Wo ist die Tropopause am höchsten?",
+  "a": [
+   "In den Tropen",
+   "An den Polen",
+   "In den Mittelbreiten",
+   "Überall gleich"
+  ],
+  "e": "Warme Säule."
+ },
+ {
+  "nr": 507,
+  "id": "S-mt2-9",
+  "s": "050",
+  "t": "Wetterlagen im Alpenraum",
+  "q": "Bei Südanströmung der Alpen herrscht im Norden oft …",
+  "a": [
+   "Föhn",
+   "Stau mit Dauerregen",
+   "dichter Seenebel",
+   "Windstille"
+  ],
+  "e": "Fallwind im Lee."
+ },
+ {
+  "nr": 508,
+  "id": "S-mt2-10",
+  "s": "050",
+  "t": "Wetterlagen im Alpenraum",
+  "q": "Rückseitenwetter bringt typischerweise …",
+  "a": [
+   "gute Sicht, Schauer, böigen Wind",
+   "Dauernebel",
+   "Sandsturm",
+   "Windstille und Dunst"
+  ],
+  "e": "Frische Polarluft."
+ },
+ {
+  "nr": 509,
+  "id": "S-mt2-11",
+  "s": "050",
+  "t": "Regionale Winde",
+  "q": "Welcher Wind weht kalt und böig an die Adria?",
+  "a": [
+   "Bora",
+   "Scirocco",
+   "Passat",
+   "Harmattan"
+  ],
+  "e": "Fallwind."
+ },
+ {
+  "nr": 510,
+  "id": "S-mt2-12",
+  "s": "050",
+  "t": "Regionale Winde",
+  "q": "Was bewirkt eine Talverengung?",
+  "a": [
+   "Beschleunigung des Windes",
+   "Windstille",
+   "Immer Nebel",
+   "Drehung um 180°"
+  ],
+  "e": "Düseneffekt."
+ },
+ {
+  "nr": 511,
+  "id": "S-mt3-1",
+  "s": "050",
+  "t": "Eisarten und Bedingungen",
+  "q": "Welche Eisart entsteht durch große unterkühlte Tropfen?",
+  "a": [
+   "Klareis",
+   "Raueis",
+   "Reif",
+   "Schneegriesel"
+  ],
+  "e": "Fließt vor dem Gefrieren."
+ },
+ {
+  "nr": 512,
+  "id": "S-mt3-2",
+  "s": "050",
+  "t": "Eisarten und Bedingungen",
+  "q": "Woran merkst du Rotorvereisung oft?",
+  "a": [
+   "Höherer Leistungsbedarf und Vibration",
+   "Weniger Drehmoment",
+   "Besseres Steigen",
+   "Sinkende Öltemperatur allein"
+  ],
+  "e": "Profil verformt."
+ },
+ {
+  "nr": 513,
+  "id": "S-mt3-3",
+  "s": "050",
+  "t": "Gefahren im Gebirge und Tornados",
+  "q": "Wie fliegt man einen Grat an?",
+  "a": [
+   "Schräg, mit der Möglichkeit abzudrehen",
+   "Senkrecht und knapp",
+   "Von der Leeseite im Sinkflug",
+   "Im Schwebeflug"
+  ],
+  "e": "Fluchtweg."
+ },
+ {
+  "nr": 514,
+  "id": "S-mt3-4",
+  "s": "050",
+  "t": "Gefahren im Gebirge und Tornados",
+  "q": "Auf der Leeseite erwartet man …",
+  "a": [
+   "Abwinde und Turbulenz",
+   "ruhigen Aufwind",
+   "keine Luftbewegung",
+   "Vereisung im Sommer am Boden"
+  ],
+  "e": "Fallwind."
+ },
+ {
+  "nr": 515,
+  "id": "S-mt3-5",
+  "s": "050",
+  "t": "Sicht und Sichtbehinderungen",
+  "q": "Was ist die RVR?",
+  "a": [
+   "Die Sichtweite entlang der Piste",
+   "Die Höhe der Wolken",
+   "Die Reichweite des Funks",
+   "Die Flugsicht nachts"
+  ],
+  "e": "Runway visual range."
+ },
+ {
+  "nr": 516,
+  "id": "S-mt3-6",
+  "s": "050",
+  "t": "Sicht und Sichtbehinderungen",
+  "q": "Welche Niederschlagsart verschlechtert die Sicht besonders?",
+  "a": [
+   "Schnee",
+   "Einzelne große Regentropfen",
+   "Virga",
+   "Keine"
+  ],
+  "e": "Viele Teilchen."
+ },
+ {
+  "nr": 517,
+  "id": "S-mt3-7",
+  "s": "050",
+  "t": "Wetterkarten lesen",
+  "q": "Wie wird eine Kaltfront dargestellt?",
+  "a": [
+   "Linie mit Dreiecken",
+   "Linie mit Halbkreisen",
+   "Gestrichelter Kreis",
+   "Doppellinie ohne Symbol"
+  ],
+  "e": "Dreiecke zeigen in Zugrichtung."
+ },
+ {
+  "nr": 518,
+  "id": "S-mt3-8",
+  "s": "050",
+  "t": "Wetterkarten lesen",
+  "q": "Wofür steht SWC?",
+  "a": [
+   "Significant Weather Chart",
+   "Surface Wind Code",
+   "Standard Weather Call",
+   "Snow Warning Chart"
+  ],
+  "e": "Flugwetterkarte."
+ },
+ {
+  "nr": 519,
+  "id": "S-mt3-9",
+  "s": "050",
+  "t": "Flugwetterdienste",
+  "q": "Wovor warnt ein SIGMET?",
+  "a": [
+   "Signifikante Wettergefahren auf der Strecke",
+   "Geschlossene Flugplätze",
+   "Funkausfälle",
+   "Vogelschlag"
+  ],
+  "e": "Zum Beispiel Gewitter, starke Turbulenz."
+ },
+ {
+  "nr": 520,
+  "id": "S-mt3-10",
+  "s": "050",
+  "t": "Flugwetterdienste",
+  "q": "Wie lange gilt ein TREND?",
+  "a": [
+   "2 Stunden",
+   "30 Minuten",
+   "12 Stunden",
+   "24 Stunden"
+  ],
+  "e": "Anhang an den METAR."
+ },
+ {
+  "nr": 521,
+  "id": "S-i22a-1",
+  "s": "022",
+  "t": "Druck- und Temperatursensoren",
+  "q": "Welcher Temperaturfühler braucht keine externe Stromquelle zur Signalerzeugung?",
+  "a": [
+   "Thermoelement",
+   "Widerstandsthermometer",
+   "Thermistor",
+   "Halbleitersensor"
+  ],
+  "e": "Thermospannung."
+ },
+ {
+  "nr": 522,
+  "id": "S-i22a-2",
+  "s": "022",
+  "t": "Druck- und Temperatursensoren",
+  "q": "Ein Bourdonrohr unter Druck …",
+  "a": [
+   "streckt sich",
+   "zieht sich zusammen wie eine Feder ohne Zeiger",
+   "erzeugt Strom",
+   "dreht sich dauernd"
+  ],
+  "e": "Die Biegung öffnet sich."
+ },
+ {
+  "nr": 523,
+  "id": "S-i22a-3",
+  "s": "022",
+  "t": "Kraftstoffmenge und Durchfluss",
+  "q": "Vorteil der kapazitiven Tankanzeige?",
+  "a": [
+   "Kann die Kraftstoffmasse anzeigen",
+   "Braucht keinen Strom",
+   "Ist von der Kraftstoffart völlig unabhängig",
+   "Misst den Durchfluss"
+  ],
+  "e": "Über die Dielektrizität."
+ },
+ {
+  "nr": 524,
+  "id": "S-i22a-4",
+  "s": "022",
+  "t": "Kraftstoffmenge und Durchfluss",
+  "q": "Kraftstoffdurchfluss wird angegeben in …",
+  "a": [
+   "Masse oder Volumen je Zeit",
+   "Druck je Zeit",
+   "Volt",
+   "Kilonewton"
+  ],
+  "e": "z. B. kg/h."
+ },
+ {
+  "nr": 525,
+  "id": "S-i22a-5",
+  "s": "022",
+  "t": "Drehzahl- und Drehmomentmessung",
+  "q": "Leistung ergibt sich aus …",
+  "a": [
+   "Drehmoment mal Winkelgeschwindigkeit",
+   "Drehmoment durch Drehzahl",
+   "Drehzahl plus Druck",
+   "Masse mal Höhe"
+  ],
+  "e": "P = M·ω."
+ },
+ {
+  "nr": 526,
+  "id": "S-i22a-6",
+  "s": "022",
+  "t": "Drehzahl- und Drehmomentmessung",
+  "q": "Was zeigt die Doppelanzeige beim Hubschrauber?",
+  "a": [
+   "Rotordrehzahl und Triebwerksdrehzahl",
+   "Höhe und Fahrt",
+   "Öl- und Kraftstoffdruck",
+   "Kurs und Peilung"
+  ],
+  "e": "NR und N2."
+ },
+ {
+  "nr": 527,
+  "id": "S-i22a-7",
+  "s": "022",
+  "t": "Pitot-Statik und Lufttemperatur",
+  "q": "Welche Größen nutzt der Air Data Computer?",
+  "a": [
+   "Gesamtdruck, statischen Druck, Temperatur",
+   "Nur GPS-Höhe",
+   "Rotordrehzahl und Torque",
+   "Kompasskurs"
+  ],
+  "e": "Luftdaten."
+ },
+ {
+  "nr": 528,
+  "id": "S-i22a-8",
+  "s": "022",
+  "t": "Pitot-Statik und Lufttemperatur",
+  "q": "TAT ist im Flug …",
+  "a": [
+   "gleich oder höher als SAT",
+   "immer niedriger als SAT",
+   "gleich dem Taupunkt",
+   "unabhängig von der Geschwindigkeit"
+  ],
+  "e": "Stauerwärmung."
+ },
+ {
+  "nr": 529,
+  "id": "S-i22b-1",
+  "s": "022",
+  "t": "Höhenmesser im Detail",
+  "q": "Was zeigt der Höhenmesser mit 1013,25 hPa?",
+  "a": [
+   "Pressure Altitude",
+   "Density Altitude",
+   "Radarhöhe",
+   "Höhe über Grund"
+  ],
+  "e": "Druckhöhe."
+ },
+ {
+  "nr": 530,
+  "id": "S-i22b-2",
+  "s": "022",
+  "t": "Höhenmesser im Detail",
+  "q": "Bei sinkendem statischem Druck …",
+  "a": [
+   "dehnen sich die Dosen und die Anzeige steigt",
+   "schrumpfen die Dosen",
+   "bleibt alles gleich",
+   "fällt die Anzeige"
+  ],
+  "e": "Höhenzunahme."
+ },
+ {
+  "nr": 531,
+  "id": "S-i22b-3",
+  "s": "022",
+  "t": "Variometer (VSI / IVSI)",
+  "q": "Warum hinkt das einfache Variometer nach?",
+  "a": [
+   "Der Druckausgleich über die Düse braucht Zeit",
+   "Die Dose ist evakuiert",
+   "Es misst GPS",
+   "Es ist elektrisch gedämpft"
+  ],
+  "e": "Drossel."
+ },
+ {
+  "nr": 532,
+  "id": "S-i22b-4",
+  "s": "022",
+  "t": "Variometer (VSI / IVSI)",
+  "q": "Statikport verstopft: das Variometer zeigt …",
+  "a": [
+   "null",
+   "maximales Steigen",
+   "die Fahrt",
+   "die Höhe"
+  ],
+  "e": "Kein Druckunterschied."
+ },
+ {
+  "nr": 533,
+  "id": "S-i22b-5",
+  "s": "022",
+  "t": "Fahrtmesser und Geschwindigkeiten",
+  "q": "Reihenfolge der Korrekturen?",
+  "a": [
+   "IAS, CAS, EAS, TAS",
+   "TAS, IAS, CAS, EAS",
+   "IAS, TAS, CAS, EAS",
+   "CAS, IAS, TAS, EAS"
+  ],
+  "e": "ICE-T."
+ },
+ {
+  "nr": 534,
+  "id": "S-i22b-6",
+  "s": "022",
+  "t": "Fahrtmesser und Geschwindigkeiten",
+  "q": "Gleiche IAS in größerer Höhe bedeutet …",
+  "a": [
+   "höhere TAS",
+   "niedrigere TAS",
+   "gleiche TAS",
+   "keine TAS"
+  ],
+  "e": "Geringere Dichte."
+ },
+ {
+  "nr": 535,
+  "id": "S-i22c-1",
+  "s": "022",
+  "t": "Erdmagnetfeld, Deviation und Flux Valve",
+  "q": "Wo ist die Horizontalkomponente am schwächsten?",
+  "a": [
+   "Nahe den magnetischen Polen",
+   "Am magnetischen Äquator",
+   "In Mitteleuropa am stärksten von allen Orten",
+   "Überall gleich"
+  ],
+  "e": "Kompass dort unbrauchbar."
+ },
+ {
+  "nr": 536,
+  "id": "S-i22c-2",
+  "s": "022",
+  "t": "Erdmagnetfeld, Deviation und Flux Valve",
+  "q": "Vorteil des Flux Valve?",
+  "a": [
+   "Fern von Störfeldern einbaubar, liefert ein elektrisches Signal",
+   "Braucht keinen Strom",
+   "Misst die Höhe",
+   "Zeigt wahr Nord ohne Variation"
+  ],
+  "e": "Remote compass."
+ },
+ {
+  "nr": 537,
+  "id": "S-i22c-3",
+  "s": "022",
+  "t": "Kreiselgrundlagen",
+  "q": "Eine Kraft auf einen Kreisel wirkt …",
+  "a": [
+   "90° in Drehrichtung versetzt",
+   "am Angriffspunkt",
+   "180° versetzt",
+   "gar nicht"
+  ],
+  "e": "Präzession."
+ },
+ {
+  "nr": 538,
+  "id": "S-i22c-4",
+  "s": "022",
+  "t": "Kreiselgrundlagen",
+  "q": "Scheinbare Drift durch Erddrehung am Pol?",
+  "a": [
+   "15° je Stunde",
+   "0° je Stunde",
+   "4° je Stunde",
+   "360° je Stunde"
+  ],
+  "e": "15 × sin 90°."
+ },
+ {
+  "nr": 539,
+  "id": "S-i22c-5",
+  "s": "022",
+  "t": "Wendeanzeiger und Libelle",
+  "q": "Dauer eines Vollkreises in der Standardkurve?",
+  "a": [
+   "2 Minuten",
+   "1 Minute",
+   "4 Minuten",
+   "30 Sekunden"
+  ],
+  "e": "360 : 3."
+ },
+ {
+  "nr": 540,
+  "id": "S-i22c-6",
+  "s": "022",
+  "t": "Wendeanzeiger und Libelle",
+  "q": "Ungefähre Querneigung bei 90 kt TAS für 3°/s?",
+  "a": [
+   "16°",
+   "9°",
+   "30°",
+   "45°"
+  ],
+  "e": "90/10 + 7."
+ },
+ {
+  "nr": 541,
+  "id": "S-i22c-7",
+  "s": "022",
+  "t": "Horizont und Kurskreisel",
+  "q": "Wann gleicht man den Kurskreisel ab?",
+  "a": [
+   "Im unbeschleunigten Geradeausflug, etwa alle 10 bis 15 min",
+   "Nur am Boden vor dem ersten Flug im Monat",
+   "In der Kurve",
+   "Nie"
+  ],
+  "e": "Kompass ist dann ruhig."
+ },
+ {
+  "nr": 542,
+  "id": "S-i22c-8",
+  "s": "022",
+  "t": "Horizont und Kurskreisel",
+  "q": "Welche Achse hat der Kreisel im Horizont?",
+  "a": [
+   "Lotrecht",
+   "Waagrecht längs",
+   "Waagrecht quer",
+   "Keine"
+  ],
+  "e": "Erdbezogen."
+ },
+ {
+  "nr": 543,
+  "id": "S-i22c-9",
+  "s": "022",
+  "t": "AHRS und Trägheitssysteme",
+  "q": "Was ersetzt ein AHRS?",
+  "a": [
+   "Die klassischen Kreiselinstrumente für Lage und Kurs",
+   "Den Fahrtmesser",
+   "Den Transponder",
+   "Die Tankanzeige"
+  ],
+  "e": "Solid state."
+ },
+ {
+  "nr": 544,
+  "id": "S-i22c-10",
+  "s": "022",
+  "t": "AHRS und Trägheitssysteme",
+  "q": "Wie verhält sich der Positionsfehler eines INS ohne Stützung?",
+  "a": [
+   "Er wächst mit der Zeit",
+   "Er bleibt null",
+   "Er sinkt mit der Zeit",
+   "Er hängt nur vom Wetter ab"
+  ],
+  "e": "Integration."
+ },
+ {
+  "nr": 545,
+  "id": "S-i22d-1",
+  "s": "022",
+  "t": "Stabilisierung: SAS und Trimm",
+  "q": "Merkmal eines Serienaktuators?",
+  "a": [
+   "Schnell, begrenzter Weg, Stick bleibt ruhig",
+   "Langsam, bewegt den Stick über den vollen Weg",
+   "Arbeitet nur am Boden",
+   "Ersetzt die Hydraulik"
+  ],
+  "e": "In der Steuerstange."
+ },
+ {
+  "nr": 546,
+  "id": "S-i22d-2",
+  "s": "022",
+  "t": "Stabilisierung: SAS und Trimm",
+  "q": "Wozu dient der Force Trim?",
+  "a": [
+   "Steuerkräfte halten und neutralisieren",
+   "Treibstoff trimmen",
+   "Rotordrehzahl regeln",
+   "Funk trimmen"
+  ],
+  "e": "Federgefühl."
+ },
+ {
+  "nr": 547,
+  "id": "S-i22d-3",
+  "s": "022",
+  "t": "Autopilot und Modi",
+  "q": "Was ist die 4. Achse?",
+  "a": [
+   "Das Kollektiv",
+   "Die Rollachse",
+   "Die Zeit",
+   "Die Drosselklappe im Leerlauf"
+  ],
+  "e": "Höhe und Leistung."
+ },
+ {
+  "nr": 548,
+  "id": "S-i22d-4",
+  "s": "022",
+  "t": "Autopilot und Modi",
+  "q": "Unterschied Flight Director und Autopilot?",
+  "a": [
+   "Der Flight Director zeigt nur an, der Autopilot steuert",
+   "Umgekehrt",
+   "Kein Unterschied",
+   "Der Flight Director steuert das Kollektiv allein"
+  ],
+  "e": "Kommandoanzeige."
+ },
+ {
+  "nr": 549,
+  "id": "S-i22d-5",
+  "s": "022",
+  "t": "FMS und Datenlink",
+  "q": "Wie oft wird die Navigationsdatenbank aktualisiert?",
+  "a": [
+   "Alle 28 Tage",
+   "Jährlich",
+   "Täglich",
+   "Alle 7 Tage"
+  ],
+  "e": "AIRAC-Zyklus."
+ },
+ {
+  "nr": 550,
+  "id": "S-i22d-6",
+  "s": "022",
+  "t": "FMS und Datenlink",
+  "q": "Was ist das Scratchpad?",
+  "a": [
+   "Die Eingabezeile der CDU",
+   "Ein Notizblock aus Papier",
+   "Der Flugschreiber",
+   "Die Warntafel"
+  ],
+  "e": "Zwischenspeicher."
+ },
+ {
+  "nr": 551,
+  "id": "S-i22d-7",
+  "s": "022",
+  "t": "Warnsysteme und Radarhöhe",
+  "q": "Welche Farbe hat die Master Warning?",
+  "a": [
+   "Rot",
+   "Gelb",
+   "Grün",
+   "Blau"
+  ],
+  "e": "Höchste Dringlichkeit."
+ },
+ {
+  "nr": 552,
+  "id": "S-i22d-8",
+  "s": "022",
+  "t": "Warnsysteme und Radarhöhe",
+  "q": "Was misst der Radarhöhenmesser?",
+  "a": [
+   "Höhe über dem Gelände darunter",
+   "Druckhöhe",
+   "Höhe über MSL",
+   "Dichtehöhe"
+  ],
+  "e": "AGL."
+ },
+ {
+  "nr": 553,
+  "id": "S-i22d-9",
+  "s": "022",
+  "t": "HTAWS und ACAS",
+  "q": "Was liefert ACAS II zusätzlich zur TA?",
+  "a": [
+   "Vertikale Ausweichempfehlungen",
+   "Seitliche Kurskommandos",
+   "Automatischen Funkspruch allein",
+   "Wetterwarnungen"
+  ],
+  "e": "Resolution advisory."
+ },
+ {
+  "nr": 554,
+  "id": "S-i22d-10",
+  "s": "022",
+  "t": "HTAWS und ACAS",
+  "q": "Ein Segelflugzeug ohne Transponder wird von ACAS …",
+  "a": [
+   "nicht erkannt",
+   "immer erkannt",
+   "als RA gemeldet",
+   "per Radar erfasst"
+  ],
+  "e": "Kein Antwortsignal."
+ },
+ {
+  "nr": 555,
+  "id": "S-i22d-11",
+  "s": "022",
+  "t": "Glascockpit und EFB",
+  "q": "Was zeigt der FLI?",
+  "a": [
+   "Den Abstand zur zuerst erreichten Triebwerks- oder Getriebegrenze",
+   "Die Flugzeit",
+   "Die Fahrt",
+   "Den Kraftstoff"
+  ],
+  "e": "Leistungsreserve."
+ },
+ {
+  "nr": 556,
+  "id": "S-i22d-12",
+  "s": "022",
+  "t": "Glascockpit und EFB",
+  "q": "Wozu Standby-Instrumente?",
+  "a": [
+   "Rückfall bei Ausfall der Bildschirme",
+   "Für die Wartung",
+   "Für Nachtflug allein",
+   "Als Zierde"
+  ],
+  "e": "Unabhängig."
+ },
+ {
+  "nr": 557,
+  "id": "S-i22d-13",
+  "s": "022",
+  "t": "Rekorder und Bordrechner",
+  "q": "Wozu dient HFDM?",
+  "a": [
+   "Flugdaten auswerten, um Risiken früh zu erkennen",
+   "Piloten überwachen, um sie zu bestrafen",
+   "Wetter messen",
+   "Funk ersetzen"
+  ],
+  "e": "Sicherheitsprogramm."
+ },
+ {
+  "nr": 558,
+  "id": "S-i22d-14",
+  "s": "022",
+  "t": "Rekorder und Bordrechner",
+  "q": "Welche Farbe haben Flugschreiber?",
+  "a": [
+   "Orange",
+   "Schwarz",
+   "Grün",
+   "Weiß"
+  ],
+  "e": "Auffindbarkeit."
+ },
+ {
+  "nr": 559,
+  "id": "S-ae1-1",
+  "s": "082",
+  "t": "Grundgesetze der Strömung",
+  "q": "Was passiert in einer Verengung mit dem statischen Druck?",
+  "a": [
+   "Er sinkt",
+   "Er steigt",
+   "Er bleibt gleich",
+   "Er wird null"
+  ],
+  "e": "Bernoulli."
+ },
+ {
+  "nr": 560,
+  "id": "S-ae1-2",
+  "s": "082",
+  "t": "Grundgesetze der Strömung",
+  "q": "1 kt entspricht etwa …",
+  "a": [
+   "0,51 m/s",
+   "1,85 m/s",
+   "0,30 m/s",
+   "3,6 m/s"
+  ],
+  "e": "1852 m je 3600 s."
+ },
+ {
+  "nr": 561,
+  "id": "S-ae1-3",
+  "s": "082",
+  "t": "Profil, Anstellwinkel und Beiwerte",
+  "q": "Der Auftrieb steht senkrecht zur …",
+  "a": [
+   "Anströmung",
+   "Profilsehne",
+   "Rotorwelle",
+   "Erdoberfläche"
+  ],
+  "e": "Definition."
+ },
+ {
+  "nr": 562,
+  "id": "S-ae1-4",
+  "s": "082",
+  "t": "Profil, Anstellwinkel und Beiwerte",
+  "q": "Verdoppelt sich die Geschwindigkeit bei gleichem CL, wird der Auftrieb …",
+  "a": [
+   "viermal so groß",
+   "doppelt so groß",
+   "gleich",
+   "halb so groß"
+  ],
+  "e": "v²."
+ },
+ {
+  "nr": 563,
+  "id": "S-ae1-5",
+  "s": "082",
+  "t": "Blattform und Umströmung in 3D",
+  "q": "Zweck der Blattverwindung?",
+  "a": [
+   "Gleichmäßigere Auftriebsverteilung",
+   "Höhere Drehzahl",
+   "Weniger Gewicht",
+   "Mehr Schall"
+  ],
+  "e": "Washout."
+ },
+ {
+  "nr": 564,
+  "id": "S-ae1-6",
+  "s": "082",
+  "t": "Blattform und Umströmung in 3D",
+  "q": "Wo entsteht der stärkste Randwirbel?",
+  "a": [
+   "An der Blattspitze",
+   "An der Blattwurzel",
+   "Am Mast",
+   "Am Schlaggelenk"
+  ],
+  "e": "Druckausgleich."
+ },
+ {
+  "nr": 565,
+  "id": "S-ae1-7",
+  "s": "082",
+  "t": "Schallgeschwindigkeit und Blattspitze",
+  "q": "Wovon hängt die Schallgeschwindigkeit ab?",
+  "a": [
+   "Von der Temperatur",
+   "Vom Luftdruck allein",
+   "Von der Dichte allein",
+   "Von der Rotorfläche"
+  ],
+  "e": "a = √(κRT)."
+ },
+ {
+  "nr": 566,
+  "id": "S-ae1-8",
+  "s": "082",
+  "t": "Schallgeschwindigkeit und Blattspitze",
+  "q": "Wo ist die Anströmgeschwindigkeit am Rotor am größten?",
+  "a": [
+   "Spitze des vorlaufenden Blatts",
+   "Wurzel des rücklaufenden Blatts",
+   "Vorne an der Nabe",
+   "Überall gleich"
+  ],
+  "e": "ΩR + V."
+ },
+ {
+  "nr": 567,
+  "id": "S-ae1-9",
+  "s": "082",
+  "t": "Bauarten des Drehflüglers",
+  "q": "Was treibt den Rotor eines Tragschraubers im Reiseflug?",
+  "a": [
+   "Die Anströmung von unten (Autorotation)",
+   "Die Turbine direkt",
+   "Ein Heckrotor",
+   "Der Pilot"
+  ],
+  "e": "Autogyro."
+ },
+ {
+  "nr": 568,
+  "id": "S-ae1-10",
+  "s": "082",
+  "t": "Bauarten des Drehflüglers",
+  "q": "Solidity ist …",
+  "a": [
+   "Blattfläche zu Rotorkreisfläche",
+   "Masse zu Kreisfläche",
+   "Länge zu Tiefe",
+   "Schub zu Gewicht"
+  ],
+  "e": "Flächenverhältnis."
+ },
+ {
+  "nr": 569,
+  "id": "S-ae2-1",
+  "s": "082",
+  "t": "Strahltheorie im Schwebeflug",
+  "q": "Bei gleichem Schub braucht ein größerer Rotor …",
+  "a": [
+   "weniger induzierte Leistung",
+   "mehr induzierte Leistung",
+   "gleich viel",
+   "keine Profilleistung"
+  ],
+  "e": "Kleinere induzierte Geschwindigkeit."
+ },
+ {
+  "nr": 570,
+  "id": "S-ae2-2",
+  "s": "082",
+  "t": "Strahltheorie im Schwebeflug",
+  "q": "Warum ist der Schub im Schwebeflug größer als das Gewicht?",
+  "a": [
+   "Der Abwind drückt auf den Rumpf",
+   "Wegen der Erddrehung",
+   "Wegen der Schallmauer",
+   "Er ist kleiner"
+  ],
+  "e": "Vertical drag."
+ },
+ {
+  "nr": 571,
+  "id": "S-ae2-3",
+  "s": "082",
+  "t": "Senkrechter Steigflug",
+  "q": "Wo steigt ein Hubschrauber am besten?",
+  "a": [
+   "Bei Vy mit Vorwärtsfahrt",
+   "Senkrecht",
+   "Bei VNE",
+   "Im Rückwärtsflug"
+  ],
+  "e": "Größter Überschuss."
+ },
+ {
+  "nr": 572,
+  "id": "S-ae2-4",
+  "s": "082",
+  "t": "Senkrechter Steigflug",
+  "q": "Was passiert beim Steigen ohne Kollektivänderung mit α?",
+  "a": [
+   "Er wird kleiner",
+   "Er wird größer",
+   "Er bleibt gleich",
+   "Er wird 90°"
+  ],
+  "e": "Mehr Zustrom."
+ },
+ {
+  "nr": 573,
+  "id": "S-ae2-5",
+  "s": "082",
+  "t": "Leistungsanteile im Vorwärtsflug",
+  "q": "Welche Leistung dominiert bei hoher Fahrt?",
+  "a": [
+   "Die Schädlingsleistung",
+   "Die induzierte Leistung",
+   "Die Schwebeleistung",
+   "Keine"
+  ],
+  "e": "∝ v³."
+ },
+ {
+  "nr": 574,
+  "id": "S-ae2-6",
+  "s": "082",
+  "t": "Leistungsanteile im Vorwärtsflug",
+  "q": "Wo liegt die Geschwindigkeit für größte Flugdauer?",
+  "a": [
+   "Am Minimum der Leistungskurve",
+   "Bei VNE",
+   "Im Schwebeflug",
+   "Bei der Tangente aus dem Ursprung"
+  ],
+  "e": "Geringster Verbrauch je Zeit."
+ },
+ {
+  "nr": 575,
+  "id": "S-ae2-7",
+  "s": "082",
+  "t": "Aerodynamik der Autorotation",
+  "q": "Welcher Bereich hält den Rotor in Drehung?",
+  "a": [
+   "Der mittlere, antreibende Bereich",
+   "Der äußere Bereich",
+   "Die Nabe",
+   "Der Heckrotor"
+  ],
+  "e": "Driving region."
+ },
+ {
+  "nr": 576,
+  "id": "S-ae2-8",
+  "s": "082",
+  "t": "Aerodynamik der Autorotation",
+  "q": "Höhere Masse in der Autorotation bewirkt …",
+  "a": [
+   "höhere Rotordrehzahl",
+   "niedrigere Rotordrehzahl",
+   "keine Änderung",
+   "Stillstand"
+  ],
+  "e": "Mehr Sinkgeschwindigkeit."
+ },
+ {
+  "nr": 577,
+  "id": "S-ae3-1",
+  "s": "082",
+  "t": "Konus und Schlagbewegung",
+  "q": "Was vergrößert den Konuswinkel?",
+  "a": [
+   "Niedrigere Rotordrehzahl",
+   "Höhere Rotordrehzahl",
+   "Weniger Masse",
+   "Weniger Kollektiv"
+  ],
+  "e": "Weniger Fliehkraft."
+ },
+ {
+  "nr": 578,
+  "id": "S-ae3-2",
+  "s": "082",
+  "t": "Konus und Schlagbewegung",
+  "q": "Wodurch wird die Dissymmetrie des Auftriebs ausgeglichen?",
+  "a": [
+   "Durch Schlagen der Blätter",
+   "Durch den Heckrotor allein",
+   "Durch höhere Drehzahl",
+   "Durch das Fahrwerk"
+  ],
+  "e": "Flapping to equality."
+ },
+ {
+  "nr": 579,
+  "id": "S-ae3-3",
+  "s": "082",
+  "t": "Schwenken und Rotorsysteme",
+  "q": "Ursache der Schwenkbewegung beim Schlagen?",
+  "a": [
+   "Corioliskraft",
+   "Magnetismus",
+   "Bodeneffekt",
+   "Schallgeschwindigkeit"
+  ],
+  "e": "Drehimpulserhaltung."
+ },
+ {
+  "nr": 580,
+  "id": "S-ae3-4",
+  "s": "082",
+  "t": "Schwenken und Rotorsysteme",
+  "q": "Welches System ist für Mast Bumping bei Low-G anfällig?",
+  "a": [
+   "Der halbstarre Wipprotor",
+   "Das gelenklose System",
+   "Der Heckrotor mit Fenestron",
+   "Der Koaxialrotor allein"
+  ],
+  "e": "Teetering."
+ },
+ {
+  "nr": 581,
+  "id": "S-ae3-5",
+  "s": "082",
+  "t": "Blade Sailing",
+  "q": "Wann tritt Blade Sailing auf?",
+  "a": [
+   "Beim An- und Auslaufen des Rotors bei Wind",
+   "Im Reiseflug",
+   "Nur in der Autorotation",
+   "Nur bei Windstille"
+  ],
+  "e": "Niedrige Drehzahl."
+ },
+ {
+  "nr": 582,
+  "id": "S-ae3-6",
+  "s": "082",
+  "t": "Blade Sailing",
+  "q": "Wozu dienen Droop Stops?",
+  "a": [
+   "Sie begrenzen das Absinken der Blätter",
+   "Sie erhöhen die Drehzahl",
+   "Sie dämpfen die Turbine",
+   "Sie halten den Heckrotor an"
+  ],
+  "e": "Anschlag."
+ },
+ {
+  "nr": 583,
+  "id": "S-ae3-7",
+  "s": "082",
+  "t": "Heckrotor und Wind",
+  "q": "Wind aus welchem Sektor führt zum Wetterfahneneffekt?",
+  "a": [
+   "120 bis 240°",
+   "285 bis 315°",
+   "000 bis 030°",
+   "Nur 090°"
+  ],
+  "e": "Von hinten."
+ },
+ {
+  "nr": 584,
+  "id": "S-ae3-8",
+  "s": "082",
+  "t": "Heckrotor und Wind",
+  "q": "Der Hauptrotorwirbel trifft den Heckrotor bei Wind aus …",
+  "a": [
+   "285 bis 315°",
+   "090 bis 120°",
+   "150 bis 180°",
+   "000 bis 045°"
+  ],
+  "e": "Vorne links."
+ },
+ {
+  "nr": 585,
+  "id": "S-ae3-9",
+  "s": "082",
+  "t": "Gleichgewicht, Stabilität, Steuerung",
+  "q": "Was beschreibt statische Stabilität?",
+  "a": [
+   "Die erste Tendenz nach einer Störung",
+   "Den Verlauf über lange Zeit",
+   "Die Festigkeit der Zelle",
+   "Den Stillstand am Boden"
+  ],
+  "e": "Initial tendency."
+ },
+ {
+  "nr": 586,
+  "id": "S-ae3-10",
+  "s": "082",
+  "t": "Gleichgewicht, Stabilität, Steuerung",
+  "q": "Wozu dient das Höhenleitwerk?",
+  "a": [
+   "Längsstabilität und Lage in der Fahrt",
+   "Drehmomentausgleich",
+   "Auftrieb im Schwebeflug",
+   "Bremsen"
+  ],
+  "e": "Horizontal stabiliser."
+ },
+ {
+  "nr": 587,
+  "id": "S-ae3-11",
+  "s": "082",
+  "t": "Flugbereichsgrenzen",
+  "q": "Lastvielfaches bei 60° Querneigung?",
+  "a": [
+   "2,0",
+   "1,15",
+   "1,41",
+   "3,0"
+  ],
+  "e": "1/cos 60°."
+ },
+ {
+  "nr": 588,
+  "id": "S-ae3-12",
+  "s": "082",
+  "t": "Flugbereichsgrenzen",
+  "q": "Wie ändert sich VNE mit zunehmender Höhe meist?",
+  "a": [
+   "Sie sinkt",
+   "Sie steigt",
+   "Sie bleibt gleich",
+   "Sie entfällt"
+  ],
+  "e": "Abriss am rücklaufenden Blatt."
+ },
+ {
+  "nr": 589,
+  "id": "S-rn1-1",
+  "s": "062",
+  "t": "Wellen, Frequenz, Modulation",
+  "q": "Welche Wellenlänge hat 120 MHz?",
+  "a": [
+   "2,5 m",
+   "25 m",
+   "0,25 m",
+   "120 m"
+  ],
+  "e": "300/120."
+ },
+ {
+  "nr": 590,
+  "id": "S-rn1-2",
+  "s": "062",
+  "t": "Wellen, Frequenz, Modulation",
+  "q": "In welchem Band liegt der Flugsprechfunk?",
+  "a": [
+   "VHF",
+   "LF",
+   "MF",
+   "SHF"
+  ],
+  "e": "118 bis 137 MHz."
+ },
+ {
+  "nr": 591,
+  "id": "S-rn1-3",
+  "s": "062",
+  "t": "Antennen",
+  "q": "Wie lang ist eine λ/4-Antenne bei 120 MHz etwa?",
+  "a": [
+   "62,5 cm",
+   "2,5 m",
+   "1,25 m",
+   "12 cm"
+  ],
+  "e": "2,5 m / 4."
+ },
+ {
+  "nr": 592,
+  "id": "S-rn1-4",
+  "s": "062",
+  "t": "Antennen",
+  "q": "Wo strahlt ein senkrechter Dipol nicht?",
+  "a": [
+   "In Richtung seiner Achse",
+   "Waagrecht",
+   "Nach Norden",
+   "Nach vorn"
+  ],
+  "e": "Null in Achsrichtung."
+ },
+ {
+  "nr": 593,
+  "id": "S-rn1-5",
+  "s": "062",
+  "t": "Ausbreitung und Reichweite",
+  "q": "VHF-Reichweite hängt vor allem ab von …",
+  "a": [
+   "den Höhen von Sender und Empfänger",
+   "der Tageszeit allein",
+   "der Ionosphäre",
+   "dem QNH"
+  ],
+  "e": "Sichtlinie."
+ },
+ {
+  "nr": 594,
+  "id": "S-rn1-6",
+  "s": "062",
+  "t": "Ausbreitung und Reichweite",
+  "q": "Reichweite bei 100 ft Bodenantenne und 2500 ft Flughöhe?",
+  "a": [
+   "etwa 74 NM",
+   "etwa 7 NM",
+   "etwa 740 NM",
+   "etwa 30 NM"
+  ],
+  "e": "1,23 × (10 + 50)."
+ },
+ {
+  "nr": 595,
+  "id": "S-rn1-7",
+  "s": "062",
+  "t": "NDB und ADF",
+  "q": "MH 300°, RB 090°. QDM?",
+  "a": [
+   "030°",
+   "210°",
+   "300°",
+   "390°"
+  ],
+  "e": "390 − 360."
+ },
+ {
+  "nr": 596,
+  "id": "S-rn1-8",
+  "s": "062",
+  "t": "NDB und ADF",
+  "q": "Wann ist der Nachteffekt am stärksten?",
+  "a": [
+   "In der Dämmerung",
+   "Mittags",
+   "Im Nebel am Vormittag",
+   "Nie"
+  ],
+  "e": "Raumwelle ändert sich."
+ },
+ {
+  "nr": 597,
+  "id": "S-rn1-9",
+  "s": "062",
+  "t": "VOR, DME und Peiler im Detail",
+  "q": "DME zeigt direkt über der Station in 6000 ft etwa …",
+  "a": [
+   "1 NM",
+   "0 NM",
+   "6 NM",
+   "10 NM"
+  ],
+  "e": "6000 ft ≈ 1 NM."
+ },
+ {
+  "nr": 598,
+  "id": "S-rn1-10",
+  "s": "062",
+  "t": "VOR, DME und Peiler im Detail",
+  "q": "Ein Radial ist …",
+  "a": [
+   "eine missweisende Peilung von der Station weg",
+   "der Kurs zur Station rechtweisend",
+   "eine Entfernung",
+   "ein Höhenmaß"
+  ],
+  "e": "FROM."
+ },
+ {
+  "nr": 599,
+  "id": "S-rn1-11",
+  "s": "062",
+  "t": "GNSS: Funktionsweise und Fehler",
+  "q": "Wie viele Satelliten für 3D-Position und Zeit?",
+  "a": [
+   "4",
+   "2",
+   "3",
+   "12"
+  ],
+  "e": "Vier Unbekannte."
+ },
+ {
+  "nr": 600,
+  "id": "S-rn1-12",
+  "s": "062",
+  "t": "GNSS: Funktionsweise und Fehler",
+  "q": "Welches geodätische Bezugssystem nutzt GPS?",
+  "a": [
+   "WGS 84",
+   "MGI",
+   "ED50",
+   "PZ-90"
+  ],
+  "e": "World Geodetic System."
+ },
+ {
+  "nr": 601,
+  "id": "S-rn1-13",
+  "s": "062",
+  "t": "Ergänzungssysteme ABAS, SBAS, GBAS",
+  "q": "Wofür steht RAIM?",
+  "a": [
+   "Receiver Autonomous Integrity Monitoring",
+   "Radio Aid Information Message",
+   "Radar Assisted Instrument Mode",
+   "Regional Area Integrity Map"
+  ],
+  "e": "Bordüberwachung."
+ },
+ {
+  "nr": 602,
+  "id": "S-rn1-14",
+  "s": "062",
+  "t": "Ergänzungssysteme ABAS, SBAS, GBAS",
+  "q": "Wie überträgt GBAS die Korrekturen?",
+  "a": [
+   "Per VHF vom Boden",
+   "Über geostationäre Satelliten",
+   "Per Mobilfunk",
+   "Gar nicht"
+  ],
+  "e": "Lokal."
+ },
+ {
+  "nr": 603,
+  "id": "S-rn1-15",
+  "s": "062",
+  "t": "Radar und Transponder im Detail",
+  "q": "Welcher Code bei Funkausfall?",
+  "a": [
+   "7600",
+   "7500",
+   "7700",
+   "7000"
+  ],
+  "e": "Radio failure."
+ },
+ {
+  "nr": 604,
+  "id": "S-rn1-16",
+  "s": "062",
+  "t": "Radar und Transponder im Detail",
+  "q": "Auf welcher Frequenz antwortet der Transponder?",
+  "a": [
+   "1090 MHz",
+   "1030 MHz",
+   "121,5 MHz",
+   "108 MHz"
+  ],
+  "e": "Reply."
+ },
+ {
+  "nr": 605,
+  "id": "S-rn1-17",
+  "s": "062",
+  "t": "Impulstechnik",
+  "q": "Wie lange läuft ein Signal 1 NM hin und zurück?",
+  "a": [
+   "etwa 12 µs",
+   "etwa 1 ms",
+   "etwa 1 µs",
+   "etwa 120 µs"
+  ],
+  "e": "Radarmeile."
+ },
+ {
+  "nr": 606,
+  "id": "S-rn1-18",
+  "s": "062",
+  "t": "Impulstechnik",
+  "q": "Höhere Pulswiederholfrequenz bedeutet …",
+  "a": [
+   "kleinere eindeutige Reichweite",
+   "größere Reichweite",
+   "keine Änderung",
+   "höhere Frequenz des Trägers"
+  ],
+  "e": "Weniger Wartezeit."
+ },
+ {
+  "nr": 607,
+  "id": "S-bv1-1",
+  "s": "070",
+  "t": "ICAO Annex 6",
+  "q": "Welcher Teil von Annex 6 gilt für Hubschrauber?",
+  "a": [
+   "Teil III",
+   "Teil I",
+   "Teil II",
+   "Teil IV"
+  ],
+  "e": "Helicopters."
+ },
+ {
+  "nr": 608,
+  "id": "S-bv1-2",
+  "s": "070",
+  "t": "ICAO Annex 6",
+  "q": "Was ist der Gegenstand von Annex 6?",
+  "a": [
+   "Betrieb von Luftfahrzeugen",
+   "Luftfahrtkarten",
+   "Lärm",
+   "Meteorologie"
+  ],
+  "e": "Operation of aircraft."
+ },
+ {
+  "nr": 609,
+  "id": "S-bv1-3",
+  "s": "070",
+  "t": "Gewerblicher Betrieb und AOC",
+  "q": "Was ist für gewerblichen Passagierflug nötig?",
+  "a": [
+   "Ein AOC",
+   "Nur eine PPL",
+   "Ein Segelflugschein",
+   "Keine Genehmigung"
+  ],
+  "e": "Air Operator Certificate."
+ },
+ {
+  "nr": 610,
+  "id": "S-bv1-4",
+  "s": "070",
+  "t": "Gewerblicher Betrieb und AOC",
+  "q": "Wer entscheidet im Flug letztlich über die Sicherheit?",
+  "a": [
+   "Der verantwortliche Pilot",
+   "Der Fluggast",
+   "Der Vertrieb",
+   "Der Flugplatzbetreiber"
+  ],
+  "e": "Commander."
+ },
+ {
+  "nr": 611,
+  "id": "S-bv1-5",
+  "s": "070",
+  "t": "Betriebshandbuch und MEL",
+  "q": "Wo stehen die musterbezogenen Verfahren?",
+  "a": [
+   "OM Teil B",
+   "OM Teil A",
+   "OM Teil C",
+   "OM Teil D"
+  ],
+  "e": "Aircraft operating matters."
+ },
+ {
+  "nr": 612,
+  "id": "S-bv1-6",
+  "s": "070",
+  "t": "Betriebshandbuch und MEL",
+  "q": "Wozu dient die MEL?",
+  "a": [
+   "Regelt Flüge mit ausgefallener Ausrüstung",
+   "Ersetzt das Flughandbuch",
+   "Plant den Kraftstoff",
+   "Führt Flugzeiten"
+  ],
+  "e": "Minimum Equipment List."
+ },
+ {
+  "nr": 613,
+  "id": "S-bv1-7",
+  "s": "070",
+  "t": "Vogelschlag und Gefahrgut",
+  "q": "Was bestimmt vor allem die Wucht beim Vogelschlag?",
+  "a": [
+   "Die Geschwindigkeit zum Quadrat",
+   "Die Höhe über MSL",
+   "Die Uhrzeit",
+   "Das QNH"
+  ],
+  "e": "Kinetische Energie."
+ },
+ {
+  "nr": 614,
+  "id": "S-bv1-8",
+  "s": "070",
+  "t": "Vogelschlag und Gefahrgut",
+  "q": "Gefahrgutklasse 3 ist …",
+  "a": [
+   "entzündbare Flüssigkeiten",
+   "Gase",
+   "radioaktiv",
+   "ätzend"
+  ],
+  "e": "Class 3."
+ },
+ {
+  "nr": 615,
+  "id": "S-bv1-9",
+  "s": "070",
+  "t": "Luftsicherheit",
+  "q": "Was bedeutet Security im Unterschied zu Safety?",
+  "a": [
+   "Schutz vor vorsätzlichen Eingriffen",
+   "Wartung",
+   "Wetterschutz",
+   "Brandschutz allein"
+  ],
+  "e": "Unlawful interference."
+ },
+ {
+  "nr": 616,
+  "id": "S-bv1-10",
+  "s": "070",
+  "t": "Luftsicherheit",
+  "q": "Transpondercode bei Entführung?",
+  "a": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "e": "Hijack."
+ },
+ {
+  "nr": 617,
+  "id": "S-bv1-11",
+  "s": "070",
+  "t": "Notlandung und Notwasserung",
+  "q": "Wann bläst man die Schwimmweste auf?",
+  "a": [
+   "Nach dem Verlassen der Kabine",
+   "Vor dem Aufsetzen",
+   "Beim Einsteigen",
+   "Gar nicht"
+  ],
+  "e": "Sonst festsitzen."
+ },
+ {
+  "nr": 618,
+  "id": "S-bv1-12",
+  "s": "070",
+  "t": "Notlandung und Notwasserung",
+  "q": "Warum kentert ein Hubschrauber leicht?",
+  "a": [
+   "Schwere Triebwerke und Getriebe liegen oben",
+   "Die Kufen sind schwer",
+   "Der Tank ist leer",
+   "Der Rumpf ist rund"
+  ],
+  "e": "Hoher Schwerpunkt."
+ },
+ {
+  "nr": 619,
+  "id": "S-bv1-13",
+  "s": "070",
+  "t": "Vereisung, Schnee und kontaminierte Flächen",
+  "q": "Größte Gefahr beim Schweben über Pulverschnee?",
+  "a": [
+   "Whiteout durch aufgewirbelten Schnee",
+   "Bodenresonanz durch Kälte allein",
+   "Zu hohe Leistung",
+   "Funkausfall"
+  ],
+  "e": "Sichtverlust."
+ },
+ {
+  "nr": 620,
+  "id": "S-bv1-14",
+  "s": "070",
+  "t": "Vereisung, Schnee und kontaminierte Flächen",
+  "q": "Was bedeutet das Clean Aircraft Concept?",
+  "a": [
+   "Kein Start mit Eis oder Schnee an kritischen Teilen",
+   "Waschen nach jedem Flug",
+   "Leere Kabine",
+   "Keine Flüge im Winter"
+  ],
+  "e": "Vor dem Abflug."
  }
 ]

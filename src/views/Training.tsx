@@ -2,6 +2,7 @@ import { en } from '../en'
 import { useState } from 'react'
 import type { Ctx } from '../App'
 import { questions, chapters, subjectName } from '../data'
+import { questionFor } from '../coverage'
 import { answer, learned, unlearned, pick, withOptions, Shuffled } from '../store'
 import { QuestionCard } from './QuestionCard'
 import { Nav, past, usePast } from './history'
@@ -9,9 +10,9 @@ import { useKeys } from './useKeys'
 
 const ROUND = 15
 
-export function Training({ state, update, subject, open }: Ctx) {
-  const make = () => pick(unlearned(questions.filter(q => subject === 'all' || q.s === subject), state), state, ROUND).map(withOptions)
-  const key = `train:${subject}`
+export function Training({ state, update, subject, open, licence }: Ctx) {
+  const make = () => pick(unlearned(questions.filter(q => (subject === 'all' || q.s === subject) && questionFor(q, licence)), state), state, ROUND).map(withOptions)
+  const key = `train:${subject}:${licence}`
   // Früher Beantwortetes liegt vor der neuen Runde, erreichbar mit „Zurück“
   const [old] = useState(() => past<{ q: Shuffled; chosen: string }>(key))
   const [start, setStart] = useState(old.length)

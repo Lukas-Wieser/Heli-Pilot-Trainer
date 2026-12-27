@@ -64,6 +64,9 @@ kbd { font:.8rem ui-monospace,monospace; color:var(--dim); border:1px solid var(
 small, .disclaimer { color:var(--dim); }
 .disclaimer { font-size:.8rem; text-align:center; }
 .disclaimer a { color:inherit; }
+.support { text-align:center; }
+.coffee { display:inline-flex; align-items:center; gap:8px; padding:8px 16px; border-radius:999px; background:#ffdd00; color:#111; font-weight:700; text-decoration:none; }
+.coffee svg { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
 table { width:100%; border-collapse:collapse; } td, th { text-align:left; padding:6px 4px; border-bottom:1px solid var(--line); }
 .subject h2 { margin:24px 0 10px; font-size:1.1rem; }
 .tile img { width:100%; height:110px; object-fit:cover; border-radius:8px; background:#fff; }
@@ -104,6 +107,7 @@ header button.remote.connected { color:var(--good); border-color:var(--good); }
 .fact { font-size: .8rem; opacity: .7; margin: .75rem 0 0 }
 .fact.open { color: var(--warn) }
 .fact a { color: inherit }
+.fact p, .fact ul { margin: .25rem 0 0 }
 .lead { font-size:1.05rem; line-height:1.65; }
 .illu { cursor:zoom-in; }
 .zoom { overflow:hidden; padding:0; }
@@ -132,6 +136,7 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .welcome h2 { font-size:1.2rem; margin:20px 0 8px; }
 .welcome ol, .welcome ul { margin:0; padding-left:22px; }
 .welcome li + li { margin-top:8px; }
+.welcome .tag { font-size:.75rem; margin-left:8px; padding:2px 8px; border:1px solid var(--accent); border-radius:999px; color:var(--accent); vertical-align:middle; }
 .about { margin-bottom:16px; }
 .about .warn { border-left:4px solid var(--accent); padding-left:12px; }
 .about dl { display:grid; grid-template-columns:max-content 1fr; gap:8px 16px; margin:16px 0 0; }
@@ -158,3 +163,25 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 @media (max-width:380px) {
   header .brand { font-size:.9rem; padding-left:4px; padding-right:4px; }
 }
+
+/* Abdeckungsliste */
+.coverage summary { display:flex; justify-content:space-between; gap:12px; cursor:pointer; }
+.coverage .bar { margin-top:10px; }
+.coverage ul { list-style:none; padding:0; margin:10px 0 0; }
+.coverage li { display:flex; gap:10px; padding:8px 0; border-bottom:1px solid var(--line); }
+.coverage li > span { color:var(--accent); }
+.coverage li button { font-size:.8rem; padding:2px 8px; margin:4px 4px 0 0; }
+.coverage h3 { font-size:.9rem; margin:14px 0 0; color:var(--dim); }
+.coverage small { color:var(--dim); }
+.licence { flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:12px; }
+.lizenzen { display:inline-block; font-size:.75rem; color:var(--dim); margin-right:8px; }
+.vergleich { font-size:.85rem; } .vergleich td:not(:first-child), .vergleich th:not(:first-child) { text-align:right; white-space:nowrap; } .vergleich td:first-child { overflow-wrap:anywhere; hyphens:auto; }
+.funkuhren { display:flex; justify-content:center; gap:12px; margin-bottom:12px; }
+.funkuhren svg { flex:0 1 250px; min-width:0; font-family:B612,system-ui,sans-serif; }
+.funkkarte { display:block; width:100%; max-width:520px; margin:0 auto; border-radius:12px; font-family:B612,system-ui,sans-serif; user-select:none; }
+.funkkarte.zieh { cursor:grab; touch-action:none; }
+.funkwerte { text-align:center; font:.85rem ui-monospace,monospace; color:var(--dim); }
+.funkknopf { display:flex; gap:6px; justify-content:center; align-items:center; margin-top:10px; }
+.funkknopf span { min-width:5.5rem; }
+.funkknopf button { min-width:3.2rem; padding-left:6px; padding-right:6px; }
+.funkobs { margin:0 0 14px; } .funkobs .funkknopf { margin-top:0; } .funkobs .slider { grid-template-columns:auto 1fr auto; max-width:520px; }

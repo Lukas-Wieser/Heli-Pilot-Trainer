@@ -4,7 +4,7 @@ import type { Question, Step } from './types'
 
 export interface Progress { box: number; due: number; right: number; wrong: number; at?: number }
 export interface ExamResult { date: number; subject: string; score: number; total: number }
-export interface State { progress: Record<string, Progress>; exams: ExamResult[]; done: Record<string, number>; calc: CalcLog; semi?: Log<SemiKind>; pattern?: Record<string, boolean[]>; qlog?: Log<string>; reset?: number; logAt?: Record<string, number> }
+export interface State { progress: Record<string, Progress>; exams: ExamResult[]; done: Record<string, number>; calc: CalcLog; semi?: Log<SemiKind>; pattern?: Record<string, boolean[]>; qlog?: Log<string>; radionav?: Log<string>; reset?: number; logAt?: Record<string, number> }
 
 const KEY = 'pilot-trainer:v1'
 export const empty = (): State => ({ progress: {}, exams: [], done: {}, calc: {} })

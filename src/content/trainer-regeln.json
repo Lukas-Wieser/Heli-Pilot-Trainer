@@ -155,5 +155,56 @@
    ],
    "tip": "NOTAM sind knapp geschrieben. Im Deutschen ganze, lesbare Sätze bilden."
   }
+ ],
+ "radionav": [
+  {
+   "nr": 172,
+   "title": "VOR und Radiale",
+   "fig": "funknav-vor",
+   "points": [
+    "Das VOR (UKW-Drehfunkfeuer) sendet zwischen 108,00 und 117,95 MHz.",
+    "Ein Radial ist die missweisende Richtung von der Station weg: Auf Radial 240 bist du von der Station aus in Richtung 240°.",
+    "Empfang nur in quasioptischer Sicht (line of sight): Berge und zu geringe Höhe schirmen ab.",
+    "Vor der Nutzung die Station an der Morsekennung (identification) prüfen."
+   ],
+   "tip": "Dein Steuerkurs ändert am Radial nichts, nur dein Standort."
+  },
+  {
+   "nr": 173,
+   "title": "CDI, OBS und TO/FROM",
+   "fig": "funknav-cdi",
+   "points": [
+    "Mit dem OBS (omni bearing selector) wählst du den Kurs. Steht die Nadel in der Mitte, liegst du auf dieser Kurslinie.",
+    "Vollausschlag sind 10° Ablage je Seite, ein Punkt bedeutet 2°.",
+    "TO/FROM zeigt, ob der gewählte Kurs zur Station hin oder von ihr weg führt.",
+    "Direkt über der Station ist die Anzeige unbrauchbar: Verwirrungskegel (cone of confusion)."
+   ],
+   "tip": "Standort bestimmen: OBS drehen, bis die Nadel mittig ist und FROM erscheint. Die Zahl am OBS ist dein Radial."
+  },
+  {
+   "nr": 174,
+   "title": "NDB, ADF und RMI",
+   "fig": "funknav-adf",
+   "points": [
+    "Ein NDB (non-directional beacon) ist ein ungerichtetes Funkfeuer auf Lang- oder Mittelwelle, nach ICAO zwischen 190 und 1750 kHz.",
+    "Die ADF-Nadel zeigt die Seitenpeilung (relative bearing): den Winkel von der Nase im Uhrzeigersinn zur Station.",
+    "QDM = Steuerkurs + Seitenpeilung, über 360° wird 360 abgezogen. QDR = QDM ± 180°.",
+    "Beim RMI dreht die Kompassrose mit: Die Nadelspitze zeigt direkt das QDM.",
+    "Gewitter, Dämmerung und Nacht sowie Berge können die Anzeige verfälschen. Es gibt keine Warnflagge: Kennung mithören."
+   ],
+   "tip": "Homing (Nadel immer auf 0 halten) ergibt bei Seitenwind eine gekrümmte Bahn. Besser mit Vorhaltewinkel einen festen Peilstrahl halten."
+  },
+  {
+   "nr": 175,
+   "title": "Radial anschneiden",
+   "fig": "funknav-anschneiden",
+   "points": [
+    "Zuerst Standort bestimmen: Auf welchem Radial bin ich, auf welches will ich?",
+    "OBS auf den geplanten Flugweg drehen: inbound auf Radial plus 180°, outbound auf das Radial selbst.",
+    "Mit 30 bis 45° auf die Kurslinie zufliegen, zur Seite der Nadel.",
+    "Wandert die Nadel zur Mitte, auf den Kurs eindrehen und den Wind vorhalten."
+   ],
+   "tip": "Zeigt die Nadel nach links, liegt der Kurs links. Das gilt nur, wenn dein Steuerkurs ungefähr zum OBS passt, sonst reagiert die Anzeige verkehrt herum (reverse sensing)."
+  }
  ]
 }

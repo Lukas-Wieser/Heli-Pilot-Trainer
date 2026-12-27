@@ -20,7 +20,7 @@ Die App ist eine installierbare Web-App (`public/manifest.webmanifest`, `public/
 Beim ersten Öffnen zeigt die App Begrüßung und den Hinweis zur Gewährleistung, am Handy zusätzlich die Installationsanleitung (`src/views/Welcome.tsx`, gemerkt unter `pilot-trainer:welcome` im Speicher des Browsers). Erneut aufrufen: Einstellungen → „Willkommensfenster anzeigen“.
 
 ## Versionshinweise
-Nach einem Update zeigt die App einmal das Fenster „Neu in der App“ (`src/views/News.tsx`, gemerkt unter `pilot-trainer:news`). Vor jedem Merge auf `main` in `src/neuigkeiten.ts` oben einen kurzen Eintrag mit der nächsten `id` und der kommenden Versionsnummer ergänzen (derselbe Verlauf steht auf der Seite „Über“); ohne neuen Eintrag erscheint kein Fenster. Wer die App zum ersten Mal öffnet, sieht nur das Willkommensfenster. Erneut aufrufen: Einstellungen → „Neu in der App“.
+Nach einem Update zeigt die App einmal das Fenster „Neu in der App“ mit dem ganzen Verlauf (neue Einträge markiert) (`src/views/News.tsx`, gemerkt unter `pilot-trainer:news`). Vor jedem Merge auf `main` in `src/neuigkeiten.ts` oben einen kurzen Eintrag mit der nächsten `id` und der kommenden Versionsnummer ergänzen (derselbe Verlauf steht auf der Seite „Über“); ohne neuen Eintrag erscheint kein Fenster. Wer die App zum ersten Mal öffnet, sieht nur das Willkommensfenster. Erneut aufrufen: Einstellungen → „Neu in der App“.
 
 ## Version
 Die Versionsnummer steht nur in `package.json` (Anzeige am Seitenende, auch der MCP-Server liest sie von dort). Erhöhen mit `npm version <neu> --no-git-tag-version`.
@@ -47,6 +47,9 @@ Jeder Trainer hat den Knopf „Regeln nachlesen“ (`src/views/Rules.tsx`). Er �
 
 ## Halbkreisflug
 Trainer für die Halbkreisflugregel (VFR, Österreich; `src/calc/semi.ts`, Bild in `src/illustrations-halbkreis.tsx`): Kurs und Höhe zuordnen, Missweisung, Steuerkurs, Gelände, QNH oder Flugfläche, IFR zum Vergleich. Regel nach SERA.5005 (g), SERA Anlage 3 und AIP Austria ENR 1.2/1.7. Das Kapitel „Halbkreisflugregel“ (010) erklärt sie.
+
+## Hörbuch
+Themen zum Anhören (`src/audiobook/script.ts`, `src/views/Audiobook.tsx`): jedes Kapitel wird von einer Stimme fortlaufend erzählt, aus den Erklärtexten seiner Lernkarten mit kurzen Überleitungen, nach je drei Karten eine Zwischenzusammenfassung, am Ende ein Rückblick (Merksatz, sonst erster Stichpunkt je Karte). Gelesen wird mit der unter Einstellungen gewählten Stimme.
 
 ## Sprachbedienung
 Knopf „🎤 Sprache“. Die App liest vor und hört zu. Sie versteht die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.

@@ -1,12 +1,16 @@
 import { en } from '../en'
 import type { Ctx } from '../App'
-import { pathChapters as chapters, questions, subjects } from '../data'
+import { pathChapters, questions, subjects } from '../data'
 import { illustrations } from '../illustrations'
+import { stepFor } from '../coverage'
+import { LicenceSelect } from './LicenceSelect'
 import { cardLearned, learned, weakest } from '../store'
 
 const featured = ['050', '082']
 
-export function Path({ state, open, go }: Ctx) {
+export function Path({ state, open, go, licence, setLicence }: Ctx) {
+  // Nur Kapitel und Schritte, die für die gewählte Lizenz zählen
+  const chapters = pathChapters.map(c => ({ ...c, steps: c.steps.filter(x => stepFor(x, licence)) })).filter(c => c.steps.length)
   const weak = weakest(questions, state).length
   const ordered = [...subjects].sort((a, b) => Number(featured.includes(b.id)) - Number(featured.includes(a.id)))
   const next = chapters.filter(c => !c.short).find(c => !state.done[c.id])
@@ -20,7 +24,8 @@ export function Path({ state, open, go }: Ctx) {
           {weak > 0 && <button onClick={() => go('weak')}>{weak} Schwachstellen üben</button>}
         </div>
       </section>
-      {ordered.map(s => (
+      <LicenceSelect licence={licence} setLicence={setLicence} />
+      {ordered.filter(s => chapters.some(c => c.s === s.id)).map(s => (
         <section key={s.id} className="subject">
           <h2><span className="code">{s.id}</span> {s.name}</h2>
           <div className="grid">

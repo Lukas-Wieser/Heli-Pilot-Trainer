@@ -6,6 +6,7 @@ import { illustrations } from '../illustrations'
 import { Bildnachweis } from '../illustrations-wolken'
 import { answer, cardLearned, learned, shuffle, withOptions } from '../store'
 import { Fact } from '../facts'
+import { licencesOf, stepFor } from '../coverage'
 import type { InfoCard, Step } from '../types'
 import { Peilscheibe } from './Peilscheibe'
 import { Learned } from './Learned'
@@ -14,8 +15,11 @@ import { Rules } from './Rules'
 import { QuestionCard } from './QuestionCard'
 import { useKeys } from './useKeys'
 
-export function ChapterView({ state, update, open, go, showModel, chapter: id }: Ctx) {
-  const chapter = chapters.find(c => c.id === id)!
+export function ChapterView({ state, update, open, go, showModel, chapter: id, licence }: Ctx) {
+  const full = chapters.find(c => c.id === id)!
+  // Nur der Stoff der gewählten Lizenz; hat das Kapitel dafür nichts, alles zeigen
+  const own = full.steps.filter(x => stepFor(x, licence))
+  const chapter = own.length ? { ...full, steps: own } : full
   const trainer = id === CLOUD_QUIZ
   // Gelernte Karten und richtig beantwortete Fragen nicht nochmal; ist nichts offen, alles zur Wiederholung
   const [open_] = useState(() => {
@@ -43,7 +47,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   const forward = () => {
     if (peek) return setPeek(undefined)
     // Mit übersprungenen Fragen gilt das Kapitel noch nicht als geschafft
-    if (i === steps.length - 1 && !skipped) update(s => ({ ...s, done: { ...s.done, [chapter.id]: Date.now() } }))
+    if (i === steps.length - 1 && !skipped && chapter.steps.length === full.steps.length) update(s => ({ ...s, done: { ...s.done, [chapter.id]: Date.now() } }))
     move(i + 1)
   }
   const choose = (o: string) => {
@@ -69,7 +73,7 @@ export function ChapterView({ state, update, open, go, showModel, chapter: id }:
   })
 
   if (!step) {
-    const next = pathChapters[pathChapters.indexOf(chapter) + 1]
+    const next = pathChapters.slice(pathChapters.indexOf(full) + 1).find(c => c.steps.some(x => stepFor(x, licence)))
     return (
       <section className="panel center">
         <h1>{trainer ? 'Quiz' : 'Kapitel'} {skipped ? 'durchgesehen' : 'geschafft'}</h1>
@@ -124,6 +128,7 @@ export function Info({ card, zoom }: { card: InfoCard; zoom: (bild: ReactNode) =
   return (
     <>
       <Nr of={`K-${card.nr}`} />
+      {licencesOf(card.nr).map(l => <span key={l} className="lizenzen">{l}(H)</span>)}
       <h1>{en(card.title)}</h1>
       {card.fig === 'peilung' ? <Peilscheibe /> : card.fig && <div className="figure illu" onClick={() => zoom(illustrations[card.fig!])}>{illustrations[card.fig]}</div>}
       {card.text && <p className="lead">{en(card.text)}</p>}
