@@ -69,6 +69,7 @@ export function Home({ state, go, open }: Ctx) {
       ))}
       <div className="row mid">
         <button onClick={() => go('stats')}>Statistik</button>
+        <button onClick={() => go('coverage')}>Abdeckung</button>
         <button onClick={() => go('settings')}>Einstellungen</button>
       </div>
     </div>
