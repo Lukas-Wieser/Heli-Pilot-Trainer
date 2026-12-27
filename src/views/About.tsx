@@ -1,5 +1,6 @@
 import { version } from '../../package.json'
 import { news } from '../neuigkeiten'
+import { Coffee } from './Coffee'
 
 const repo = 'https://github.com/Lukas-Wieser/Heli-Pilot-Trainer'
 const ext = { target: '_blank', rel: 'noreferrer' }
@@ -17,6 +18,7 @@ export function About() {
           <dt>Entwickler</dt><dd>Lukas Wieser, Liebenfels, Österreich</dd>
           <dt>Kontakt</dt><dd><a href="mailto:wlts.eu@gmail.com">wlts.eu@gmail.com</a></dd>
           <dt>Support</dt><dd><a href={`${repo}/issues`} {...ext}>Fehler melden auf GitHub</a></dd>
+          <dt>Unterstützen</dt><dd><Coffee /></dd>
           <dt>Quellcode</dt><dd><a href={repo} {...ext}>GitHub</a>, Lizenz AGPL-3.0</dd>
           <dt>Bilder</dt><dd>Eigene und KI-generierte Grafiken; Wolkenfotos von Wikimedia Commons und NOAA JetStream (<a href={`${repo}#readme`} {...ext}>Bildnachweis</a>)</dd>
           <dt>Rechtliches</dt><dd><a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></dd>

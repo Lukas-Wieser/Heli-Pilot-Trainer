@@ -35,6 +35,7 @@ import { Coverage } from './views/Coverage'
 import { LicenceSelect } from './views/LicenceSelect'
 import { licences, type Filter } from './coverage'
 import { Settings } from './views/Settings'
+import { Coffee } from './views/Coffee'
 import logo from '../public/logo.svg?inline'
 
 const views = { home: 'Start', learn: 'Lernpfad', audiobook: 'Hörbuch', models: '3D-Modelle', airspace: 'Lufträume 3D', train: 'Wiederholen', weak: 'Schwächen', exam: 'Prüfung', cards: 'Fragenkarten', translate: 'Übersetzen', qcodes: 'Q-Gruppen', calc: 'Rechnen', pattern: 'Platzrunde', semi: 'Halbkreisflug', radionav: 'VOR / NDB', clouds: 'Wolkenquiz', stats: 'Statistik', coverage: 'Abdeckung', settings: 'Einstellungen', about: 'Über' } as const
@@ -144,6 +145,7 @@ export default function App() {
         {view === 'settings' && <Settings {...ctx} />}
         {view === 'about' && <About />}
         <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a> · <a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></p>
+        <p className="support"><Coffee /></p>
       </main>
       {welcome && <Welcome close={() => setWelcome(false)} sync={sync} />}
       {newsSeen !== null && <News seen={newsSeen} close={() => setNewsSeen(null)} />}
