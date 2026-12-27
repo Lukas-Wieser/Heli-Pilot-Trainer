@@ -2750,5 +2750,537 @@
    "Nichts ändern, egal wie stark"
   ],
   "e": "Hektik verstärkt das Pendeln."
+ },
+ {
+  "nr": 283,
+  "id": "S-w1-1",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Aus welcher Wolke fällt Hagel?",
+  "a": [
+   "Cumulonimbus",
+   "Stratus",
+   "Cirrostratus",
+   "Altostratus"
+  ],
+  "e": "Nur im Cb sind die Aufwinde stark genug."
+ },
+ {
+  "nr": 284,
+  "id": "S-w1-2",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Was ist Virga?",
+  "a": [
+   "Niederschlag, der vor dem Boden verdunstet",
+   "Gefrierender Regen",
+   "Eine Art Hagel",
+   "Nebel am Hang"
+  ],
+  "e": "Sichtbar als Fallstreifen."
+ },
+ {
+  "nr": 285,
+  "id": "S-w1-3",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Was ist ein Trog?",
+  "a": [
+   "Ein länglicher Ausläufer tiefen Drucks",
+   "Ein länglicher Ausläufer hohen Drucks",
+   "Die Mitte eines Hochs",
+   "Eine Inversion"
+  ],
+  "e": "Trough."
+ },
+ {
+  "nr": 286,
+  "id": "S-w1-4",
+  "s": "050",
+  "t": "Niederschlag und Drucksysteme",
+  "q": "Wie weht der Wind auf der Nordhalbkugel um ein Tief?",
+  "a": [
+   "Gegen den Uhrzeigersinn",
+   "Im Uhrzeigersinn",
+   "Radial nach außen",
+   "Gar nicht"
+  ],
+  "e": "Corioliskraft."
+ },
+ {
+  "nr": 287,
+  "id": "S-v1-1",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Wie lang sind 4 cm auf einer Karte 1:500 000?",
+  "a": [
+   "20 km",
+   "2 km",
+   "200 km",
+   "8 km"
+  ],
+  "e": "1 cm = 5 km."
+ },
+ {
+  "nr": 288,
+  "id": "S-v1-2",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Welche Linie ist auf der Mercatorkarte eine Gerade?",
+  "a": [
+   "Die Kursgleiche (rhumb line)",
+   "Der Großkreis",
+   "Jede Funkpeilung",
+   "Die Flugroute mit Wind"
+  ],
+  "e": "Alle Meridiane sind parallel."
+ },
+ {
+  "nr": 289,
+  "id": "S-v1-3",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Es ist 14:00 Sommerzeit in Österreich. Wie viel UTC?",
+  "a": [
+   "12:00",
+   "13:00",
+   "15:00",
+   "16:00"
+  ],
+  "e": "MESZ = UTC + 2."
+ },
+ {
+  "nr": 290,
+  "id": "S-v1-4",
+  "s": "061",
+  "t": "Karten, Koordinaten und Zeit",
+  "q": "Wie viel Zeit entspricht 30° Längenunterschied?",
+  "a": [
+   "2 Stunden",
+   "1 Stunde",
+   "30 Minuten",
+   "4 Stunden"
+  ],
+  "e": "15° je Stunde."
+ },
+ {
+  "nr": 291,
+  "id": "S-f1-1",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Station auf 100 ft, du auf 900 ft. VHF-Reichweite etwa?",
+  "a": [
+   "49 NM",
+   "12 NM",
+   "100 NM",
+   "1230 NM"
+  ],
+  "e": "1,23 × (10 + 30) = 49 NM."
+ },
+ {
+  "nr": 292,
+  "id": "S-f1-2",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Welche Ausbreitung nutzt VHF vor allem?",
+  "a": [
+   "Quasioptisch, entlang der Sichtlinie",
+   "Raumwelle über die Ionosphäre",
+   "Bodenwelle",
+   "Leitung im Erdreich"
+  ],
+  "e": "Line of sight."
+ },
+ {
+  "nr": 293,
+  "id": "S-f1-3",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Was überträgt Mode C zusätzlich zum Code?",
+  "a": [
+   "Die Druckhöhe",
+   "Die Geschwindigkeit über Grund",
+   "Das Rufzeichen als Sprache",
+   "Den Kraftstoffvorrat"
+  ],
+  "e": "Bezug 1013,25 hPa."
+ },
+ {
+  "nr": 294,
+  "id": "S-f1-4",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Auf welcher Frequenz antwortet der Transponder?",
+  "a": [
+   "1090 MHz",
+   "1030 MHz",
+   "121,5 MHz",
+   "108 MHz"
+  ],
+  "e": "Abfrage 1030, Antwort 1090."
+ },
+ {
+  "nr": 295,
+  "id": "S-f1-5",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Du bist östlich einer VOR auf Radial 090. Welcher Kurs führt zur Station?",
+  "a": [
+   "270°",
+   "090°",
+   "180°",
+   "000°"
+  ],
+  "e": "Gegenrichtung des Radials."
+ },
+ {
+  "nr": 296,
+  "id": "S-f1-6",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Was zeigt das DME 6000 ft genau über der Station?",
+  "a": [
+   "Etwa 1 NM",
+   "0 NM",
+   "6 NM",
+   "Nichts"
+  ],
+  "e": "Schrägentfernung = Höhe, 6000 ft ≈ 1 NM."
+ },
+ {
+  "nr": 297,
+  "id": "S-f1-7",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Wie viele Satelliten braucht man für eine 3D-Position?",
+  "a": [
+   "4",
+   "2",
+   "3",
+   "6"
+  ],
+  "e": "Drei Koordinaten und die Uhrzeit."
+ },
+ {
+  "nr": 298,
+  "id": "S-f1-8",
+  "s": "062",
+  "t": "Wellen, Radar und Funknavigation",
+  "q": "Was ist Spoofing?",
+  "a": [
+   "Vortäuschen falscher Satellitensignale",
+   "Abschattung durch Berge",
+   "Eine veraltete Datenbank",
+   "Ausfall der Bordbatterie"
+  ],
+  "e": "Das Gerät zeigt eine falsche Position."
+ },
+ {
+  "nr": 299,
+  "id": "S-c1-1",
+  "s": "090",
+  "t": "Funkausfall",
+  "q": "Welcher Transpondercode bei Funkausfall?",
+  "a": [
+   "7600",
+   "7500",
+   "7700",
+   "7000"
+  ],
+  "e": "7600."
+ },
+ {
+  "nr": 300,
+  "id": "S-c1-2",
+  "s": "090",
+  "t": "Funkausfall",
+  "q": "Was tust du im VFR-Flug nach bestätigtem Funkausfall?",
+  "a": [
+   "In VMC bleiben und am nächsten geeigneten Platz landen",
+   "In die Wolken steigen",
+   "Den Transponder ausschalten",
+   "Stundenlang über dem Zielplatz kreisen"
+  ],
+  "e": "Und die Ankunft melden."
+ },
+ {
+  "nr": 301,
+  "id": "S-p1-1",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Wie lange hält das Arbeitsgedächtnis ohne Wiederholen etwa?",
+  "a": [
+   "Rund 20 Sekunden",
+   "Rund 20 Minuten",
+   "Einen Tag",
+   "Eine Stunde"
+  ],
+  "e": "Darum mitschreiben."
+ },
+ {
+  "nr": 302,
+  "id": "S-p1-2",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Wo sind eingeübte Handgriffe gespeichert?",
+  "a": [
+   "Im Langzeitgedächtnis (motorisch)",
+   "Im sensorischen Speicher",
+   "Im Arbeitsgedächtnis",
+   "Im Innenohr"
+  ],
+  "e": "Motor memory."
+ },
+ {
+  "nr": 303,
+  "id": "S-p1-3",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Gewerblicher Betrieb: Wie lange vor dem Dienst darf mindestens kein Alkohol getrunken werden?",
+  "a": [
+   "8 Stunden",
+   "2 Stunden",
+   "4 Stunden",
+   "30 Minuten"
+  ],
+  "e": "Plus Promillegrenze."
+ },
+ {
+  "nr": 304,
+  "id": "S-p1-4",
+  "s": "040",
+  "t": "Gedächtnis und Fitness",
+  "q": "Was gilt für rezeptfreie Medikamente?",
+  "a": [
+   "Vorher fliegerärztlich klären",
+   "Immer unbedenklich",
+   "Nur nachts verboten",
+   "Nur für Berufspiloten relevant"
+  ],
+  "e": "Viele machen müde."
+ },
+ {
+  "nr": 305,
+  "id": "S-s1-1",
+  "s": "021",
+  "t": "Vibrationen",
+  "q": "Eine hochfrequente Vibration kommt am ehesten von …",
+  "a": [
+   "Heckrotor, Antrieb oder Triebwerk",
+   "dem langsam drehenden Hauptrotor",
+   "der Taumelscheibe im Stillstand",
+   "dem Funkgerät"
+  ],
+  "e": "Schnell drehende Teile."
+ },
+ {
+  "nr": 306,
+  "id": "S-s1-2",
+  "s": "021",
+  "t": "Vibrationen",
+  "q": "Was tust du bei plötzlich neuer starker Vibration?",
+  "a": [
+   "Bald sicher landen und prüfen lassen",
+   "Ignorieren",
+   "Schneller fliegen",
+   "Rotordrehzahl über die Grenze erhöhen"
+  ],
+  "e": "Möglicher Schaden."
+ },
+ {
+  "nr": 307,
+  "id": "S-i1-1",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Die Zeiger N2 und NR trennen sich, N2 fällt. Was bedeutet das?",
+  "a": [
+   "Das Triebwerk treibt den Rotor nicht mehr",
+   "Normaler Reiseflug",
+   "Der Heckrotor ist blockiert",
+   "Der Tank ist voll"
+  ],
+  "e": "Freilauf hat getrennt."
+ },
+ {
+  "nr": 308,
+  "id": "S-i1-2",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Was misst das Torquemeter?",
+  "a": [
+   "Das an das Getriebe übertragene Drehmoment",
+   "Die Turbinentemperatur",
+   "Die Fluggeschwindigkeit",
+   "Den Öldruck"
+  ],
+  "e": "Leistungsmaß."
+ },
+ {
+  "nr": 309,
+  "id": "S-i1-3",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Was verlangt eine rote Warnung?",
+  "a": [
+   "Sofortiges Handeln",
+   "Eintrag nach dem Flug",
+   "Nichts",
+   "Nur Beobachten bis zum Ziel"
+  ],
+  "e": "Gelb ist die Stufe darunter."
+ },
+ {
+  "nr": 310,
+  "id": "S-i1-4",
+  "s": "022",
+  "t": "Triebwerksanzeigen und Warnungen",
+  "q": "Wozu dient der Lampentest vor dem Flug?",
+  "a": [
+   "Um defekte Warnlampen zu erkennen",
+   "Um die Batterie zu laden",
+   "Um den Funk zu prüfen",
+   "Um den Höhenmesser zu stellen"
+  ],
+  "e": "Eine dunkle Lampe warnt nicht."
+ },
+ {
+  "nr": 311,
+  "id": "S-l1-1",
+  "s": "034",
+  "t": "Leistungsdiagramme",
+  "q": "Welche zwei Größen brauchst du mindestens für das Schwebeflugdiagramm?",
+  "a": [
+   "Druckhöhe und Außentemperatur",
+   "QFF und Taupunkt",
+   "Fahrt und Kurs",
+   "Uhrzeit und Sicht"
+  ],
+  "e": "Daraus folgt die Höchstmasse."
+ },
+ {
+  "nr": 312,
+  "id": "S-l1-2",
+  "s": "034",
+  "t": "Leistungsdiagramme",
+  "q": "Welche Höchstmasse ist üblicherweise kleiner?",
+  "a": [
+   "OGE",
+   "IGE",
+   "Beide immer gleich",
+   "Keine Aussage möglich"
+  ],
+  "e": "Außerhalb des Bodeneffekts braucht man mehr Leistung."
+ },
+ {
+  "nr": 313,
+  "id": "S-n3-1",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Welcher Teil gilt typischerweise für den Privatflug mit leichtem Hubschrauber?",
+  "a": [
+   "Part-NCO",
+   "Part-CAT",
+   "Part-145",
+   "Part-66"
+  ],
+  "e": "Non-commercial other than complex."
+ },
+ {
+  "nr": 314,
+  "id": "S-n3-2",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Welcher ICAO-Annex behandelt den Flugbetrieb?",
+  "a": [
+   "Annex 6",
+   "Annex 2",
+   "Annex 12",
+   "Annex 14"
+  ],
+  "e": "Operation of Aircraft."
+ },
+ {
+  "nr": 315,
+  "id": "S-n3-3",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Was mindert den Lärm am Boden am wirksamsten?",
+  "a": [
+   "Mehr Höhe und Abstand",
+   "Tief und schnell fliegen",
+   "Steile Kurven über Orten",
+   "Langes Schweben über Wohngebiet"
+  ],
+  "e": "Abstand dämpft."
+ },
+ {
+  "nr": 316,
+  "id": "S-n3-4",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Wann entsteht Blattschlagen besonders leicht?",
+  "a": [
+   "Im Sinkflug, wenn Blätter durch eigene Wirbel laufen",
+   "Beim Abstellen",
+   "Nur im Steigflug",
+   "Bei stehendem Rotor"
+  ],
+  "e": "Blade-vortex interaction."
+ },
+ {
+  "nr": 317,
+  "id": "S-n3-5",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Reihenfolge beim Durchflug eines Microbursts?",
+  "a": [
+   "Gegenwind, Abwind, Rückenwind",
+   "Rückenwind, Aufwind, Gegenwind",
+   "Nur Aufwind",
+   "Seitenwind, Windstille, Aufwind"
+  ],
+  "e": "Erst Gewinn, dann doppelter Verlust."
+ },
+ {
+  "nr": 318,
+  "id": "S-n3-6",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Wie lange dauert ein Microburst typischerweise?",
+  "a": [
+   "5 bis 15 Minuten",
+   "1 bis 2 Stunden",
+   "Einen ganzen Tag",
+   "Unter 10 Sekunden"
+  ],
+  "e": "Kurz, aber heftig."
+ },
+ {
+  "nr": 319,
+  "id": "S-n3-7",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Was suchst du vor allem bei der niedrigen Erkundung?",
+  "a": [
+   "Oberfläche, Neigung, Leitungen und lose Gegenstände",
+   "Die nächste VOR-Frequenz",
+   "Den Sonnenstand allein",
+   "Das QFF"
+  ],
+  "e": "Details, die von oben nicht sichtbar sind."
+ },
+ {
+  "nr": 320,
+  "id": "S-n3-8",
+  "s": "070",
+  "t": "Betrieb, Lärm und Außenlandung",
+  "q": "Wie fliegst du den Endanflug nach Möglichkeit?",
+  "a": [
+   "Gegen den Wind mit Fluchtweg",
+   "Mit Rückenwind",
+   "Senkrecht aus großer Höhe",
+   "Immer quer zur Sonne"
+  ],
+  "e": "Weniger Leistungsbedarf, mehr Reserve."
  }
 ]
