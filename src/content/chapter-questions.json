@@ -7034,5 +7034,453 @@
    "Sie entfällt"
   ],
   "e": "Abriss am rücklaufenden Blatt."
+ },
+ {
+  "nr": 589,
+  "id": "S-rn1-1",
+  "s": "062",
+  "t": "Wellen, Frequenz, Modulation",
+  "q": "Welche Wellenlänge hat 120 MHz?",
+  "a": [
+   "2,5 m",
+   "25 m",
+   "0,25 m",
+   "120 m"
+  ],
+  "e": "300/120."
+ },
+ {
+  "nr": 590,
+  "id": "S-rn1-2",
+  "s": "062",
+  "t": "Wellen, Frequenz, Modulation",
+  "q": "In welchem Band liegt der Flugsprechfunk?",
+  "a": [
+   "VHF",
+   "LF",
+   "MF",
+   "SHF"
+  ],
+  "e": "118 bis 137 MHz."
+ },
+ {
+  "nr": 591,
+  "id": "S-rn1-3",
+  "s": "062",
+  "t": "Antennen",
+  "q": "Wie lang ist eine λ/4-Antenne bei 120 MHz etwa?",
+  "a": [
+   "62,5 cm",
+   "2,5 m",
+   "1,25 m",
+   "12 cm"
+  ],
+  "e": "2,5 m / 4."
+ },
+ {
+  "nr": 592,
+  "id": "S-rn1-4",
+  "s": "062",
+  "t": "Antennen",
+  "q": "Wo strahlt ein senkrechter Dipol nicht?",
+  "a": [
+   "In Richtung seiner Achse",
+   "Waagrecht",
+   "Nach Norden",
+   "Nach vorn"
+  ],
+  "e": "Null in Achsrichtung."
+ },
+ {
+  "nr": 593,
+  "id": "S-rn1-5",
+  "s": "062",
+  "t": "Ausbreitung und Reichweite",
+  "q": "VHF-Reichweite hängt vor allem ab von …",
+  "a": [
+   "den Höhen von Sender und Empfänger",
+   "der Tageszeit allein",
+   "der Ionosphäre",
+   "dem QNH"
+  ],
+  "e": "Sichtlinie."
+ },
+ {
+  "nr": 594,
+  "id": "S-rn1-6",
+  "s": "062",
+  "t": "Ausbreitung und Reichweite",
+  "q": "Reichweite bei 100 ft Bodenantenne und 2500 ft Flughöhe?",
+  "a": [
+   "etwa 74 NM",
+   "etwa 7 NM",
+   "etwa 740 NM",
+   "etwa 30 NM"
+  ],
+  "e": "1,23 × (10 + 50)."
+ },
+ {
+  "nr": 595,
+  "id": "S-rn1-7",
+  "s": "062",
+  "t": "NDB und ADF",
+  "q": "MH 300°, RB 090°. QDM?",
+  "a": [
+   "030°",
+   "210°",
+   "300°",
+   "390°"
+  ],
+  "e": "390 − 360."
+ },
+ {
+  "nr": 596,
+  "id": "S-rn1-8",
+  "s": "062",
+  "t": "NDB und ADF",
+  "q": "Wann ist der Nachteffekt am stärksten?",
+  "a": [
+   "In der Dämmerung",
+   "Mittags",
+   "Im Nebel am Vormittag",
+   "Nie"
+  ],
+  "e": "Raumwelle ändert sich."
+ },
+ {
+  "nr": 597,
+  "id": "S-rn1-9",
+  "s": "062",
+  "t": "VOR, DME und Peiler im Detail",
+  "q": "DME zeigt direkt über der Station in 6000 ft etwa …",
+  "a": [
+   "1 NM",
+   "0 NM",
+   "6 NM",
+   "10 NM"
+  ],
+  "e": "6000 ft ≈ 1 NM."
+ },
+ {
+  "nr": 598,
+  "id": "S-rn1-10",
+  "s": "062",
+  "t": "VOR, DME und Peiler im Detail",
+  "q": "Ein Radial ist …",
+  "a": [
+   "eine missweisende Peilung von der Station weg",
+   "der Kurs zur Station rechtweisend",
+   "eine Entfernung",
+   "ein Höhenmaß"
+  ],
+  "e": "FROM."
+ },
+ {
+  "nr": 599,
+  "id": "S-rn1-11",
+  "s": "062",
+  "t": "GNSS: Funktionsweise und Fehler",
+  "q": "Wie viele Satelliten für 3D-Position und Zeit?",
+  "a": [
+   "4",
+   "2",
+   "3",
+   "12"
+  ],
+  "e": "Vier Unbekannte."
+ },
+ {
+  "nr": 600,
+  "id": "S-rn1-12",
+  "s": "062",
+  "t": "GNSS: Funktionsweise und Fehler",
+  "q": "Welches geodätische Bezugssystem nutzt GPS?",
+  "a": [
+   "WGS 84",
+   "MGI",
+   "ED50",
+   "PZ-90"
+  ],
+  "e": "World Geodetic System."
+ },
+ {
+  "nr": 601,
+  "id": "S-rn1-13",
+  "s": "062",
+  "t": "Ergänzungssysteme ABAS, SBAS, GBAS",
+  "q": "Wofür steht RAIM?",
+  "a": [
+   "Receiver Autonomous Integrity Monitoring",
+   "Radio Aid Information Message",
+   "Radar Assisted Instrument Mode",
+   "Regional Area Integrity Map"
+  ],
+  "e": "Bordüberwachung."
+ },
+ {
+  "nr": 602,
+  "id": "S-rn1-14",
+  "s": "062",
+  "t": "Ergänzungssysteme ABAS, SBAS, GBAS",
+  "q": "Wie überträgt GBAS die Korrekturen?",
+  "a": [
+   "Per VHF vom Boden",
+   "Über geostationäre Satelliten",
+   "Per Mobilfunk",
+   "Gar nicht"
+  ],
+  "e": "Lokal."
+ },
+ {
+  "nr": 603,
+  "id": "S-rn1-15",
+  "s": "062",
+  "t": "Radar und Transponder im Detail",
+  "q": "Welcher Code bei Funkausfall?",
+  "a": [
+   "7600",
+   "7500",
+   "7700",
+   "7000"
+  ],
+  "e": "Radio failure."
+ },
+ {
+  "nr": 604,
+  "id": "S-rn1-16",
+  "s": "062",
+  "t": "Radar und Transponder im Detail",
+  "q": "Auf welcher Frequenz antwortet der Transponder?",
+  "a": [
+   "1090 MHz",
+   "1030 MHz",
+   "121,5 MHz",
+   "108 MHz"
+  ],
+  "e": "Reply."
+ },
+ {
+  "nr": 605,
+  "id": "S-rn1-17",
+  "s": "062",
+  "t": "Impulstechnik",
+  "q": "Wie lange läuft ein Signal 1 NM hin und zurück?",
+  "a": [
+   "etwa 12 µs",
+   "etwa 1 ms",
+   "etwa 1 µs",
+   "etwa 120 µs"
+  ],
+  "e": "Radarmeile."
+ },
+ {
+  "nr": 606,
+  "id": "S-rn1-18",
+  "s": "062",
+  "t": "Impulstechnik",
+  "q": "Höhere Pulswiederholfrequenz bedeutet …",
+  "a": [
+   "kleinere eindeutige Reichweite",
+   "größere Reichweite",
+   "keine Änderung",
+   "höhere Frequenz des Trägers"
+  ],
+  "e": "Weniger Wartezeit."
+ },
+ {
+  "nr": 607,
+  "id": "S-bv1-1",
+  "s": "070",
+  "t": "ICAO Annex 6",
+  "q": "Welcher Teil von Annex 6 gilt für Hubschrauber?",
+  "a": [
+   "Teil III",
+   "Teil I",
+   "Teil II",
+   "Teil IV"
+  ],
+  "e": "Helicopters."
+ },
+ {
+  "nr": 608,
+  "id": "S-bv1-2",
+  "s": "070",
+  "t": "ICAO Annex 6",
+  "q": "Was ist der Gegenstand von Annex 6?",
+  "a": [
+   "Betrieb von Luftfahrzeugen",
+   "Luftfahrtkarten",
+   "Lärm",
+   "Meteorologie"
+  ],
+  "e": "Operation of aircraft."
+ },
+ {
+  "nr": 609,
+  "id": "S-bv1-3",
+  "s": "070",
+  "t": "Gewerblicher Betrieb und AOC",
+  "q": "Was ist für gewerblichen Passagierflug nötig?",
+  "a": [
+   "Ein AOC",
+   "Nur eine PPL",
+   "Ein Segelflugschein",
+   "Keine Genehmigung"
+  ],
+  "e": "Air Operator Certificate."
+ },
+ {
+  "nr": 610,
+  "id": "S-bv1-4",
+  "s": "070",
+  "t": "Gewerblicher Betrieb und AOC",
+  "q": "Wer entscheidet im Flug letztlich über die Sicherheit?",
+  "a": [
+   "Der verantwortliche Pilot",
+   "Der Fluggast",
+   "Der Vertrieb",
+   "Der Flugplatzbetreiber"
+  ],
+  "e": "Commander."
+ },
+ {
+  "nr": 611,
+  "id": "S-bv1-5",
+  "s": "070",
+  "t": "Betriebshandbuch und MEL",
+  "q": "Wo stehen die musterbezogenen Verfahren?",
+  "a": [
+   "OM Teil B",
+   "OM Teil A",
+   "OM Teil C",
+   "OM Teil D"
+  ],
+  "e": "Aircraft operating matters."
+ },
+ {
+  "nr": 612,
+  "id": "S-bv1-6",
+  "s": "070",
+  "t": "Betriebshandbuch und MEL",
+  "q": "Wozu dient die MEL?",
+  "a": [
+   "Regelt Flüge mit ausgefallener Ausrüstung",
+   "Ersetzt das Flughandbuch",
+   "Plant den Kraftstoff",
+   "Führt Flugzeiten"
+  ],
+  "e": "Minimum Equipment List."
+ },
+ {
+  "nr": 613,
+  "id": "S-bv1-7",
+  "s": "070",
+  "t": "Vogelschlag und Gefahrgut",
+  "q": "Was bestimmt vor allem die Wucht beim Vogelschlag?",
+  "a": [
+   "Die Geschwindigkeit zum Quadrat",
+   "Die Höhe über MSL",
+   "Die Uhrzeit",
+   "Das QNH"
+  ],
+  "e": "Kinetische Energie."
+ },
+ {
+  "nr": 614,
+  "id": "S-bv1-8",
+  "s": "070",
+  "t": "Vogelschlag und Gefahrgut",
+  "q": "Gefahrgutklasse 3 ist …",
+  "a": [
+   "entzündbare Flüssigkeiten",
+   "Gase",
+   "radioaktiv",
+   "ätzend"
+  ],
+  "e": "Class 3."
+ },
+ {
+  "nr": 615,
+  "id": "S-bv1-9",
+  "s": "070",
+  "t": "Luftsicherheit",
+  "q": "Was bedeutet Security im Unterschied zu Safety?",
+  "a": [
+   "Schutz vor vorsätzlichen Eingriffen",
+   "Wartung",
+   "Wetterschutz",
+   "Brandschutz allein"
+  ],
+  "e": "Unlawful interference."
+ },
+ {
+  "nr": 616,
+  "id": "S-bv1-10",
+  "s": "070",
+  "t": "Luftsicherheit",
+  "q": "Transpondercode bei Entführung?",
+  "a": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "e": "Hijack."
+ },
+ {
+  "nr": 617,
+  "id": "S-bv1-11",
+  "s": "070",
+  "t": "Notlandung und Notwasserung",
+  "q": "Wann bläst man die Schwimmweste auf?",
+  "a": [
+   "Nach dem Verlassen der Kabine",
+   "Vor dem Aufsetzen",
+   "Beim Einsteigen",
+   "Gar nicht"
+  ],
+  "e": "Sonst festsitzen."
+ },
+ {
+  "nr": 618,
+  "id": "S-bv1-12",
+  "s": "070",
+  "t": "Notlandung und Notwasserung",
+  "q": "Warum kentert ein Hubschrauber leicht?",
+  "a": [
+   "Schwere Triebwerke und Getriebe liegen oben",
+   "Die Kufen sind schwer",
+   "Der Tank ist leer",
+   "Der Rumpf ist rund"
+  ],
+  "e": "Hoher Schwerpunkt."
+ },
+ {
+  "nr": 619,
+  "id": "S-bv1-13",
+  "s": "070",
+  "t": "Vereisung, Schnee und kontaminierte Flächen",
+  "q": "Größte Gefahr beim Schweben über Pulverschnee?",
+  "a": [
+   "Whiteout durch aufgewirbelten Schnee",
+   "Bodenresonanz durch Kälte allein",
+   "Zu hohe Leistung",
+   "Funkausfall"
+  ],
+  "e": "Sichtverlust."
+ },
+ {
+  "nr": 620,
+  "id": "S-bv1-14",
+  "s": "070",
+  "t": "Vereisung, Schnee und kontaminierte Flächen",
+  "q": "Was bedeutet das Clean Aircraft Concept?",
+  "a": [
+   "Kein Start mit Eis oder Schnee an kritischen Teilen",
+   "Waschen nach jedem Flug",
+   "Leere Kabine",
+   "Keine Flüge im Winter"
+  ],
+  "e": "Vor dem Abflug."
  }
 ]

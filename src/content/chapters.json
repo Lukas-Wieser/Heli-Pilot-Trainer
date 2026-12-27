@@ -6371,6 +6371,163 @@
   ]
  },
  {
+  "id": "bv1",
+  "s": "070",
+  "title": "Regelwerk und Betrieb",
+  "intro": "Zulassung, Handbuch und Gefahren.",
+  "steps": [
+   {
+    "card": {
+     "nr": 310,
+     "title": "ICAO Annex 6",
+     "fig": "fb_annex",
+     "points": [
+      "Annex 6 regelt den Betrieb von Luftfahrzeugen.",
+      "Teil III betrifft Hubschrauber.",
+      "Inhalte: Flugvorbereitung, Betriebsstoffreserven, Ausrüstung, Besatzung, Handbücher.",
+      "Standards sind verbindlich anzustreben, Abweichungen melden die Staaten."
+     ],
+     "text": "Die EU setzt das in der Air-Ops-Verordnung um."
+    }
+   },
+   {
+    "quiz": "S-bv1-1"
+   },
+   {
+    "quiz": "S-bv1-2"
+   },
+   {
+    "card": {
+     "nr": 311,
+     "title": "Gewerblicher Betrieb und AOC",
+     "fig": "fb_aoc",
+     "points": [
+      "Gewerblicher Luftverkehr braucht ein Air Operator Certificate (AOC).",
+      "Betreiber braucht Betriebshandbuch, Sicherheitsmanagement und verantwortliche Personen.",
+      "Operational Control: Betreiber entscheidet über Beginn, Fortsetzung, Abbruch.",
+      "Kommandant hat im Flug die letzte Entscheidung.",
+      "Flug- und Dienstzeitbegrenzungen, Masse und Schwerpunkt, Flugunterlagen an Bord."
+     ],
+     "text": "Die Verantwortung teilt sich klar auf."
+    }
+   },
+   {
+    "quiz": "S-bv1-3"
+   },
+   {
+    "quiz": "S-bv1-4"
+   },
+   {
+    "card": {
+     "nr": 312,
+     "title": "Betriebshandbuch und MEL",
+     "fig": "fb_om",
+     "points": [
+      "OM A: Allgemeines; B: Luftfahrzeug; C: Strecken und Plätze; D: Schulung.",
+      "MEL: Liste der Ausrüstung, die unter Bedingungen ausgefallen sein darf.",
+      "MEL beruht auf der MMEL und darf nicht weniger streng sein.",
+      "Checklisten und Verfahren sind Teil des Handbuchs.",
+      "Flug- und Wartungsaufzeichnungen (Tech Log)."
+     ],
+     "text": "Was nicht in der MEL steht, muss im Allgemeinen funktionieren."
+    }
+   },
+   {
+    "quiz": "S-bv1-5"
+   },
+   {
+    "quiz": "S-bv1-6"
+   },
+   {
+    "card": {
+     "nr": 313,
+     "title": "Vogelschlag und Gefahrgut",
+     "fig": "fb_vogel",
+     "points": [
+      "Vögel häufen sich an Gewässern, Deponien und zur Zugzeit.",
+      "Vögel weichen oft nach unten aus: eher hochziehen.",
+      "Geringere Fahrt mindert die Aufprallenergie; Visier und Brille nutzen.",
+      "Gefahrgut nur nach ICAO-Regeln, mit Kennzeichnung und Information des Kommandanten.",
+      "Ausnahmen u. a. für medizinische Güter und persönliche Gegenstände.",
+      "Lithiumbatterien: Brandrisiko."
+     ],
+     "text": "Ersatzbatterien gehören ins Handgepäck, nicht in den Frachtraum."
+    }
+   },
+   {
+    "quiz": "S-bv1-7"
+   },
+   {
+    "quiz": "S-bv1-8"
+   },
+   {
+    "card": {
+     "nr": 314,
+     "title": "Luftsicherheit",
+     "fig": "fb_sec",
+     "points": [
+      "Security: Schutz vor unrechtmäßigen Eingriffen.",
+      "Luftfahrzeug und Ladung vor Zugriff sichern.",
+      "Kontrolle auf verdächtige Gegenstände.",
+      "Bombendrohung: Verfahren des Betreibers, Landung, Räumung.",
+      "Vorfälle melden."
+     ],
+     "text": "Safety schützt vor Unfällen, Security vor Absicht."
+    }
+   },
+   {
+    "quiz": "S-bv1-9"
+   },
+   {
+    "quiz": "S-bv1-10"
+   },
+   {
+    "card": {
+     "nr": 315,
+     "title": "Notlandung und Notwasserung",
+     "fig": "fb_ditch",
+     "points": [
+      "Fläche wählen, gegen den Wind, Fahrt abbauen.",
+      "Notruf und Code 7700, Passagiere vorbereiten.",
+      "Überwasser: Schwimmer, Westen, Rettungsinsel.",
+      "Weste erst außerhalb aufblasen.",
+      "Warten, bis der Rotor steht; Bezugspunkt festhalten und dann aussteigen.",
+      "ELT aktivieren."
+     ],
+     "text": "Hubschrauber kippen im Wasser oft, weil der Schwerpunkt oben liegt."
+    }
+   },
+   {
+    "quiz": "S-bv1-11"
+   },
+   {
+    "quiz": "S-bv1-12"
+   },
+   {
+    "card": {
+     "nr": 316,
+     "title": "Vereisung, Schnee und kontaminierte Flächen",
+     "fig": "fb_winter",
+     "points": [
+      "Vor dem Start Eis, Reif und Schnee entfernen.",
+      "Nicht in Vereisung fliegen, wenn das Muster nicht dafür zugelassen ist.",
+      "Schneewirbel kann die Sicht vollständig nehmen.",
+      "Triebwerkseinlauf schützen (Snow Deflector, Anti-Ice).",
+      "Kufen auf Festfrieren prüfen.",
+      "Nasse oder verschmutzte Flächen: Rutschen, aufgewirbelte Teile."
+     ],
+     "text": "Referenzpunkt wählen, bevor der Schnee hochkommt."
+    }
+   },
+   {
+    "quiz": "S-bv1-13"
+   },
+   {
+    "quiz": "S-bv1-14"
+   }
+  ]
+ },
+ {
   "id": "k15",
   "s": "090",
   "title": "Sprechfunk",
@@ -6616,6 +6773,207 @@
    },
    {
     "quiz": "S-f1-8"
+   }
+  ]
+ },
+ {
+  "id": "rn1",
+  "s": "062",
+  "title": "Funkwellen und Anlagen",
+  "intro": "Grundlagen der Funknavigation.",
+  "steps": [
+   {
+    "card": {
+     "nr": 317,
+     "title": "Wellen, Frequenz, Modulation",
+     "fig": "fb_welle",
+     "points": [
+      "c ≈ 300 000 km/s = Frequenz × Wellenlänge.",
+      "Bänder: LF 30–300 kHz, MF 300 kHz–3 MHz, HF 3–30 MHz, VHF 30–300 MHz, UHF 300 MHz–3 GHz.",
+      "Amplitude, Frequenz und Phase können moduliert werden.",
+      "Sprechfunk im Luftverkehr: AM auf VHF 118–136,975 MHz.",
+      "Die VOR vergleicht die Phase zweier 30-Hz-Signale."
+     ],
+     "text": "Höhere Frequenz: kürzere Welle."
+    }
+   },
+   {
+    "quiz": "S-rn1-1"
+   },
+   {
+    "quiz": "S-rn1-2"
+   },
+   {
+    "card": {
+     "nr": 318,
+     "title": "Antennen",
+     "fig": "fb_ant",
+     "points": [
+      "Dipol: Länge etwa halbe Wellenlänge.",
+      "Stabantenne: Viertelwelle mit leitender Gegenfläche.",
+      "Stärkste Abstrahlung quer zum Stab, keine in Achsrichtung.",
+      "Sende- und Empfangsantenne gleich polarisieren.",
+      "Richtantennen bündeln die Leistung (Radar).",
+      "Rahmenantennen dienen zum Peilen."
+     ],
+     "text": "Antennenposition am Rumpf kann in bestimmten Lagen abschatten."
+    }
+   },
+   {
+    "quiz": "S-rn1-3"
+   },
+   {
+    "quiz": "S-rn1-4"
+   },
+   {
+    "card": {
+     "nr": 319,
+     "title": "Ausbreitung und Reichweite",
+     "fig": "fb_ausbr",
+     "points": [
+      "Bodenwelle: folgt der Erdkrümmung, v. a. LF und MF.",
+      "Raumwelle: Reflexion an der Ionosphäre (HF, nachts auch MF).",
+      "VHF und höher: quasi optisch, Sichtlinie.",
+      "Reichweite in NM ≈ 1,23 × (√Senderhöhe + √Empfängerhöhe), Höhen in ft.",
+      "Berge schatten VHF ab.",
+      "Niedrig fliegend hat der Hubschrauber oft keinen Funkkontakt."
+     ],
+     "text": "Höhe gewinnt Reichweite."
+    }
+   },
+   {
+    "quiz": "S-rn1-5"
+   },
+   {
+    "quiz": "S-rn1-6"
+   },
+   {
+    "card": {
+     "nr": 320,
+     "title": "NDB und ADF",
+     "fig": "fb_ndb",
+     "points": [
+      "NDB sendet rundum auf LF/MF; ADF im Luftfahrzeug zeigt die Richtung zur Station.",
+      "Relative Bearing von der Längsachse aus.",
+      "QDM = missweisender Steuerkurs + Relative Bearing.",
+      "Fehler: Nachteffekt, Küsteneffekt, Geländeeffekt, Gewitter, Querneigung.",
+      "Keine Fehlerflagge: Kennung abhören."
+     ],
+     "text": "Gewitter ziehen die Nadel an."
+    }
+   },
+   {
+    "quiz": "S-rn1-7"
+   },
+   {
+    "quiz": "S-rn1-8"
+   },
+   {
+    "card": {
+     "nr": 321,
+     "title": "VOR, DME und Peiler im Detail",
+     "fig": "fb_vor",
+     "points": [
+      "VOR: Radiale sind missweisende Peilungen von der Station.",
+      "CDI: volle Ablage etwa 10°; FROM/TO-Anzeige.",
+      "Kegel über der Station ohne Signal.",
+      "DME: Bordgerät fragt ab, Station antwortet, misst Schrägentfernung.",
+      "Schrägfehler am größten nahe und hoch über der Station.",
+      "VDF am Flugplatz: QDM, QDR auf Anfrage über Funk."
+     ],
+     "text": "Kennung vor Gebrauch prüfen."
+    }
+   },
+   {
+    "quiz": "S-rn1-9"
+   },
+   {
+    "quiz": "S-rn1-10"
+   },
+   {
+    "card": {
+     "nr": 322,
+     "title": "GNSS: Funktionsweise und Fehler",
+     "fig": "fb_gnss",
+     "points": [
+      "Systeme: GPS, GLONASS, Galileo, BeiDou.",
+      "Raum-, Kontroll- und Nutzersegment.",
+      "Entfernung aus Signallaufzeit; vier Satelliten für Position und Zeit.",
+      "Fehler: Ionosphäre (größter natürlicher Anteil), Uhren, Ephemeriden, Mehrwege, Geometrie (DOP).",
+      "Abschattung in Tälern, Störsender und Spoofing.",
+      "Kartenbezug WGS 84."
+     ],
+     "text": "GNSS ist genau, aber nicht unfehlbar."
+    }
+   },
+   {
+    "quiz": "S-rn1-11"
+   },
+   {
+    "quiz": "S-rn1-12"
+   },
+   {
+    "card": {
+     "nr": 323,
+     "title": "Ergänzungssysteme ABAS, SBAS, GBAS",
+     "fig": "fb_gbas",
+     "points": [
+      "ABAS: Überwachung an Bord, z. B. RAIM.",
+      "RAIM braucht 5 Satelliten zum Erkennen, 6 zum Ausschließen eines Fehlers.",
+      "SBAS (EGNOS, WAAS): Korrekturen über geostationäre Satelliten, Anflüge mit Höhenführung (LPV).",
+      "GBAS: Bodenstation am Flughafen, Korrekturen per VHF, Präzisionsanflüge."
+     ],
+     "text": "Integrität heißt: rechtzeitig gewarnt werden."
+    }
+   },
+   {
+    "quiz": "S-rn1-13"
+   },
+   {
+    "quiz": "S-rn1-14"
+   },
+   {
+    "card": {
+     "nr": 324,
+     "title": "Radar und Transponder im Detail",
+     "fig": "fb_ssr",
+     "points": [
+      "Primärradar: Echo vom Ziel, Richtung und Entfernung.",
+      "Sekundärradar: Abfrage 1030 MHz, Antwort 1090 MHz.",
+      "Mode A Code, Mode C Druckhöhe, Mode S mit eigener Adresse.",
+      "Ident nur auf Anweisung.",
+      "ADS-B sendet die Position selbsttätig.",
+      "Notcodes 7500, 7600, 7700."
+     ],
+     "text": "ALT eingeschaltet lassen, wenn vorgeschrieben oder verlangt."
+    }
+   },
+   {
+    "quiz": "S-rn1-15"
+   },
+   {
+    "quiz": "S-rn1-16"
+   },
+   {
+    "card": {
+     "nr": 325,
+     "title": "Impulstechnik",
+     "fig": "fb_puls",
+     "points": [
+      "Radar sendet kurze Impulse und wartet auf das Echo.",
+      "Entfernung = Lichtgeschwindigkeit × Laufzeit / 2.",
+      "Pulswiederholfrequenz begrenzt die eindeutige Reichweite.",
+      "Pulsbreite bestimmt die kleinste Entfernung und Auflösung.",
+      "DME und SSR arbeiten mit Impulspaaren."
+     ],
+     "text": "Bündelung durch die Antenne gibt die Richtung."
+    }
+   },
+   {
+    "quiz": "S-rn1-17"
+   },
+   {
+    "quiz": "S-rn1-18"
    }
   ]
  }
