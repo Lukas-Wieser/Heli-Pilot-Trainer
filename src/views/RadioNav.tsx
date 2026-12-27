@@ -70,6 +70,16 @@ function Knoepfe({ name, value, set }: { name: string; value: number; set: (v: n
   )
 }
 
+/** Kursknopf des VOR (OBS): steht direkt beim Gerät, mit Regler und Feinschritten. */
+function Obs({ value, set }: { value: number; set: (v: number) => void }) {
+  return (
+    <div className="funkobs">
+      <Knoepfe name="OBS" value={value} set={set} />
+      <label className="slider">Kurs / Radial<input type="range" min="0" max="359" value={value} onChange={e => set(Number(e.target.value))} /><span>{three(value)}°</span></label>
+    </div>
+  )
+}
+
 interface Run { flight: Flight; bug: number; trail: Flight[]; held: number }
 const runFrom = (flight: Flight): Run => ({ flight, bug: flight.hdg, trail: [flight], held: 0 })
 
@@ -127,6 +137,7 @@ function Flug({ nav, exercise, solved }: { nav: Station; exercise: boolean; solv
           : t.inbound ? `Fliege auf QDM ${three(course(t))} zum NDB.` : `Fliege auf QDR ${three(t.radial)} vom NDB weg.`}</h2>
       </>}
       <Instrumente flight={flight} nav={nav} obs={obs} />
+      {nav === 'VOR' && <Obs value={obs} set={setObs} />}
       {(!exercise || map || done)
         ? <Karte flight={flight} nav={nav} trail={trail} move={exercise ? undefined : place}
             line={t ? { radial: t.radial, label: nav === 'VOR' ? `R${three(t.radial)}` : `QDR ${three(t.radial)}` } : nav === 'VOR' ? { radial: obs, label: `OBS ${three(obs)}`, full: true } : undefined} />
@@ -148,7 +159,6 @@ function Flug({ nav, exercise, solved }: { nav: Station; exercise: boolean; solv
         <label>Zeitraffer <select value={speed} onChange={e => setSpeed(Number(e.target.value))}>{[1, 5, 10, 20].map(s => <option key={s} value={s}>{s}×</option>)}</select></label>
       </div>
       <Knoepfe name="Kurs" value={bug} set={heading} />
-      {nav === 'VOR' && <Knoepfe name="OBS" value={obs} set={setObs} />}
       <label className="slider">Wind aus<input type="range" min="0" max="350" step="10" value={wind.from} onChange={e => setWind({ ...wind, from: Number(e.target.value) })} /><span>{three(wind.from)}°</span></label>
       <label className="slider">Windstärke<input type="range" min="0" max="40" step="5" value={wind.kt} onChange={e => setWind({ ...wind, kt: Number(e.target.value) })} /><span>{wind.kt} kt</span></label>
       <p className="tip">{exercise ? `Halte ${HOLD} Sekunden Simulationszeit auf höchstens 2,5° Ablage.` : 'Das Luftfahrzeug auf der Karte kannst du mit Maus oder Finger verschieben.'} Eigengeschwindigkeit 90 kt, Variation 0°.</p>
@@ -181,7 +191,7 @@ function Standort({ nav, answered }: { nav: Station; answered: (ok: boolean) => 
           {task.station === 'VOR' ? <CdiDial obs={obs} value={cdi(f, obs)} /> : <BearingDial hdg={f.hdg} rel={relative(f)} rmi={false} nav="NDB" />}
         </svg>
       </div>
-      {task.station === 'VOR' && <Knoepfe name="OBS" value={obs} set={v => history.patch({ obs: v })} />}
+      {task.station === 'VOR' && <Obs value={obs} set={v => history.patch({ obs: v })} />}
       {task.options.map((o, i) => (
         <button key={o} className={`option ${chosen ? o === task.answer ? 'right' : o === chosen ? 'wrong' : '' : ''}`} disabled={!!chosen} onClick={() => choose(o)}>
           <kbd>{i + 1}</kbd>{task.station === 'VOR' ? 'Radial' : 'QDM'} {o}

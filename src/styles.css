@@ -180,3 +180,4 @@ input.sync-id { font:inherit; color:var(--text); background:var(--bg); border:1p
 .funkknopf { display:flex; gap:6px; justify-content:center; align-items:center; margin-top:10px; }
 .funkknopf span { min-width:5.5rem; }
 .funkknopf button { min-width:3.2rem; padding-left:6px; padding-right:6px; }
+.funkobs { margin:0 0 14px; } .funkobs .funkknopf { margin-top:0; } .funkobs .slider { grid-template-columns:auto 1fr auto; max-width:520px; }
