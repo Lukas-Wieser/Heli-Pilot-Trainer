@@ -36,10 +36,9 @@ const views = { home: 'Start', learn: 'Lernpfad', models: '3D-Modelle', airspace
 // Gliederung des Menüs; Statistik, Einstellungen und Über stehen ohne Überschrift abgesetzt am Ende
 const groups: [string, (keyof typeof views)[]][] = [
   ['', ['home']],
-  ['Lernen', ['learn', 'models', 'airspace']],
+  ['Lernen', ['learn', 'models', 'airspace', 'qcodes', 'calc', 'pattern', 'semi', 'clouds']],
   ['Abfragen', ['train', 'weak', 'exam']],
-  ['Flugfunk', ['cards', 'translate', 'qcodes']],
-  ['Trainer', ['calc', 'pattern', 'semi', 'clouds']],
+  ['Flugfunk', ['cards', 'translate']],
   ['', ['stats', 'settings', 'about']],
 ]
 export type View = keyof typeof views | 'chapter'

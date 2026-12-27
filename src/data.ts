@@ -10,7 +10,7 @@ export { subjects }
 export const questions = [...questionsJson, ...chapterQuestionsJson] as Question[]
 export const cards = cardsJson as Card[]
 export const chapters = chaptersJson as Chapter[]
-/** Das Wolkenquiz ist im Menü ein Trainer und gehört nicht zum Lernpfad. */
+/** Das Wolkenquiz ist im Menü ein eigener Trainer und gehört nicht zum Lernpfad. */
 export const CLOUD_QUIZ = 'met3-quiz'
 export const pathChapters = chapters.filter(c => c.id !== CLOUD_QUIZ)
 

@@ -12,6 +12,11 @@ const groups: [string, Tile[]][] = [
     ['learn', 'Lernpfad', 'Lernkarten mit Bildern, dazwischen passende Fragen.', 'kraefte'],
     ['models', '3D-Modelle', 'Rotorköpfe zum Drehen, Zerlegen und Steuern.', 'rotorkopf'],
     ['airspace', 'Lufträume 3D', 'Österreichs Lufträume zum Drehen und Antippen.', 'klassen'],
+    ['qcodes', 'Q-Gruppen', 'QNH, QDM & Co. sicher erkennen.', 'peilung'],
+    ['calc', 'Rechnen', 'Kopfrechnen: Zeit, Strecke, Sprit, Höhe.', 'winddreieck'],
+    ['pattern', 'Platzrunde', 'Anflug und Einflug in die Platzrunde üben.', 'platzrunde-winkel'],
+    ['semi', 'Halbkreisflug', 'Die richtige Reiseflughöhe zum Kurs finden.', 'halbkreis'],
+    ['clouds', 'Wolkenquiz', 'Wolkengattungen auf Fotos erkennen.', ''],
   ]],
   ['Abfragen', [
     ['train', 'Wiederholen', 'Gemischte Fragen aus einem oder allen Fächern.', 'kreisel'],
@@ -21,13 +26,6 @@ const groups: [string, Tile[]][] = [
   ['Flugfunk', [
     ['cards', 'Fragenkarten', 'Flugfunk-Fragen als Karteikarten.', 'funk'],
     ['translate', 'Übersetzen', 'Flugfunktexte zwischen Deutsch und Englisch.', 'ue-woerter'],
-    ['qcodes', 'Q-Gruppen', 'QNH, QDM & Co. sicher erkennen.', 'peilung'],
-  ]],
-  ['Trainer', [
-    ['calc', 'Rechnen', 'Kopfrechnen: Zeit, Strecke, Sprit, Höhe.', 'winddreieck'],
-    ['pattern', 'Platzrunde', 'Anflug und Einflug in die Platzrunde üben.', 'platzrunde-winkel'],
-    ['semi', 'Halbkreisflug', 'Die richtige Reiseflughöhe zum Kurs finden.', 'halbkreis'],
-    ['clouds', 'Wolkenquiz', 'Wolkengattungen auf Fotos erkennen.', ''],
   ]],
 ]
 
