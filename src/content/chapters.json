@@ -1395,6 +1395,352 @@
   ]
  },
  {
+  "id": "ae1",
+  "s": "082",
+  "title": "Aerodynamik: Grundlagen und Blatt",
+  "intro": "Von Bernoulli bis zur Blattspitze.",
+  "steps": [
+   {
+    "card": {
+     "nr": 295,
+     "title": "Grundgesetze der Strömung",
+     "fig": "ae_bern",
+     "points": [
+      "SI-Einheiten: kg, m, s; Kraft in Newton, Druck in Pascal, Leistung in Watt.",
+      "Kontinuität: in der Verengung strömt die Luft schneller.",
+      "Bernoulli: höhere Geschwindigkeit, niedrigerer statischer Druck.",
+      "Newton 3: der Rotor drückt Luft nach unten, die Luft drückt den Rotor nach oben.",
+      "1 kt = 0,514 m/s; 1 ft = 0,305 m; 1 lb = 0,454 kg."
+     ],
+     "text": "Auftrieb lässt sich mit Druckverteilung und mit Impuls erklären; beides beschreibt dasselbe."
+    }
+   },
+   {
+    "quiz": "S-ae1-1"
+   },
+   {
+    "quiz": "S-ae1-2"
+   },
+   {
+    "card": {
+     "nr": 296,
+     "title": "Profil, Anstellwinkel und Beiwerte",
+     "fig": "ae_profil",
+     "points": [
+      "Profilsehne: Gerade von der Vorder- zur Hinterkante.",
+      "Anstellwinkel α: zwischen Sehne und Anströmung.",
+      "Einstellwinkel (pitch): zwischen Sehne und Rotorebene.",
+      "Auftrieb senkrecht zur Anströmung, Widerstand in Strömungsrichtung.",
+      "CL steigt mit α bis zum Abriss.",
+      "Symmetrische Profile haben eine kaum wandernde Druckpunktlage."
+     ],
+     "text": "Einstellwinkel minus Einströmwinkel ergibt den Anstellwinkel."
+    }
+   },
+   {
+    "quiz": "S-ae1-3"
+   },
+   {
+    "quiz": "S-ae1-4"
+   },
+   {
+    "card": {
+     "nr": 297,
+     "title": "Blattform und Umströmung in 3D",
+     "fig": "ae_blatt",
+     "points": [
+      "Streckung: Blattlänge geteilt durch Blatttiefe.",
+      "Verwindung: innen größerer Einstellwinkel als außen.",
+      "Zuspitzung: außen schmaler.",
+      "Druckausgleich an der Spitze erzeugt Randwirbel.",
+      "Induzierter Widerstand hängt vom erzeugten Auftrieb ab."
+     ],
+     "text": "Am Rotor nimmt die Umfangsgeschwindigkeit nach außen zu; die Verwindung gleicht das aus."
+    }
+   },
+   {
+    "quiz": "S-ae1-5"
+   },
+   {
+    "quiz": "S-ae1-6"
+   },
+   {
+    "card": {
+     "nr": 298,
+     "title": "Schallgeschwindigkeit und Blattspitze",
+     "fig": "ae_schall",
+     "points": [
+      "Die Schallgeschwindigkeit hängt nur von der Temperatur ab (bei Luft).",
+      "In der Höhe mit Kälte sinkt sie.",
+      "Vorlaufendes Blatt: höchste Anströmung, Kompressibilitätseffekte.",
+      "Rücklaufendes Blatt: kleine Anströmung, großer α, Abriss.",
+      "Rückströmgebiet innen auf der rücklaufenden Seite."
+     ],
+     "text": "Diese beiden Grenzen bestimmen die Höchstgeschwindigkeit."
+    }
+   },
+   {
+    "quiz": "S-ae1-7"
+   },
+   {
+    "quiz": "S-ae1-8"
+   },
+   {
+    "card": {
+     "nr": 299,
+     "title": "Bauarten des Drehflüglers",
+     "fig": "ae_bauart",
+     "points": [
+      "Hubschrauber: angetriebener Rotor; Tragschrauber: Rotor dreht frei, Antrieb durch Propeller.",
+      "Drehmomentausgleich: Heckrotor, Fenestron, NOTAR, gegenläufige Rotoren.",
+      "Koaxial und Tandem brauchen keinen Heckrotor.",
+      "Rotorkreisfläche: π·R².",
+      "Flächendichte (solidity): Blattfläche durch Kreisfläche.",
+      "Disc loading: Masse je Kreisfläche."
+     ],
+     "text": "Hohe Flächenbelastung bedeutet starken Abwind und mehr induzierte Leistung."
+    }
+   },
+   {
+    "quiz": "S-ae1-9"
+   },
+   {
+    "quiz": "S-ae1-10"
+   }
+  ]
+ },
+ {
+  "id": "ae2",
+  "s": "082",
+  "title": "Aerodynamik: Flugzustände",
+  "intro": "Schweben, steigen, reisen, autorotieren.",
+  "steps": [
+   {
+    "card": {
+     "nr": 300,
+     "title": "Strahltheorie im Schwebeflug",
+     "fig": "ae_impuls",
+     "points": [
+      "Der Rotor beschleunigt Luft nach unten.",
+      "Schub = Massenstrom × Geschwindigkeitszuwachs.",
+      "Weit unterhalb ist der Abwind etwa doppelt so schnell wie in der Scheibe.",
+      "Induzierte Leistung = Schub × induzierte Geschwindigkeit.",
+      "Große Rotorfläche braucht weniger Leistung.",
+      "Im Schwebeflug muss der Schub etwas über dem Gewicht liegen (Rumpfabwind)."
+     ],
+     "text": "Darum haben Hubschrauber große Rotoren."
+    }
+   },
+   {
+    "quiz": "S-ae2-1"
+   },
+   {
+    "quiz": "S-ae2-2"
+   },
+   {
+    "card": {
+     "nr": 301,
+     "title": "Senkrechter Steigflug",
+     "fig": "ae_steig",
+     "points": [
+      "Zusätzliche Durchströmung von oben verkleinert α.",
+      "Mehr Kollektiv stellt den Schub wieder her.",
+      "Die Steigrate ergibt sich aus der überschüssigen Leistung.",
+      "Senkrechtes Steigen braucht deutlich mehr Leistung als Steigen mit Vorwärtsfahrt.",
+      "Heckrotorbedarf steigt mit dem Drehmoment."
+     ],
+     "text": "Für schwere Starts ist der Übergang in die Fahrt effizienter als senkrecht."
+    }
+   },
+   {
+    "quiz": "S-ae2-3"
+   },
+   {
+    "quiz": "S-ae2-4"
+   },
+   {
+    "card": {
+     "nr": 302,
+     "title": "Leistungsanteile im Vorwärtsflug",
+     "fig": "ae_leist",
+     "points": [
+      "Induzierte Leistung sinkt mit der Fahrt.",
+      "Profilleistung steigt leicht.",
+      "Schädlingsleistung wächst mit der dritten Potenz der Fahrt.",
+      "Minimum der Gesamtkurve: Vy und größte Flugdauer.",
+      "Größte Reichweite: Tangente aus dem Ursprung, schneller als Vy.",
+      "Translational lift und transverse flow beim Beschleunigen."
+     ],
+     "text": "Die Kurve erklärt fast alle Geschwindigkeiten im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "S-ae2-5"
+   },
+   {
+    "quiz": "S-ae2-6"
+   },
+   {
+    "card": {
+     "nr": 303,
+     "title": "Aerodynamik der Autorotation",
+     "fig": "ae_autorot",
+     "points": [
+      "Die Luft strömt von unten durch den Rotor.",
+      "Antreibender Bereich: resultierende Kraft nach vorn geneigt.",
+      "Angetriebener Bereich außen bremst.",
+      "Abrissbereich innen.",
+      "Im Vorwärtsflug verschieben sich die Bereiche zur rücklaufenden Seite.",
+      "Drehzahl hängt von Kollektiv, Masse und Dichtehöhe ab."
+     ],
+     "text": "Hohe Masse und hohe Dichtehöhe erhöhen die Rotordrehzahl."
+    }
+   },
+   {
+    "quiz": "S-ae2-7"
+   },
+   {
+    "quiz": "S-ae2-8"
+   }
+  ]
+ },
+ {
+  "id": "ae3",
+  "s": "082",
+  "title": "Aerodynamik: Rotormechanik und Grenzen",
+  "intro": "Schlagen, Schwenken, Stabilität.",
+  "steps": [
+   {
+    "card": {
+     "nr": 304,
+     "title": "Konus und Schlagbewegung",
+     "fig": "ae_schlag",
+     "points": [
+      "Konuswinkel: Gleichgewicht aus Auftrieb und Fliehkraft.",
+      "Weniger Drehzahl oder mehr Last: größerer Konus.",
+      "Schlagen gleicht die Auftriebsunterschiede im Vorwärtsflug aus.",
+      "Phasenverschiebung: Wirkung etwa 90° nach der Ursache.",
+      "Flapback wird durch zyklisches Drücken ausgeglichen."
+     ],
+     "text": "Zu großer Konus bei niedriger Drehzahl ist nicht mehr rückholbar."
+    }
+   },
+   {
+    "quiz": "S-ae3-1"
+   },
+   {
+    "quiz": "S-ae3-2"
+   },
+   {
+    "card": {
+     "nr": 305,
+     "title": "Schwenken und Rotorsysteme",
+     "fig": "ae_schwenk",
+     "points": [
+      "Beim Schlagen ändert sich der Schwerpunktsradius: Corioliskraft will das Blatt beschleunigen oder bremsen.",
+      "Vollgelenkig: Schlag-, Schwenk- und Verstellgelenk; Dämpfer nötig.",
+      "Halbstarr: zwei Blätter auf Wippgelenk.",
+      "Gelenklos/lagerlos: elastische Elemente.",
+      "Größerer Schlaggelenkabstand: mehr Steuerwirkung."
+     ],
+     "text": "Jedes System hat eigene Grenzen, etwa Bodenresonanz oder Mast Bumping."
+    }
+   },
+   {
+    "quiz": "S-ae3-3"
+   },
+   {
+    "quiz": "S-ae3-4"
+   },
+   {
+    "card": {
+     "nr": 306,
+     "title": "Blade Sailing",
+     "fig": "ae_sail",
+     "points": [
+      "Tritt bei niedriger Drehzahl auf: wenig Fliehkraft.",
+      "Böen oder Rotorabwind anderer Hubschrauber heben ein Blatt an, danach fällt es tief.",
+      "Gefahr für Heckausleger und Personen.",
+      "Droop Stops begrenzen den Weg nach unten.",
+      "Windgrenzen für Anlassen und Abstellen einhalten, Stellung zum Wind wählen."
+     ],
+     "text": "Besonders nahe Gebäuden, Bergkanten und Schiffsdecks."
+    }
+   },
+   {
+    "quiz": "S-ae3-5"
+   },
+   {
+    "quiz": "S-ae3-6"
+   },
+   {
+    "card": {
+     "nr": 307,
+     "title": "Heckrotor und Wind",
+     "fig": "ae_heck",
+     "points": [
+      "Heckrotorschub gleicht das Drehmoment aus und verursacht seitliche Drift (translating tendency).",
+      "Wetterfahneneffekt: Wind aus 120–240°.",
+      "Wirbel des Hauptrotors: 285–315°.",
+      "Vortex Ring am Heckrotor: 210–330°.",
+      "Sektoren gelten für gegen den Uhrzeigersinn drehende Hauptrotoren.",
+      "Besonders kritisch: hohe Leistung, wenig Fahrt."
+     ],
+     "text": "Bei französischen Rotoren (im Uhrzeigersinn) sind die Sektoren gespiegelt."
+    }
+   },
+   {
+    "quiz": "S-ae3-7"
+   },
+   {
+    "quiz": "S-ae3-8"
+   },
+   {
+    "card": {
+     "nr": 308,
+     "title": "Gleichgewicht, Stabilität, Steuerung",
+     "fig": "ae_stab",
+     "points": [
+      "Trimmzustand: Summe aller Kräfte und Momente null.",
+      "Statische Stabilität: erste Reaktion; dynamische: Verlauf der Schwingung.",
+      "Speed stability: mehr Fahrt kippt den Rotor nach hinten.",
+      "Höhenleitwerk verbessert die Nickstabilität in Fahrt.",
+      "Steuerwirkung hängt vom Rotorsystem ab.",
+      "Schwerpunktlage begrenzt den zyklischen Weg."
+     ],
+     "text": "Schwerpunkt außerhalb der Grenzen kann die Steuerung erschöpfen."
+    }
+   },
+   {
+    "quiz": "S-ae3-9"
+   },
+   {
+    "quiz": "S-ae3-10"
+   },
+   {
+    "card": {
+     "nr": 309,
+     "title": "Flugbereichsgrenzen",
+     "fig": "ae_grenz",
+     "points": [
+      "VNE sinkt mit Höhe, Temperatur und Masse (Tabelle im Flughandbuch).",
+      "Lastvielfaches in der Kurve: 1/cos(Querneigung).",
+      "60° Querneigung: 2 g.",
+      "Low-G bei Wipprotoren vermeiden.",
+      "H/V-Diagramm, Rotordrehzahl- und Triebwerksgrenzen beachten."
+     ],
+     "text": "Grenzen sind keine Zielwerte."
+    }
+   },
+   {
+    "quiz": "S-ae3-11"
+   },
+   {
+    "quiz": "S-ae3-12"
+   }
+  ]
+ },
+ {
   "id": "k1-intl",
   "s": "010",
   "title": "Internationales Luftrecht",

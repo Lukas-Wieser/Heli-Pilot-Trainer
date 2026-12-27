@@ -6614,5 +6614,425 @@
    "Weiß"
   ],
   "e": "Auffindbarkeit."
+ },
+ {
+  "nr": 559,
+  "id": "S-ae1-1",
+  "s": "082",
+  "t": "Grundgesetze der Strömung",
+  "q": "Was passiert in einer Verengung mit dem statischen Druck?",
+  "a": [
+   "Er sinkt",
+   "Er steigt",
+   "Er bleibt gleich",
+   "Er wird null"
+  ],
+  "e": "Bernoulli."
+ },
+ {
+  "nr": 560,
+  "id": "S-ae1-2",
+  "s": "082",
+  "t": "Grundgesetze der Strömung",
+  "q": "1 kt entspricht etwa …",
+  "a": [
+   "0,51 m/s",
+   "1,85 m/s",
+   "0,30 m/s",
+   "3,6 m/s"
+  ],
+  "e": "1852 m je 3600 s."
+ },
+ {
+  "nr": 561,
+  "id": "S-ae1-3",
+  "s": "082",
+  "t": "Profil, Anstellwinkel und Beiwerte",
+  "q": "Der Auftrieb steht senkrecht zur …",
+  "a": [
+   "Anströmung",
+   "Profilsehne",
+   "Rotorwelle",
+   "Erdoberfläche"
+  ],
+  "e": "Definition."
+ },
+ {
+  "nr": 562,
+  "id": "S-ae1-4",
+  "s": "082",
+  "t": "Profil, Anstellwinkel und Beiwerte",
+  "q": "Verdoppelt sich die Geschwindigkeit bei gleichem CL, wird der Auftrieb …",
+  "a": [
+   "viermal so groß",
+   "doppelt so groß",
+   "gleich",
+   "halb so groß"
+  ],
+  "e": "v²."
+ },
+ {
+  "nr": 563,
+  "id": "S-ae1-5",
+  "s": "082",
+  "t": "Blattform und Umströmung in 3D",
+  "q": "Zweck der Blattverwindung?",
+  "a": [
+   "Gleichmäßigere Auftriebsverteilung",
+   "Höhere Drehzahl",
+   "Weniger Gewicht",
+   "Mehr Schall"
+  ],
+  "e": "Washout."
+ },
+ {
+  "nr": 564,
+  "id": "S-ae1-6",
+  "s": "082",
+  "t": "Blattform und Umströmung in 3D",
+  "q": "Wo entsteht der stärkste Randwirbel?",
+  "a": [
+   "An der Blattspitze",
+   "An der Blattwurzel",
+   "Am Mast",
+   "Am Schlaggelenk"
+  ],
+  "e": "Druckausgleich."
+ },
+ {
+  "nr": 565,
+  "id": "S-ae1-7",
+  "s": "082",
+  "t": "Schallgeschwindigkeit und Blattspitze",
+  "q": "Wovon hängt die Schallgeschwindigkeit ab?",
+  "a": [
+   "Von der Temperatur",
+   "Vom Luftdruck allein",
+   "Von der Dichte allein",
+   "Von der Rotorfläche"
+  ],
+  "e": "a = √(κRT)."
+ },
+ {
+  "nr": 566,
+  "id": "S-ae1-8",
+  "s": "082",
+  "t": "Schallgeschwindigkeit und Blattspitze",
+  "q": "Wo ist die Anströmgeschwindigkeit am Rotor am größten?",
+  "a": [
+   "Spitze des vorlaufenden Blatts",
+   "Wurzel des rücklaufenden Blatts",
+   "Vorne an der Nabe",
+   "Überall gleich"
+  ],
+  "e": "ΩR + V."
+ },
+ {
+  "nr": 567,
+  "id": "S-ae1-9",
+  "s": "082",
+  "t": "Bauarten des Drehflüglers",
+  "q": "Was treibt den Rotor eines Tragschraubers im Reiseflug?",
+  "a": [
+   "Die Anströmung von unten (Autorotation)",
+   "Die Turbine direkt",
+   "Ein Heckrotor",
+   "Der Pilot"
+  ],
+  "e": "Autogyro."
+ },
+ {
+  "nr": 568,
+  "id": "S-ae1-10",
+  "s": "082",
+  "t": "Bauarten des Drehflüglers",
+  "q": "Solidity ist …",
+  "a": [
+   "Blattfläche zu Rotorkreisfläche",
+   "Masse zu Kreisfläche",
+   "Länge zu Tiefe",
+   "Schub zu Gewicht"
+  ],
+  "e": "Flächenverhältnis."
+ },
+ {
+  "nr": 569,
+  "id": "S-ae2-1",
+  "s": "082",
+  "t": "Strahltheorie im Schwebeflug",
+  "q": "Bei gleichem Schub braucht ein größerer Rotor …",
+  "a": [
+   "weniger induzierte Leistung",
+   "mehr induzierte Leistung",
+   "gleich viel",
+   "keine Profilleistung"
+  ],
+  "e": "Kleinere induzierte Geschwindigkeit."
+ },
+ {
+  "nr": 570,
+  "id": "S-ae2-2",
+  "s": "082",
+  "t": "Strahltheorie im Schwebeflug",
+  "q": "Warum ist der Schub im Schwebeflug größer als das Gewicht?",
+  "a": [
+   "Der Abwind drückt auf den Rumpf",
+   "Wegen der Erddrehung",
+   "Wegen der Schallmauer",
+   "Er ist kleiner"
+  ],
+  "e": "Vertical drag."
+ },
+ {
+  "nr": 571,
+  "id": "S-ae2-3",
+  "s": "082",
+  "t": "Senkrechter Steigflug",
+  "q": "Wo steigt ein Hubschrauber am besten?",
+  "a": [
+   "Bei Vy mit Vorwärtsfahrt",
+   "Senkrecht",
+   "Bei VNE",
+   "Im Rückwärtsflug"
+  ],
+  "e": "Größter Überschuss."
+ },
+ {
+  "nr": 572,
+  "id": "S-ae2-4",
+  "s": "082",
+  "t": "Senkrechter Steigflug",
+  "q": "Was passiert beim Steigen ohne Kollektivänderung mit α?",
+  "a": [
+   "Er wird kleiner",
+   "Er wird größer",
+   "Er bleibt gleich",
+   "Er wird 90°"
+  ],
+  "e": "Mehr Zustrom."
+ },
+ {
+  "nr": 573,
+  "id": "S-ae2-5",
+  "s": "082",
+  "t": "Leistungsanteile im Vorwärtsflug",
+  "q": "Welche Leistung dominiert bei hoher Fahrt?",
+  "a": [
+   "Die Schädlingsleistung",
+   "Die induzierte Leistung",
+   "Die Schwebeleistung",
+   "Keine"
+  ],
+  "e": "∝ v³."
+ },
+ {
+  "nr": 574,
+  "id": "S-ae2-6",
+  "s": "082",
+  "t": "Leistungsanteile im Vorwärtsflug",
+  "q": "Wo liegt die Geschwindigkeit für größte Flugdauer?",
+  "a": [
+   "Am Minimum der Leistungskurve",
+   "Bei VNE",
+   "Im Schwebeflug",
+   "Bei der Tangente aus dem Ursprung"
+  ],
+  "e": "Geringster Verbrauch je Zeit."
+ },
+ {
+  "nr": 575,
+  "id": "S-ae2-7",
+  "s": "082",
+  "t": "Aerodynamik der Autorotation",
+  "q": "Welcher Bereich hält den Rotor in Drehung?",
+  "a": [
+   "Der mittlere, antreibende Bereich",
+   "Der äußere Bereich",
+   "Die Nabe",
+   "Der Heckrotor"
+  ],
+  "e": "Driving region."
+ },
+ {
+  "nr": 576,
+  "id": "S-ae2-8",
+  "s": "082",
+  "t": "Aerodynamik der Autorotation",
+  "q": "Höhere Masse in der Autorotation bewirkt …",
+  "a": [
+   "höhere Rotordrehzahl",
+   "niedrigere Rotordrehzahl",
+   "keine Änderung",
+   "Stillstand"
+  ],
+  "e": "Mehr Sinkgeschwindigkeit."
+ },
+ {
+  "nr": 577,
+  "id": "S-ae3-1",
+  "s": "082",
+  "t": "Konus und Schlagbewegung",
+  "q": "Was vergrößert den Konuswinkel?",
+  "a": [
+   "Niedrigere Rotordrehzahl",
+   "Höhere Rotordrehzahl",
+   "Weniger Masse",
+   "Weniger Kollektiv"
+  ],
+  "e": "Weniger Fliehkraft."
+ },
+ {
+  "nr": 578,
+  "id": "S-ae3-2",
+  "s": "082",
+  "t": "Konus und Schlagbewegung",
+  "q": "Wodurch wird die Dissymmetrie des Auftriebs ausgeglichen?",
+  "a": [
+   "Durch Schlagen der Blätter",
+   "Durch den Heckrotor allein",
+   "Durch höhere Drehzahl",
+   "Durch das Fahrwerk"
+  ],
+  "e": "Flapping to equality."
+ },
+ {
+  "nr": 579,
+  "id": "S-ae3-3",
+  "s": "082",
+  "t": "Schwenken und Rotorsysteme",
+  "q": "Ursache der Schwenkbewegung beim Schlagen?",
+  "a": [
+   "Corioliskraft",
+   "Magnetismus",
+   "Bodeneffekt",
+   "Schallgeschwindigkeit"
+  ],
+  "e": "Drehimpulserhaltung."
+ },
+ {
+  "nr": 580,
+  "id": "S-ae3-4",
+  "s": "082",
+  "t": "Schwenken und Rotorsysteme",
+  "q": "Welches System ist für Mast Bumping bei Low-G anfällig?",
+  "a": [
+   "Der halbstarre Wipprotor",
+   "Das gelenklose System",
+   "Der Heckrotor mit Fenestron",
+   "Der Koaxialrotor allein"
+  ],
+  "e": "Teetering."
+ },
+ {
+  "nr": 581,
+  "id": "S-ae3-5",
+  "s": "082",
+  "t": "Blade Sailing",
+  "q": "Wann tritt Blade Sailing auf?",
+  "a": [
+   "Beim An- und Auslaufen des Rotors bei Wind",
+   "Im Reiseflug",
+   "Nur in der Autorotation",
+   "Nur bei Windstille"
+  ],
+  "e": "Niedrige Drehzahl."
+ },
+ {
+  "nr": 582,
+  "id": "S-ae3-6",
+  "s": "082",
+  "t": "Blade Sailing",
+  "q": "Wozu dienen Droop Stops?",
+  "a": [
+   "Sie begrenzen das Absinken der Blätter",
+   "Sie erhöhen die Drehzahl",
+   "Sie dämpfen die Turbine",
+   "Sie halten den Heckrotor an"
+  ],
+  "e": "Anschlag."
+ },
+ {
+  "nr": 583,
+  "id": "S-ae3-7",
+  "s": "082",
+  "t": "Heckrotor und Wind",
+  "q": "Wind aus welchem Sektor führt zum Wetterfahneneffekt?",
+  "a": [
+   "120 bis 240°",
+   "285 bis 315°",
+   "000 bis 030°",
+   "Nur 090°"
+  ],
+  "e": "Von hinten."
+ },
+ {
+  "nr": 584,
+  "id": "S-ae3-8",
+  "s": "082",
+  "t": "Heckrotor und Wind",
+  "q": "Der Hauptrotorwirbel trifft den Heckrotor bei Wind aus …",
+  "a": [
+   "285 bis 315°",
+   "090 bis 120°",
+   "150 bis 180°",
+   "000 bis 045°"
+  ],
+  "e": "Vorne links."
+ },
+ {
+  "nr": 585,
+  "id": "S-ae3-9",
+  "s": "082",
+  "t": "Gleichgewicht, Stabilität, Steuerung",
+  "q": "Was beschreibt statische Stabilität?",
+  "a": [
+   "Die erste Tendenz nach einer Störung",
+   "Den Verlauf über lange Zeit",
+   "Die Festigkeit der Zelle",
+   "Den Stillstand am Boden"
+  ],
+  "e": "Initial tendency."
+ },
+ {
+  "nr": 586,
+  "id": "S-ae3-10",
+  "s": "082",
+  "t": "Gleichgewicht, Stabilität, Steuerung",
+  "q": "Wozu dient das Höhenleitwerk?",
+  "a": [
+   "Längsstabilität und Lage in der Fahrt",
+   "Drehmomentausgleich",
+   "Auftrieb im Schwebeflug",
+   "Bremsen"
+  ],
+  "e": "Horizontal stabiliser."
+ },
+ {
+  "nr": 587,
+  "id": "S-ae3-11",
+  "s": "082",
+  "t": "Flugbereichsgrenzen",
+  "q": "Lastvielfaches bei 60° Querneigung?",
+  "a": [
+   "2,0",
+   "1,15",
+   "1,41",
+   "3,0"
+  ],
+  "e": "1/cos 60°."
+ },
+ {
+  "nr": 588,
+  "id": "S-ae3-12",
+  "s": "082",
+  "t": "Flugbereichsgrenzen",
+  "q": "Wie ändert sich VNE mit zunehmender Höhe meist?",
+  "a": [
+   "Sie sinkt",
+   "Sie steigt",
+   "Sie bleibt gleich",
+   "Sie entfällt"
+  ],
+  "e": "Abriss am rücklaufenden Blatt."
  }
 ]
