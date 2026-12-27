@@ -107,6 +107,7 @@ header button.remote.connected { color:var(--good); border-color:var(--good); }
 .fact { font-size: .8rem; opacity: .7; margin: .75rem 0 0 }
 .fact.open { color: var(--warn) }
 .fact a { color: inherit }
+.fact p, .fact ul { margin: .25rem 0 0 }
 .lead { font-size:1.05rem; line-height:1.65; }
 .illu { cursor:zoom-in; }
 .zoom { overflow:hidden; padding:0; }

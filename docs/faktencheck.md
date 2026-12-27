@@ -6,7 +6,8 @@ Regelmäßiger Durchlauf (wöchentlich):
 2. Jeden Inhalt gegen eine Quelle prüfen, die in diesem Durchlauf wirklich geöffnet wurde: Rechtstext (EASA/SERA, RIS), ICAO, FAA-Handbücher, WMO/DWD; Wikipedia nur, wenn nichts Besseres erreichbar ist. Modellwissen und die Flugfunk-Kataloge aus den privaten Unterlagen sind keine Quelle.
 3. Fehler im Text korrigieren (auch in betroffenen Grafiken, `src/illustrations*.tsx`).
 4. Nur vollständig gedeckte Inhalte eintragen: `npm run fakten -- belegt <quelle> <id...>`. Neue Quellen zuerst unter `sources` in `src/content/faktencheck.json` anlegen.
-5. Was sich nicht belegen lässt, bleibt offen und wird in der App so angezeigt.
+5. Deckt die Quelle nur einen Teil eines Eintrags: `npm run fakten -- teil <quelle> <id> 1,3,4` (Nummern der vollständig gedeckten Stichpunkte; beim Erklärtext ohne Nummern, dann muss mindestens eine Aussage gedeckt sein). Die App zeigt „teilweise belegt“ mit den offenen Punkten.
+6. Was sich nicht belegen lässt, bleibt offen und wird in der App so angezeigt.
 
 ## Platzrundentrainer
 Monatlich die Angaben in `src/pattern/fields.ts`, `src/pattern/entry.ts` und `lowiSteps()` (`src/pattern/tasks.ts`) gegen die verlinkten Quellen prüfen und das Abrufdatum in `views/Pattern.tsx` nachziehen.

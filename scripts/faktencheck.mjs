@@ -1,4 +1,5 @@
-// node scripts/faktencheck.mjs [status | offen [anzahl] | belegt <quelle[,quelle]> <id...>]
+// node scripts/faktencheck.mjs [status | offen [anzahl] | belegt <quelle[,quelle]> <id...>
+//   | teil <quelle[,quelle]> <id> [gedeckte Stichpunkte, z. B. 1,3,4]]
 import { readFileSync, writeFileSync } from 'node:fs'
 import { factHash } from '../src/facts-hash.mjs'
 
@@ -26,7 +27,19 @@ if (cmd === 'belegt') {
   for (const id of ids) {
     if (!items.has(id)) throw new Error(`Unbekannte ID: ${id}`)
     ledger.checked[id] = { h: factHash(items.get(id)), src, date }
+    delete ledger.teil?.[id]
   }
+  writeFileSync(url('faktencheck'), JSON.stringify(ledger, null, 1) + '\n')
+} else if (cmd === 'teil') {
+  // Nur ein Teil ist gedeckt: bei Stichpunkten die Nummern der gedeckten Punkte (ab 1), beim Erklärtext ohne Nummern
+  const [src, id, nums] = args
+  if (!src.split(',').every(k => ledger.sources[k])) throw new Error(`Unbekannte Quelle "${src}"`)
+  const item = items.get(id)
+  if (!item) throw new Error(`Unbekannte ID: ${id}`)
+  if (ok(id)) throw new Error(`${id} ist schon vollständig belegt`)
+  const punkte = (nums ?? '').split(',').filter(Boolean).map(Number)
+  if (item.points ? !punkte.length || punkte.length >= item.points.length || punkte.some(n => !(n >= 1 && n <= item.points.length)) : punkte.length) throw new Error(`Punktnummern passen nicht zu ${id}`)
+  ledger.teil = { ...ledger.teil, [id]: { h: factHash(item), src, date: new Date().toISOString().slice(0, 10), ...(punkte.length ? { punkte } : {}) } }
   writeFileSync(url('faktencheck'), JSON.stringify(ledger, null, 1) + '\n')
 } else if (cmd === 'offen') {
   // geänderte Inhalte zuerst, Flugfunk-Karten zuletzt
@@ -34,5 +47,6 @@ if (cmd === 'belegt') {
   for (const id of open.sort((a, b) => rank(a) - rank(b)).slice(0, Number(args[0] ?? 40))) console.log(id, JSON.stringify(items.get(id)))
 } else {
   const stale = open.filter(id => ledger.checked[id])
-  console.log(`${items.size - open.length} von ${items.size} Inhalten belegt, ${open.length} offen, davon ${stale.length} nach Änderung neu zu prüfen.`)
+  const teil = open.filter(id => ledger.teil?.[id]?.h === factHash(items.get(id))).length
+  console.log(`${items.size - open.length} von ${items.size} Inhalten belegt, ${teil} teilweise, ${open.length - teil} offen, davon ${stale.length} nach Änderung neu zu prüfen.`)
 }
