@@ -23,6 +23,7 @@ import { turbinenBilder } from './illustrations-gasturbine'
 import { zellenBilder } from './illustrations-zelle'
 import { luftrecht2Bilder } from './illustrations-luftrecht2'
 import { mensch2Bilder } from './illustrations-mensch2'
+import { met2Bilder } from './illustrations-met2'
 
 /** Höhenmesser: großer Zeiger Hunderter, kleiner Zeiger Tausender. */
 function Hoehenmesser({ cx, cy, ft, hpa, c }: { cx: number; cy: number; ft: number; hpa: string; c: string }) {
@@ -110,4 +111,4 @@ const lte = (
     <rect y="390" width="680" height="30" fill={P.ink} /><Label x={340} y={410} a="middle" c={P.white} s={15}>Hauptrotor von oben gesehen gegen den Uhrzeigersinn</Label>
   </Bild>
 )
-export const illustrations: Record<string, ReactNode> = { ...halbkreisBilder, ...funknavBilder, qnh, peilung: <Peilbild qdr={90} variation={5} />, variation: <Peilbild qdr={210} variation={-10} />, kreuzpeilung: Kreuzpeilung, turbine, lte, ...rotorBilder, ...flugBilder, ...bordBilder, ...wissenBilder, ...luftBilder, ...wolkenBilder, ...trainerBilder, ...praxisBilder, ...wetterBilder, ...rechtBilder, ...rechtBilder2, ...systemBilder, ...pplBilder, ...kolbenBilder, ...elektrikBilder, ...turbinenBilder, ...zellenBilder, ...luftrecht2Bilder, ...mensch2Bilder }
+export const illustrations: Record<string, ReactNode> = { ...halbkreisBilder, ...funknavBilder, qnh, peilung: <Peilbild qdr={90} variation={5} />, variation: <Peilbild qdr={210} variation={-10} />, kreuzpeilung: Kreuzpeilung, turbine, lte, ...rotorBilder, ...flugBilder, ...bordBilder, ...wissenBilder, ...luftBilder, ...wolkenBilder, ...trainerBilder, ...praxisBilder, ...wetterBilder, ...rechtBilder, ...rechtBilder2, ...systemBilder, ...pplBilder, ...kolbenBilder, ...elektrikBilder, ...turbinenBilder, ...zellenBilder, ...luftrecht2Bilder, ...mensch2Bilder, ...met2Bilder }

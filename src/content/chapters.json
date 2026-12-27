@@ -747,6 +747,379 @@
   ]
  },
  {
+  "id": "mt1",
+  "s": "050",
+  "title": "Temperatur, Druck und Wind",
+  "intro": "Was die Luft antreibt.",
+  "steps": [
+   {
+    "card": {
+     "nr": 260,
+     "title": "Temperatur und Wärmetransport",
+     "fig": "m2_temp",
+     "points": [
+      "Die Sonne erwärmt den Boden, der Boden die Luft.",
+      "Wärmetransport: Strahlung, Leitung, Konvektion, Advektion, Turbulenz und latente Wärme.",
+      "Tagesgang: Minimum kurz nach Sonnenaufgang, Maximum am frühen Nachmittag.",
+      "Wolken dämpfen den Tagesgang.",
+      "ISA: 15 °C in Meereshöhe, −1,98 °C je 1000 ft bis zur Tropopause.",
+      "Einheiten: °C, K (= °C + 273,15), °F."
+     ],
+     "text": "Aus Temperaturunterschieden entstehen Druckunterschiede, Wind und Wetter."
+    }
+   },
+   {
+    "quiz": "S-mt1-1"
+   },
+   {
+    "quiz": "S-mt1-2"
+   },
+   {
+    "card": {
+     "nr": 261,
+     "title": "Druck, Dichte und Höhenmesserfehler",
+     "fig": "m2_alt",
+     "points": [
+      "Dichte steigt mit Druck und sinkt mit Temperatur und Feuchte.",
+      "Der Höhenmesser rechnet mit ISA.",
+      "Kälter als ISA: tatsächliche Höhe niedriger als angezeigt.",
+      "Faustregel: 4 ft je 1000 ft Höhe über der Station je °C Abweichung.",
+      "1 hPa entspricht in Bodennähe etwa 27 bis 30 ft.",
+      "Starker Wind am Berg kann den Druck lokal senken und die Anzeige verfälschen."
+     ],
+     "text": "Im Winter über Gebirge zählt jede Reserve."
+    }
+   },
+   {
+    "quiz": "S-mt1-3"
+   },
+   {
+    "quiz": "S-mt1-4"
+   },
+   {
+    "card": {
+     "nr": 262,
+     "title": "Entstehung des Windes",
+     "fig": "m2_wind",
+     "points": [
+      "Messung: Richtung, aus der er weht, in Grad und Stärke in Knoten.",
+      "Ursache: Druckgradientkraft vom hohen zum tiefen Druck.",
+      "Corioliskraft lenkt auf der Nordhalbkugel nach rechts, am Äquator null.",
+      "Geostrophischer Wind: Gleichgewicht beider, parallel zu den Isobaren.",
+      "Reibung: am Boden schwächer und ins Tief gerichtet, über Land stärker als über Meer.",
+      "Gradientwind berücksichtigt die Krümmung."
+     ],
+     "text": "METAR-Wind ist rechtweisend, der Wind vom Turm missweisend."
+    }
+   },
+   {
+    "quiz": "S-mt1-5"
+   },
+   {
+    "quiz": "S-mt1-6"
+   },
+   {
+    "card": {
+     "nr": 263,
+     "title": "Globale Zirkulation und Jetstreams",
+     "fig": "m2_zirk",
+     "points": [
+      "Ursache: unterschiedliche Erwärmung und Erddrehung.",
+      "ITCZ nahe dem Äquator mit Aufsteigen und Cb.",
+      "Subtropische Hochgürtel um 30°.",
+      "Passate Richtung Äquator.",
+      "Mittelbreiten: Westwinddrift mit Tiefdruckgebieten.",
+      "Jetstreams nahe der Tropopause, verbunden mit starken Temperaturgegensätzen."
+     ],
+     "text": "Mitteleuropa liegt in der Westwindzone."
+    }
+   },
+   {
+    "quiz": "S-mt1-7"
+   },
+   {
+    "quiz": "S-mt1-8"
+   },
+   {
+    "card": {
+     "nr": 264,
+     "title": "Wasser in der Atmosphäre",
+     "fig": "m2_wasser",
+     "points": [
+      "Zustände: Dampf, Wasser, Eis.",
+      "Kondensation und Resublimation geben latente Wärme frei.",
+      "Verdunstung entzieht Wärme.",
+      "Taupunkt: Temperatur, bei der Sättigung eintritt.",
+      "Relative Feuchte steigt, wenn die Luft abkühlt.",
+      "Kondensation braucht Kondensationskerne."
+     ],
+     "text": "Kleiner Abstand zwischen Temperatur und Taupunkt heißt Nebel- oder Wolkengefahr."
+    }
+   },
+   {
+    "quiz": "S-mt1-9"
+   },
+   {
+    "quiz": "S-mt1-10"
+   }
+  ]
+ },
+ {
+  "id": "mt2",
+  "s": "050",
+  "title": "Luftmassen und Wetterlagen",
+  "intro": "Von der Luftmasse zur Alpenlage.",
+  "steps": [
+   {
+    "card": {
+     "nr": 265,
+     "title": "Luftmassen",
+     "fig": "m2_masse",
+     "points": [
+      "Luftmasse: großes Luftpaket mit ähnlichen Eigenschaften.",
+      "Quellgebiete: große, einheitliche Flächen mit Hochdruck.",
+      "Einteilung: maritim/kontinental und arktisch/polar/tropisch.",
+      "Unterwegs verändert sie sich: über wärmerem Grund labiler, über kälterem stabiler.",
+      "Maritime Luft bringt Feuchte, kontinentale Trockenheit und Dunst."
+     ],
+     "text": "Frage immer: Woher kommt die Luft?"
+    }
+   },
+   {
+    "quiz": "S-mt2-1"
+   },
+   {
+    "quiz": "S-mt2-2"
+   },
+   {
+    "card": {
+     "nr": 266,
+     "title": "Hochs und nicht frontale Tiefs",
+     "fig": "m2_hoch",
+     "points": [
+      "Warme Hochs sind hochreichend, kalte Hochs flach.",
+      "Absinken erzeugt Inversionen mit Dunst.",
+      "Winterhoch: Nebel und Hochnebel im Tal.",
+      "Hitzetiefs, Leetiefs und Höhentiefs haben keine Fronten.",
+      "Leetief im Golf von Genua bringt Südstau."
+     ],
+     "text": "Auch ruhiges Wetter kann VFR verhindern."
+    }
+   },
+   {
+    "quiz": "S-mt2-3"
+   },
+   {
+    "quiz": "S-mt2-4"
+   },
+   {
+    "card": {
+     "nr": 267,
+     "title": "Tropische Wirbelstürme",
+     "fig": "m2_trs",
+     "points": [
+      "Entstehen über warmem Meer (etwa ab 26,5 °C) mit Corioliskraft, also nicht direkt am Äquator.",
+      "Antrieb: Kondensationswärme.",
+      "Auge: absinkende Luft, ruhig.",
+      "Augenwand: stärkste Winde und Niederschläge.",
+      "Abschwächung über Land oder kaltem Wasser.",
+      "Regionale Namen: Hurrikan, Taifun, Zyklon."
+     ],
+     "text": "Prüfungswissen: Entstehungsbedingungen und Aufbau."
+    }
+   },
+   {
+    "quiz": "S-mt2-5"
+   },
+   {
+    "quiz": "S-mt2-6"
+   },
+   {
+    "card": {
+     "nr": 268,
+     "title": "Klimazonen und Tropen",
+     "fig": "m2_klima",
+     "points": [
+      "Klimazonen: tropisch, trocken, gemäßigt, kalt, polar.",
+      "Monsun: jahreszeitlich wechselnder Wind.",
+      "ITCZ wandert mit der Sonne und bringt Regenzeiten.",
+      "Passatgebiet: oft Inversion mit flachen Cumuli.",
+      "Squall Lines und Easterly Waves in den Tropen.",
+      "Staub- und Sandstürme senken die Sicht."
+     ],
+     "text": "Die Tropopause liegt in den Tropen höher (etwa 16 bis 18 km) als an den Polen (etwa 8 km)."
+    }
+   },
+   {
+    "quiz": "S-mt2-7"
+   },
+   {
+    "quiz": "S-mt2-8"
+   },
+   {
+    "card": {
+     "nr": 269,
+     "title": "Wetterlagen im Alpenraum",
+     "fig": "m2_lagen",
+     "points": [
+      "Westlage: rasche Folge von Fronten.",
+      "Nordstau: Niederschlag und tiefe Wolken am Nordrand, Südföhn-Gegenstück im Süden (Nordföhn).",
+      "Südstau: Niederschlag am Südrand, Föhn im Norden.",
+      "Winterhoch: Nebel unten, klar oben.",
+      "Sommerhoch: Thermik, Talwind, nachmittags Gewitter.",
+      "Rückseitenwetter nach der Kaltfront: gute Sicht, Schauer, böig."
+     ],
+     "text": "Die Alpen machen aus jeder Strömung ihr eigenes Wetter."
+    }
+   },
+   {
+    "quiz": "S-mt2-9"
+   },
+   {
+    "quiz": "S-mt2-10"
+   },
+   {
+    "card": {
+     "nr": 270,
+     "title": "Regionale Winde",
+     "fig": "m2_lokal",
+     "points": [
+      "Föhn: warmer, trockener Fallwind.",
+      "Bora: kalter, böiger Fallwind an der Adria.",
+      "Mistral: kalter Nordwind im Rhônetal.",
+      "Scirocco: warmer Südwind aus Afrika.",
+      "Düseneffekt in Tälern und Pässen.",
+      "Staubteufel bei starker Überhitzung."
+     ],
+     "text": "Regionale Winde können weit stärker sein als der Gradient auf der Karte vermuten lässt."
+    }
+   },
+   {
+    "quiz": "S-mt2-11"
+   },
+   {
+    "quiz": "S-mt2-12"
+   }
+  ]
+ },
+ {
+  "id": "mt3",
+  "s": "050",
+  "title": "Gefahren und Wetterberatung",
+  "intro": "Eis, Berge, Sicht und Unterlagen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 271,
+     "title": "Eisarten und Bedingungen",
+     "fig": "m2_eis",
+     "points": [
+      "Vereisung braucht sichtbare Feuchte und Temperaturen um und unter 0 °C.",
+      "Klareis: große unterkühlte Tropfen, schwer und gefährlich.",
+      "Raueis: kleine Tropfen, weiß und porös.",
+      "Höchste Gefahr: gefrierender Regen und Cumulus/Cb zwischen 0 und −15 °C.",
+      "Am Rotor: Auftrieb sinkt, Drehmoment steigt, Unwucht.",
+      "Reif vor dem Start entfernen."
+     ],
+     "text": "Die meisten leichten Hubschrauber dürfen nicht in Vereisung fliegen."
+    }
+   },
+   {
+    "quiz": "S-mt3-1"
+   },
+   {
+    "quiz": "S-mt3-2"
+   },
+   {
+    "card": {
+     "nr": 272,
+     "title": "Gefahren im Gebirge und Tornados",
+     "fig": "m2_berg",
+     "points": [
+      "Luv: Aufwind; Lee: Abwind und Rotoren.",
+      "Grat schräg anfliegen, Fluchtweg zum Tal offen halten.",
+      "Wolken und Nebel können Pässe rasch schließen.",
+      "Abwinde können die Steigleistung übersteigen.",
+      "Tornado: heftiger Wirbel aus Cb; weiträumig meiden.",
+      "Inversionen begrenzen Thermik und Sicht."
+     ],
+     "text": "Im Gebirge entscheidet Reserve: Höhe, Leistung, Platz zum Umdrehen."
+    }
+   },
+   {
+    "quiz": "S-mt3-3"
+   },
+   {
+    "quiz": "S-mt3-4"
+   },
+   {
+    "card": {
+     "nr": 273,
+     "title": "Sicht und Sichtbehinderungen",
+     "fig": "m2_sicht",
+     "points": [
+      "Meteorologische Sicht am Boden, Flugsicht und Schrägsicht unterscheiden.",
+      "RVR: Sichtweite entlang der Piste.",
+      "Behinderungen: Nebel, Dunst, Rauch, Staub, Niederschlag.",
+      "Schnee reduziert die Sicht stärker als Regen.",
+      "Unter einer Inversion sammelt sich Dunst.",
+      "Gegen die tiefe Sonne deutlich schlechter."
+     ],
+     "text": "Von oben sieht man den Platz durch Dunst oft gut, im Endanflug dann nicht mehr."
+    }
+   },
+   {
+    "quiz": "S-mt3-5"
+   },
+   {
+    "quiz": "S-mt3-6"
+   },
+   {
+    "card": {
+     "nr": 274,
+     "title": "Wetterkarten lesen",
+     "fig": "m2_karte",
+     "points": [
+      "Bodenkarte: Isobaren, Hochs, Tiefs, Fronten.",
+      "Warmfront Halbkreise, Kaltfront Dreiecke, Okklusion beides.",
+      "SWC: Wolken, Turbulenz, Vereisung, Tropopause, Nullgradgrenze.",
+      "Höhenwindkarten: Wind und Temperatur auf Flugflächen.",
+      "Gültigkeitszeit beachten."
+     ],
+     "text": "Die Karte zeigt das große Bild, METAR und TAF den Ort."
+    }
+   },
+   {
+    "quiz": "S-mt3-7"
+   },
+   {
+    "quiz": "S-mt3-8"
+   },
+   {
+    "card": {
+     "nr": 275,
+     "title": "Flugwetterdienste",
+     "fig": "m2_dienste",
+     "points": [
+      "Meteorologische Dienste beobachten, sagen vorher und warnen.",
+      "METAR/SPECI Beobachtung, TAF Vorhersage, TREND für 2 Stunden.",
+      "SIGMET: signifikante Gefahren; AIRMET: tiefere Lagen.",
+      "PIREP/AIREP: Meldungen aus dem Cockpit.",
+      "VOLMET und ATIS im Flug.",
+      "GAFOR: Streckenvorhersage für die allgemeine Luftfahrt."
+     ],
+     "text": "Hol dir vor jedem Überlandflug eine vollständige Wetterberatung."
+    }
+   },
+   {
+    "quiz": "S-mt3-9"
+   },
+   {
+    "quiz": "S-mt3-10"
+   }
+  ]
+ },
+ {
   "id": "poh1",
   "s": "082",
   "title": "Auftrieb am Rotor",

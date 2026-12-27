@@ -5634,5 +5634,453 @@
    "Sie ersetzt das Medical"
   ],
   "e": "Üben."
+ },
+ {
+  "nr": 489,
+  "id": "S-mt1-1",
+  "s": "050",
+  "t": "Temperatur und Wärmetransport",
+  "q": "Wann ist die Lufttemperatur meist am niedrigsten?",
+  "a": [
+   "Kurz nach Sonnenaufgang",
+   "Um Mitternacht",
+   "Mittags",
+   "Bei Sonnenuntergang"
+  ],
+  "e": "Ausstrahlung bis dahin."
+ },
+ {
+  "nr": 490,
+  "id": "S-mt1-2",
+  "s": "050",
+  "t": "Temperatur und Wärmetransport",
+  "q": "Wie heißt waagrechter Wärmetransport durch Luftbewegung?",
+  "a": [
+   "Advektion",
+   "Konvektion",
+   "Leitung",
+   "Sublimation"
+  ],
+  "e": "Horizontal."
+ },
+ {
+  "nr": 491,
+  "id": "S-mt1-3",
+  "s": "050",
+  "t": "Druck, Dichte und Höhenmesserfehler",
+  "q": "Die Luft ist deutlich kälter als ISA. Deine wahre Höhe ist …",
+  "a": [
+   "niedriger als angezeigt",
+   "höher als angezeigt",
+   "gleich",
+   "nicht messbar"
+  ],
+  "e": "From high to low, look out below."
+ },
+ {
+  "nr": 492,
+  "id": "S-mt1-4",
+  "s": "050",
+  "t": "Druck, Dichte und Höhenmesserfehler",
+  "q": "4000 ft über der Station, ISA −15 °C: Fehler etwa?",
+  "a": [
+   "240 ft",
+   "24 ft",
+   "60 ft",
+   "2400 ft"
+  ],
+  "e": "4 × 4 × 15."
+ },
+ {
+  "nr": 493,
+  "id": "S-mt1-5",
+  "s": "050",
+  "t": "Entstehung des Windes",
+  "q": "Geostrophischer Wind weht …",
+  "a": [
+   "parallel zu den Isobaren",
+   "senkrecht zu den Isobaren",
+   "immer nach Norden",
+   "vom Tief zum Hoch"
+  ],
+  "e": "Gleichgewicht."
+ },
+ {
+  "nr": 494,
+  "id": "S-mt1-6",
+  "s": "050",
+  "t": "Entstehung des Windes",
+  "q": "Was bewirkt die Bodenreibung?",
+  "a": [
+   "Schwächeren Wind, der etwas ins Tief weht",
+   "Stärkeren Wind als in der Höhe",
+   "Keine Änderung",
+   "Wind nur aus Norden"
+  ],
+  "e": "Coriolis wird kleiner."
+ },
+ {
+  "nr": 495,
+  "id": "S-mt1-7",
+  "s": "050",
+  "t": "Globale Zirkulation und Jetstreams",
+  "q": "Welche Winde herrschen in den mittleren Breiten vor?",
+  "a": [
+   "Westwinde",
+   "Passate",
+   "Polare Ostwinde",
+   "Monsun"
+  ],
+  "e": "Westwinddrift."
+ },
+ {
+  "nr": 496,
+  "id": "S-mt1-8",
+  "s": "050",
+  "t": "Globale Zirkulation und Jetstreams",
+  "q": "Wo entsteht Aufsteigen mit Gewittern weltweit häufig?",
+  "a": [
+   "In der ITCZ",
+   "Im subtropischen Hoch",
+   "Am Pol",
+   "In der Stratosphäre"
+  ],
+  "e": "Konvergenz der Passate."
+ },
+ {
+  "nr": 497,
+  "id": "S-mt1-9",
+  "s": "050",
+  "t": "Wasser in der Atmosphäre",
+  "q": "Was passiert bei der Kondensation mit der Wärme?",
+  "a": [
+   "Sie wird freigesetzt",
+   "Sie wird aufgenommen",
+   "Nichts",
+   "Sie verschwindet"
+  ],
+  "e": "Latente Wärme."
+ },
+ {
+  "nr": 498,
+  "id": "S-mt1-10",
+  "s": "050",
+  "t": "Wasser in der Atmosphäre",
+  "q": "Temperatur gleich Taupunkt bedeutet …",
+  "a": [
+   "gesättigte Luft",
+   "sehr trockene Luft",
+   "starken Wind",
+   "hohen Druck"
+  ],
+  "e": "100 % Feuchte."
+ },
+ {
+  "nr": 499,
+  "id": "S-mt2-1",
+  "s": "050",
+  "t": "Luftmassen",
+  "q": "Kalte Meeresluft strömt über wärmeres Land. Sie wird …",
+  "a": [
+   "labiler mit Schauern",
+   "stabiler mit Nebel",
+   "wasserfrei",
+   "zur Tropikluft"
+  ],
+  "e": "Von unten erwärmt."
+ },
+ {
+  "nr": 500,
+  "id": "S-mt2-2",
+  "s": "050",
+  "t": "Luftmassen",
+  "q": "Was bedeutet cP?",
+  "a": [
+   "Kontinentale Polarluft",
+   "Maritime Tropikluft",
+   "Kaltfront",
+   "Kondensationspunkt"
+  ],
+  "e": "Continental polar."
+ },
+ {
+  "nr": 501,
+  "id": "S-mt2-3",
+  "s": "050",
+  "t": "Hochs und nicht frontale Tiefs",
+  "q": "Typische Winterwetterlage im Hoch in Tälern?",
+  "a": [
+   "Nebel oder Hochnebel",
+   "Tornados",
+   "Monsunregen",
+   "Starke Schauer"
+  ],
+  "e": "Inversion."
+ },
+ {
+  "nr": 502,
+  "id": "S-mt2-4",
+  "s": "050",
+  "t": "Hochs und nicht frontale Tiefs",
+  "q": "Wo entsteht ein Leetief?",
+  "a": [
+   "Auf der windabgewandten Seite eines Gebirges",
+   "Über dem Pol",
+   "Im Zentrum eines Hochs",
+   "Nur über dem Ozean am Äquator"
+  ],
+  "e": "Lee."
+ },
+ {
+  "nr": 503,
+  "id": "S-mt2-5",
+  "s": "050",
+  "t": "Tropische Wirbelstürme",
+  "q": "Wo sind die Winde eines Wirbelsturms am stärksten?",
+  "a": [
+   "In der Augenwand",
+   "Im Auge",
+   "Weit außen",
+   "In der Stratosphäre"
+  ],
+  "e": "Eyewall."
+ },
+ {
+  "nr": 504,
+  "id": "S-mt2-6",
+  "s": "050",
+  "t": "Tropische Wirbelstürme",
+  "q": "Warum entstehen sie nicht direkt am Äquator?",
+  "a": [
+   "Die Corioliskraft ist dort null",
+   "Das Wasser ist zu kalt",
+   "Es gibt keine Feuchte",
+   "Der Druck ist zu hoch"
+  ],
+  "e": "Keine Rotation."
+ },
+ {
+  "nr": 505,
+  "id": "S-mt2-7",
+  "s": "050",
+  "t": "Klimazonen und Tropen",
+  "q": "Wann bringt der Monsun in Indien Regen?",
+  "a": [
+   "Im Sommer, mit Wind vom Meer",
+   "Im Winter, mit Wind vom Land",
+   "Nie",
+   "Ganzjährig gleich"
+  ],
+  "e": "Südwestmonsun."
+ },
+ {
+  "nr": 506,
+  "id": "S-mt2-8",
+  "s": "050",
+  "t": "Klimazonen und Tropen",
+  "q": "Wo ist die Tropopause am höchsten?",
+  "a": [
+   "In den Tropen",
+   "An den Polen",
+   "In den Mittelbreiten",
+   "Überall gleich"
+  ],
+  "e": "Warme Säule."
+ },
+ {
+  "nr": 507,
+  "id": "S-mt2-9",
+  "s": "050",
+  "t": "Wetterlagen im Alpenraum",
+  "q": "Bei Südanströmung der Alpen herrscht im Norden oft …",
+  "a": [
+   "Föhn",
+   "Stau mit Dauerregen",
+   "dichter Seenebel",
+   "Windstille"
+  ],
+  "e": "Fallwind im Lee."
+ },
+ {
+  "nr": 508,
+  "id": "S-mt2-10",
+  "s": "050",
+  "t": "Wetterlagen im Alpenraum",
+  "q": "Rückseitenwetter bringt typischerweise …",
+  "a": [
+   "gute Sicht, Schauer, böigen Wind",
+   "Dauernebel",
+   "Sandsturm",
+   "Windstille und Dunst"
+  ],
+  "e": "Frische Polarluft."
+ },
+ {
+  "nr": 509,
+  "id": "S-mt2-11",
+  "s": "050",
+  "t": "Regionale Winde",
+  "q": "Welcher Wind weht kalt und böig an die Adria?",
+  "a": [
+   "Bora",
+   "Scirocco",
+   "Passat",
+   "Harmattan"
+  ],
+  "e": "Fallwind."
+ },
+ {
+  "nr": 510,
+  "id": "S-mt2-12",
+  "s": "050",
+  "t": "Regionale Winde",
+  "q": "Was bewirkt eine Talverengung?",
+  "a": [
+   "Beschleunigung des Windes",
+   "Windstille",
+   "Immer Nebel",
+   "Drehung um 180°"
+  ],
+  "e": "Düseneffekt."
+ },
+ {
+  "nr": 511,
+  "id": "S-mt3-1",
+  "s": "050",
+  "t": "Eisarten und Bedingungen",
+  "q": "Welche Eisart entsteht durch große unterkühlte Tropfen?",
+  "a": [
+   "Klareis",
+   "Raueis",
+   "Reif",
+   "Schneegriesel"
+  ],
+  "e": "Fließt vor dem Gefrieren."
+ },
+ {
+  "nr": 512,
+  "id": "S-mt3-2",
+  "s": "050",
+  "t": "Eisarten und Bedingungen",
+  "q": "Woran merkst du Rotorvereisung oft?",
+  "a": [
+   "Höherer Leistungsbedarf und Vibration",
+   "Weniger Drehmoment",
+   "Besseres Steigen",
+   "Sinkende Öltemperatur allein"
+  ],
+  "e": "Profil verformt."
+ },
+ {
+  "nr": 513,
+  "id": "S-mt3-3",
+  "s": "050",
+  "t": "Gefahren im Gebirge und Tornados",
+  "q": "Wie fliegt man einen Grat an?",
+  "a": [
+   "Schräg, mit der Möglichkeit abzudrehen",
+   "Senkrecht und knapp",
+   "Von der Leeseite im Sinkflug",
+   "Im Schwebeflug"
+  ],
+  "e": "Fluchtweg."
+ },
+ {
+  "nr": 514,
+  "id": "S-mt3-4",
+  "s": "050",
+  "t": "Gefahren im Gebirge und Tornados",
+  "q": "Auf der Leeseite erwartet man …",
+  "a": [
+   "Abwinde und Turbulenz",
+   "ruhigen Aufwind",
+   "keine Luftbewegung",
+   "Vereisung im Sommer am Boden"
+  ],
+  "e": "Fallwind."
+ },
+ {
+  "nr": 515,
+  "id": "S-mt3-5",
+  "s": "050",
+  "t": "Sicht und Sichtbehinderungen",
+  "q": "Was ist die RVR?",
+  "a": [
+   "Die Sichtweite entlang der Piste",
+   "Die Höhe der Wolken",
+   "Die Reichweite des Funks",
+   "Die Flugsicht nachts"
+  ],
+  "e": "Runway visual range."
+ },
+ {
+  "nr": 516,
+  "id": "S-mt3-6",
+  "s": "050",
+  "t": "Sicht und Sichtbehinderungen",
+  "q": "Welche Niederschlagsart verschlechtert die Sicht besonders?",
+  "a": [
+   "Schnee",
+   "Einzelne große Regentropfen",
+   "Virga",
+   "Keine"
+  ],
+  "e": "Viele Teilchen."
+ },
+ {
+  "nr": 517,
+  "id": "S-mt3-7",
+  "s": "050",
+  "t": "Wetterkarten lesen",
+  "q": "Wie wird eine Kaltfront dargestellt?",
+  "a": [
+   "Linie mit Dreiecken",
+   "Linie mit Halbkreisen",
+   "Gestrichelter Kreis",
+   "Doppellinie ohne Symbol"
+  ],
+  "e": "Dreiecke zeigen in Zugrichtung."
+ },
+ {
+  "nr": 518,
+  "id": "S-mt3-8",
+  "s": "050",
+  "t": "Wetterkarten lesen",
+  "q": "Wofür steht SWC?",
+  "a": [
+   "Significant Weather Chart",
+   "Surface Wind Code",
+   "Standard Weather Call",
+   "Snow Warning Chart"
+  ],
+  "e": "Flugwetterkarte."
+ },
+ {
+  "nr": 519,
+  "id": "S-mt3-9",
+  "s": "050",
+  "t": "Flugwetterdienste",
+  "q": "Wovor warnt ein SIGMET?",
+  "a": [
+   "Signifikante Wettergefahren auf der Strecke",
+   "Geschlossene Flugplätze",
+   "Funkausfälle",
+   "Vogelschlag"
+  ],
+  "e": "Zum Beispiel Gewitter, starke Turbulenz."
+ },
+ {
+  "nr": 520,
+  "id": "S-mt3-10",
+  "s": "050",
+  "t": "Flugwetterdienste",
+  "q": "Wie lange gilt ein TREND?",
+  "a": [
+   "2 Stunden",
+   "30 Minuten",
+   "12 Stunden",
+   "24 Stunden"
+  ],
+  "e": "Anhang an den METAR."
  }
 ]
