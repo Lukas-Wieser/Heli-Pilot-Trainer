@@ -630,6 +630,10 @@
   "casandb": {
    "title": "CASA, Operational notes NDB/ADF",
    "url": "https://www.casa.gov.au/sites/default/files/2021-09/operational-notes-non-directional-beacons-ndb-associated-automatic-direction-finding-adf.pdf"
+  },
+  "phak07": {
+   "title": "FAA Pilot’s Handbook of Aeronautical Knowledge, Kap. 7",
+   "url": "https://www.faa.gov/sites/faa.gov/files/09_phak_ch7.pdf"
   }
  },
  "checked": {
@@ -3541,6 +3545,51 @@
   "regeln:radionav:NDB, ADF und RMI": {
    "h": "6606b042",
    "src": "aimnav,adffiu,casandb",
+   "date": "2026-12-27"
+  },
+  "S-h3-3": {
+   "h": "07443453",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-5": {
+   "h": "01b0c58a",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-7": {
+   "h": "8260850c",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-9": {
+   "h": "de72e52d",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-11": {
+   "h": "8f88f283",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-16": {
+   "h": "db100f57",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-17": {
+   "h": "55b11300",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-18": {
+   "h": "b8dc720a",
+   "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-h3-20": {
+   "h": "dd1e2c6f",
+   "src": "phak07",
    "date": "2026-12-27"
   }
  }

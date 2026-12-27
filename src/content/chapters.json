@@ -2235,6 +2235,255 @@
   ]
  },
  {
+  "id": "h3",
+  "s": "021",
+  "title": "Kolbentriebwerk",
+  "intro": "Vom Viertakt bis zur Leistungssetzung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 176,
+     "title": "Viertaktprinzip und Bauarten",
+     "fig": "viertakt",
+     "points": [
+      "Takte: Ansaugen (intake), Verdichten (compression), Arbeiten (power), Ausstoßen (exhaust); 2 Kurbelwellenumdrehungen.",
+      "Bauteile: Zylinder, Kolben, Pleuel, Kurbelwelle, Nockenwelle, Ein- und Auslassventil, Zündkerzen.",
+      "Bauarten: Boxer (horizontal gegenüberliegend), Reihen-, V- und Sternmotor.",
+      "Verdichtungsverhältnis: Volumen bei Kolben unten zu Volumen bei Kolben oben.",
+      "Diesel: verdichtet nur Luft, der eingespritzte Kraftstoff zündet von selbst.",
+      "Leistung = Drehmoment × Winkelgeschwindigkeit."
+     ],
+     "text": "Der Kolbenmotor wandelt Verbrennungsdruck über Pleuel und Kurbelwelle in Drehbewegung um. Bei leichten Hubschraubern ist meist ein luftgekühlter Boxermotor eingebaut."
+    }
+   },
+   {
+    "quiz": "S-h3-1"
+   },
+   {
+    "quiz": "S-h3-2"
+   },
+   {
+    "card": {
+     "nr": 177,
+     "title": "Vergaser",
+     "fig": "vergaser",
+     "points": [
+      "Im Venturi steigt die Geschwindigkeit, der Druck sinkt und saugt Kraftstoff aus der Düse.",
+      "Der Schwimmer hält den Stand in der Schwimmerkammer.",
+      "Die Drosselklappe (throttle) bestimmt die Gemischmenge und damit die Leistung.",
+      "Der Gemischregler (mixture) passt die Kraftstoffmenge an.",
+      "Beschleunigerpumpe gegen das Abmagern beim Gasgeben; Anreicherung bei hoher Leistung kühlt.",
+      "Primer spritzt vor dem Kaltstart Kraftstoff in den Ansaugtrakt; zu viel erhöht die Brandgefahr."
+     ],
+     "text": "Der Vergaser ist einfach und bewährt, dosiert aber weniger genau als eine Einspritzung. Bei einem Vergaserbrand beim Anlassen gilt das Verfahren im Flughandbuch."
+    }
+   },
+   {
+    "quiz": "S-h3-3"
+   },
+   {
+    "quiz": "S-h3-4"
+   },
+   {
+    "card": {
+     "nr": 178,
+     "title": "Vergaservereisung",
+     "fig": "vergasereis",
+     "points": [
+      "Ursache: Abkühlung durch Verdunstung und Druckabfall, um 60 bis 70 °F (ca. 35 bis 40 °C).",
+      "Am wahrscheinlichsten unter 70 °F (21 °C) bei über 80 % Feuchte, möglich bis 100 °F (38 °C) ab 50 %.",
+      "Vergaserlufttemperatur (CAT): gelber Bereich −15 bis +5 °C.",
+      "Hubschrauber: der Drehzahlregler verdeckt den Leistungsverlust; fallender MAP und CAT beachten.",
+      "Vergaservorwärmung nach Flughandbuch, oft so, dass die CAT außerhalb des gelben Bereichs bleibt.",
+      "Vorwärmung kostet Leistung (bis etwa 15 %) und macht das Gemisch fetter."
+     ],
+     "text": "Vergasereis entsteht auch an warmen Tagen ohne sichtbare Feuchte. Ist Eis vorhanden, läuft der Motor nach dem Einschalten der Vorwärmung zunächst eher rauer und erholt sich dann."
+    }
+   },
+   {
+    "quiz": "S-h3-5"
+   },
+   {
+    "quiz": "S-h3-6"
+   },
+   {
+    "card": {
+     "nr": 179,
+     "title": "Einspritzung und Kraftstoffpumpen",
+     "fig": "einspritzung",
+     "points": [
+      "Die Regeleinheit dosiert nach Luftmenge; Düsen spritzen vor jedes Einlassventil.",
+      "Vorteile: keine Vergaservereisung, gleichmäßige Verteilung, spontanes Ansprechen.",
+      "Nachteil: Heißstart schwieriger durch Dampfblasen (vapour lock).",
+      "Die motorgetriebene Pumpe sorgt im Flug für Druck; die elektrische Zusatzpumpe dient zum Anlassen und als Reserve.",
+      "Alternate air versorgt den Motor bei verstopftem oder vereistem Filter."
+     ],
+     "text": "Ohne Venturi mit Kraftstoffverdunstung entfällt die typische Vergaservereisung. Der Lufteinlass selbst kann trotzdem durch Eis oder Schnee blockieren."
+    }
+   },
+   {
+    "quiz": "S-h3-7"
+   },
+   {
+    "quiz": "S-h3-8"
+   },
+   {
+    "card": {
+     "nr": 180,
+     "title": "Gemisch und Leaning",
+     "fig": "gemisch",
+     "points": [
+      "Fett (rich): mehr Kraftstoff; arm (lean): weniger.",
+      "Mit der Höhe sinkt die Luftdichte, das Gemisch wird fetter: Kraftstoff reduzieren.",
+      "Zu fett: Rußablagerungen, rauer Lauf, Leistungsverlust.",
+      "Zu arm: Überhitzung, Klopfen, Leistungsverlust.",
+      "Die EGT zeigt, wo man steht; im Sinkflug wieder anreichern.",
+      "Nur so ablehnen, wie das Flughandbuch es erlaubt."
+     ],
+     "text": "Das Gemisch beeinflusst Leistung, Verbrauch und Temperatur. Viele Hubschrauber-Flughandbücher schreiben in geringer Höhe voll reich vor."
+    }
+   },
+   {
+    "quiz": "S-h3-9"
+   },
+   {
+    "quiz": "S-h3-10"
+   },
+   {
+    "card": {
+     "nr": 181,
+     "title": "Kraftstoff, Klopfen und Glühzündung",
+     "fig": "klopfen",
+     "points": [
+      "Oktanzahl: Widerstand gegen Klopfen.",
+      "Klopfen (detonation): Restgemisch explodiert; Ursachen: zu niedrige Oktanzahl, hoher MAP bei niedriger Drehzahl, mageres Gemisch bei hoher Leistung, schlechte Kühlung.",
+      "Glühzündung (pre-ignition): heiße Stelle (Ablagerung, defekte Kerze) zündet vor dem Funken.",
+      "AVGAS 100 grün, 100LL blau; Dichte etwa 0,72 kg/l.",
+      "Niemals niedrigere Sorte; keinen Turbinenkraftstoff in den Ottomotor.",
+      "Vor dem Flug drainen: Wasser ist schwerer und sammelt sich unten."
+     ],
+     "text": "Klopfen kann den Motor in kurzer Zeit zerstören. Abhilfe: Leistung verringern, anreichern, besser kühlen."
+    }
+   },
+   {
+    "quiz": "S-h3-11"
+   },
+   {
+    "quiz": "S-h3-12"
+   },
+   {
+    "card": {
+     "nr": 182,
+     "title": "Schmierung",
+     "fig": "schmierung",
+     "points": [
+      "Aufgaben: schmieren, kühlen, dichten, reinigen, vor Korrosion schützen.",
+      "Viskosität: Zähigkeit; kaltes Öl ist dick, heißes dünn.",
+      "Nasssumpf: Vorrat in der Ölwanne; Trockensumpf: eigener Tank mit Rückförderpumpe.",
+      "Überwachung: Öldruck und Öltemperatur, vor dem Flug Ölmenge.",
+      "Hohe Temperatur: wenig Öl, verstopfter Kühler oder Leitung, defekte Anzeige.",
+      "Verbrauch hängt von Ölsorte, Verschleiß, Temperatur und Leistung ab."
+     ],
+     "text": "Öldruck und Temperatur gehören zusammen: Fällt der Druck und steigt gleichzeitig die Temperatur, ist das sehr wahrscheinlich kein Anzeigefehler."
+    }
+   },
+   {
+    "quiz": "S-h3-13"
+   },
+   {
+    "quiz": "S-h3-14"
+   },
+   {
+    "card": {
+     "nr": 183,
+     "title": "Kühlung",
+     "fig": "kuehlung",
+     "points": [
+      "Überschüssige Verbrennungswärme muss abgeführt werden.",
+      "Luftkühlung über Kühlrippen und Leitbleche; beim Hubschrauber mit Gebläse.",
+      "Flüssigkühlung: gleichmäßiger, aber schwerer und mit Kühlmittelkreis.",
+      "Überwachung mit Zylinderkopftemperatur (CHT).",
+      "Hilfe bei Überhitzung: Leistung senken, anreichern, mehr Fahrt, Flughandbuch.",
+      "Flächenflugzeuge regeln zusätzlich mit Kühlluftklappen (cowl flaps)."
+     ],
+     "text": "Im Schwebeflug fehlt der Fahrtwind. Ein vom Motor angetriebenes Gebläse sorgt dafür, dass trotzdem genug Luft durch die Rippen strömt."
+    }
+   },
+   {
+    "quiz": "S-h3-15"
+   },
+   {
+    "quiz": "S-h3-16"
+   },
+   {
+    "card": {
+     "nr": 184,
+     "title": "Zündanlage",
+     "fig": "zuendung",
+     "points": [
+      "Magnetzünder erzeugen den Zündstrom selbst, unabhängig vom Bordnetz.",
+      "Zwei Magnete und zwei Kerzen je Zylinder: Redundanz und bessere Verbrennung.",
+      "Anlasshilfe: Schnappkupplung (impulse coupling) oder Vibrator für starken, späten Funken.",
+      "Magnet-Check: kleiner Drehzahlabfall je Seite ist normal, Grenze im Flughandbuch.",
+      "Kein Abfall kann auf eine nicht abschaltende Zündung hinweisen: Verletzungsgefahr.",
+      "Dieselmotoren brauchen keine Zündanlage."
+     ],
+     "text": "Der Zündschalter verbindet die abzuschaltende Seite mit Masse. Bricht diese Leitung, bleibt der Magnet aktiv, auch bei OFF."
+    }
+   },
+   {
+    "quiz": "S-h3-17"
+   },
+   {
+    "quiz": "S-h3-18"
+   },
+   {
+    "card": {
+     "nr": 185,
+     "title": "Aufladung",
+     "fig": "aufladung",
+     "points": [
+      "Saugmotor: MAP höchstens etwa Außendruck, Leistung sinkt mit der Höhe.",
+      "Kompressor (supercharger): mechanisch vom Motor angetrieben.",
+      "Turbolader: vom Abgas angetrieben; das Wastegate regelt den Ladedruck.",
+      "Ladeluftkühler senkt die Temperatur der verdichteten Luft.",
+      "Kritische Höhe: höchste Höhe, in der die Nennleistung erreicht wird.",
+      "Überladen (overboost) vermeiden."
+     ],
+     "text": "Aufladung hält die Leistung in der Höhe. Verdichtete Luft wird warm, was die Klopfneigung erhöht."
+    }
+   },
+   {
+    "quiz": "S-h3-19"
+   },
+   {
+    "quiz": "S-h3-20"
+   },
+   {
+    "card": {
+     "nr": 186,
+     "title": "Leistung und Motorbedienung",
+     "fig": "bedienung",
+     "points": [
+      "Leistung beim Kolbenmotor: MAP und Drehzahl; Grenzen als rote Striche und Tabellen.",
+      "Dichtehöhe: heiß, hoch und feucht verringern die Leistung.",
+      "Korrelator und Regler führen die Drossel beim Ziehen des Kollektivs nach.",
+      "Anlassen: Kupplung getrennt, wenig Gas, Öldruck sofort prüfen, warmlaufen.",
+      "Überdrehzahl und Überschreiten der MAP-Grenze eintragen und prüfen lassen.",
+      "Vor dem Abstellen abkühlen lassen."
+     ],
+     "text": "Beim Hubschrauber bestimmt das Kollektiv den Leistungsbedarf, der Gasgriff bzw. der Regler hält die Drehzahl."
+    }
+   },
+   {
+    "quiz": "S-h3-21"
+   },
+   {
+    "quiz": "S-h3-22"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",

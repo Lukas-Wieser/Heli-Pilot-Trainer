@@ -3282,5 +3282,313 @@
    "Immer quer zur Sonne"
   ],
   "e": "Weniger Leistungsbedarf, mehr Reserve."
+ },
+ {
+  "nr": 321,
+  "id": "S-h3-1",
+  "s": "021",
+  "t": "Viertaktprinzip und Bauarten",
+  "q": "Wie viele Kurbelwellenumdrehungen braucht ein Viertakt-Arbeitsspiel?",
+  "a": [
+   "Zwei",
+   "Eine",
+   "Vier",
+   "Eine halbe"
+  ],
+  "e": "Vier Kolbenhübe."
+ },
+ {
+  "nr": 322,
+  "id": "S-h3-2",
+  "s": "021",
+  "t": "Viertaktprinzip und Bauarten",
+  "q": "Womit zündet ein Dieselmotor?",
+  "a": [
+   "Durch die Hitze der verdichteten Luft",
+   "Mit Magnetzündkerzen",
+   "Mit offener Flamme",
+   "Durch den Vergaser"
+  ],
+  "e": "Selbstzündung."
+ },
+ {
+  "nr": 323,
+  "id": "S-h3-3",
+  "s": "021",
+  "t": "Vergaser",
+  "q": "Wodurch wird im Schwimmervergaser der Kraftstoff angesaugt?",
+  "a": [
+   "Druckabfall im Venturi",
+   "Druck des Abgases",
+   "Die Zündmagnete",
+   "Fliehkraft der Kurbelwelle"
+  ],
+  "e": "Bernoulli."
+ },
+ {
+  "nr": 324,
+  "id": "S-h3-4",
+  "s": "021",
+  "t": "Vergaser",
+  "q": "Wozu dient die Beschleunigerpumpe?",
+  "a": [
+   "Sie verhindert das Abmagern beim raschen Gasgeben",
+   "Sie fördert Öl",
+   "Sie kühlt die Zylinder",
+   "Sie lädt die Batterie"
+  ],
+  "e": "Die Luft reagiert schneller als der Kraftstoff."
+ },
+ {
+  "nr": 325,
+  "id": "S-h3-5",
+  "s": "021",
+  "t": "Vergaservereisung",
+  "q": "Bei welchen Bedingungen ist Vergasereis besonders wahrscheinlich?",
+  "a": [
+   "Unter 21 °C und hoher Feuchte",
+   "Nur unter −30 °C",
+   "Nur bei trockener Hitze über 40 °C",
+   "Nur im Regen"
+  ],
+  "e": "PHAK: unter 70 °F, über 80 % Feuchte."
+ },
+ {
+  "nr": 326,
+  "id": "S-h3-6",
+  "s": "021",
+  "t": "Vergaservereisung",
+  "q": "Was bewirkt die Vergaservorwärmung auf das Gemisch?",
+  "a": [
+   "Es wird fetter",
+   "Es wird magerer",
+   "Keine Wirkung",
+   "Es wird abgeschaltet"
+  ],
+  "e": "Warme Luft ist weniger dicht."
+ },
+ {
+  "nr": 327,
+  "id": "S-h3-7",
+  "s": "021",
+  "t": "Einspritzung und Kraftstoffpumpen",
+  "q": "Welcher Vorteil hat die Einspritzung?",
+  "a": [
+   "Kein Vergasereis",
+   "Kein Kraftstofffilter nötig",
+   "Kein Öl nötig",
+   "Keine Zündung nötig"
+  ],
+  "e": "Kein Venturi mit Verdunstung."
+ },
+ {
+  "nr": 328,
+  "id": "S-h3-8",
+  "s": "021",
+  "t": "Einspritzung und Kraftstoffpumpen",
+  "q": "Warum braucht es eine motorgetriebene Kraftstoffpumpe?",
+  "a": [
+   "Damit der Druck unabhängig vom Bordnetz gesichert ist",
+   "Um die Batterie zu laden",
+   "Um den Rotor zu bremsen",
+   "Um die Kabine zu heizen"
+  ],
+  "e": "Läuft, solange der Motor dreht."
+ },
+ {
+  "nr": 329,
+  "id": "S-h3-9",
+  "s": "021",
+  "t": "Gemisch und Leaning",
+  "q": "Was passiert beim Steigen ohne Gemischkorrektur?",
+  "a": [
+   "Das Gemisch wird zu fett",
+   "Das Gemisch wird zu arm",
+   "Nichts",
+   "Der Motor lädt stärker auf"
+  ],
+  "e": "Weniger Luftmasse, gleich viel Kraftstoff."
+ },
+ {
+  "nr": 330,
+  "id": "S-h3-10",
+  "s": "021",
+  "t": "Gemisch und Leaning",
+  "q": "Was droht bei zu magerem Gemisch unter hoher Leistung?",
+  "a": [
+   "Klopfen und Überhitzung",
+   "Vereisung des Tanks",
+   "Zu hoher Öldruck",
+   "Rußende Kerzen"
+  ],
+  "e": "Verbrennung zu heiß."
+ },
+ {
+  "nr": 331,
+  "id": "S-h3-11",
+  "s": "021",
+  "t": "Kraftstoff, Klopfen und Glühzündung",
+  "q": "Welche Farbe hat AVGAS 100LL?",
+  "a": [
+   "Blau",
+   "Grün",
+   "Rot",
+   "Farblos"
+  ],
+  "e": "100 ist grün."
+ },
+ {
+  "nr": 332,
+  "id": "S-h3-12",
+  "s": "021",
+  "t": "Kraftstoff, Klopfen und Glühzündung",
+  "q": "Was ist eine Glühzündung?",
+  "a": [
+   "Zündung durch eine heiße Stelle vor dem Funken",
+   "Zündung durch zwei Magnete",
+   "Eine Explosion im Auspuff nach dem Abstellen",
+   "Zündausfall"
+  ],
+  "e": "Pre-ignition."
+ },
+ {
+  "nr": 333,
+  "id": "S-h3-13",
+  "s": "021",
+  "t": "Schmierung",
+  "q": "Was kennzeichnet die Trockensumpfschmierung?",
+  "a": [
+   "Ein separater Öltank mit Rückförderpumpe",
+   "Kein Öl",
+   "Öl wird dem Benzin beigemischt",
+   "Öl liegt nur in der Ölwanne"
+  ],
+  "e": "Dry sump."
+ },
+ {
+  "nr": 334,
+  "id": "S-h3-14",
+  "s": "021",
+  "t": "Schmierung",
+  "q": "Welche Anzeige deutet auf echten Ölverlust?",
+  "a": [
+   "Öldruck fällt und Öltemperatur steigt",
+   "Öldruck und Temperatur normal",
+   "Nur die Außentemperatur sinkt",
+   "MAP steigt"
+  ],
+  "e": "Beide Anzeigen zusammen."
+ },
+ {
+  "nr": 335,
+  "id": "S-h3-15",
+  "s": "021",
+  "t": "Kühlung",
+  "q": "Wie wird ein luftgekühlter Hubschraubermotor im Schweben gekühlt?",
+  "a": [
+   "Durch ein Gebläse",
+   "Nur durch den Fahrtwind",
+   "Durch die Vergaservorwärmung",
+   "Gar nicht"
+  ],
+  "e": "Cooling fan."
+ },
+ {
+  "nr": 336,
+  "id": "S-h3-16",
+  "s": "021",
+  "t": "Kühlung",
+  "q": "Welche Anzeige überwacht die Kühlung?",
+  "a": [
+   "CHT",
+   "ASI",
+   "VSI",
+   "ADF"
+  ],
+  "e": "Cylinder head temperature."
+ },
+ {
+  "nr": 337,
+  "id": "S-h3-17",
+  "s": "021",
+  "t": "Zündanlage",
+  "q": "Fällt das Bordnetz aus, dann …",
+  "a": [
+   "läuft die Magnetzündung weiter",
+   "stirbt der Motor sofort ab",
+   "zündet nur noch eine Kerze je Motor",
+   "muss der Primer benutzt werden"
+  ],
+  "e": "Magnete sind autark."
+ },
+ {
+  "nr": 338,
+  "id": "S-h3-18",
+  "s": "021",
+  "t": "Zündanlage",
+  "q": "Was tust du, wenn der Motor auf einem Magnet stehen bleibt?",
+  "a": [
+   "Nicht fliegen, prüfen lassen",
+   "Normal starten",
+   "Gemisch ablehnen und losfliegen",
+   "Nur im Schweben bleiben"
+  ],
+  "e": "Defekt."
+ },
+ {
+  "nr": 339,
+  "id": "S-h3-19",
+  "s": "021",
+  "t": "Aufladung",
+  "q": "Was regelt beim Turbolader den Ladedruck?",
+  "a": [
+   "Das Wastegate",
+   "Der Primer",
+   "Die Schnappkupplung",
+   "Der Freilauf"
+  ],
+  "e": "Es leitet Abgas an der Turbine vorbei."
+ },
+ {
+  "nr": 340,
+  "id": "S-h3-20",
+  "s": "021",
+  "t": "Aufladung",
+  "q": "Was ist die kritische Höhe?",
+  "a": [
+   "Höchste Höhe, in der die Nennleistung verfügbar ist",
+   "Die Dienstgipfelhöhe",
+   "Die Mindestsicherheitshöhe",
+   "Die Höhe der Tropopause"
+  ],
+  "e": "Darüber fällt der MAP."
+ },
+ {
+  "nr": 341,
+  "id": "S-h3-21",
+  "s": "021",
+  "t": "Leistung und Motorbedienung",
+  "q": "Welche zwei Anzeigen beschreiben die Leistungssetzung beim Kolbenmotor?",
+  "a": [
+   "MAP und Drehzahl",
+   "TOT und N1",
+   "QNH und Höhe",
+   "CHT und Fahrt"
+  ],
+  "e": "Manifold pressure und rpm."
+ },
+ {
+  "nr": 342,
+  "id": "S-h3-22",
+  "s": "021",
+  "t": "Leistung und Motorbedienung",
+  "q": "Wie wirkt hohe Dichtehöhe auf den Saugmotor?",
+  "a": [
+   "Weniger Leistung",
+   "Mehr Leistung",
+   "Keine Wirkung",
+   "Höherer Öldruck"
+  ],
+  "e": "Weniger Luftmasse."
  }
 ]
