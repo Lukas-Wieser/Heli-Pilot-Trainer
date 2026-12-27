@@ -2734,6 +2734,325 @@
   ]
  },
  {
+  "id": "h6",
+  "s": "021",
+  "title": "Gasturbine",
+  "intro": "Von der Einlassluft zum Drehmoment.",
+  "steps": [
+   {
+    "card": {
+     "nr": 198,
+     "title": "Freie Turbine und Arbeitsweise",
+     "fig": "freiturbine2",
+     "points": [
+      "Vier Vorgänge laufen ständig und gleichzeitig ab: Ansaugen, Verdichten, Verbrennen, Ausströmen.",
+      "Gaserzeuger (N1): Verdichter und erste Turbinenstufe(n) auf einer Welle.",
+      "Arbeitsturbine (N2): eigene Welle, treibt über Getriebe den Rotor.",
+      "Freie Turbine: keine mechanische Verbindung, keine Kupplung nötig.",
+      "Feste Turbine: eine Welle für beides, Kupplung nötig."
+     ],
+     "text": "Beim Hubschrauber wird fast die ganze Gasenergie an der Welle genutzt; man spricht vom Turboshaft."
+    }
+   },
+   {
+    "quiz": "S-h6-1"
+   },
+   {
+    "quiz": "S-h6-2"
+   },
+   {
+    "card": {
+     "nr": 199,
+     "title": "Lufteinlass und Filter",
+     "fig": "einlass",
+     "points": [
+      "Der Einlass führt dem Verdichter gleichmäßige Luft zu.",
+      "Gefahren: Fremdkörper (FOD), Sand, Gras, Schnee, Eis.",
+      "Schutz: Gitter, Wirbelrohrfilter (swirl tubes), Barrierefilter.",
+      "Filter und Gitter verursachen Leistungsverlust.",
+      "Höchste FOD-Gefahr am Boden und im Schwebeflug."
+     ],
+     "text": "Halte den Landeplatz frei von losem Material und befolge die Verfahren bei Schnee und Staub."
+    }
+   },
+   {
+    "quiz": "S-h6-3"
+   },
+   {
+    "quiz": "S-h6-4"
+   },
+   {
+    "card": {
+     "nr": 200,
+     "title": "Verdichter",
+     "fig": "verdichter",
+     "points": [
+      "Aufgabe: Luftdruck erhöhen.",
+      "Radialverdichter: Impeller, Diffusor; robust, hoher Druck je Stufe.",
+      "Axialverdichter: Stufen aus Rotor und Stator; hoher Durchsatz, empfindlicher gegen FOD.",
+      "Kombinationen (axial plus radial) sind häufig.",
+      "Statoren bzw. Diffusor wandeln Geschwindigkeit in Druck."
+     ],
+     "text": "Kleine Hubschrauberturbinen nutzen oft einen Radialverdichter als letzte oder einzige Stufe."
+    }
+   },
+   {
+    "quiz": "S-h6-5"
+   },
+   {
+    "quiz": "S-h6-6"
+   },
+   {
+    "card": {
+     "nr": 201,
+     "title": "Verdichterstall und Pumpen",
+     "fig": "pumpen",
+     "points": [
+      "Compressor stall: Strömungsabriss an Verdichterschaufeln.",
+      "Surge: Die Strömung bricht im ganzen Verdichter zusammen oder kehrt um.",
+      "Anzeichen: Knallen, Vibration, Leistungsverlust, steigende TOT.",
+      "Ursachen: gestörte Zuströmung, FOD, Verschmutzung, rasche Laständerung.",
+      "Gegenmaßnahmen der Konstruktion: Abblasventil, verstellbare Leitschaufeln."
+     ],
+     "text": "Melde jedes Pumpen, das Triebwerk muss geprüft werden."
+    }
+   },
+   {
+    "quiz": "S-h6-7"
+   },
+   {
+    "quiz": "S-h6-8"
+   },
+   {
+    "card": {
+     "nr": 202,
+     "title": "Brennkammer",
+     "fig": "brennkammer",
+     "points": [
+      "Verdichtete Luft wird mit eingespritztem Kraftstoff dauernd verbrannt.",
+      "Primärluft dient der Verbrennung, Sekundärluft kühlt Wände und mischt das Gas.",
+      "Drallschaufeln stabilisieren die Flamme bei niedriger Geschwindigkeit.",
+      "Der Zünder ist nur zum Starten (und Wiederzünden) nötig.",
+      "Flame-out bei Unterbrechung von Luft oder Kraftstoff; manche Muster haben Auto-Relight.",
+      "Ablassventil entfernt Restkraftstoff nach Fehlstart."
+     ],
+     "text": "Nur ein kleiner Teil der Luft nimmt an der Verbrennung teil; der Rest hält die Temperaturen erträglich."
+    }
+   },
+   {
+    "quiz": "S-h6-9"
+   },
+   {
+    "quiz": "S-h6-10"
+   },
+   {
+    "card": {
+     "nr": 203,
+     "title": "Turbine und Abgas",
+     "fig": "turbinenstufe",
+     "points": [
+      "Leitschaufeln (Stator) beschleunigen und lenken das Gas auf die Laufschaufeln.",
+      "Die Turbine entnimmt Energie: Druck und Temperatur sinken.",
+      "Gaserzeugerturbine treibt den Verdichter, Arbeitsturbine den Rotor.",
+      "Turbinenschaufeln sind durch Hitze und Fliehkraft höchst belastet (Kriechen).",
+      "Die zulässige Turbineneintrittstemperatur begrenzt die Leistung.",
+      "Das Abgas trägt beim Hubschrauber kaum zum Vortrieb bei."
+     ],
+     "text": "Gemessen wird die Temperatur je nach Muster als TOT, ITT, MGT oder EGT."
+    }
+   },
+   {
+    "quiz": "S-h6-11"
+   },
+   {
+    "quiz": "S-h6-12"
+   },
+   {
+    "card": {
+     "nr": 204,
+     "title": "Kraftstoffregelung und FADEC",
+     "fig": "fadec",
+     "points": [
+      "Kraftstoffsystem: Pumpen, Filter, Regel-/Dosiereinheit, Absperrventil, Düsen.",
+      "Die Regelung dosiert je nach Leistungsbedarf und schützt vor Grenzwerten.",
+      "FCU: hydromechanisch; FADEC: digital, meist zweikanalig.",
+      "FADEC braucht eine eigene Stromquelle und Reserve.",
+      "Beide Kanäle prüfen Ein- und Ausgangsdaten; bei Ausfall eines Sensors oder Kanals übernimmt der andere.",
+      "Jet A-1 ist der übliche Kraftstoff; Frostschutzadditive nach Flughandbuch."
+     ],
+     "text": "Mit FADEC ist das Anlassen automatisiert, die Überwachung bleibt trotzdem Aufgabe des Piloten."
+    }
+   },
+   {
+    "quiz": "S-h6-13"
+   },
+   {
+    "quiz": "S-h6-14"
+   },
+   {
+    "card": {
+     "nr": 205,
+     "title": "Schmierung und Hilfsgetriebe",
+     "fig": "turbinenoel",
+     "points": [
+      "Öl schmiert und kühlt Lager und Getriebe.",
+      "Bauteile: Tank, Druck- und Rückförderpumpen, Filter, Kühler, Anzeigen.",
+      "Hilfsgetriebe: vom Gaserzeuger angetrieben, mit Ölpumpe, Kraftstoffpumpe, Starter-Generator.",
+      "Chip-Detektor meldet Metallteilchen.",
+      "Verstopfter Filter: Bypass und Anzeige je nach Muster.",
+      "Öl nur in vorgeschriebener Sorte."
+     ],
+     "text": "Ölstand, Lecks und Chip-Anzeigen gehören zu jeder Vorflugkontrolle und Überwachung."
+    }
+   },
+   {
+    "quiz": "S-h6-15"
+   },
+   {
+    "quiz": "S-h6-16"
+   },
+   {
+    "card": {
+     "nr": 206,
+     "title": "Anlassen und Fehlstarts",
+     "fig": "startkurve",
+     "points": [
+      "Starter dreht den Gaserzeuger, dann Zündung und Kraftstoff.",
+      "Selbsterhaltende Drehzahl: darüber läuft die Turbine ohne Starter.",
+      "Hot start: TOT über der Grenze.",
+      "Hung start: Drehzahl bleibt unter Leerlauf stehen.",
+      "Wet start: Kraftstoff ohne Zündung; vor neuem Versuch ablaufen lassen und ventilieren.",
+      "Schwache Batterie begünstigt Hot und Hung Start."
+     ],
+     "text": "Beim Anlassen liegt der Blick auf TOT und N1. Bricht man rechtzeitig ab, bleibt das Triebwerk meist heil."
+    }
+   },
+   {
+    "quiz": "S-h6-17"
+   },
+   {
+    "quiz": "S-h6-18"
+   },
+   {
+    "card": {
+     "nr": 207,
+     "title": "Grenzwerte und Leistung",
+     "fig": "grenzen",
+     "points": [
+      "Grenzen: Drehmoment (Getriebe), TOT und N1 (Triebwerk), jeweils mit Zeitlimits.",
+      "Hohe Dichtehöhe: weniger Leistung, TOT/N1 begrenzen früher.",
+      "Zapfluft (Heizung, Anti-Ice) und Anbaugeräte senken die Leistung.",
+      "Auf manchen Mustern steigt die TOT beim Schweben mit Rückenwind.",
+      "Overtorque belastet Getriebe und Antrieb; melden und prüfen lassen.",
+      "Wird die TOT-Grenze erreicht, kann die Rotordrehzahl absinken."
+     ],
+     "text": "Flat rated: Die Leistung ist bis zu einer bestimmten Temperatur und Höhe konstant begrenzt und fällt erst darüber ab."
+    }
+   },
+   {
+    "quiz": "S-h6-19"
+   },
+   {
+    "quiz": "S-h6-20"
+   }
+  ]
+ },
+ {
+  "id": "h7",
+  "s": "021",
+  "title": "Rotorblätter und Heckrotor",
+  "intro": "Aufbau, Kräfte, Schwingungen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 208,
+     "title": "Aufbau des Rotorblatts",
+     "fig": "blatt",
+     "points": [
+      "Bauteile: Holm (spar), Kern (Waben), Haut, Erosionsschutz an der Nase, Gewichte, Trimmkante, Blattwurzel.",
+      "Werkstoffe: Metall oder Faserverbund.",
+      "Hohe Verdrehsteifigkeit, damit sich das Blatt nicht verwindet.",
+      "Masse vorne verhindert Flattern.",
+      "Manche Blätter haben Heizelemente gegen Eis.",
+      "Verschiedene Spitzenformen mindern Lärm und Kompressibilität."
+     ],
+     "text": "Rotorblätter sind lebensdauerbegrenzte Teile. Schon kleine Schäden gehören begutachtet."
+    }
+   },
+   {
+    "quiz": "S-h7-1"
+   },
+   {
+    "quiz": "S-h7-2"
+   },
+   {
+    "card": {
+     "nr": 209,
+     "title": "Kräfte am Blatt und Gelenke",
+     "fig": "belastung",
+     "points": [
+      "Fliehkraft zieht das Blatt nach außen und versteift es.",
+      "Am Boden hängt das Blatt; Droop-Anschläge begrenzen den Ausschlag.",
+      "Auftrieb und Fliehkraft bestimmen den Coning-Winkel.",
+      "Schlag- und Schwenkgelenk verhindern große Biegemomente an der Wurzel.",
+      "Gelenklose Rotoren: biegsame Elemente statt Gelenke.",
+      "Schwenkdämpfer begrenzen Schwenkbewegungen und helfen gegen Bodenresonanz."
+     ],
+     "text": "Die Drehzahl ist lebenswichtig: Ohne Fliehkraft klappt das Blatt unter dem Auftrieb nach oben."
+    }
+   },
+   {
+    "quiz": "S-h7-3"
+   },
+   {
+    "quiz": "S-h7-4"
+   },
+   {
+    "card": {
+     "nr": 210,
+     "title": "Spurlauf, Unwucht und Frequenzen",
+     "fig": "vibfrequenz",
+     "points": [
+      "Jedes Blatt erzeugt je Umdrehung schwankenden Schub.",
+      "Bei N Blättern wirkt am Rumpf vor allem N je Umdrehung.",
+      "1 je Umdrehung: Unwucht (meist seitlich) oder Spurfehler (meist senkrecht).",
+      "Tracking: Blattspitzen auf eine Ebene; Balancing: Massenausgleich.",
+      "Heckrotor: hohe Frequenzen."
+     ],
+     "text": "Aus Richtung und Frequenz einer Vibration kann die Technik die Ursache eingrenzen."
+    }
+   },
+   {
+    "quiz": "S-h7-5"
+   },
+   {
+    "quiz": "S-h7-6"
+   },
+   {
+    "card": {
+     "nr": 211,
+     "title": "Heckrotor, Fenestron und NOTAR",
+     "fig": "heckarten",
+     "points": [
+      "Aufgabe: Drehmoment ausgleichen und Richtung steuern.",
+      "Heckrotorblätter: oft halbstarr mit Schaukelgelenk (zwei Blätter) oder mehrblättrig.",
+      "Fenestron: ummantelter Rotor, besser geschützt und leiser, braucht im Schweben mehr Leistung.",
+      "NOTAR: Gebläse, Coanda-Strömung am Heckausleger (bis ca. 60 % im Schweben) und Schubdüse.",
+      "NOTAR hat keine lange Welle und kein Winkelgetriebe.",
+      "Schlaganzeiger an Blattspitzen vor dem Flug prüfen."
+     ],
+     "text": "Gemeinsam ist allen: Die Pedale verstellen den Gegenschub."
+    }
+   },
+   {
+    "quiz": "S-h7-7"
+   },
+   {
+    "quiz": "S-h7-8"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",

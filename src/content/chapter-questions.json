@@ -3898,5 +3898,397 @@
    "Es senkt den Verbrauch"
   ],
   "e": "Besonders der Heckrotor ist gefährdet."
+ },
+ {
+  "nr": 365,
+  "id": "S-h6-1",
+  "s": "021",
+  "t": "Freie Turbine und Arbeitsweise",
+  "q": "Was kennzeichnet eine freie Turbine?",
+  "a": [
+   "Arbeitsturbine und Gaserzeuger sind nicht mechanisch verbunden",
+   "Sie hat keinen Verdichter",
+   "Sie braucht eine Fliehkraftkupplung",
+   "Sie hat Zündkerzen im Dauerbetrieb"
+  ],
+  "e": "Gaskopplung."
+ },
+ {
+  "nr": 366,
+  "id": "S-h6-2",
+  "s": "021",
+  "t": "Freie Turbine und Arbeitsweise",
+  "q": "Was zeigt N1 bzw. Ng an?",
+  "a": [
+   "Drehzahl des Gaserzeugers",
+   "Rotordrehzahl",
+   "Heckrotordrehzahl",
+   "Öldruck"
+  ],
+  "e": "Gas producer."
+ },
+ {
+  "nr": 367,
+  "id": "S-h6-3",
+  "s": "021",
+  "t": "Lufteinlass und Filter",
+  "q": "Welche zwei Filterarten sind bei Turbinenhubschraubern üblich?",
+  "a": [
+   "Wirbelrohr- und Barrierefilter",
+   "Ölfilter und Vergaserfilter",
+   "HEPA und Aktivkohle",
+   "Keine Filter sind möglich"
+  ],
+  "e": "Centrifugal swirl tubes und barrier filter."
+ },
+ {
+  "nr": 368,
+  "id": "S-h6-4",
+  "s": "021",
+  "t": "Lufteinlass und Filter",
+  "q": "Wofür steht FOD?",
+  "a": [
+   "Fremdkörperschaden",
+   "Flugbetriebsanweisung",
+   "Kraftstoffmangel",
+   "Triebwerksbrand"
+  ],
+  "e": "Foreign object damage."
+ },
+ {
+  "nr": 369,
+  "id": "S-h6-5",
+  "s": "021",
+  "t": "Verdichter",
+  "q": "Aus was besteht eine Axialverdichterstufe?",
+  "a": [
+   "Rotor- und Statorschaufeln",
+   "Impeller und Ventil",
+   "Kolben und Pleuel",
+   "Düse und Schwimmer"
+  ],
+  "e": "Stator bremst und erhöht den Druck."
+ },
+ {
+  "nr": 370,
+  "id": "S-h6-6",
+  "s": "021",
+  "t": "Verdichter",
+  "q": "Welcher Verdichter ist gegen Fremdkörper robuster?",
+  "a": [
+   "Der Radialverdichter",
+   "Der Axialverdichter",
+   "Beide überhaupt nicht empfindlich",
+   "Der Axialverdichter mit vielen Stufen"
+  ],
+  "e": "Kräftige Schaufeln."
+ },
+ {
+  "nr": 371,
+  "id": "S-h6-7",
+  "s": "021",
+  "t": "Verdichterstall und Pumpen",
+  "q": "Typische Anzeichen eines Verdichterpumpens?",
+  "a": [
+   "Vibration, Leistungsverlust und steigende TOT",
+   "Sinkende TOT und ruhiger Lauf",
+   "Nur steigender Öldruck",
+   "Schwächeres Funksignal"
+  ],
+  "e": "HFH Kap. 4."
+ },
+ {
+  "nr": 372,
+  "id": "S-h6-8",
+  "s": "021",
+  "t": "Verdichterstall und Pumpen",
+  "q": "Wie wird Pumpen konstruktiv begegnet?",
+  "a": [
+   "Durch Abblasen von Verdichterluft",
+   "Durch Gemischregelung",
+   "Durch Vergaservorwärmung",
+   "Durch die Rotorbremse"
+  ],
+  "e": "Bleed valve."
+ },
+ {
+  "nr": 373,
+  "id": "S-h6-9",
+  "s": "021",
+  "t": "Brennkammer",
+  "q": "Wann arbeitet der Zünder einer Turbine?",
+  "a": [
+   "Beim Anlassen und gegebenenfalls zum Wiederzünden",
+   "Bei jedem Arbeitstakt",
+   "Nur im Reiseflug",
+   "Nie"
+  ],
+  "e": "Die Flamme brennt selbst weiter."
+ },
+ {
+  "nr": 374,
+  "id": "S-h6-10",
+  "s": "021",
+  "t": "Brennkammer",
+  "q": "Was ist ein Flame-out?",
+  "a": [
+   "Erlöschen der Flamme",
+   "Ein Brand im Triebwerksraum",
+   "Überdrehzahl",
+   "Ölverlust"
+  ],
+  "e": "Luft oder Kraftstoff fehlt."
+ },
+ {
+  "nr": 375,
+  "id": "S-h6-11",
+  "s": "021",
+  "t": "Turbine und Abgas",
+  "q": "Welche Bezeichnung ist eine Gastemperaturanzeige?",
+  "a": [
+   "TOT",
+   "TAS",
+   "TRU",
+   "TAF"
+  ],
+  "e": "Turbine outlet temperature."
+ },
+ {
+  "nr": 376,
+  "id": "S-h6-12",
+  "s": "021",
+  "t": "Turbine und Abgas",
+  "q": "Wozu dient die erste Turbinenstufe bei freier Turbine?",
+  "a": [
+   "Sie treibt den Verdichter",
+   "Sie treibt nur den Heckrotor",
+   "Sie bremst den Rotor",
+   "Sie erzeugt Kabinendruck"
+  ],
+  "e": "Gas producer turbine."
+ },
+ {
+  "nr": 377,
+  "id": "S-h6-13",
+  "s": "021",
+  "t": "Kraftstoffregelung und FADEC",
+  "q": "Was braucht eine FADEC zwingend?",
+  "a": [
+   "Eine gesicherte Stromversorgung",
+   "Einen Vergaser",
+   "Magnetzünder",
+   "Eine Fliehkraftkupplung"
+  ],
+  "e": "Mit Reserve."
+ },
+ {
+  "nr": 378,
+  "id": "S-h6-14",
+  "s": "021",
+  "t": "Kraftstoffregelung und FADEC",
+  "q": "Wie wird bei der FADEC Redundanz erreicht?",
+  "a": [
+   "Durch mehrere Kanäle",
+   "Durch zwei Vergaser",
+   "Durch doppelte Rotorblätter",
+   "Durch eine zweite Batterie allein"
+  ],
+  "e": "Dual channel."
+ },
+ {
+  "nr": 379,
+  "id": "S-h6-15",
+  "s": "021",
+  "t": "Schmierung und Hilfsgetriebe",
+  "q": "Was meldet ein Chip-Detektor?",
+  "a": [
+   "Metallteilchen im Öl",
+   "Zu wenig Kraftstoff",
+   "Eis im Einlass",
+   "Überdrehzahl"
+  ],
+  "e": "Magnetstopfen."
+ },
+ {
+  "nr": 380,
+  "id": "S-h6-16",
+  "s": "021",
+  "t": "Schmierung und Hilfsgetriebe",
+  "q": "Wovon wird das Hilfsgetriebe angetrieben?",
+  "a": [
+   "Vom Gaserzeuger (N1)",
+   "Vom Heckrotor",
+   "Von der Batterie",
+   "Vom Fahrtwind"
+  ],
+  "e": "Kompressor, Pumpen, Starter-Generator."
+ },
+ {
+  "nr": 381,
+  "id": "S-h6-17",
+  "s": "021",
+  "t": "Anlassen und Fehlstarts",
+  "q": "Was ist ein Hot Start?",
+  "a": [
+   "Anlassen mit Überschreiten der Temperaturgrenze",
+   "Anlassen bei hoher Außentemperatur",
+   "Anlassen mit Fremdstrom",
+   "Anlassen ohne Kraftstoff"
+  ],
+  "e": "TOT zu hoch."
+ },
+ {
+  "nr": 382,
+  "id": "S-h6-18",
+  "s": "021",
+  "t": "Anlassen und Fehlstarts",
+  "q": "Was ist ein Hung Start?",
+  "a": [
+   "Die Drehzahl bleibt vor dem Leerlauf hängen",
+   "Die Flamme erlischt im Reiseflug",
+   "Der Rotor ist blockiert",
+   "Die Batterie ist überladen"
+  ],
+  "e": "Zu wenig Beschleunigung."
+ },
+ {
+  "nr": 383,
+  "id": "S-h6-19",
+  "s": "021",
+  "t": "Grenzwerte und Leistung",
+  "q": "Was begrenzt die Leistung an einem kalten Tag in Meereshöhe meist?",
+  "a": [
+   "Das Drehmomentlimit des Getriebes",
+   "Die Taupunktdifferenz",
+   "Die Vergasertemperatur",
+   "Die Batteriespannung"
+  ],
+  "e": "Triebwerk hätte Reserve."
+ },
+ {
+  "nr": 384,
+  "id": "S-h6-20",
+  "s": "021",
+  "t": "Grenzwerte und Leistung",
+  "q": "Wie wirkt Zapfluftentnahme?",
+  "a": [
+   "Sie verringert die verfügbare Leistung",
+   "Sie erhöht die Leistung",
+   "Sie hat keine Wirkung",
+   "Sie senkt die TOT stark"
+  ],
+  "e": "Mehr Temperatur bei gleicher Leistung."
+ },
+ {
+  "nr": 385,
+  "id": "S-h7-1",
+  "s": "021",
+  "t": "Aufbau des Rotorblatts",
+  "q": "Welches Bauteil trägt die Hauptlast im Rotorblatt?",
+  "a": [
+   "Der Holm",
+   "Der Erosionsschutz",
+   "Die Trimmkante",
+   "Die Lackierung"
+  ],
+  "e": "Spar."
+ },
+ {
+  "nr": 386,
+  "id": "S-h7-2",
+  "s": "021",
+  "t": "Aufbau des Rotorblatts",
+  "q": "Wozu dient die Trimmkante?",
+  "a": [
+   "Zum Einstellen von Spurlauf und Steuerkräften",
+   "Zum Enteisen",
+   "Als Blitzableiter allein",
+   "Zum Festbinden"
+  ],
+  "e": "Trim tab."
+ },
+ {
+  "nr": 387,
+  "id": "S-h7-3",
+  "s": "021",
+  "t": "Kräfte am Blatt und Gelenke",
+  "q": "Welche Kraft versteift das drehende Rotorblatt?",
+  "a": [
+   "Die Fliehkraft",
+   "Die Corioliskraft",
+   "Der Bodeneffekt",
+   "Der Seitenschub"
+  ],
+  "e": "Wächst mit der Drehzahl im Quadrat."
+ },
+ {
+  "nr": 388,
+  "id": "S-h7-4",
+  "s": "021",
+  "t": "Kräfte am Blatt und Gelenke",
+  "q": "Welches Rotorsystem hat getrennte Schlag-, Schwenk- und Verstellbewegungen je Blatt?",
+  "a": [
+   "Das vollgelenkige",
+   "Das halbstarre Zweiblattsystem",
+   "Der Heckausleger",
+   "NOTAR"
+  ],
+  "e": "Fully articulated."
+ },
+ {
+  "nr": 389,
+  "id": "S-h7-5",
+  "s": "021",
+  "t": "Spurlauf, Unwucht und Frequenzen",
+  "q": "Ein Blatt läuft aus der Spur. Welche Frequenz dominiert?",
+  "a": [
+   "1 je Umdrehung",
+   "N je Umdrehung",
+   "Die Funkfrequenz",
+   "Keine Vibration"
+  ],
+  "e": "Ein Blatt, einmal je Umdrehung."
+ },
+ {
+  "nr": 390,
+  "id": "S-h7-6",
+  "s": "021",
+  "t": "Spurlauf, Unwucht und Frequenzen",
+  "q": "Was bedeutet Tracking?",
+  "a": [
+   "Die Blattspitzen laufen in derselben Ebene",
+   "Den Kurs über Grund halten",
+   "Die Drehzahl regeln",
+   "Den Schwerpunkt berechnen"
+  ],
+  "e": "Spurlauf."
+ },
+ {
+  "nr": 391,
+  "id": "S-h7-7",
+  "s": "021",
+  "t": "Heckrotor, Fenestron und NOTAR",
+  "q": "Wie erzeugt NOTAR im Schweben einen großen Teil des Gegenmoments?",
+  "a": [
+   "Durch den Coanda-Effekt am Heckausleger",
+   "Durch einen offenen Heckrotor",
+   "Durch die Hydraulik",
+   "Durch Gewichte"
+  ],
+  "e": "Bis etwa 60 %."
+ },
+ {
+  "nr": 392,
+  "id": "S-h7-8",
+  "s": "021",
+  "t": "Heckrotor, Fenestron und NOTAR",
+  "q": "Welcher Vorteil gilt für das Fenestron?",
+  "a": [
+   "Geringeres Verletzungs- und Schlagrisiko",
+   "Kein Antrieb nötig",
+   "Weniger Gewicht in jedem Fall",
+   "Keine Pedale nötig"
+  ],
+  "e": "Ummantelt."
  }
 ]
