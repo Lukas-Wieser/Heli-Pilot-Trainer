@@ -21,7 +21,7 @@ import { Voice } from './voice/Voice'
 import { Welcome, welcomeSeen } from './views/Welcome'
 import { News } from './views/News'
 import { About } from './views/About'
-import { lastSeenNews, news, unseen } from './neuigkeiten'
+import { lastSeenNews, news } from './neuigkeiten'
 import { Path } from './views/Path'
 import { Home } from './views/Home'
 import { ChapterView } from './views/Chapter'
@@ -53,7 +53,8 @@ export default function App() {
   const [subject, setSubject] = useStored('fach', 'all', ['all', ...subjects.map(s => s.id)])
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
-  const [updates, setUpdates] = useState(() => welcomeSeen() ? unseen(lastSeenNews()) : [])
+  // id des zuletzt gesehenen Versionshinweises, solange das Fenster offen ist
+  const [newsSeen, setNewsSeen] = useState(() => welcomeSeen() && lastSeenNews() < news[0].id ? lastSeenNews() : null)
   useEffect(() => save(state), [state])
   const sync = useSync(state, setState)
   useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
@@ -79,7 +80,7 @@ export default function App() {
     state, subject, chapter, model,
     showModel: type => { setModel(type); setView('models'); window.scrollTo(0, 0) },
     showWelcome: () => setWelcome(true),
-    showNews: () => setUpdates(news.slice(0, 1)),
+    showNews: () => setNewsSeen(lastSeenNews()),
     open: id => { setChapter(id); setView(id === CLOUD_QUIZ ? 'clouds' : 'chapter'); window.scrollTo(0, 0) },
     update: f => setState(s => stamp(s, f(s), Date.now())),
     sync,
@@ -137,7 +138,7 @@ export default function App() {
         <p className="disclaimer">Fragen und Lernstoff sind KI-erstellt und ungeprüft. Vor der Prüfung gegen offizielle Quellen prüfen. · Version {version} · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer/issues" target="_blank" rel="noreferrer">Support auf GitHub</a> · <a href="https://github.com/Lukas-Wieser/Heli-Pilot-Trainer" target="_blank" rel="noreferrer">Quellcode (AGPL-3.0)</a> · <a href="./datenschutz.html" target="_blank">Datenschutz</a> · <a href="./nutzungsbedingungen.html" target="_blank">Nutzungsbedingungen</a></p>
       </main>
       {welcome && <Welcome close={() => setWelcome(false)} sync={sync} />}
-      {updates.length > 0 && <News entries={updates} close={() => setUpdates([])} />}
+      {newsSeen !== null && <News seen={newsSeen} close={() => setNewsSeen(null)} />}
     </>
   )
 }

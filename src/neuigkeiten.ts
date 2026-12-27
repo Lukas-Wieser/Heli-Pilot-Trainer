@@ -2,7 +2,7 @@
 // Vor jedem Merge auf main oben einen Eintrag ergänzen: nur kurz, was Nutzer merken.
 // id fortlaufend; version ist die, die der Merge vergibt (Version auf main, letzte Stelle + 1).
 export const news = [
-  { id: 12, version: '0.1.11', date: '27.12.2026', items: ['Neu im Menü: „Abdeckung“ zeigt, wie viel Prüfungsstoff die App schon enthält.', 'Neue Lernkarten zu Hubschraubertechnik, Flugplanung und Betriebsverfahren.'] },
+  { id: 12, version: '0.1.11', date: '27.12.2026', items: ['Neu im Menü: „Abdeckung“ zeigt, wie viel Prüfungsstoff die App schon enthält.', 'Neue Lernkarten zu Hubschraubertechnik, Flugplanung und Betriebsverfahren.', 'Das Fenster „Neu in der App“ zeigt jetzt den ganzen Versionsverlauf, Neues ist markiert.'] },
   { id: 11, version: '0.1.10', date: '27.12.2026', items: ['Menü und Startseite: Q-Gruppen und alle Trainer stehen jetzt unter „Lernen“.', '3D-Modelle: Am PC wird die breite Ansicht nicht mehr seitlich abgeschnitten.'] },
   { id: 10, version: '0.1.9', date: '26.12.2026', items: ['Neu: Lufträume 3D. Österreichs Lufträume über dem Gelände ansehen und antippen, auch im Vollbild mit allen Knöpfen.', 'Lufträume: Höhenschnitt mit Unter- und Obergrenze.', '3D-Rotorköpfe: jetzt auch im Vollbild.', 'Luftrecht: neue Karten zu Flugsicherung (ATS), Höhenmesserverfahren, Flugplätzen, AIS/SAR und Unfalluntersuchung.'] },
   { id: 9, version: '0.1.8', date: '26.12.2026', items: ['3D-Modelle: Lernkarten lassen sich wischen, und beim Blättern bleibt die Seite stehen.'] },
@@ -43,6 +43,3 @@ const KEY = 'pilot-trainer:news'
 export const markNewsSeen = () => localStorage.setItem(KEY, String(news[0].id))
 /** Ohne Merker (Stand vor den Versionshinweisen) gilt nur der neueste Eintrag als ungesehen. */
 export const lastSeenNews = () => Number(localStorage.getItem(KEY) ?? news[0].id - 1)
-
-/** Alle Einträge seit dem zuletzt gesehenen. */
-export const unseen = (seen: number) => news.filter(n => n.id > seen)
