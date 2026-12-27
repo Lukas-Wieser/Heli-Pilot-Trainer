@@ -646,6 +646,14 @@
   "faaaim74": {
    "title": "FAA AIM 7-4 Wake Turbulence",
    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_4.html"
+  },
+  "phak08": {
+   "title": "FAA Pilot’s Handbook of Aeronautical Knowledge, Kapitel 8",
+   "url": "https://www.faa.gov/sites/faa.gov/files/10_phak_ch8.pdf"
+  },
+  "phak17": {
+   "title": "FAA Pilot’s Handbook of Aeronautical Knowledge, Kapitel 17",
+   "url": "https://www.faasafety.gov/files/events/GL/GL09/2017/GL0974893/Pilot's_Handbook_of_Aeronautical_Knowledge_-_Ch_17.pdf"
   }
  },
  "checked": {
@@ -3967,6 +3975,86 @@
   "S-h6-17": {
    "h": "eb4a66cb",
    "src": "phak07",
+   "date": "2026-12-27"
+  },
+  "S-ae2-5": {
+   "h": "352fa349",
+   "src": "hfh02",
+   "date": "2026-12-27"
+  },
+  "S-ae2-7": {
+   "h": "043a2673",
+   "src": "hfh02",
+   "date": "2026-12-27"
+  },
+  "S-ae3-1": {
+   "h": "fe4ceee1",
+   "src": "hfh02",
+   "date": "2026-12-27"
+  },
+  "S-i22c-3": {
+   "h": "563f0646",
+   "src": "hfh02",
+   "date": "2026-12-27"
+  },
+  "S-ae3-7": {
+   "h": "eec2eb7b",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-ae3-8": {
+   "h": "7741cf14",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-ae3-12": {
+   "h": "b3f42d8b",
+   "src": "hfh11",
+   "date": "2026-12-27"
+  },
+  "S-i22b-3": {
+   "h": "0aa12ed2",
+   "src": "phak08",
+   "date": "2026-12-27"
+  },
+  "S-i22b-4": {
+   "h": "6da1f587",
+   "src": "phak08",
+   "date": "2026-12-27"
+  },
+  "S-i22b-6": {
+   "h": "493f426f",
+   "src": "phak08",
+   "date": "2026-12-27"
+  },
+  "S-i22c-5": {
+   "h": "985122df",
+   "src": "phak08",
+   "date": "2026-12-27"
+  },
+  "S-i22c-7": {
+   "h": "6774e88f",
+   "src": "phak08",
+   "date": "2026-12-27"
+  },
+  "S-mm1-10": {
+   "h": "78af0bbb",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-mm2-2": {
+   "h": "5e7a729a",
+   "src": "phak17",
+   "date": "2026-12-27"
+  },
+  "S-rn1-15": {
+   "h": "61610c40",
+   "src": "sera25",
+   "date": "2026-12-27"
+  },
+  "S-bv1-10": {
+   "h": "f1c1a1fc",
+   "src": "sera25",
    "date": "2026-12-27"
   }
  }
