@@ -4317,6 +4317,444 @@
   ]
  },
  {
+  "id": "mm1",
+  "s": "040",
+  "title": "Sicherheit und Körper",
+  "intro": "TEM, Sicherheitskultur, Atmung, Kreislauf und Hypoxie.",
+  "steps": [
+   {
+    "card": {
+     "nr": 241,
+     "title": "Threat and Error Management",
+     "fig": "hf_tem",
+     "points": [
+      "Threats: Ereignisse oder Umstände außerhalb der Crew, die die Komplexität erhöhen.",
+      "Errors: Handlungen oder Unterlassungen der Crew, die zu Abweichungen führen.",
+      "Undesired aircraft state: unsichere Lage, noch vor dem Unfall korrigierbar.",
+      "Latente Bedrohungen sind verborgen (Organisation, Design, Verfahren).",
+      "Gegenmittel: Planung, SOP, Checklisten, Monitoring, CRM.",
+      "Competency-based training fördert diese Fähigkeiten."
+     ],
+     "text": "TEM ist ein Denkwerkzeug: Was kann mich heute überraschen, und wie fange ich es ab?"
+    }
+   },
+   {
+    "quiz": "S-mm1-1"
+   },
+   {
+    "quiz": "S-mm1-2"
+   },
+   {
+    "card": {
+     "nr": 242,
+     "title": "Sicherheitskultur",
+     "fig": "hf_kultur",
+     "points": [
+      "Sicherheit entsteht aus Werten und Verhalten der ganzen Organisation.",
+      "Meldekultur: Ereignisse und Gefahren werden gemeldet.",
+      "Just Culture: ehrliche Fehler werden nicht bestraft, grobe Fahrlässigkeit und Vorsatz schon.",
+      "Lernkultur: Erkenntnisse führen zu Änderungen.",
+      "Flugsicherheit nutzt reaktive, proaktive und vorhersagende Daten.",
+      "SMS: systematisches Management von Gefahren und Risiken."
+     ],
+     "text": "Ohne Vertrauen wird nicht gemeldet, und ohne Meldungen lernt niemand."
+    }
+   },
+   {
+    "quiz": "S-mm1-3"
+   },
+   {
+    "quiz": "S-mm1-4"
+   },
+   {
+    "card": {
+     "nr": 243,
+     "title": "Atmosphäre und Atmung",
+     "fig": "hf_atmung",
+     "points": [
+      "Luft: rund 78 % Stickstoff, 21 % Sauerstoff, etwa 0,04 % CO₂.",
+      "Gasaustausch in den Alveolen durch Diffusion entlang des Partialdruckgefälles.",
+      "Atemantrieb vor allem durch den CO₂-Gehalt des Blutes.",
+      "Dalton: Partialdrücke addieren sich; Boyle: Gasvolumen wächst bei sinkendem Druck.",
+      "Henry: Gelöstes Gas perlt bei Druckabfall aus (Dekompressionskrankheit).",
+      "Tauchen vor dem Flug erhöht dieses Risiko."
+     ],
+     "text": "In der Höhe sinkt der Sauerstoffpartialdruck, nicht der Prozentanteil."
+    }
+   },
+   {
+    "quiz": "S-mm1-5"
+   },
+   {
+    "quiz": "S-mm1-6"
+   },
+   {
+    "card": {
+     "nr": 244,
+     "title": "Herz, Kreislauf und Blut",
+     "fig": "hf_kreislauf",
+     "points": [
+      "Lungen- und Körperkreislauf.",
+      "Herzzeitvolumen = Schlagvolumen × Frequenz.",
+      "Hämoglobin in den roten Blutkörperchen transportiert Sauerstoff.",
+      "CO bindet rund 200-mal stärker an Hämoglobin als Sauerstoff.",
+      "Hoher Blutdruck, Übergewicht und Rauchen erhöhen das Herzrisiko.",
+      "Nach Blutspende Wartezeit einhalten."
+     ],
+     "text": "Der Kreislauf liefert, was die Lunge holt. Beides begrenzt deine Höhenverträglichkeit."
+    }
+   },
+   {
+    "quiz": "S-mm1-7"
+   },
+   {
+    "quiz": "S-mm1-8"
+   },
+   {
+    "card": {
+     "nr": 245,
+     "title": "Hypoxie und Hyperventilation",
+     "fig": "hf_hypoxie",
+     "points": [
+      "Hypoxie: zu wenig Sauerstoff im Gewebe.",
+      "Anzeichen: Kopfschmerz, Euphorie, Konzentrationsfehler, blaue Lippen.",
+      "Oft unbemerkt; nachts leidet das Sehen schon ab etwa 5000 ft.",
+      "Time of useful consciousness sinkt rasch mit der Höhe.",
+      "Hyperventilation: zu viel CO₂ abgeatmet; Kribbeln, Schwindel; ruhig atmen.",
+      "Im Zweifel Sauerstoff geben und absteigen."
+     ],
+     "text": "Der Hubschrauber fliegt meist tief, im Gebirge aber schnell in kritische Höhen."
+    }
+   },
+   {
+    "quiz": "S-mm1-9"
+   },
+   {
+    "quiz": "S-mm1-10"
+   }
+  ]
+ },
+ {
+  "id": "mm2",
+  "s": "040",
+  "title": "Sinne und Gesundheit",
+  "intro": "Sehen, Hören, Gleichgewicht, Täuschungen, Rhythmus und Fitness.",
+  "steps": [
+   {
+    "card": {
+     "nr": 246,
+     "title": "Sehen",
+     "fig": "hf_auge",
+     "points": [
+      "Zapfen: Farbe und Schärfe bei Helligkeit, in der Fovea.",
+      "Stäbchen: Sehen bei Dämmerung, außerhalb der Mitte.",
+      "Dunkeladaptation rund 30 Minuten; helles Licht zerstört sie.",
+      "Blinder Fleck am Sehnerv.",
+      "Luftraumbeobachtung: Blick in Abschnitten anhalten.",
+      "Leeres Blickfeld: Auge stellt auf kurze Distanz (empty field myopia)."
+     ],
+     "text": "Das Auge ist dein wichtigster Sensor und lässt sich leicht täuschen."
+    }
+   },
+   {
+    "quiz": "S-mm2-1"
+   },
+   {
+    "quiz": "S-mm2-2"
+   },
+   {
+    "card": {
+     "nr": 247,
+     "title": "Hören und Gleichgewicht",
+     "fig": "hf_ohr",
+     "points": [
+      "Schall: Außenohr, Trommelfell, Gehörknöchelchen, Schnecke.",
+      "Bogengänge melden Drehbeschleunigungen.",
+      "Otolithen melden lineare Beschleunigung und Neigung.",
+      "Lärm schädigt das Gehör dauerhaft: Gehörschutz bzw. Headset.",
+      "Druckausgleich über die Eustachische Röhre; bei Erkältung nicht fliegen.",
+      "Das Innenohr ist im Instrumentenflug unzuverlässig."
+     ],
+     "text": "Das Gleichgewichtsorgan ist für den Boden gebaut, nicht für das Fliegen ohne Sicht."
+    }
+   },
+   {
+    "quiz": "S-mm2-3"
+   },
+   {
+    "quiz": "S-mm2-4"
+   },
+   {
+    "card": {
+     "nr": 248,
+     "title": "Optische Täuschungen",
+     "fig": "hf_illusion",
+     "points": [
+      "Schmale oder breite Pisten verfälschen die Höhenschätzung.",
+      "Geländeneigung verändert den scheinbaren Anflugwinkel.",
+      "Schräge Wolkenkanten täuschen einen falschen Horizont vor.",
+      "Autokinese: ruhendes Licht scheint sich zu bewegen.",
+      "Whiteout/Brownout: Verlust aller Referenzen beim Schweben.",
+      "Vection: scheinbare Eigenbewegung durch bewegte Umgebung."
+     ],
+     "text": "Beim Schweben über Schnee, Staub, Wasser oder hohem Gras fehlen feste Bezugspunkte."
+    }
+   },
+   {
+    "quiz": "S-mm2-5"
+   },
+   {
+    "quiz": "S-mm2-6"
+   },
+   {
+    "card": {
+     "nr": 249,
+     "title": "Reisekrankheit",
+     "fig": "hf_kinetose",
+     "points": [
+      "Ursache: Widerspruch zwischen Auge, Gleichgewichtsorgan und Körpergefühl.",
+      "Anzeichen: Blässe, Schwitzen, Übelkeit.",
+      "Hilfe: Horizont ansehen, frische Luft, wenig Kopfbewegung.",
+      "Ruhig und koordiniert fliegen.",
+      "Übliche Medikamente machen müde."
+     ],
+     "text": "Passagieren hilft ein Platz mit Sicht nach vorne und ein ruhiger Flugstil."
+    }
+   },
+   {
+    "quiz": "S-mm2-7"
+   },
+   {
+    "quiz": "S-mm2-8"
+   },
+   {
+    "card": {
+     "nr": 250,
+     "title": "Biorhythmus und Schlaf",
+     "fig": "hf_rhythmus",
+     "points": [
+      "Circadianer Rhythmus: etwa 24 h, ohne Zeitgeber eher 25 h.",
+      "Körpertemperatur tief am frühen Morgen, dort Leistungstief (WOCL).",
+      "Schlaf in Zyklen von rund 90 min mit Tief- und REM-Schlaf.",
+      "Schlafschuld summiert sich.",
+      "Zeitzonen: etwa 1 Tag Anpassung je Stunde, ostwärts schwerer.",
+      "Kurzschlaf 10 bis 20 min hilft; danach Anlaufzeit."
+     ],
+     "text": "Müdigkeit bemerkt man an sich selbst schlecht. Plane Pausen."
+    }
+   },
+   {
+    "quiz": "S-mm2-9"
+   },
+   {
+    "quiz": "S-mm2-10"
+   },
+   {
+    "card": {
+     "nr": 251,
+     "title": "Gesundheit und Fitness",
+     "fig": "hf_fitness",
+     "points": [
+      "Regelmäßig essen und trinken; Unterzucker und Austrocknung mindern Leistung.",
+      "Bewegung senkt Herzrisiko und Stress.",
+      "Nach Tauchgängen 12 h warten, nach Dekompressionstauchgängen 24 h.",
+      "Akute Erkrankung: nicht fliegen.",
+      "Medical: bei Änderungen der Gesundheit den AME informieren.",
+      "Koffein hilft kurz, ersetzt keinen Schlaf."
+     ],
+     "text": "Tauglichkeit ist vor jedem Flug deine eigene Entscheidung, nicht nur ein Stempel."
+    }
+   },
+   {
+    "quiz": "S-mm2-11"
+   },
+   {
+    "quiz": "S-mm2-12"
+   }
+  ]
+ },
+ {
+  "id": "mm3",
+  "s": "040",
+  "title": "Kopf und Cockpit",
+  "intro": "Aufmerksamkeit, Fehler, Entscheiden, Zusammenarbeit, Stress und Automation.",
+  "steps": [
+   {
+    "card": {
+     "nr": 252,
+     "title": "Aufmerksamkeit und Vigilanz",
+     "fig": "hf_aufmerk",
+     "points": [
+      "Selektive Aufmerksamkeit filtert.",
+      "Geteilte Aufmerksamkeit kostet Leistung je Aufgabe.",
+      "Vigilanz: Wachsamkeit über längere Zeit.",
+      "Hypovigilanz bei Monotonie, Müdigkeit, Wärme.",
+      "Tunnelblick bei Stress.",
+      "Perzeption wird durch Erwartung geprägt."
+     ],
+     "text": "Ein bewusster Instrumentenscan schützt davor, an einer Sache hängen zu bleiben."
+    }
+   },
+   {
+    "quiz": "S-mm3-1"
+   },
+   {
+    "quiz": "S-mm3-2"
+   },
+   {
+    "card": {
+     "nr": 253,
+     "title": "Menschliche Fehler",
+     "fig": "hf_fehler",
+     "points": [
+      "Slip: richtige Absicht, falsche Ausführung.",
+      "Lapse: Gedächtnisfehler, etwas ausgelassen.",
+      "Mistake: falscher Plan.",
+      "Violation: absichtliches Abweichen.",
+      "Fertigkeits-, regel- und wissensbasiertes Verhalten.",
+      "Reason-Modell: mehrere Schwachstellen müssen zusammentreffen."
+     ],
+     "text": "Fehler sind normal; entscheidend ist, sie früh zu bemerken."
+    }
+   },
+   {
+    "quiz": "S-mm3-3"
+   },
+   {
+    "quiz": "S-mm3-4"
+   },
+   {
+    "card": {
+     "nr": 254,
+     "title": "Situationsbewusstsein",
+     "fig": "hf_situation",
+     "points": [
+      "Stufen: wahrnehmen, verstehen, vorausdenken.",
+      "Beeinflusst durch Erfahrung, Arbeitslast, Müdigkeit, Ablenkung.",
+      "Mentales Modell regelmäßig prüfen.",
+      "Confirmation bias: nur Bestätigendes sehen.",
+      "Verlustzeichen: Verwirrung, unerledigte Punkte, Fixierung.",
+      "Dann: Grundfluglage sichern, Informationen holen, ansprechen."
+     ],
+     "text": "Gute Piloten sind gedanklich vor dem Hubschrauber."
+    }
+   },
+   {
+    "quiz": "S-mm3-5"
+   },
+   {
+    "quiz": "S-mm3-6"
+   },
+   {
+    "card": {
+     "nr": 255,
+     "title": "Entscheiden",
+     "fig": "hf_entscheid",
+     "points": [
+      "Entscheidungen beruhen auf Informationen, Erfahrung, Zeit und Ziel.",
+      "FOR-DEC strukturiert: Facts, Options, Risks and benefits, Decide, Execute, Check.",
+      "Verzerrungen: Bestätigung, Gruppendruck, Weiterfliegen um jeden Preis.",
+      "Zeitdruck führt zu vorschnellen Lösungen.",
+      "Entscheidungsgrenzen (Umkehrpunkt, Wetter) vorab festlegen."
+     ],
+     "text": "Eine vorher festgelegte Grenze hält auch unter Druck."
+    }
+   },
+   {
+    "quiz": "S-mm3-7"
+   },
+   {
+    "quiz": "S-mm3-8"
+   },
+   {
+    "card": {
+     "nr": 256,
+     "title": "Kommunikation und Crew",
+     "fig": "hf_crm",
+     "points": [
+      "Sender, Botschaft, Kanal, Empfänger, Rückmeldung.",
+      "Ein großer Teil läuft nonverbal.",
+      "Closed loop: bestätigen und zurücklesen.",
+      "Briefing: Plan, Aufgaben, Notfälle.",
+      "SOP und Checklisten schaffen gemeinsames Verständnis; „sterile cockpit“ in kritischen Phasen.",
+      "CRM nutzt alle Ressourcen, auch Passagiere und ATC."
+     ],
+     "text": "Auch allein im Cockpit bist du Teil eines Teams mit Flugsicherung, Technik und Einsatzpartnern."
+    }
+   },
+   {
+    "quiz": "S-mm3-9"
+   },
+   {
+    "quiz": "S-mm3-10"
+   },
+   {
+    "card": {
+     "nr": 257,
+     "title": "Persönlichkeit und Haltungen",
+     "fig": "hf_haltung",
+     "points": [
+      "Persönlichkeit, Einstellung und Verhalten unterscheiden.",
+      "Fünf gefährliche Haltungen: Anti-Authority, Impulsivity, Invulnerability, Macho, Resignation.",
+      "Zu jeder ein Gegenmittel.",
+      "Gewohnheiten entstehen durch Wiederholung, gute wie schlechte.",
+      "Selbstkritik und Feedback helfen."
+     ],
+     "text": "Die Haltungen treten unter Druck deutlicher hervor."
+    }
+   },
+   {
+    "quiz": "S-mm3-11"
+   },
+   {
+    "quiz": "S-mm3-12"
+   },
+   {
+    "card": {
+     "nr": 258,
+     "title": "Arbeitslast und Stress",
+     "fig": "hf_stress",
+     "points": [
+      "Arousal und Leistung: umgekehrte U-Kurve (Yerkes-Dodson).",
+      "Überlastung: Aufgaben werden ausgelassen; Unterforderung: Unaufmerksamkeit.",
+      "Stress: Reaktion auf wahrgenommene Anforderung gegenüber eigenen Mitteln.",
+      "Körper: Adrenalin, Puls, Atmung.",
+      "Selye: Alarm, Widerstand, Erschöpfung.",
+      "Gegenmittel: Priorisieren (aviate, navigate, communicate), delegieren, vorbereiten."
+     ],
+     "text": "Stress aus dem Privatleben fliegt mit."
+    }
+   },
+   {
+    "quiz": "S-mm3-13"
+   },
+   {
+    "quiz": "S-mm3-14"
+   },
+   {
+    "card": {
+     "nr": 259,
+     "title": "Automation im Cockpit",
+     "fig": "hf_auto",
+     "points": [
+      "Automation entlastet bei Routine.",
+      "Risiken: Nachlassen der manuellen Fertigkeit, Überwachungsschwäche, Modusverwechslung.",
+      "Ironie: Gerade im schwierigen Fall muss der Mensch übernehmen.",
+      "Modus und nächste Aktion kennen.",
+      "Bei Unklarheit auf niedrigere Stufe oder von Hand."
+     ],
+     "text": "Ein Autopilot ist ein Helfer, kein zweiter Pilot."
+    }
+   },
+   {
+    "quiz": "S-mm3-15"
+   },
+   {
+    "quiz": "S-mm3-16"
+   }
+  ]
+ },
+ {
   "id": "k12",
   "s": "061",
   "title": "Grundlagen",

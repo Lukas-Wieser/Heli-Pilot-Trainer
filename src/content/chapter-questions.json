@@ -5102,5 +5102,537 @@
    "Die Flugschule"
   ],
   "e": "State of registry."
+ },
+ {
+  "nr": 451,
+  "id": "S-mm1-1",
+  "s": "040",
+  "t": "Threat and Error Management",
+  "q": "Was ist im TEM eine Bedrohung (threat)?",
+  "a": [
+   "Ein Umstand außerhalb der Crew, der das Risiko erhöht",
+   "Ein absichtlicher Regelverstoß der Crew",
+   "Ein Triebwerkstyp",
+   "Eine Lizenz"
+  ],
+  "e": "Zum Beispiel Wetter oder Zeitdruck."
+ },
+ {
+  "nr": 452,
+  "id": "S-mm1-2",
+  "s": "040",
+  "t": "Threat and Error Management",
+  "q": "Was ist eine latente Bedrohung?",
+  "a": [
+   "Eine verborgene, z. B. organisatorische Schwäche",
+   "Ein sichtbares Gewitter",
+   "Ein Funkspruch",
+   "Ein Notsinkflug"
+  ],
+  "e": "Latent heißt verborgen."
+ },
+ {
+  "nr": 453,
+  "id": "S-mm1-3",
+  "s": "040",
+  "t": "Sicherheitskultur",
+  "q": "Was bedeutet Just Culture?",
+  "a": [
+   "Ehrliche Fehler werden nicht bestraft, grobe Fahrlässigkeit schon",
+   "Alles bleibt straffrei",
+   "Jeder Fehler wird bestraft",
+   "Nur Vorgesetzte dürfen melden"
+  ],
+  "e": "Verordnung (EU) 376/2014."
+ },
+ {
+  "nr": 454,
+  "id": "S-mm1-4",
+  "s": "040",
+  "t": "Sicherheitskultur",
+  "q": "Wozu dienen Meldungen?",
+  "a": [
+   "Um Gefahren zu erkennen und zu beseitigen",
+   "Um Schuldige zu finden",
+   "Für die Steuer",
+   "Zur Lärmmessung"
+  ],
+  "e": "Lernen."
+ },
+ {
+  "nr": 455,
+  "id": "S-mm1-5",
+  "s": "040",
+  "t": "Atmosphäre und Atmung",
+  "q": "Was steuert den Atemantrieb vor allem?",
+  "a": [
+   "Der CO₂-Gehalt des Blutes",
+   "Der Stickstoff",
+   "Die Lufttemperatur allein",
+   "Der Blutzucker"
+  ],
+  "e": "Chemorezeptoren."
+ },
+ {
+  "nr": 456,
+  "id": "S-mm1-6",
+  "s": "040",
+  "t": "Atmosphäre und Atmung",
+  "q": "Wie ändert sich der Sauerstoffanteil der Luft mit der Höhe (unterhalb 80 km)?",
+  "a": [
+   "Er bleibt etwa 21 %",
+   "Er sinkt auf 5 %",
+   "Er steigt",
+   "Er ist null ab 10 000 ft"
+  ],
+  "e": "Nur der Druck sinkt."
+ },
+ {
+  "nr": 457,
+  "id": "S-mm1-7",
+  "s": "040",
+  "t": "Herz, Kreislauf und Blut",
+  "q": "Womit wird Sauerstoff im Blut hauptsächlich transportiert?",
+  "a": [
+   "Mit dem Hämoglobin",
+   "Frei im Plasma allein",
+   "Mit weißen Blutkörperchen",
+   "Mit Blutplättchen"
+  ],
+  "e": "Rote Blutkörperchen."
+ },
+ {
+  "nr": 458,
+  "id": "S-mm1-8",
+  "s": "040",
+  "t": "Herz, Kreislauf und Blut",
+  "q": "Warum ist Kohlenmonoxid gefährlich?",
+  "a": [
+   "Es bindet viel stärker an Hämoglobin als Sauerstoff",
+   "Es riecht stark",
+   "Es erhöht den Blutdruck auf null",
+   "Es löst sich nicht im Blut"
+  ],
+  "e": "Geruchlos."
+ },
+ {
+  "nr": 459,
+  "id": "S-mm1-9",
+  "s": "040",
+  "t": "Hypoxie und Hyperventilation",
+  "q": "Typisches Zeichen der Hypoxie?",
+  "a": [
+   "Euphorie und Fehleinschätzung",
+   "Gesteigertes Urteilsvermögen",
+   "Sehr scharfes Nachtsehen",
+   "Kälte nur in den Füßen"
+  ],
+  "e": "Selbstwahrnehmung sinkt."
+ },
+ {
+  "nr": 460,
+  "id": "S-mm1-10",
+  "s": "040",
+  "t": "Hypoxie und Hyperventilation",
+  "q": "Was passiert bei Hyperventilation?",
+  "a": [
+   "Zu viel CO₂ wird abgeatmet",
+   "Zu viel CO₂ sammelt sich an",
+   "Der Sauerstoff wird null",
+   "Die Temperatur steigt"
+  ],
+  "e": "Ruhig und langsam atmen."
+ },
+ {
+  "nr": 461,
+  "id": "S-mm2-1",
+  "s": "040",
+  "t": "Sehen",
+  "q": "Welche Sinneszellen ermöglichen das Sehen in der Dämmerung?",
+  "a": [
+   "Stäbchen",
+   "Zapfen",
+   "Otolithen",
+   "Haarzellen der Schnecke"
+  ],
+  "e": "Rods."
+ },
+ {
+  "nr": 462,
+  "id": "S-mm2-2",
+  "s": "040",
+  "t": "Sehen",
+  "q": "Wie lange dauert die Dunkeladaptation etwa?",
+  "a": [
+   "30 Minuten",
+   "10 Sekunden",
+   "1 Minute",
+   "6 Stunden"
+  ],
+  "e": "Stäbchen brauchen Zeit."
+ },
+ {
+  "nr": 463,
+  "id": "S-mm2-3",
+  "s": "040",
+  "t": "Hören und Gleichgewicht",
+  "q": "Was registrieren die Bogengänge?",
+  "a": [
+   "Drehbeschleunigungen",
+   "Schalldruck",
+   "Luftdruck",
+   "Farben"
+  ],
+  "e": "Semicircular canals."
+ },
+ {
+  "nr": 464,
+  "id": "S-mm2-4",
+  "s": "040",
+  "t": "Hören und Gleichgewicht",
+  "q": "Warum nicht mit starker Erkältung fliegen?",
+  "a": [
+   "Der Druckausgleich im Ohr kann versagen",
+   "Die Sehkraft steigt",
+   "Die Funkreichweite sinkt",
+   "Die Batterie entlädt"
+  ],
+  "e": "Barotrauma."
+ },
+ {
+  "nr": 465,
+  "id": "S-mm2-5",
+  "s": "040",
+  "t": "Optische Täuschungen",
+  "q": "Eine ungewohnt schmale Piste führt leicht zu …",
+  "a": [
+   "einem zu tiefen Anflug",
+   "einem zu hohen Anflug",
+   "keiner Veränderung",
+   "einer harten Funkstörung"
+  ],
+  "e": "Man wähnt sich zu hoch."
+ },
+ {
+  "nr": 466,
+  "id": "S-mm2-6",
+  "s": "040",
+  "t": "Optische Täuschungen",
+  "q": "Was ist Autokinese?",
+  "a": [
+   "Ein ruhendes Licht scheint zu wandern",
+   "Der Autopilot steuert",
+   "Schwindel durch Lärm",
+   "Ein Muskelreflex"
+  ],
+  "e": "Dunkler Hintergrund."
+ },
+ {
+  "nr": 467,
+  "id": "S-mm2-7",
+  "s": "040",
+  "t": "Reisekrankheit",
+  "q": "Wodurch entsteht Reisekrankheit?",
+  "a": [
+   "Widersprüchliche Sinnesinformationen",
+   "Sauerstoffüberschuss",
+   "Zu viel Licht",
+   "Lärm allein"
+  ],
+  "e": "Sensory conflict."
+ },
+ {
+  "nr": 468,
+  "id": "S-mm2-8",
+  "s": "040",
+  "t": "Reisekrankheit",
+  "q": "Was hilft?",
+  "a": [
+   "Blick auf den Horizont",
+   "Lesen",
+   "Heftige Kopfbewegungen",
+   "Kabine stark heizen"
+  ],
+  "e": "Auge und Ohr stimmen wieder überein."
+ },
+ {
+  "nr": 469,
+  "id": "S-mm2-9",
+  "s": "040",
+  "t": "Biorhythmus und Schlaf",
+  "q": "Wann ist das circadiane Leistungstief?",
+  "a": [
+   "Etwa 2 bis 6 Uhr",
+   "12 bis 14 Uhr allein",
+   "18 bis 20 Uhr",
+   "Es gibt keines"
+  ],
+  "e": "Window of circadian low."
+ },
+ {
+  "nr": 470,
+  "id": "S-mm2-10",
+  "s": "040",
+  "t": "Biorhythmus und Schlaf",
+  "q": "Welche Zeitverschiebung wird meist schwerer verkraftet?",
+  "a": [
+   "Nach Osten",
+   "Nach Westen",
+   "Nach Süden",
+   "Keine"
+  ],
+  "e": "Der Tag wird kürzer."
+ },
+ {
+  "nr": 471,
+  "id": "S-mm2-11",
+  "s": "040",
+  "t": "Gesundheit und Fitness",
+  "q": "Was ist bei Austrocknung zu erwarten?",
+  "a": [
+   "Müdigkeit und schlechtere Konzentration",
+   "Bessere Höhenverträglichkeit",
+   "Schärferes Sehen",
+   "Keine Wirkung"
+  ],
+  "e": "Früh trinken."
+ },
+ {
+  "nr": 472,
+  "id": "S-mm2-12",
+  "s": "040",
+  "t": "Gesundheit und Fitness",
+  "q": "Warum nach dem Tauchen nicht sofort fliegen?",
+  "a": [
+   "Gefahr der Dekompressionskrankheit",
+   "Gefahr von Sonnenbrand",
+   "Das Headset wird nass",
+   "Die Lizenz ruht"
+  ],
+  "e": "Gelöster Stickstoff."
+ },
+ {
+  "nr": 473,
+  "id": "S-mm3-1",
+  "s": "040",
+  "t": "Aufmerksamkeit und Vigilanz",
+  "q": "Was fördert Hypovigilanz?",
+  "a": [
+   "Monotonie und Müdigkeit",
+   "Abwechslung",
+   "Kurze Pausen",
+   "Frische Luft"
+  ],
+  "e": "Wachsamkeit sinkt."
+ },
+ {
+  "nr": 474,
+  "id": "S-mm3-2",
+  "s": "040",
+  "t": "Aufmerksamkeit und Vigilanz",
+  "q": "Was ist kanalisierte Aufmerksamkeit?",
+  "a": [
+   "Fixierung auf eine Sache unter Vernachlässigung des Rests",
+   "Gleichmäßiger Scan",
+   "Funkdisziplin",
+   "Schlafphase"
+  ],
+  "e": "Tunnel vision."
+ },
+ {
+  "nr": 475,
+  "id": "S-mm3-3",
+  "s": "040",
+  "t": "Menschliche Fehler",
+  "q": "Du willst das Licht schalten und erwischst den Nachbarschalter. Das ist ein …",
+  "a": [
+   "Slip",
+   "Mistake",
+   "Violation",
+   "Threat"
+  ],
+  "e": "Ausführungsfehler."
+ },
+ {
+  "nr": 476,
+  "id": "S-mm3-4",
+  "s": "040",
+  "t": "Menschliche Fehler",
+  "q": "Was zeigt das Schweizer-Käse-Modell?",
+  "a": [
+   "Unfälle entstehen, wenn Lücken mehrerer Barrieren zusammenfallen",
+   "Ein einzelner Fehler führt immer zum Unfall",
+   "Technik versagt nie",
+   "Nur Piloten machen Fehler"
+  ],
+  "e": "James Reason."
+ },
+ {
+  "nr": 477,
+  "id": "S-mm3-5",
+  "s": "040",
+  "t": "Situationsbewusstsein",
+  "q": "Welche ist die dritte Stufe des Situationsbewusstseins?",
+  "a": [
+   "Vorausdenken",
+   "Wahrnehmen",
+   "Vergessen",
+   "Funken"
+  ],
+  "e": "Projection."
+ },
+ {
+  "nr": 478,
+  "id": "S-mm3-6",
+  "s": "040",
+  "t": "Situationsbewusstsein",
+  "q": "Was ist confirmation bias?",
+  "a": [
+   "Man bevorzugt Informationen, die die eigene Annahme stützen",
+   "Man prüft alles doppelt",
+   "Man vergisst die Checkliste",
+   "Man sieht schlecht"
+  ],
+  "e": "Bestätigungsfehler."
+ },
+ {
+  "nr": 479,
+  "id": "S-mm3-7",
+  "s": "040",
+  "t": "Entscheiden",
+  "q": "Wofür steht das C in FOR-DEC?",
+  "a": [
+   "Check",
+   "Climb",
+   "Call",
+   "Crew"
+  ],
+  "e": "Ergebnis prüfen."
+ },
+ {
+  "nr": 480,
+  "id": "S-mm3-8",
+  "s": "040",
+  "t": "Entscheiden",
+  "q": "Was hilft gegen „get-there-itis“?",
+  "a": [
+   "Vorab festgelegte Abbruchkriterien",
+   "Schneller fliegen",
+   "Funk abschalten",
+   "Die Karte weglegen"
+  ],
+  "e": "Plan continuation bias."
+ },
+ {
+  "nr": 481,
+  "id": "S-mm3-9",
+  "s": "040",
+  "t": "Kommunikation und Crew",
+  "q": "Was ist closed-loop-Kommunikation?",
+  "a": [
+   "Die Botschaft wird bestätigt und kontrolliert",
+   "Funk ohne Antwort",
+   "Nur Handzeichen",
+   "Selbstgespräch"
+  ],
+  "e": "Readback."
+ },
+ {
+  "nr": 482,
+  "id": "S-mm3-10",
+  "s": "040",
+  "t": "Kommunikation und Crew",
+  "q": "Wozu dient ein sterile cockpit?",
+  "a": [
+   "Keine ablenkenden Gespräche in kritischen Phasen",
+   "Reinigung der Kabine",
+   "Desinfektion der Headsets",
+   "Funkstille im Reiseflug"
+  ],
+  "e": "Start, Anflug, Landung."
+ },
+ {
+  "nr": 483,
+  "id": "S-mm3-11",
+  "s": "040",
+  "t": "Persönlichkeit und Haltungen",
+  "q": "„Mir passiert das nicht“ entspricht welcher Haltung?",
+  "a": [
+   "Invulnerability",
+   "Resignation",
+   "Impulsivity",
+   "Anti-Authority"
+  ],
+  "e": "Unverwundbarkeit."
+ },
+ {
+  "nr": 484,
+  "id": "S-mm3-12",
+  "s": "040",
+  "t": "Persönlichkeit und Haltungen",
+  "q": "Gegenmittel zu Impulsivität?",
+  "a": [
+   "Nicht so hastig, erst denken",
+   "Mehr Risiko",
+   "Aufgeben",
+   "Regeln ignorieren"
+  ],
+  "e": "Think first."
+ },
+ {
+  "nr": 485,
+  "id": "S-mm3-13",
+  "s": "040",
+  "t": "Arbeitslast und Stress",
+  "q": "Wann ist die Leistung am höchsten?",
+  "a": [
+   "Bei mittlerer Aktivierung",
+   "Bei maximalem Stress",
+   "Im Halbschlaf",
+   "Bei völliger Langeweile"
+  ],
+  "e": "Yerkes-Dodson."
+ },
+ {
+  "nr": 486,
+  "id": "S-mm3-14",
+  "s": "040",
+  "t": "Arbeitslast und Stress",
+  "q": "Richtige Priorität bei hoher Last?",
+  "a": [
+   "Aviate, navigate, communicate",
+   "Communicate, navigate, aviate",
+   "Navigate, communicate, aviate",
+   "Zuerst die Checkliste zu Ende lesen"
+  ],
+  "e": "Erst fliegen."
+ },
+ {
+  "nr": 487,
+  "id": "S-mm3-15",
+  "s": "040",
+  "t": "Automation im Cockpit",
+  "q": "Was ist mode awareness?",
+  "a": [
+   "Zu wissen, in welchem Modus die Automation arbeitet",
+   "Die Kleiderordnung",
+   "Die Kenntnis der Frequenzen",
+   "Wetterbewusstsein"
+  ],
+  "e": "Anzeigen lesen."
+ },
+ {
+  "nr": 488,
+  "id": "S-mm3-16",
+  "s": "040",
+  "t": "Automation im Cockpit",
+  "q": "Eine typische Gefahr der Automation?",
+  "a": [
+   "Manuelle Fertigkeiten lassen nach",
+   "Sie erhöht immer die Arbeitslast im Reiseflug",
+   "Sie verbraucht Kraftstoff",
+   "Sie ersetzt das Medical"
+  ],
+  "e": "Üben."
  }
 ]
