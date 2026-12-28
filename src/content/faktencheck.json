@@ -670,6 +670,74 @@
   "hfh03": {
    "title": "FAA Helicopter Flying Handbook, Kap. 3",
    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch03.pdf"
+  },
+  "noaaclouds": {
+   "title": "NOAA JetStream, Ten Basic Clouds",
+   "url": "https://www.noaa.gov/jetstream/clouds/ten-basic-clouds"
+  },
+  "wprhumb": {
+   "title": "Wikipedia, Rhumb line",
+   "url": "https://en.wikipedia.org/wiki/Rhumb_line"
+  },
+  "wpcest": {
+   "title": "Wikipedia, Central European Summer Time",
+   "url": "https://en.wikipedia.org/wiki/Central_European_Summer_Time"
+  },
+  "wplocked": {
+   "title": "Wikipedia, Counter-electromotive force",
+   "url": "https://en.wikipedia.org/wiki/Counter-electromotive_force"
+  },
+  "wpparallel": {
+   "title": "Wikipedia, Series and parallel circuits",
+   "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+  },
+  "wppower": {
+   "title": "Wikipedia, Electric power",
+   "url": "https://en.wikipedia.org/wiki/Electric_power"
+  },
+  "wpah": {
+   "title": "Wikipedia, Ampere hour",
+   "url": "https://en.wikipedia.org/wiki/Ampere_hour"
+  },
+  "wpspoof": {
+   "title": "Wikipedia, Spoofing attack",
+   "url": "https://en.wikipedia.org/wiki/Spoofing_attack"
+  },
+  "wpfourstroke": {
+   "title": "Wikipedia, Four-stroke engine",
+   "url": "https://en.wikipedia.org/wiki/Four-stroke_engine"
+  },
+  "wpjetlag": {
+   "title": "Wikipedia, Jet lag",
+   "url": "https://en.wikipedia.org/wiki/Jet_lag"
+  },
+  "wpswiss": {
+   "title": "Wikipedia, Swiss cheese model",
+   "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model"
+  },
+  "wpsa": {
+   "title": "Wikipedia, Situation awareness",
+   "url": "https://en.wikipedia.org/wiki/Situation_awareness"
+  },
+  "wpconfirm": {
+   "title": "Wikipedia, Confirmation bias",
+   "url": "https://en.wikipedia.org/wiki/Confirmation_bias"
+  },
+  "wpfordec": {
+   "title": "Wikipedia, FOR-DEC",
+   "url": "https://en.wikipedia.org/wiki/FOR-DEC"
+  },
+  "wpsterile": {
+   "title": "Wikipedia, Sterile flight deck rule",
+   "url": "https://en.wikipedia.org/wiki/Sterile_flight_deck_rule"
+  },
+  "wpyerkes": {
+   "title": "Wikipedia, Yerkes–Dodson law",
+   "url": "https://en.wikipedia.org/wiki/Yerkes%E2%80%93Dodson_law"
+  },
+  "wpbreath": {
+   "title": "Wikipedia, Control of ventilation",
+   "url": "https://en.wikipedia.org/wiki/Control_of_ventilation"
   }
  },
  "checked": {
@@ -4177,6 +4245,296 @@
    "h": "3494d9bf",
    "src": "phak17",
    "date": "2026-12-27"
+  },
+  "wolke-cirrus-2": {
+   "h": "f4fba91a",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-cirrocumulus-2": {
+   "h": "4ad51067",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-cirrostratus-2": {
+   "h": "0b2e7682",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-altocumulus-2": {
+   "h": "b642112f",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-altostratus-2": {
+   "h": "01d9090d",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-nimbostratus-2": {
+   "h": "2cca42bf",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-stratocumulus-2": {
+   "h": "f385f110",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-stratus-2": {
+   "h": "8b1a674b",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-cumulus-2": {
+   "h": "a8df136b",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "wolke-cumulonimbus-2": {
+   "h": "926f61c6",
+   "src": "wmoatlas,noaaclouds",
+   "date": "2026-12-28"
+  },
+  "S-k8-10": {
+   "h": "9717f2cb",
+   "src": "rechnung",
+   "date": "2026-12-28"
+  },
+  "S-v1-1": {
+   "h": "b40360d8",
+   "src": "rechnung",
+   "date": "2026-12-28"
+  },
+  "S-v1-4": {
+   "h": "469df35b",
+   "src": "rechnung",
+   "date": "2026-12-28"
+  },
+  "S-v1-2": {
+   "h": "8cc30f44",
+   "src": "wprhumb",
+   "date": "2026-12-28"
+  },
+  "S-v1-3": {
+   "h": "2745b0a0",
+   "src": "wpcest,rechnung",
+   "date": "2026-12-28"
+  },
+  "S-f1-2": {
+   "h": "5eae7056",
+   "src": "vor",
+   "date": "2026-12-28"
+  },
+  "S-f1-5": {
+   "h": "466b4127",
+   "src": "vor",
+   "date": "2026-12-28"
+  },
+  "S-f1-3": {
+   "h": "581faf78",
+   "src": "transponder",
+   "date": "2026-12-28"
+  },
+  "S-f1-4": {
+   "h": "72e323d2",
+   "src": "transponder",
+   "date": "2026-12-28"
+  },
+  "S-f1-6": {
+   "h": "df49fad3",
+   "src": "faaaim11,rechnung",
+   "date": "2026-12-28"
+  },
+  "S-f1-7": {
+   "h": "0aabed4d",
+   "src": "faaaim11",
+   "date": "2026-12-28"
+  },
+  "S-f1-8": {
+   "h": "88407e4e",
+   "src": "wpspoof",
+   "date": "2026-12-28"
+  },
+  "S-n3-2": {
+   "h": "f8f9f228",
+   "src": "chicago",
+   "date": "2026-12-28"
+  },
+  "S-lw3-9": {
+   "h": "ab3952b9",
+   "src": "chicago",
+   "date": "2026-12-28"
+  },
+  "S-lw3-11": {
+   "h": "4d74cc25",
+   "src": "chicago",
+   "date": "2026-12-28"
+  },
+  "S-lw3-14": {
+   "h": "73f59cad",
+   "src": "chicago",
+   "date": "2026-12-28"
+  },
+  "S-h3-1": {
+   "h": "fa453e1c",
+   "src": "wpfourstroke",
+   "date": "2026-12-28"
+  },
+  "S-h3-2": {
+   "h": "66b0e2dc",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h3-10": {
+   "h": "a8e622d6",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h3-12": {
+   "h": "d7fc0e9c",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h3-22": {
+   "h": "07943dc8",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h6-4": {
+   "h": "998b631d",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h6-14": {
+   "h": "db20c5ea",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h6-18": {
+   "h": "db4787b1",
+   "src": "phak07",
+   "date": "2026-12-28"
+  },
+  "S-h8-12": {
+   "h": "f7c92575",
+   "src": "hfh04",
+   "date": "2026-12-28"
+  },
+  "S-h4-1": {
+   "h": "c3224390",
+   "src": "wpparallel,rechnung",
+   "date": "2026-12-28"
+  },
+  "S-h4-2": {
+   "h": "afc068b1",
+   "src": "wppower,rechnung",
+   "date": "2026-12-28"
+  },
+  "S-h4-6": {
+   "h": "3dfd8183",
+   "src": "wpah",
+   "date": "2026-12-28"
+  },
+  "S-h4-12": {
+   "h": "e3099ccc",
+   "src": "wplocked",
+   "date": "2026-12-28"
+  },
+  "S-mm1-1": {
+   "h": "a20f3c02",
+   "src": "tem",
+   "date": "2026-12-28"
+  },
+  "S-mm1-3": {
+   "h": "4e012ae3",
+   "src": "eu376",
+   "date": "2026-12-28"
+  },
+  "S-mm1-4": {
+   "h": "013303d2",
+   "src": "eu376",
+   "date": "2026-12-28"
+  },
+  "S-mm1-5": {
+   "h": "1683117a",
+   "src": "wpbreath",
+   "date": "2026-12-28"
+  },
+  "S-mm1-6": {
+   "h": "0d9f4e22",
+   "src": "homosphere",
+   "date": "2026-12-28"
+  },
+  "S-mm1-7": {
+   "h": "f2e5db08",
+   "src": "phak17",
+   "date": "2026-12-28"
+  },
+  "S-mm2-1": {
+   "h": "7362d574",
+   "src": "phak17",
+   "date": "2026-12-28"
+  },
+  "S-mm2-3": {
+   "h": "eaf8c44e",
+   "src": "phak17",
+   "date": "2026-12-28"
+  },
+  "S-mm2-4": {
+   "h": "2b9c548c",
+   "src": "phak17",
+   "date": "2026-12-28"
+  },
+  "S-mm2-10": {
+   "h": "9502174c",
+   "src": "wpjetlag",
+   "date": "2026-12-28"
+  },
+  "S-mm2-12": {
+   "h": "270f07ee",
+   "src": "aim81",
+   "date": "2026-12-28"
+  },
+  "S-mm3-4": {
+   "h": "4bca5f09",
+   "src": "wpswiss",
+   "date": "2026-12-28"
+  },
+  "S-mm3-5": {
+   "h": "7de995f1",
+   "src": "wpsa",
+   "date": "2026-12-28"
+  },
+  "S-mm3-6": {
+   "h": "f7c2a0b8",
+   "src": "wpconfirm",
+   "date": "2026-12-28"
+  },
+  "S-mm3-7": {
+   "h": "27307a40",
+   "src": "wpfordec",
+   "date": "2026-12-28"
+  },
+  "S-mm3-10": {
+   "h": "504b33b3",
+   "src": "wpsterile",
+   "date": "2026-12-28"
+  },
+  "S-mm3-11": {
+   "h": "d8b6e2df",
+   "src": "phak2",
+   "date": "2026-12-28"
+  },
+  "S-mm3-12": {
+   "h": "23e5bfbc",
+   "src": "phak2",
+   "date": "2026-12-28"
+  },
+  "S-mm3-13": {
+   "h": "b2caf157",
+   "src": "wpyerkes",
+   "date": "2026-12-28"
   }
  },
  "teil": {
