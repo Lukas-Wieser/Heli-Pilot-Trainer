@@ -838,6 +838,54 @@
   "wpfadec": {
    "title": "Wikipedia, FADEC",
    "url": "https://en.wikipedia.org/wiki/FADEC"
+  },
+  "aopaflat": {
+   "title": "AOPA Pilot, Turbine Pilot (1994), Flat rating",
+   "url": "https://www.aopa.org/news-and-media/all-news/1994/july/pilot/turbine-pilot-%287%29"
+  },
+  "avprosturbine": {
+   "title": "AviationPros, The Helicopter Turbine Engine: A Primer",
+   "url": "https://www.aviationpros.com/aircraft-maintenance-technology/aircraft-technology/rotorcraft/article/10386625/the-helicopter-turbine-engine-a-primer-on-these-rotorcraft-engines"
+  },
+  "faapush": {
+   "title": "FAA, Pushing the Limits (Helicopter Performance)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/2022-11/Pushing_the_limits_article.pdf"
+  },
+  "pistart": {
+   "title": "Pilot Institute, Turbine Engine Failed Starts",
+   "url": "https://pilotinstitute.com/turbine-engine-failed-starts-explained/"
+  },
+  "avproscomp": {
+   "title": "AviationPros, Turbine Engine Compressor Sections",
+   "url": "https://www.aviationpros.com/aircraft-maintenance-technology/engines-parts/article/10387158/turbine-engine-compressor-sections-basic-theory-and-operation"
+  },
+  "bell206l4mm": {
+   "title": "Bell 206L4 Maintenance Manual, Overtorque Inspection",
+   "url": "https://www.manualslib.com/manual/1611219/Bell-206l4.html?page=199"
+  },
+  "pat5346367": {
+   "title": "US-Patent 5346367, Advanced composite rotor blade",
+   "url": "https://patents.google.com/patent/US5346367"
+  },
+  "pat9440737": {
+   "title": "US-Patent 9440737, Apparatus to adjust airfoils of rotor blades",
+   "url": "https://patents.google.com/patent/US9440737"
+  },
+  "wprotor": {
+   "title": "Wikipedia, Helicopter rotor",
+   "url": "https://en.wikipedia.org/wiki/Helicopter_rotor"
+  },
+  "faspoh": {
+   "title": "Helicopter POH Lesson 2: Rotor Systems (FAS)",
+   "url": "https://man.fas.org/dod-101/sys/ac/docs/poh/heli-02.htm"
+  },
+  "wpfenestron": {
+   "title": "Wikipedia, Fenestron",
+   "url": "https://en.wikipedia.org/wiki/Fenestron"
+  },
+  "wptailrotor": {
+   "title": "Wikipedia, Tail rotor",
+   "url": "https://en.wikipedia.org/wiki/Tail_rotor"
   }
  },
  "checked": {
@@ -5190,6 +5238,86 @@
    "h": "02ed3881",
    "src": "faahfh,faaamtp",
    "date": "2026-12-31"
+  },
+  "kap:h6:Anlassen und Fehlstarts": {
+   "h": "3f9ffb47",
+   "src": "faaamtp,pistart,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Grenzwerte und Leistung": {
+   "h": "e602dc0e",
+   "src": "aopaflat",
+   "date": "2026-12-31"
+  },
+  "S-h6-6": {
+   "h": "a269b024",
+   "src": "avproscomp,faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Verdichter": {
+   "h": "b1a8a9e6",
+   "src": "faaamtp,wpcentri,avproscomp",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Verdichter": {
+   "h": "49df5d8b",
+   "src": "faaamtp,wpcentri",
+   "date": "2026-12-31"
+  },
+  "S-h5-4": {
+   "h": "03857020",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h5-8": {
+   "h": "64708b8c",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "kap:h7:Aufbau des Rotorblatts": {
+   "h": "6efa709e",
+   "src": "pat5346367,pat9440737,wprotor,faahfh,faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h7-1": {
+   "h": "9515bc9f",
+   "src": "pat5346367,wprotor",
+   "date": "2026-12-31"
+  },
+  "S-h7-3": {
+   "h": "65de55fe",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h7-5": {
+   "h": "7ef819ad",
+   "src": "faaamta,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h7-6": {
+   "h": "6721b9fc",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h7:Kräfte am Blatt und Gelenke": {
+   "h": "102e7b55",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h7:Spurlauf, Unwucht und Frequenzen": {
+   "h": "bf16f714",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h7:Heckrotor, Fenestron und NOTAR": {
+   "h": "84c17327",
+   "src": "faspoh,faahfh,wpfenestron,wptailrotor",
+   "date": "2026-12-31"
+  },
+  "txt:h7:Heckrotor, Fenestron und NOTAR": {
+   "h": "c9e7cdc4",
+   "src": "faahfh",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -5271,29 +5399,6 @@
     6
    ]
   },
-  "kap:h6:Verdichter": {
-   "h": "b1a8a9e6",
-   "src": "faaamtp,wpcentri",
-   "date": "2026-12-31",
-   "punkte": [
-    1,
-    3,
-    4,
-    5
-   ]
-  },
-  "kap:h6:Anlassen und Fehlstarts": {
-   "h": "3f9ffb47",
-   "src": "faaamtp,faaphak,faahfh",
-   "date": "2026-12-31",
-   "punkte": [
-    1,
-    2,
-    3,
-    4,
-    6
-   ]
-  },
   "kap:lw2:Höhenmesserverfahren": {
    "h": "51fbf0ec",
    "src": "easaatm",
@@ -5352,22 +5457,16 @@
     2
    ]
   },
-  "kap:h7:Heckrotor, Fenestron und NOTAR": {
-   "h": "84c17327",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    5
-   ]
-  },
   "kap:h7:Kräfte am Blatt und Gelenke": {
    "h": "4c8485cf",
-   "src": "hfh02",
-   "date": "2026-12-27",
+   "src": "faahfh,groundres,faaamta",
+   "date": "2026-12-31",
    "punkte": [
     1,
-    3
+    3,
+    4,
+    5,
+    6
    ]
   },
   "kap:h8:Taumelscheibe und Phasenverschiebung": {
@@ -5863,17 +5962,13 @@
    "punkte": [
     1,
     2,
-    3
+    3,
+    4
    ]
   },
   "txt:h6:Lufteinlass und Filter": {
    "h": "f32be62e",
    "src": "faahfh,faaamtp",
-   "date": "2026-12-31"
-  },
-  "txt:h6:Verdichter": {
-   "h": "49df5d8b",
-   "src": "faaamtp",
    "date": "2026-12-31"
   },
   "kap:h6:Kraftstoffregelung und FADEC": {
@@ -5884,8 +5979,41 @@
     1,
     2,
     3,
+    4,
     5
    ]
+  },
+  "txt:h6:Anlassen und Fehlstarts": {
+   "h": "c126fd87",
+   "src": "faaamtp,faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Grenzwerte und Leistung": {
+   "h": "4c75dd84",
+   "src": "aopaflat,avprosturbine,faapush,faahfh,bell206l4mm",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  "kap:h7:Spurlauf, Unwucht und Frequenzen": {
+   "h": "cbcf5279",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  "txt:h7:Aufbau des Rotorblatts": {
+   "h": "c086dbaa",
+   "src": "pat5346367",
+   "date": "2026-12-31"
   }
  }
 }
