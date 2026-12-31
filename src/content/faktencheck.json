@@ -1122,6 +1122,98 @@
   "sotonsail": {
    "title": "University of Southampton (Newman 1995), Blade sailing",
    "url": "https://eprints.soton.ac.uk/458800/1/86973.pdf"
+  },
+  "wp-antennaradio": {
+   "title": "Wikipedia, Antenna (radio)",
+   "url": "https://en.wikipedia.org/wiki/Antenna_(radio)"
+  },
+  "wp-monopoleantenna": {
+   "title": "Wikipedia, Monopole antenna",
+   "url": "https://en.wikipedia.org/wiki/Monopole_antenna"
+  },
+  "wp-loopantenna": {
+   "title": "Wikipedia, Loop antenna",
+   "url": "https://en.wikipedia.org/wiki/Loop_antenna"
+  },
+  "wp-veryhighfrequency": {
+   "title": "Wikipedia, Very high frequency",
+   "url": "https://en.wikipedia.org/wiki/Very_high_frequency"
+  },
+  "wp-amplitudemodulation": {
+   "title": "Wikipedia, Amplitude modulation",
+   "url": "https://en.wikipedia.org/wiki/Amplitude_modulation"
+  },
+  "wp-radiospectrum": {
+   "title": "Wikipedia, Radio spectrum",
+   "url": "https://en.wikipedia.org/wiki/Radio_spectrum"
+  },
+  "wp-radar": {
+   "title": "Wikipedia, Radar",
+   "url": "https://en.wikipedia.org/wiki/Radar"
+  },
+  "wp-pulserepetitionfrequency": {
+   "title": "Wikipedia, Pulse repetition frequency",
+   "url": "https://en.wikipedia.org/wiki/Pulse_repetition_frequency"
+  },
+  "wp-secondarysurveillanceradar": {
+   "title": "Wikipedia, Secondary surveillance radar",
+   "url": "https://en.wikipedia.org/wiki/Secondary_surveillance_radar"
+  },
+  "wp-automaticdependentsurveillancebroadcast": {
+   "title": "Wikipedia, Automatic Dependent Surveillance–Broadcast",
+   "url": "https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance–Broadcast"
+  },
+  "wp-globalpositioningsystem": {
+   "title": "Wikipedia, Global Positioning System",
+   "url": "https://en.wikipedia.org/wiki/Global_Positioning_System"
+  },
+  "wp-gnssaugmentation": {
+   "title": "Wikipedia, GNSS augmentation",
+   "url": "https://en.wikipedia.org/wiki/GNSS_augmentation"
+  },
+  "wp-radiohorizon": {
+   "title": "Wikipedia, Radio horizon",
+   "url": "https://en.wikipedia.org/wiki/Radio_horizon"
+  },
+  "wp-gbas": {
+   "title": "Wikipedia, GBAS",
+   "url": "https://en.wikipedia.org/wiki/GBAS"
+  },
+  "wp-wideareaaugmentationsystem": {
+   "title": "Wikipedia, Wide Area Augmentation System",
+   "url": "https://en.wikipedia.org/wiki/Wide_Area_Augmentation_System"
+  },
+  "wp-nondirectionalbeacon": {
+   "title": "Wikipedia, Non-directional beacon",
+   "url": "https://en.wikipedia.org/wiki/Non-directional_beacon"
+  },
+  "wp-radiopropagation": {
+   "title": "Wikipedia, Radio propagation",
+   "url": "https://en.wikipedia.org/wiki/Radio_propagation"
+  },
+  "wp-lineofsightpropagation": {
+   "title": "Wikipedia, Line-of-sight propagation",
+   "url": "https://en.wikipedia.org/wiki/Line-of-sight_propagation"
+  },
+  "wp-directionfinding": {
+   "title": "Wikipedia, Direction finding",
+   "url": "https://en.wikipedia.org/wiki/Direction_finding"
+  },
+  "wp-satellitenavigation": {
+   "title": "Wikipedia, Satellite navigation",
+   "url": "https://en.wikipedia.org/wiki/Satellite_navigation"
+  },
+  "wp-vhfomnidirectionalrange": {
+   "title": "Wikipedia, VHF omnidirectional range",
+   "url": "https://en.wikipedia.org/wiki/VHF_omnidirectional_range"
+  },
+  "wp-distancemeasuringequipment": {
+   "title": "Wikipedia, Distance measuring equipment",
+   "url": "https://en.wikipedia.org/wiki/Distance_measuring_equipment"
+  },
+  "faaifh2": {
+   "title": "FAA Instrument Flying Handbook (FAA-H-8083-15B)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
   }
  },
  "checked": {
@@ -6259,6 +6351,136 @@
    "h": "e2e99857",
    "src": "faahfh",
    "date": "2026-12-31"
+  },
+  "kap:rn1:Wellen, Frequenz, Modulation": {
+   "h": "37064276",
+   "src": "wp-radiospectrum,wp-amplitudemodulation,wp-veryhighfrequency,wp-vhfomnidirectionalrange,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:Wellen, Frequenz, Modulation": {
+   "h": "4ec6e9ba",
+   "src": "wp-radiospectrum",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Antennen": {
+   "h": "24cac1f7",
+   "src": "wp-antennaradio,wp-monopoleantenna,wp-loopantenna,wp-radar,wp-directionfinding",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Ausbreitung und Reichweite": {
+   "h": "e7467329",
+   "src": "wp-radiopropagation,faaifh,wp-radiohorizon,wp-lineofsightpropagation",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:Ausbreitung und Reichweite": {
+   "h": "ed3d8c44",
+   "src": "wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:NDB und ADF": {
+   "h": "efd6f9ce",
+   "src": "wp-nondirectionalbeacon,faaphak,adffiu,casandb",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:NDB und ADF": {
+   "h": "3ccc5816",
+   "src": "wp-nondirectionalbeacon,casandb",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:VOR, DME und Peiler im Detail": {
+   "h": "51c8986b",
+   "src": "wp-vhfomnidirectionalrange,wp-distancemeasuringequipment,cdiwiki,faaphak,faaifh",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:GNSS: Funktionsweise und Fehler": {
+   "h": "73972d94",
+   "src": "wp-satellitenavigation,wp-globalpositioningsystem,wpspoof,raim",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Ergänzungssysteme ABAS, SBAS, GBAS": {
+   "h": "d75fd192",
+   "src": "raim,wp-wideareaaugmentationsystem,wp-gbas,wp-gnssaugmentation",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:Ergänzungssysteme ABAS, SBAS, GBAS": {
+   "h": "b5954711",
+   "src": "raim",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Radar und Transponder im Detail": {
+   "h": "398877cb",
+   "src": "transponder,wp-secondarysurveillanceradar,wp-automaticdependentsurveillancebroadcast,wp-radar,faaphak",
+   "date": "2026-12-31"
+  },
+  "S-rn1-1": {
+   "h": "c7181a5d",
+   "src": "wp-radiospectrum",
+   "date": "2026-12-31"
+  },
+  "S-rn1-2": {
+   "h": "4579be06",
+   "src": "wp-veryhighfrequency,wp-radiospectrum",
+   "date": "2026-12-31"
+  },
+  "S-rn1-3": {
+   "h": "5198d33d",
+   "src": "wp-monopoleantenna",
+   "date": "2026-12-31"
+  },
+  "S-rn1-4": {
+   "h": "34f875a3",
+   "src": "wp-antennaradio",
+   "date": "2026-12-31"
+  },
+  "S-rn1-5": {
+   "h": "07fbf59a",
+   "src": "wp-lineofsightpropagation,wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "S-rn1-6": {
+   "h": "506ee86d",
+   "src": "wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "S-rn1-7": {
+   "h": "6046fc1d",
+   "src": "wp-nondirectionalbeacon,casandb",
+   "date": "2026-12-31"
+  },
+  "S-rn1-8": {
+   "h": "505bf519",
+   "src": "casandb,wp-nondirectionalbeacon",
+   "date": "2026-12-31"
+  },
+  "S-rn1-9": {
+   "h": "9b3ab8fb",
+   "src": "wp-distancemeasuringequipment",
+   "date": "2026-12-31"
+  },
+  "S-rn1-10": {
+   "h": "16b62323",
+   "src": "wp-vhfomnidirectionalrange",
+   "date": "2026-12-31"
+  },
+  "S-rn1-13": {
+   "h": "e6a429ad",
+   "src": "raim",
+   "date": "2026-12-31"
+  },
+  "S-rn1-14": {
+   "h": "cc3478ea",
+   "src": "wp-gbas",
+   "date": "2026-12-31"
+  },
+  "S-rn1-16": {
+   "h": "1984d0d3",
+   "src": "transponder",
+   "date": "2026-12-31"
+  },
+  "S-rn1-18": {
+   "h": "9fd1f982",
+   "src": "wp-pulserepetitionfrequency",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6635,23 +6857,6 @@
     3
    ]
   },
-  "kap:rn1:GNSS: Funktionsweise und Fehler": {
-   "h": "73972d94",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    6
-   ]
-  },
-  "kap:rn1:Ergänzungssysteme ABAS, SBAS, GBAS": {
-   "h": "d75fd192",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    2
-   ]
-  },
   "kap:lw2:Überwachungsdienst (Radar)": {
    "h": "2e49e705",
    "src": "easaatm,sera25",
@@ -7002,6 +7207,22 @@
     2,
     3,
     4,
+    5
+   ]
+  },
+  "txt:rn1:GNSS: Funktionsweise und Fehler": {
+   "h": "5c339e1f",
+   "src": "wp-globalpositioningsystem",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Impulstechnik": {
+   "h": "809236ce",
+   "src": "wp-radar,wp-pulserepetitionfrequency,wp-distancemeasuringequipment,wp-secondarysurveillanceradar",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
     5
    ]
   }
