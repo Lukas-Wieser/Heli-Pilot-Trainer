@@ -1294,6 +1294,54 @@
   "pat5915273": {
    "title": "US-Patent 5915273, Flight indicator for a helicopter (FLI)",
    "url": "https://patents.google.com/patent/US5915273"
+  },
+  "wp-greatcircle": {
+   "title": "Wikipedia, Great circle",
+   "url": "https://en.wikipedia.org/wiki/Great_circle"
+  },
+  "wp-mercatorprojection": {
+   "title": "Wikipedia, Mercator projection",
+   "url": "https://en.wikipedia.org/wiki/Mercator_projection"
+  },
+  "wp-lambertconformalconicprojection": {
+   "title": "Wikipedia, Lambert conformal conic projection",
+   "url": "https://en.wikipedia.org/wiki/Lambert_conformal_conic_projection"
+  },
+  "wp-coordinateduniversaltime": {
+   "title": "Wikipedia, Coordinated Universal Time",
+   "url": "https://en.wikipedia.org/wiki/Coordinated_Universal_Time"
+  },
+  "wp-turncoordinator": {
+   "title": "Wikipedia, Turn coordinator",
+   "url": "https://en.wikipedia.org/wiki/Turn_coordinator"
+  },
+  "wp-turnandslipindicator": {
+   "title": "Wikipedia, Turn and slip indicator",
+   "url": "https://en.wikipedia.org/wiki/Turn_and_slip_indicator"
+  },
+  "wp-variometer": {
+   "title": "Wikipedia, Variometer",
+   "url": "https://en.wikipedia.org/wiki/Variometer"
+  },
+  "wp-densityaltitude": {
+   "title": "Wikipedia, Density altitude",
+   "url": "https://en.wikipedia.org/wiki/Density_altitude"
+  },
+  "wp-magneticdip": {
+   "title": "Wikipedia, Magnetic dip",
+   "url": "https://en.wikipedia.org/wiki/Magnetic_dip"
+  },
+  "wp-gyroscope": {
+   "title": "Wikipedia, Gyroscope",
+   "url": "https://en.wikipedia.org/wiki/Gyroscope"
+  },
+  "wp-geographiccoordinatesystem": {
+   "title": "Wikipedia, Geographic coordinate system",
+   "url": "https://en.wikipedia.org/wiki/Geographic_coordinate_system"
+  },
+  "wp-inertialnavigationsystem": {
+   "title": "Wikipedia, Inertial navigation system",
+   "url": "https://en.wikipedia.org/wiki/Inertial_navigation_system"
   }
  },
  "checked": {
@@ -6706,6 +6754,186 @@
    "h": "5cf3667d",
    "src": "wp-flightrecorder",
    "date": "2026-12-31"
+  },
+  "kap:i22b:Höhenmesser im Detail": {
+   "h": "d14be8e0",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i22b:Höhenmesser im Detail": {
+   "h": "90f7f8c5",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:i22b:Variometer (VSI / IVSI)": {
+   "h": "fc654282",
+   "src": "faaphak,faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:i22b:Fahrtmesser und Geschwindigkeiten": {
+   "h": "ca3a6d5b",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:Erdmagnetfeld, Deviation und Flux Valve": {
+   "h": "d631bd2b",
+   "src": "faaphak,wp-magneticdip",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:Erdmagnetfeld, Deviation und Flux Valve": {
+   "h": "b35ddd6f",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:Kreiselgrundlagen": {
+   "h": "89b21a5f",
+   "src": "faaphak,wp-gyroscope",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:Kreiselgrundlagen": {
+   "h": "9fd3dd72",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:Wendeanzeiger und Libelle": {
+   "h": "a43ff41c",
+   "src": "faaphak,faaifh,wp-turncoordinator",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:Horizont und Kurskreisel": {
+   "h": "a774dcb2",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:Horizont und Kurskreisel": {
+   "h": "e569d804",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:AHRS und Trägheitssysteme": {
+   "h": "43f8c83a",
+   "src": "wp-attitudeandheadingreferencesystem,wp-inertialnavigationsystem,faaifh",
+   "date": "2026-12-31"
+  },
+  "kap:k6:Kreisel und Kompass": {
+   "h": "9337049f",
+   "src": "faaphak,wp-gyroscope",
+   "date": "2026-12-31"
+  },
+  "txt:k6:Kreisel und Kompass": {
+   "h": "a814bcdd",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:i1:Triebwerks- und Rotorinstrumente": {
+   "h": "9eaca54d",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:i1:Triebwerks- und Rotorinstrumente": {
+   "h": "fac9c03b",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:i1:Warnsysteme": {
+   "h": "c91365f2",
+   "src": "cs27,faaamta,faahfh,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i1:Warnsysteme": {
+   "h": "7ef77ae6",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "kap:v1:Luftfahrtkarten": {
+   "h": "1ebd5e9f",
+   "src": "wp-mercatorprojection,wp-lambertconformalconicprojection,wp-greatcircle,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:v1:Luftfahrtkarten": {
+   "h": "deadce63",
+   "src": "wp-lambertconformalconicprojection",
+   "date": "2026-12-31"
+  },
+  "kap:v1:Koordinaten und Zeit": {
+   "h": "20731b31",
+   "src": "faaphak,nm,wp-geographiccoordinatesystem,wp-coordinateduniversaltime",
+   "date": "2026-12-31"
+  },
+  "txt:v1:Koordinaten und Zeit": {
+   "h": "0e6cd340",
+   "src": "faaphak,wp-coordinateduniversaltime",
+   "date": "2026-12-31"
+  },
+  "S-i22b-1": {
+   "h": "eb8eff3e",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22b-2": {
+   "h": "20829e4a",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22b-5": {
+   "h": "e42f80af",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22c-1": {
+   "h": "7b823168",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22c-2": {
+   "h": "df217cdd",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22c-4": {
+   "h": "84287f9f",
+   "src": "faaphak,wp-gyroscope",
+   "date": "2026-12-31"
+  },
+  "S-i22c-6": {
+   "h": "8d18e94c",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22c-8": {
+   "h": "d5698a27",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22c-9": {
+   "h": "0cc36bf5",
+   "src": "wp-attitudeandheadingreferencesystem",
+   "date": "2026-12-31"
+  },
+  "S-i22c-10": {
+   "h": "24b534c2",
+   "src": "wp-inertialnavigationsystem",
+   "date": "2026-12-31"
+  },
+  "S-i1-1": {
+   "h": "c41725e2",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i1-2": {
+   "h": "d94b0582",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i1-3": {
+   "h": "ba42385d",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "S-i1-4": {
+   "h": "4fba7cb6",
+   "src": "faaamta",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6947,77 +7175,14 @@
     6
    ]
   },
-  "kap:k6:Kreisel und Kompass": {
-   "h": "9337049f",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3
-   ]
-  },
-  "kap:i22b:Höhenmesser im Detail": {
-   "h": "d14be8e0",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    4
-   ]
-  },
-  "kap:i22b:Variometer (VSI / IVSI)": {
-   "h": "fc654282",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    4,
-    5,
-    6
-   ]
-  },
   "kap:i22b:Fahrtmesser und Geschwindigkeiten": {
    "h": "95cb2d93",
-   "src": "phak08",
-   "date": "2026-12-27",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31",
    "punkte": [
-    3
-   ]
-  },
-  "kap:i22c:Erdmagnetfeld, Deviation und Flux Valve": {
-   "h": "d631bd2b",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
+    1,
     2,
-    4,
-    5
-   ]
-  },
-  "kap:i22c:Kreiselgrundlagen": {
-   "h": "89b21a5f",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:i22c:Wendeanzeiger und Libelle": {
-   "h": "a43ff41c",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    3
-   ]
-  },
-  "kap:i22c:Horizont und Kurskreisel": {
-   "h": "a774dcb2",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
+    3,
     5
    ]
   },
