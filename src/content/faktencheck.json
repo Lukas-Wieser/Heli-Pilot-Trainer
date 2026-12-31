@@ -6564,6 +6564,56 @@
    "h": "24e12a76",
    "src": "faaphak",
    "date": "2026-12-31"
+  },
+  "ff-144": {
+   "h": "df4aa078",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-189": {
+   "h": "2ce4890a",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-242": {
+   "h": "7b8ef22c",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-169": {
+   "h": "d33f29be",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-214": {
+   "h": "6070f284",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "S-lw2-4": {
+   "h": "991e1188",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "txt:lw2:Staffelung": {
+   "h": "29373c7b",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "txt:lw3:Anflugbefeuerung": {
+   "h": "b28e82b2",
+   "src": "easaadr",
+   "date": "2026-12-31"
+  },
+  "txt:n3:Regeln für den Flugbetrieb": {
+   "h": "1f864261",
+   "src": "easaairopspdf",
+   "date": "2026-12-31"
+  },
+  "txt:c1:Funkausfall im Sichtflug": {
+   "h": "0320cb5c",
+   "src": "sera25",
+   "date": "2026-12-31"
   }
  },
  "teil": {
