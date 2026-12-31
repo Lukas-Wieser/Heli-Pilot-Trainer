@@ -1558,6 +1558,14 @@
   "wpvor": {
    "title": "Wikipedia, VHF omnidirectional range",
    "url": "https://en.wikipedia.org/wiki/VHF_omnidirectional_range"
+  },
+  "wphf": {
+   "title": "Wikipedia, High frequency",
+   "url": "https://en.wikipedia.org/wiki/High_frequency"
+  },
+  "wpheterodyne": {
+   "title": "Wikipedia, Heterodyne",
+   "url": "https://en.wikipedia.org/wiki/Heterodyne"
   }
  },
  "checked": {
@@ -8074,6 +8082,136 @@
   "ff-188": {
    "h": "948826b8",
    "src": "sera4001",
+   "date": "2026-12-31"
+  },
+  "ff-156": {
+   "h": "0f89ec8e",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-201": {
+   "h": "4c5fdc7c",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-202": {
+   "h": "2ca2bf2e",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-203": {
+   "h": "b68a7904",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-217": {
+   "h": "4cdce7a8",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-182": {
+   "h": "1cefddd9",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-206": {
+   "h": "fd99c0f5",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-207": {
+   "h": "9a69900b",
+   "src": "sera25,aim41",
+   "date": "2026-12-31"
+  },
+  "ff-205": {
+   "h": "3f941d4d",
+   "src": "sera25,aica825",
+   "date": "2026-12-31"
+  },
+  "ff-204": {
+   "h": "ac8db2b5",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-238": {
+   "h": "054e78f1",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-239": {
+   "h": "cc82e81e",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-145": {
+   "h": "70875ece",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-226": {
+   "h": "c8385a0a",
+   "src": "wpvor",
+   "date": "2026-12-31"
+  },
+  "ff-241": {
+   "h": "ef47e647",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "ff-244": {
+   "h": "35e4b9d3",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "ff-224": {
+   "h": "7045f2a1",
+   "src": "easaatm,an15",
+   "date": "2026-12-31"
+  },
+  "ff-140": {
+   "h": "51108e1d",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "ff-240": {
+   "h": "068ca974",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "ff-119": {
+   "h": "c9ebaffe",
+   "src": "wpils",
+   "date": "2026-12-31"
+  },
+  "ff-113": {
+   "h": "053e5a1a",
+   "src": "faaaim11,wpvor",
+   "date": "2026-12-31"
+  },
+  "ff-112": {
+   "h": "c7311cdd",
+   "src": "faaaim11",
+   "date": "2026-12-31"
+  },
+  "ff-115": {
+   "h": "74e00c82",
+   "src": "faaifh,faaaim11",
+   "date": "2026-12-31"
+  },
+  "ff-200": {
+   "h": "085f1d27",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "ff-138": {
+   "h": "1ea19496",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-85": {
+   "h": "63cdc89a",
+   "src": "wpheterodyne,wpbfo",
    "date": "2026-12-31"
   }
  },
