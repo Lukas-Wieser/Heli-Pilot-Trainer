@@ -6607,8 +6607,8 @@
   },
   "kap:h3:Vergaservereisung": {
    "h": "d942353a",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
@@ -6618,12 +6618,11 @@
   },
   "kap:h3:Einspritzung und Kraftstoffpumpen": {
    "h": "d6f2f26b",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak",
+   "date": "2026-12-31",
    "punkte": [
     2,
     3,
-    4,
     5
    ]
   },
@@ -6641,32 +6640,37 @@
   },
   "kap:h3:Zündanlage": {
    "h": "8b9f11d6",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
-    4
+    4,
+    5,
+    6
    ]
   },
   "kap:h3:Aufladung": {
    "h": "75976e7a",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak",
+   "date": "2026-12-31",
    "punkte": [
-    1,
     2,
     3,
     4,
-    5
+    5,
+    6
    ]
   },
   "kap:h4:Stromerzeugung": {
    "h": "6e223924",
-   "src": "hfh04",
-   "date": "2026-12-27",
+   "src": "faaamta",
+   "date": "2026-12-31",
    "punkte": [
-    2
+    2,
+    3,
+    4,
+    5
    ]
   },
   "kap:h5:Hydraulik: Bauteile": {
@@ -7282,6 +7286,45 @@
    "h": "7629b605",
    "src": "wpradar",
    "date": "2026-12-31"
+  },
+  "kap:lw2:ATIS, FIS und Alarmdienst": {
+   "h": "3b0f54a1",
+   "src": "easaatm,sera25",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:h4:Stromkreis, Ohm und Leistung": {
+   "h": "e56a4384",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:h4:Sicherungen, Kurzschluss und Statik": {
+   "h": "b72281fa",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:h4:Batterien": {
+   "h": "c97565f2",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    5
+   ]
   }
  }
 }
