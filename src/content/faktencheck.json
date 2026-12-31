@@ -886,6 +886,42 @@
   "wptailrotor": {
    "title": "Wikipedia, Tail rotor",
    "url": "https://en.wikipedia.org/wiki/Tail_rotor"
+  },
+  "easacaw": {
+   "title": "EASA Easy Access Rules Continuing Airworthiness (VO (EU) 1321/2014)",
+   "url": "https://www.easa.europa.eu/en/downloads/95788/en"
+  },
+  "wpfatigue": {
+   "title": "Wikipedia, Fatigue (material)",
+   "url": "https://en.wikipedia.org/wiki/Fatigue_(material)"
+  },
+  "wpsafelife": {
+   "title": "Wikipedia, Safe-life design",
+   "url": "https://en.wikipedia.org/wiki/Safe-life_design"
+  },
+  "wpdamtol": {
+   "title": "Wikipedia, Damage tolerance",
+   "url": "https://en.wikipedia.org/wiki/Damage_tolerance"
+  },
+  "wphums": {
+   "title": "Wikipedia, Health and usage monitoring systems",
+   "url": "https://en.wikipedia.org/wiki/Health_and_usage_monitoring_systems"
+  },
+  "wpsmoke": {
+   "title": "Wikipedia, Smoke detector",
+   "url": "https://en.wikipedia.org/wiki/Smoke_detector"
+  },
+  "wpphaselag": {
+   "title": "Wikipedia, Phase lag",
+   "url": "https://en.wikipedia.org/wiki/Phase_lag"
+  },
+  "r22mm": {
+   "title": "Robinson R22 Maintenance Manual, Kapitel 23",
+   "url": "https://shop.robinsonheli.com/wp-content/uploads/2023/12/r22_mm_23.pdf"
+  },
+  "wptorque": {
+   "title": "Wikipedia, Torque",
+   "url": "https://en.wikipedia.org/wiki/Torque"
   }
  },
  "checked": {
@@ -5318,6 +5354,121 @@
    "h": "c9e7cdc4",
    "src": "faahfh",
    "date": "2026-12-31"
+  },
+  "kap:h8:Auslegung und Redundanz": {
+   "h": "2fd7e797",
+   "src": "wpfatigue,wpsafelife,wpdamtol,cs27,cs29,faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Auslegung und Redundanz": {
+   "h": "3f771c17",
+   "src": "wpsafelife",
+   "date": "2026-12-31"
+  },
+  "kap:h8:Wartungsprinzipien": {
+   "h": "dea45e8c",
+   "src": "easacaw,wphums",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Wartungsprinzipien": {
+   "h": "7688316e",
+   "src": "easacaw,easaairops",
+   "date": "2026-12-31"
+  },
+  "kap:h8:Verbindungen und Werkstoffschäden": {
+   "h": "225ccf05",
+   "src": "faaamta,r22mm,wpfatigue",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Räder, Bremsen und Bugrad": {
+   "h": "8041b1e9",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Taumelscheibe und Phasenverschiebung": {
+   "h": "6f5bd778",
+   "src": "wpphaselag,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h8-1": {
+   "h": "fa85c514",
+   "src": "wpsafelife",
+   "date": "2026-12-31"
+  },
+  "S-h8-2": {
+   "h": "b6acb831",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "S-h8-3": {
+   "h": "3000fd38",
+   "src": "easacaw",
+   "date": "2026-12-31"
+  },
+  "S-h8-4": {
+   "h": "e8badc48",
+   "src": "easacaw",
+   "date": "2026-12-31"
+  },
+  "S-h8-5": {
+   "h": "3cb48862",
+   "src": "r22mm",
+   "date": "2026-12-31"
+  },
+  "S-h8-6": {
+   "h": "7230e2e4",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-7": {
+   "h": "1656e13d",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-h8-9": {
+   "h": "dd36f0bd",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-10": {
+   "h": "37a448c2",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-13": {
+   "h": "ecddcbdc",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h8-14": {
+   "h": "ff5c19a8",
+   "src": "wpphaselag",
+   "date": "2026-12-31"
+  },
+  "S-h8-15": {
+   "h": "5a5cce60",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h8-16": {
+   "h": "deabbf15",
+   "src": "wptorque",
+   "date": "2026-12-31"
+  },
+  "S-h8-17": {
+   "h": "3b3024dd",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-18": {
+   "h": "7d13cb5a",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-8": {
+   "h": "93a9e994",
+   "src": "faahfh",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -5471,29 +5622,36 @@
   },
   "kap:h8:Taumelscheibe und Phasenverschiebung": {
    "h": "01ab909f",
-   "src": "hfh04,hfh02",
-   "date": "2026-12-27",
+   "src": "faahfh,wprotor,wpphaselag,faaamta",
+   "date": "2026-12-31",
    "punkte": [
     1,
-    3
+    3,
+    4,
+    5
    ]
   },
   "kap:h8:Steuerorgane und Trimmung": {
    "h": "9533e0ed",
-   "src": "hfh03",
-   "date": "2026-12-27",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   "kap:h8:Fahrwerk und Schwimmer": {
    "h": "98fb2173",
-   "src": "hfh11",
-   "date": "2026-12-27",
+   "src": "faaamta,faaphak,faahfh",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    2,
+    3,
+    4,
     6
    ]
   },
@@ -6014,6 +6172,40 @@
    "h": "c086dbaa",
    "src": "pat5346367",
    "date": "2026-12-31"
+  },
+  "kap:h8:Räder, Bremsen und Bugrad": {
+   "h": "03b347cc",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kap:h8:Rotorbremse und Heckantrieb": {
+   "h": "e7f40923",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:h8:Feuerwarnung und Löschen": {
+   "h": "634b757e",
+   "src": "faaamta,wpsmoke",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
   }
  }
 }
