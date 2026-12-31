@@ -148,16 +148,16 @@
   "s": "090",
   "t": "Recht",
   "q": "In welchem Fall bedarf es einer Abänderung der fernmeldebehördlichen Bewilligung?",
-  "a": "Bei jeder wesentlichen Änderung der Funkanlage.",
-  "en": "For every substantial modification of the radio installation."
+  "a": "Bei jedem Standortwechsel und jeder technischen Änderung der Anlage, soweit Bestimmungen der Bewilligung betroffen sind.",
+  "en": "For every change of location and every technical modification of the installation, insofar as terms of the licence are affected."
  },
  {
   "id": "ff-20",
   "s": "090",
   "t": "Recht",
   "q": "Sie tauschen Ihre bisherige Funkanlage gegen eine moderne aus. Was ist zu tun?",
-  "a": "Die Änderung ist der Behörde anzuzeigen bzw. bewilligen zu lassen.",
-  "en": "The modification must be notified to the authority or approved by it."
+  "a": "Vor dem Tausch die Änderung der Bewilligung durch das Fernmeldebüro einholen.",
+  "en": "Obtain the telecommunications office’s approval of the change before replacing the equipment."
  },
  {
   "id": "ff-21",
@@ -172,8 +172,8 @@
   "s": "090",
   "t": "Recht",
   "q": "Innerhalb welcher Frist vom Tage der Bewilligungserteilung an ist eine Funkanlage in Betrieb zu nehmen?",
-  "a": "Innerhalb eines Jahres.",
-  "en": "Within one year."
+  "a": "Innerhalb von sechs Monaten, sonst kann die Frequenzzuteilung widerrufen werden.",
+  "en": "Within six months, otherwise the frequency assignment can be revoked."
  },
  {
   "id": "ff-23",
@@ -348,8 +348,8 @@
   "s": "090",
   "t": "Recht",
   "q": "Darf ein Fluggast Sprechfunkverkehr im Flugfunkdienst durchführen?",
-  "a": "Nein.",
-  "en": "No."
+  "a": "Grundsätzlich nein. Nur kurzfristig unter unmittelbarer Aufsicht eines Zeugnisinhabers, wenn keine Sicherheitsbedenken bestehen.",
+  "en": "In principle no. Only briefly under the direct supervision of a certificate holder, if there are no safety concerns."
  },
  {
   "id": "ff-45",
@@ -364,8 +364,8 @@
   "s": "090",
   "t": "Recht",
   "q": "Ihr Funkverkehr führt wiederholt zu Beanstandungen. Was geschieht?",
-  "a": "Die Behörde kann Überprüfungsmaßnahmen einleiten und die Berechtigung entziehen.",
-  "en": "The authority can initiate checks and withdraw the authorisation."
+  "a": "Führen Verstöße gegen Auflagen der Funkstellenbewilligung wiederholt zu Beanstandungen, wird das Funker-Zeugnis entzogen.",
+  "en": "If violations of the conditions of the station licence repeatedly lead to complaints, the radio operator’s certificate is withdrawn."
  },
  {
   "id": "ff-47",
@@ -396,8 +396,8 @@
   "s": "090",
   "t": "Recht",
   "q": "Ihr Funker-Zeugnis wurde entzogen. Was müssen Sie tun?",
-  "a": "Das Zeugnis unverzüglich abliefern.",
-  "en": "Surrender the certificate without delay."
+  "a": "Die Urkunde innerhalb von vier Wochen nach Rechtskraft der Entziehung der Behörde zurückstellen.",
+  "en": "Return the certificate to the authority within four weeks after the withdrawal becomes final."
  },
  {
   "id": "ff-51",

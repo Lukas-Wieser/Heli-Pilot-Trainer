@@ -1442,6 +1442,14 @@
   "skyditchrw": {
    "title": "SKYbrary, Ditching: Rotary Wing Aircraft",
    "url": "https://skybrary.aero/articles/ditching-rotary-wing-aircraft"
+  },
+  "tkg21": {
+   "title": "RIS, Telekommunikationsgesetz 2021",
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678"
+  },
+  "bvg10": {
+   "title": "RIS, B-VG Art. 10",
+   "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=10"
   }
  },
  "checked": {
@@ -7413,6 +7421,231 @@
   "txt:bv1:Vereisung, Schnee und kontaminierte Flächen": {
    "h": "4d2a4b38",
    "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "ff-1": {
+   "h": "1c151b7d",
+   "src": "bvg10",
+   "date": "2026-12-31"
+  },
+  "ff-2": {
+   "h": "4e99e25a",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-3": {
+   "h": "e7981939",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-4": {
+   "h": "db01f080",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-5": {
+   "h": "4eebaf82",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-6": {
+   "h": "a182af74",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-7": {
+   "h": "ada04ddd",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-8": {
+   "h": "5821759b",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-9": {
+   "h": "396b24c5",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-10": {
+   "h": "1f7b9d50",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-11": {
+   "h": "9c20866f",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-12": {
+   "h": "7311219a",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-13": {
+   "h": "529fb0b5",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-14": {
+   "h": "b9088c1c",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-15": {
+   "h": "8b7e5e13",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-16": {
+   "h": "bd5b0e98",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-17": {
+   "h": "c74c41f3",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-18": {
+   "h": "d2cb94a8",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-19": {
+   "h": "af8e9efc",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-20": {
+   "h": "7c629376",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-21": {
+   "h": "759690f9",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-22": {
+   "h": "13dd99a4",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-23": {
+   "h": "9d1873f2",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-24": {
+   "h": "03d976e4",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-25": {
+   "h": "85be2a9e",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-26": {
+   "h": "37f27a58",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-27": {
+   "h": "c9ca653b",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-28": {
+   "h": "ec96e26e",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-29": {
+   "h": "259dfff5",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-30": {
+   "h": "29511715",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-38": {
+   "h": "d66b4d7d",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-39": {
+   "h": "845e59a1",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-40": {
+   "h": "df448740",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-41": {
+   "h": "7f3748c8",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-42": {
+   "h": "8b9d7dc0",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-43": {
+   "h": "fe769b11",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-44": {
+   "h": "021b9297",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-45": {
+   "h": "336c6440",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-46": {
+   "h": "9805ed6f",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-48": {
+   "h": "2726af54",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-49": {
+   "h": "5da570c8",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-50": {
+   "h": "5ed0b0c2",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-51": {
+   "h": "700e2598",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-52": {
+   "h": "bc106760",
+   "src": "fzg",
+   "date": "2026-12-31"
+  },
+  "ff-53": {
+   "h": "842d3aeb",
+   "src": "fzg,tkg21",
    "date": "2026-12-31"
   }
  },
