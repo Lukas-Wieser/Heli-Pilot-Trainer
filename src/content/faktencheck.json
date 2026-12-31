@@ -1582,6 +1582,22 @@
   "wp-eye": {
    "title": "Wikipedia: Eye (cyclone)",
    "url": "https://en.wikipedia.org/wiki/Eye_(cyclone)"
+  },
+  "wp-advection": {
+   "title": "Wikipedia, Advection",
+   "url": "https://en.wikipedia.org/wiki/Advection"
+  },
+  "wp-marker": {
+   "title": "Wikipedia, Aerial marker ball",
+   "url": "https://en.wikipedia.org/wiki/Aerial_marker_ball"
+  },
+  "wp-berp": {
+   "title": "Wikipedia, BERP rotor",
+   "url": "https://en.wikipedia.org/wiki/BERP_rotor"
+  },
+  "wp-icingprot": {
+   "title": "Wikipedia, Ice protection system",
+   "url": "https://en.wikipedia.org/wiki/Ice_protection_system"
   }
  },
  "checked": {
@@ -6614,17 +6630,1079 @@
    "h": "0320cb5c",
    "src": "sera25",
    "date": "2026-12-31"
+  },
+  "txt:h3:Kraftstoff, Klopfen und Glühzündung": {
+   "h": "28397c9d",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Zündanlage": {
+   "h": "555bee37",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Aufladung": {
+   "h": "93e6a113",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Leistung und Motorbedienung": {
+   "h": "c6fbad38",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h5:Hydraulik: Bauteile": {
+   "h": "a7cdbbfa",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h5:Anti-Icing und De-Icing": {
+   "h": "bfa5f16f",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Freie Turbine und Arbeitsweise": {
+   "h": "d21a5b66",
+   "src": "faaamtp,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Brennkammer": {
+   "h": "2bab784e",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Turbine und Abgas": {
+   "h": "a8d2e6aa",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Anlassen und Fehlstarts": {
+   "h": "3f9ffb47",
+   "src": "faaamtp,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h7:Kräfte am Blatt und Gelenke": {
+   "h": "102e7b55",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h7:Spurlauf, Unwucht und Frequenzen": {
+   "h": "bf16f714",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h7:Heckrotor, Fenestron und NOTAR": {
+   "h": "c9e7cdc4",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Taumelscheibe und Phasenverschiebung": {
+   "h": "6f5bd778",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Wartungsprinzipien": {
+   "h": "7688316e",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "S-h8-10": {
+   "h": "37a448c2",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h8:Räder, Bremsen und Bugrad": {
+   "h": "8041b1e9",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Druck, Dichte und Höhenmesserfehler": {
+   "h": "9b7a9691",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt1:Wasser in der Atmosphäre": {
+   "h": "94e19610",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Wasser in der Atmosphäre": {
+   "h": "8c161fe0",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt1:Globale Zirkulation und Jetstreams": {
+   "h": "f56941c9",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mm2-8": {
+   "h": "b2fd060f",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm3:Entscheiden": {
+   "h": "93660190",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm3:Arbeitslast und Stress": {
+   "h": "18e1ed62",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm2:Hören und Gleichgewicht": {
+   "h": "5cdeb3c3",
+   "src": "wp-ear,wp-vestibularsystem,wp-noiseinducedhearingloss,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm2:Hören und Gleichgewicht": {
+   "h": "3d37df6b",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-2": {
+   "h": "b2f0770c",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Profil, Anstellwinkel und Beiwerte": {
+   "h": "3af26c9a",
+   "src": "faahfh,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:ae1:Blattform und Umströmung in 3D": {
+   "h": "0d23a434",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Bauarten des Drehflüglers": {
+   "h": "e1773923",
+   "src": "faaphak,faahfh,wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "txt:ae1:Bauarten des Drehflüglers": {
+   "h": "1a2c1dbc",
+   "src": "wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "txt:ae2:Strahltheorie im Schwebeflug": {
+   "h": "bf9764b4",
+   "src": "wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "txt:ae2:Senkrechter Steigflug": {
+   "h": "f3b35488",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Schwenken und Rotorsysteme": {
+   "h": "0ed3658d",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:mm2:Optische Täuschungen": {
+   "h": "6486cb75",
+   "src": "faahfh,faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mt1-4": {
+   "h": "9363af53",
+   "src": "skyterr",
+   "date": "2026-12-31"
+  },
+  "txt:ae3:Schwenken und Rotorsysteme": {
+   "h": "702dd23d",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Heckrotor und Wind": {
+   "h": "769ea0f5",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Gleichgewicht, Stabilität, Steuerung": {
+   "h": "d4069db5",
+   "src": "faaphak,faahfh,faaamta",
+   "date": "2026-12-31"
+  },
+  "S-ae2-1": {
+   "h": "99a65238",
+   "src": "wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "S-ae2-6": {
+   "h": "11a707ed",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae3-4": {
+   "h": "76c9bba1",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-10": {
+   "h": "ec20b590",
+   "src": "wp-trafficcollisionavoidancesystem",
+   "date": "2026-12-31"
+  },
+  "txt:i22b:Höhenmesser im Detail": {
+   "h": "90f7f8c5",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i22b:Fahrtmesser und Geschwindigkeiten": {
+   "h": "ca3a6d5b",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:Erdmagnetfeld, Deviation und Flux Valve": {
+   "h": "d631bd2b",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:Erdmagnetfeld, Deviation und Flux Valve": {
+   "h": "b35ddd6f",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:Kreiselgrundlagen": {
+   "h": "9fd3dd72",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:Horizont und Kurskreisel": {
+   "h": "a774dcb2",
+   "src": "faaphak,faaifh",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:Horizont und Kurskreisel": {
+   "h": "e569d804",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "kap:k6:Kreisel und Kompass": {
+   "h": "9337049f",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:k6:Kreisel und Kompass": {
+   "h": "a814bcdd",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:i1:Triebwerks- und Rotorinstrumente": {
+   "h": "fac9c03b",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22b-5": {
+   "h": "e42f80af",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22c-2": {
+   "h": "df217cdd",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i1-1": {
+   "h": "c41725e2",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i1-2": {
+   "h": "d94b0582",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i1-3": {
+   "h": "ba42385d",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "S-i1-4": {
+   "h": "4fba7cb6",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:qgruppen:Die vier Peilungen": {
+   "h": "cb8ec90f",
+   "src": "wp-qcode",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Wellen, Frequenz, Modulation": {
+   "h": "37064276",
+   "src": "wp-radiospectrum,wp-radiopropagation,wp-amplitudemodulation,wp-veryhighfrequency,airband,wp-vhfomnidirectionalrange",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:Wellen, Frequenz, Modulation": {
+   "h": "4ec6e9ba",
+   "src": "wp-radiospectrum",
+   "date": "2026-12-31"
+  },
+  "S-rn1-1": {
+   "h": "c7181a5d",
+   "src": "wp-radiospectrum",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Antennen": {
+   "h": "24cac1f7",
+   "src": "wp-antennaradio,wp-monopoleantenna,wp-radar,wp-loopantenna",
+   "date": "2026-12-31"
+  },
+  "S-rn1-4": {
+   "h": "34f875a3",
+   "src": "wp-antennaradio",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:NDB und ADF": {
+   "h": "efd6f9ce",
+   "src": "faaaim11,wp-nondirectionalbeacon",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:NDB und ADF": {
+   "h": "3ccc5816",
+   "src": "wp-nondirectionalbeacon",
+   "date": "2026-12-31"
+  },
+  "S-rn1-7": {
+   "h": "6046fc1d",
+   "src": "wp-nondirectionalbeacon",
+   "date": "2026-12-31"
+  },
+  "S-rn1-8": {
+   "h": "505bf519",
+   "src": "wp-nondirectionalbeacon",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Ausbreitung und Reichweite": {
+   "h": "e7467329",
+   "src": "wp-radiopropagation,easaaircrew,wp-veryhighfrequency",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Ergänzungssysteme ABAS, SBAS, GBAS": {
+   "h": "d75fd192",
+   "src": "wp-gnssaugmentation,raim,wp-wideareaaugmentationsystem,easaaircrew",
+   "date": "2026-12-31"
+  },
+  "S-rn1-13": {
+   "h": "e6a429ad",
+   "src": "raim",
+   "date": "2026-12-31"
+  },
+  "S-rn1-14": {
+   "h": "cc3478ea",
+   "src": "wp-gnssaugmentation",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:Radar und Transponder im Detail": {
+   "h": "398877cb",
+   "src": "wp-secondarysurveillanceradar,aim41,wp-automaticdependentsurveillancebroadcast,transponder",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:Ausbreitung und Reichweite": {
+   "h": "ed3d8c44",
+   "src": "wp-veryhighfrequency",
+   "date": "2026-12-31"
+  },
+  "kap:i22a:Druck- und Temperatursensoren": {
+   "h": "5ac98753",
+   "src": "wp-pressuremeasurement,faaamta,wp-thermocouple,wp-resistancethermometer",
+   "date": "2026-12-31"
+  },
+  "S-i22a-4": {
+   "h": "1c0ee56f",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "kap:i22a:Pitot-Statik und Lufttemperatur": {
+   "h": "88b603cc",
+   "src": "faaphak,faaamta,wp-totalairtemperature,skyadc,wp-pitotstaticsystem",
+   "date": "2026-12-31"
+  },
+  "S-i22a-8": {
+   "h": "aa1e0608",
+   "src": "wp-totalairtemperature",
+   "date": "2026-12-31"
+  },
+  "txt:i22d:Autopilot und Modi": {
+   "h": "214d9f36",
+   "src": "wp-autopilot",
+   "date": "2026-12-31"
+  },
+  "S-i22d-3": {
+   "h": "2adcee31",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:f1:Wellenausbreitung und VHF": {
+   "h": "5898a7dd",
+   "src": "wp-radiopropagation,wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "S-f1-1": {
+   "h": "83973a2f",
+   "src": "easaaircrew",
+   "date": "2026-12-31"
+  },
+  "kap:f1:Radar und Transponder": {
+   "h": "bfb01274",
+   "src": "wp-secondarysurveillanceradar,transponder",
+   "date": "2026-12-31"
+  },
+  "txt:f1:Radar und Transponder": {
+   "h": "20f5f8bc",
+   "src": "wp-secondarysurveillanceradar,aim41",
+   "date": "2026-12-31"
+  },
+  "kap:f1:VOR und DME": {
+   "h": "e2c02fef",
+   "src": "wp-vhfomnidirectionalrange,faaifh,cdiwiki,wp-distancemeasuringequipment",
+   "date": "2026-12-31"
+  },
+  "txt:f1:VOR und DME": {
+   "h": "00196f6c",
+   "src": "cdiwiki",
+   "date": "2026-12-31"
+  },
+  "txt:f1:Satellitennavigation (GNSS)": {
+   "h": "945c886a",
+   "src": "faaaim11,wp-globalpositioningsystem",
+   "date": "2026-12-31"
+  },
+  "kap:k14:Verfahren und Notfälle": {
+   "h": "91055268",
+   "src": "faahfh,wake,elt",
+   "date": "2026-12-31"
+  },
+  "txt:k14:Verfahren und Notfälle": {
+   "h": "e76bc5cc",
+   "src": "faahfh,wake,elt",
+   "date": "2026-12-31"
+  },
+  "txt:s1:Vibrationen erkennen": {
+   "h": "edc78e0d",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-s1-1": {
+   "h": "07c301c3",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-bv1-1": {
+   "h": "603fcd1a",
+   "src": "wpchicago",
+   "date": "2026-12-31"
+  },
+  "S-bv1-2": {
+   "h": "d64c8d5c",
+   "src": "wpchicago",
+   "date": "2026-12-31"
+  },
+  "S-bv1-3": {
+   "h": "42262f2b",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "S-bv1-4": {
+   "h": "50503a34",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "S-bv1-5": {
+   "h": "c3eb018c",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "S-bv1-6": {
+   "h": "3277de7b",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "S-bv1-7": {
+   "h": "babe2eca",
+   "src": "wpbirdstrike",
+   "date": "2026-12-31"
+  },
+  "S-bv1-11": {
+   "h": "71118185",
+   "src": "wpditching",
+   "date": "2026-12-31"
+  },
+  "S-bv1-12": {
+   "h": "50d7e111",
+   "src": "caaditch",
+   "date": "2026-12-31"
+  },
+  "S-bv1-13": {
+   "h": "d8d5108b",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-bv1-14": {
+   "h": "e1b510d6",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "S-lw3-13": {
+   "h": "316e2fe8",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "kap:k9:Leistung und Höhen-Geschwindigkeits-Diagramm": {
+   "h": "b220f0fb",
+   "src": "faahfh,easaairops",
+   "date": "2026-12-31"
+  },
+  "kap:k8:Überwachung im Flug": {
+   "h": "2b4b0e6b",
+   "src": "faaphak,easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:lw2:Überwachungsdienst (Radar)": {
+   "h": "9acddd6f",
+   "src": "aim41",
+   "date": "2026-12-31"
+  },
+  "txt:lw2:ATIS, FIS und Alarmdienst": {
+   "h": "6edc63d0",
+   "src": "sera25,aica825",
+   "date": "2026-12-31"
+  },
+  "txt:lw2:Parallele Instrumentenpisten": {
+   "h": "3cc62f05",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "txt:lw3:Pistenstrecken und Flächen": {
+   "h": "5d11bc3a",
+   "src": "easaatm,easaadr",
+   "date": "2026-12-31"
+  },
+  "txt:lw3:EASA und das EU-Regelwerk": {
+   "h": "e747afb7",
+   "src": "sera25,easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:k8:Überwachung im Flug": {
+   "h": "880d4a7b",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:k9:Leistung und Höhen-Geschwindigkeits-Diagramm": {
+   "h": "f8d75a9b",
+   "src": "faahfh,easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:bv1:ICAO Annex 6": {
+   "h": "bc854091",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:bv1:Betriebshandbuch und MEL": {
+   "h": "d77f7ba6",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:bv1:Notlandung und Notwasserung": {
+   "h": "0e9db99c",
+   "src": "caaditch",
+   "date": "2026-12-31"
+  },
+  "ff-1": {
+   "h": "1c151b7d",
+   "src": "bvg10",
+   "date": "2026-12-31"
+  },
+  "ff-10": {
+   "h": "1f7b9d50",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-25": {
+   "h": "85be2a9e",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-26": {
+   "h": "37f27a58",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-27": {
+   "h": "c9ca653b",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-78": {
+   "h": "d8fce0cf",
+   "src": "wp-radiopropagation",
+   "date": "2026-12-31"
+  },
+  "ff-79": {
+   "h": "812481c3",
+   "src": "wp-veryhighfrequency",
+   "date": "2026-12-31"
+  },
+  "ff-80": {
+   "h": "db84d114",
+   "src": "wp-veryhighfrequency",
+   "date": "2026-12-31"
+  },
+  "ff-82": {
+   "h": "f98534ed",
+   "src": "wp-radiopropagation",
+   "date": "2026-12-31"
+  },
+  "ff-87": {
+   "h": "87351ed2",
+   "src": "wpemi",
+   "date": "2026-12-31"
+  },
+  "ff-109": {
+   "h": "7df44323",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "ff-111": {
+   "h": "556464d8",
+   "src": "cdiwiki",
+   "date": "2026-12-31"
+  },
+  "ff-127": {
+   "h": "c3c0b834",
+   "src": "wp-secondarysurveillanceradar",
+   "date": "2026-12-31"
+  },
+  "ff-132": {
+   "h": "1d09a011",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "ff-134": {
+   "h": "ec3670a4",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "ff-135": {
+   "h": "0a5c9afb",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-142": {
+   "h": "afa41d64",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-197": {
+   "h": "69fd73dd",
+   "src": "wp-qcode,annex10",
+   "date": "2026-12-31"
+  },
+  "ff-198": {
+   "h": "013cfc4f",
+   "src": "wp-qcode,annex10",
+   "date": "2026-12-31"
+  },
+  "ff-151": {
+   "h": "10c7d141",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-177": {
+   "h": "83041e18",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-179": {
+   "h": "0a371310",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-188": {
+   "h": "948826b8",
+   "src": "sera4001",
+   "date": "2026-12-31"
+  },
+  "ff-156": {
+   "h": "0f89ec8e",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-202": {
+   "h": "2ca2bf2e",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-203": {
+   "h": "b68a7904",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-217": {
+   "h": "4cdce7a8",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-206": {
+   "h": "fd99c0f5",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-207": {
+   "h": "9a69900b",
+   "src": "aim41",
+   "date": "2026-12-31"
+  },
+  "ff-205": {
+   "h": "3f941d4d",
+   "src": "aim41,aica825",
+   "date": "2026-12-31"
+  },
+  "ff-204": {
+   "h": "ac8db2b5",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-238": {
+   "h": "054e78f1",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-145": {
+   "h": "70875ece",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "ff-226": {
+   "h": "c8385a0a",
+   "src": "wp-vhfomnidirectionalrange",
+   "date": "2026-12-31"
+  },
+  "ff-241": {
+   "h": "ef47e647",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "ff-224": {
+   "h": "7045f2a1",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-140": {
+   "h": "51108e1d",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-240": {
+   "h": "068ca974",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-119": {
+   "h": "c9ebaffe",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "ff-113": {
+   "h": "053e5a1a",
+   "src": "wp-vhfomnidirectionalrange",
+   "date": "2026-12-31"
+  },
+  "ff-112": {
+   "h": "c7311cdd",
+   "src": "wp-vhfomnidirectionalrange",
+   "date": "2026-12-31"
+  },
+  "ff-115": {
+   "h": "74e00c82",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "ff-200": {
+   "h": "085f1d27",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "ff-138": {
+   "h": "1ea19496",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "ff-114": {
+   "h": "022ee779",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "S-h8-14": {
+   "h": "ff5c19a8",
+   "src": "wpphaselag",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Temperatur und Wärmetransport": {
+   "h": "10844052",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mt2:Klimazonen und Tropen": {
+   "h": "8a436bf7",
+   "src": "wptropop",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Regionale Winde": {
+   "h": "271282e2",
+   "src": "foehn,wpbora,wpmistral,wpsirocco,faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-2": {
+   "h": "c69d6124",
+   "src": "wp-advection",
+   "date": "2026-12-31"
+  },
+  "txt:mm1:Threat and Error Management": {
+   "h": "bf828a06",
+   "src": "wp-threatanderrormanagement",
+   "date": "2026-12-31"
+  },
+  "txt:mm1:Atmosphäre und Atmung": {
+   "h": "5efcc0d6",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm1:Herz, Kreislauf und Blut": {
+   "h": "a7d60c46",
+   "src": "wp-circulatorysystem,wp-cardiacoutput,faaphak,wp-hypertension",
+   "date": "2026-12-31"
+  },
+  "S-mm3-3": {
+   "h": "2cd4a515",
+   "src": "wp-humanerror",
+   "date": "2026-12-31"
+  },
+  "S-lw3-4": {
+   "h": "38df66ff",
+   "src": "doc9157p4",
+   "date": "2026-12-31"
+  },
+  "S-lw3-6": {
+   "h": "54084312",
+   "src": "wp-marker",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Blattform und Umströmung in 3D": {
+   "h": "7ee2a19b",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:bv1:Betriebshandbuch und MEL": {
+   "h": "619a3ed6",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "kap:mt3:Flugwetterdienste": {
+   "h": "29a96863",
+   "src": "faaawx,wpmetar,aica825",
+   "date": "2026-12-31"
+  },
+  "S-mm2-9": {
+   "h": "4de70641",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:rn1:GNSS: Funktionsweise und Fehler": {
+   "h": "5c339e1f",
+   "src": "wp-globalpositioningsystem",
+   "date": "2026-12-31"
+  },
+  "S-mt3-2": {
+   "h": "83ae2af1",
+   "src": "wp-icingprot,faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:f1:Wellenausbreitung und VHF": {
+   "h": "7b20f4b6",
+   "src": "wp-radiopropagation,wp-veryhighfrequency,easaaircrew",
+   "date": "2026-12-31"
+  },
+  "ff-104": {
+   "h": "ed53b240",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-106": {
+   "h": "47c740bf",
+   "src": "airband",
+   "date": "2026-12-31"
+  },
+  "ff-63": {
+   "h": "aea1d486",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "ff-64": {
+   "h": "773e8644",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "ff-164": {
+   "h": "133a7a0d",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-209": {
+   "h": "5059d1ad",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-190": {
+   "h": "c1236fcf",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-176": {
+   "h": "d138d3c7",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-237": {
+   "h": "1dac3b35",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "S-h1-1": {
+   "h": "427f6aaf",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h1-2": {
+   "h": "467853a9",
+   "src": "wpdamtol,wpfatigue",
+   "date": "2026-12-31"
+  },
+  "S-n2-5": {
+   "h": "1aff1ab4",
+   "src": "ac133",
+   "date": "2026-12-31"
+  },
+  "S-p1-1": {
+   "h": "a66e33c6",
+   "src": "wp-shorttermmemory",
+   "date": "2026-12-31"
+  },
+  "S-h3-4": {
+   "h": "d693bdb1",
+   "src": "faaamtp",
+   "date": "2026-12-31"
+  },
+  "S-h3-8": {
+   "h": "cfaeeb4e",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h3-21": {
+   "h": "d001f2ec",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-4": {
+   "h": "d3d95fd3",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-8": {
+   "h": "2e27fb5a",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-12": {
+   "h": "c0ce7316",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-13": {
+   "h": "9ef9a104",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "S-rn1-17": {
+   "h": "2866e5d2",
+   "src": "wp-distancemeasuringequipment",
+   "date": "2026-12-31"
+  },
+  "S-bv1-9": {
+   "h": "ab630f31",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "kap:met5:Kaltfront": {
+   "h": "7a7801a1",
+   "src": "faaawx,coldfront",
+   "date": "2026-12-31"
+  },
+  "txt:met5:Kaltfront": {
+   "h": "66e367c6",
+   "src": "faaawx,coldfront",
+   "date": "2026-12-31"
+  },
+  "kap:met6:Föhn": {
+   "h": "12583bdb",
+   "src": "foehn",
+   "date": "2026-12-31"
+  },
+  "txt:met6:Föhn": {
+   "h": "bb5c9b6b",
+   "src": "foehn",
+   "date": "2026-12-31"
+  },
+  "kap:met7:TAF und Änderungsgruppen": {
+   "h": "34412150",
+   "src": "wptaf,easaatm",
+   "date": "2026-12-31"
+  },
+  "txt:met7:TAF und Änderungsgruppen": {
+   "h": "8e707757",
+   "src": "wptaf,easaatm",
+   "date": "2026-12-31"
+  },
+  "kap:met1:Die Schichten": {
+   "h": "01506ca7",
+   "src": "atmo,isa,wptropop",
+   "date": "2026-12-31"
+  },
+  "txt:met1:Die Schichten": {
+   "h": "1619bce9",
+   "src": "atmo,isa,wptropop",
+   "date": "2026-12-31"
+  },
+  "txt:h4:Stromerzeugung": {
+   "h": "e59b6861",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Freie Turbine und Arbeitsweise": {
+   "h": "b74114c5",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:i22c:AHRS und Trägheitssysteme": {
+   "h": "1c75f1ac",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "txt:i22a:Pitot-Statik und Lufttemperatur": {
+   "h": "2fed8b4f",
+   "src": "wp-totalairtemperature",
+   "date": "2026-12-31"
+  },
+  "txt:ae3:Gleichgewicht, Stabilität, Steuerung": {
+   "h": "5bad700f",
+   "src": "faahfh",
+   "date": "2026-12-31"
   }
  },
  "teil": {
-  "kap:met5:Kaltfront": {
-   "h": "7a7801a1",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    2
-   ]
-  },
   "kap:lw3:Anflugbefeuerung": {
    "h": "fac3dbaa",
    "src": "easaadr",
@@ -6725,284 +7803,106 @@
   },
   "kap:h5:Hydraulik: Bauteile": {
    "h": "8f0a0340",
-   "src": "hfh04",
-   "date": "2026-12-27",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    2,
     3,
     4
    ]
   },
   "kap:h5:Hydraulikausfall": {
    "h": "c9f28b53",
-   "src": "hfh04,hfh11",
-   "date": "2026-12-27",
+   "src": "faahfh",
+   "date": "2026-12-31",
    "punkte": [
     2,
+    3,
     4
    ]
   },
-  "kap:h5:Anti-Icing und De-Icing": {
-   "h": "bfa5f16f",
-   "src": "hfh04",
-   "date": "2026-12-27",
+  "kap:h6:Verdichterstall und Pumpen": {
+   "h": "7bd034f2",
+   "src": "faaamtp,faahfh,faaphak",
+   "date": "2026-12-31",
    "punkte": [
-    4
+    1,
+    2,
+    3,
+    5
    ]
   },
-  "kap:h6:Freie Turbine und Arbeitsweise": {
-   "h": "d21a5b66",
-   "src": "hfh04",
-   "date": "2026-12-27",
+  "kap:h6:Turbine und Abgas": {
+   "h": "19cf0f4d",
+   "src": "faaamtp,faahfh",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kap:h6:Schmierung und Hilfsgetriebe": {
+   "h": "02ed3881",
+   "src": "faaamtp,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
     2,
     3,
     4,
     5
    ]
   },
-  "kap:h6:Verdichterstall und Pumpen": {
-   "h": "7bd034f2",
-   "src": "phak07,hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:h6:Brennkammer": {
-   "h": "2bab784e",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    1
-   ]
-  },
-  "kap:h6:Turbine und Abgas": {
-   "h": "19cf0f4d",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:h6:Schmierung und Hilfsgetriebe": {
-   "h": "02ed3881",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
-  "kap:h6:Anlassen und Fehlstarts": {
-   "h": "3f9ffb47",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
   "kap:h6:Verdichter": {
    "h": "b1a8a9e6",
-   "src": "hfh04",
-   "date": "2026-12-27",
+   "src": "faaamtp",
+   "date": "2026-12-31",
    "punkte": [
-    1
+    1,
+    3,
+    5
    ]
   },
   "kap:h7:Heckrotor, Fenestron und NOTAR": {
    "h": "84c17327",
-   "src": "hfh04",
-   "date": "2026-12-27",
+   "src": "faahfh",
+   "date": "2026-12-31",
    "punkte": [
     1,
+    4,
     5
    ]
   },
   "kap:mt1:Temperatur und Wärmetransport": {
    "h": "898dc6c5",
-   "src": "phak12",
-   "date": "2026-12-27",
+   "src": "faaawx",
+   "date": "2026-12-31",
    "punkte": [
-    5
-   ]
-  },
-  "kap:mt1:Globale Zirkulation und Jetstreams": {
-   "h": "f56941c9",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:mt1:Wasser in der Atmosphäre": {
-   "h": "94e19610",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    4
+    1,
+    3,
+    4,
+    6
    ]
   },
   "kap:mt2:Luftmassen": {
    "h": "0e92d4b4",
-   "src": "phak12",
-   "date": "2026-12-27",
+   "src": "faaawx,faaphak",
+   "date": "2026-12-31",
    "punkte": [
     1,
+    2,
+    3,
     4
    ]
   },
   "kap:mt3:Gefahren im Gebirge und Tornados": {
    "h": "7c779520",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    5
-   ]
-  },
-  "kap:mt3:Sicht und Sichtbehinderungen": {
-   "h": "05e3bafc",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    5
-   ]
-  },
-  "kap:mt3:Wetterkarten lesen": {
-   "h": "8d4f889d",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    5
-   ]
-  },
-  "kap:mt1:Entstehung des Windes": {
-   "h": "a0f6a273",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    3
-   ]
-  },
-  "kap:mm1:Herz, Kreislauf und Blut": {
-   "h": "a7d60c46",
-   "src": "phak17",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:mm2:Hören und Gleichgewicht": {
-   "h": "5cdeb3c3",
-   "src": "phak17",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    5
-   ]
-  },
-  "kap:mm2:Reisekrankheit": {
-   "h": "9c42635c",
-   "src": "phak17",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    5
-   ]
-  },
-  "kap:ae1:Blattform und Umströmung in 3D": {
-   "h": "7ee2a19b",
-   "src": "hfh02",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    4
-   ]
-  },
-  "kap:ae2:Aerodynamik der Autorotation": {
-   "h": "7d7af946",
-   "src": "hfh02,hfh11",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ]
-  },
-  "kap:ae3:Schwenken und Rotorsysteme": {
-   "h": "0ed3658d",
-   "src": "hfh02",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
-  "kap:ae3:Heckrotor und Wind": {
-   "h": "769ea0f5",
-   "src": "hfh02,hfh11",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  "kap:ae3:Flugbereichsgrenzen": {
-   "h": "845a1cfd",
-   "src": "hfh11",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:rn1:GNSS: Funktionsweise und Fehler": {
-   "h": "73972d94",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    6
-   ]
-  },
-  "kap:rn1:Ergänzungssysteme ABAS, SBAS, GBAS": {
-   "h": "d75fd192",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    2
-   ]
-  },
-  "kap:i22a:Pitot-Statik und Lufttemperatur": {
-   "h": "88b603cc",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    6
-   ]
-  },
-  "kap:i22b:Höhenmesser im Detail": {
-   "h": "d14be8e0",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    4
-   ]
-  },
-  "kap:i22b:Variometer (VSI / IVSI)": {
-   "h": "fc654282",
-   "src": "phak08",
-   "date": "2026-12-27",
+   "src": "aim76,faaawx,faaphak",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
@@ -7011,107 +7911,145 @@
     6
    ]
   },
-  "kap:i22c:Erdmagnetfeld, Deviation und Flux Valve": {
-   "h": "d631bd2b",
-   "src": "phak08",
-   "date": "2026-12-27",
+  "kap:mt3:Sicht und Sichtbehinderungen": {
+   "h": "05e3bafc",
+   "src": "faaawx",
+   "date": "2026-12-31",
    "punkte": [
+    1,
     2,
+    3,
     4,
     5
    ]
   },
+  "kap:mt3:Wetterkarten lesen": {
+   "h": "8d4f889d",
+   "src": "faaawx",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:mt1:Entstehung des Windes": {
+   "h": "a0f6a273",
+   "src": "faaawx",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:mm2:Reisekrankheit": {
+   "h": "9c42635c",
+   "src": "faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:ae2:Aerodynamik der Autorotation": {
+   "h": "7d7af946",
+   "src": "faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:ae3:Flugbereichsgrenzen": {
+   "h": "845a1cfd",
+   "src": "faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:rn1:GNSS: Funktionsweise und Fehler": {
+   "h": "73972d94",
+   "src": "wp-satellitenavigation,wp-globalpositioningsystem",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  "kap:i22b:Höhenmesser im Detail": {
+   "h": "d14be8e0",
+   "src": "faaphak,aica825",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:i22b:Variometer (VSI / IVSI)": {
+   "h": "fc654282",
+   "src": "faaamta,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ]
+  },
   "kap:i22c:Kreiselgrundlagen": {
    "h": "89b21a5f",
-   "src": "phak08",
-   "date": "2026-12-27",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31",
    "punkte": [
-    3
+    1,
+    3,
+    6
    ]
   },
   "kap:i22c:Wendeanzeiger und Libelle": {
    "h": "a43ff41c",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    3
-   ]
-  },
-  "kap:i22c:Horizont und Kurskreisel": {
-   "h": "a774dcb2",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    5
-   ]
-  },
-  "kap:k6:Kreisel und Kompass": {
-   "h": "9337049f",
-   "src": "phak08",
-   "date": "2026-12-27",
+   "src": "faaifh,faaphak",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   "kap:n3:Regeln für den Flugbetrieb": {
    "h": "00e93faa",
    "src": "easaairops",
-   "date": "2026-12-27",
+   "date": "2026-12-31",
    "punkte": [
     2,
-    3
-   ]
-  },
-  "kap:f1:VOR und DME": {
-   "h": "e2c02fef",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    5
-   ]
-  },
-  "kap:f1:Satellitennavigation (GNSS)": {
-   "h": "3fd0e9da",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    3
-   ]
-  },
-  "kap:k14:Verfahren und Notfälle": {
-   "h": "91055268",
-   "src": "faaaim74,easaairops",
-   "date": "2026-12-27",
-   "punkte": [
     3,
     4
    ]
   },
-  "kap:lw2:Höhenmesserverfahren": {
-   "h": "51fbf0ec",
-   "src": "sera25",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    5
-   ]
-  },
-  "kap:lw3:EASA und das EU-Regelwerk": {
-   "h": "980c2b8b",
-   "src": "easaairops,sera25",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:bv1:Betriebshandbuch und MEL": {
-   "h": "619a3ed6",
-   "src": "easaairops",
-   "date": "2026-12-27",
+  "kap:f1:Satellitennavigation (GNSS)": {
+   "h": "3fd0e9da",
+   "src": "wp-satellitenavigation,wp-globalpositioningsystem,raim,faaaim11",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
@@ -7119,99 +8057,147 @@
     5
    ]
   },
+  "kap:lw2:Höhenmesserverfahren": {
+   "h": "51fbf0ec",
+   "src": "sera25,easaatm",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:lw3:EASA und das EU-Regelwerk": {
+   "h": "980c2b8b",
+   "src": "wpeasa,easaaircrew,easaairops,sera25",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
   "kap:lw3:Luftsicherheit (Security)": {
    "h": "b147f886",
-   "src": "easaadr,sera25",
-   "date": "2026-12-27",
+   "src": "wpchicago,easaairops,wptokyo,sera25,easaadr",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    3,
+    4,
     5
    ]
   },
   "kap:lw3:Pistenstrecken und Flächen": {
    "h": "3fa54902",
    "src": "easaadr",
-   "date": "2026-12-27",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
-    3
+    3,
+    4,
+    5
    ]
   },
   "kap:h3:Vergaser": {
    "h": "28406575",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   "kap:h3:Kraftstoff, Klopfen und Glühzündung": {
    "h": "5c9a33b8",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamta",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    2,
     3,
+    4,
     6
    ]
   },
   "kap:h3:Schmierung": {
    "h": "62e563c0",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
-    3
+    1,
+    2,
+    3,
+    4,
+    5
    ]
   },
   "kap:h4:Verteilung und Überwachung": {
    "h": "a3c6fa5f",
-   "src": "hfh04",
-   "date": "2026-12-27",
+   "src": "faaamta,faaphak",
+   "date": "2026-12-31",
    "punkte": [
-    1
+    1,
+    2,
+    4
    ]
   },
   "kap:h5:Zapfluft und Heizung": {
    "h": "3bbc9140",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
-    4
+    1,
+    2,
+    3,
+    4,
+    6
    ]
   },
   "kap:bv1:Vereisung, Schnee und kontaminierte Flächen": {
    "h": "63786f4d",
-   "src": "easaairops",
-   "date": "2026-12-27",
+   "src": "faahfh,easaairops",
+   "date": "2026-12-31",
    "punkte": [
     1,
-    2
+    2,
+    3,
+    5
    ]
   },
   "kap:h7:Kräfte am Blatt und Gelenke": {
    "h": "4c8485cf",
-   "src": "hfh02",
-   "date": "2026-12-27",
+   "src": "faahfh,groundres",
+   "date": "2026-12-31",
    "punkte": [
     1,
-    3
+    3,
+    4,
+    5,
+    6
    ]
   },
   "kap:h8:Taumelscheibe und Phasenverschiebung": {
    "h": "01ab909f",
-   "src": "hfh04,hfh02",
-   "date": "2026-12-27",
+   "src": "wprotor,faahfh,wpphaselag",
+   "date": "2026-12-31",
    "punkte": [
     1,
-    3
+    3,
+    4
    ]
   },
   "kap:h8:Steuerorgane und Trimmung": {
    "h": "9533e0ed",
-   "src": "hfh03",
-   "date": "2026-12-27",
+   "src": "faahfh",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
@@ -7221,90 +8207,95 @@
   },
   "kap:h8:Fahrwerk und Schwimmer": {
    "h": "98fb2173",
-   "src": "hfh11",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamta,faahfh",
+   "date": "2026-12-31",
    "punkte": [
+    2,
+    4,
     6
    ]
   },
   "kap:mt1:Druck, Dichte und Höhenmesserfehler": {
    "h": "ecbbd584",
-   "src": "phak12,phak08",
-   "date": "2026-12-27",
+   "src": "faaphak,faaawx,skyset",
+   "date": "2026-12-31",
    "punkte": [
     1,
+    2,
     3
    ]
   },
   "kap:mt3:Eisarten und Bedingungen": {
    "h": "21e8848f",
-   "src": "phak12",
-   "date": "2026-12-27",
+   "src": "faaphak,faaawx,easaairops",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:ae2:Leistungsanteile im Vorwärtsflug": {
+   "h": "a8a5c4ee",
+   "src": "faahfh",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     6
    ]
   },
-  "kap:mt3:Flugwetterdienste": {
-   "h": "29a96863",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:ae2:Leistungsanteile im Vorwärtsflug": {
-   "h": "a8a5c4ee",
-   "src": "hfh02",
-   "date": "2026-12-27",
-   "punkte": [
-    1
-   ]
-  },
   "kap:i22b:Fahrtmesser und Geschwindigkeiten": {
    "h": "95cb2d93",
-   "src": "phak08",
-   "date": "2026-12-27",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31",
    "punkte": [
-    3
+    1,
+    2,
+    3,
+    5
    ]
   },
   "kap:mm1:Atmosphäre und Atmung": {
    "h": "29a5e5fa",
-   "src": "phak17",
-   "date": "2026-12-27",
+   "src": "faaawx,faaphak,wp-controlofventilation,wp-daltonslaw,wp-boyleslaw,wp-henryslaw",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    3,
+    4,
+    5,
     6
    ]
   },
   "kap:mm2:Optische Täuschungen": {
    "h": "c54540bf",
-   "src": "phak17",
-   "date": "2026-12-27",
+   "src": "faaphak,wp-autokineticeffect,faahfh",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     3,
-    4
+    4,
+    5
    ]
   },
   "kap:mm2:Gesundheit und Fitness": {
    "h": "48814928",
-   "src": "phak17",
-   "date": "2026-12-27",
+   "src": "faaphak,easamed",
+   "date": "2026-12-31",
    "punkte": [
-    3
+    1,
+    3,
+    4,
+    5
    ]
   },
   "S-i22a-3": {
    "h": "8814d038",
    "src": "wp-fuelgauge",
-   "date": "2026-12-31"
-  },
-  "S-i22d-4": {
-   "h": "d3d95fd3",
-   "src": "faahfh",
    "date": "2026-12-31"
   },
   "S-ae2-3": {
@@ -7374,6 +8365,819 @@
    "date": "2026-12-31",
    "punkte": [
     5
+   ]
+  },
+  "txt:h1:Zelle und Werkstoffe": {
+   "h": "26b74d0b",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Vergaservereisung": {
+   "h": "76db342d",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Einspritzung und Kraftstoffpumpen": {
+   "h": "77c72c6e",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Brennkammer": {
+   "h": "23c75345",
+   "src": "faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h8:Wartungsprinzipien": {
+   "h": "dea45e8c",
+   "src": "easacaw,faahfh,easaairops",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:h8:Verbindungen und Werkstoffschäden": {
+   "h": "225ccf05",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3
+   ]
+  },
+  "txt:mt1:Entstehung des Windes": {
+   "h": "ee207b2f",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Tropische Wirbelstürme": {
+   "h": "bc69c7dc",
+   "src": "faaawx",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    4,
+    6
+   ]
+  },
+  "kap:mt2:Klimazonen und Tropen": {
+   "h": "0b1def49",
+   "src": "faaawx",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "txt:mt3:Gefahren im Gebirge und Tornados": {
+   "h": "212272b9",
+   "src": "aim76",
+   "date": "2026-12-31"
+  },
+  "kap:mm2:Biorhythmus und Schlaf": {
+   "h": "3697295a",
+   "src": "wp-sleepcycle,wp-jetlag,wp-powernap",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    5,
+    6
+   ]
+  },
+  "kap:mm3:Situationsbewusstsein": {
+   "h": "416d0a53",
+   "src": "wp-situationawareness,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:mm3:Entscheiden": {
+   "h": "9ad1dcfe",
+   "src": "faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    5
+   ]
+  },
+  "kap:mm3:Persönlichkeit und Haltungen": {
+   "h": "ea48cc79",
+   "src": "faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "txt:ae1:Grundgesetze der Strömung": {
+   "h": "65584add",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Schallgeschwindigkeit und Blattspitze": {
+   "h": "efdf0763",
+   "src": "faaphak,wp-slowedrotor,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:ae2:Senkrechter Steigflug": {
+   "h": "7e1bbc07",
+   "src": "faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    4,
+    5
+   ]
+  },
+  "txt:ae2:Aerodynamik der Autorotation": {
+   "h": "0706942d",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:i22c:AHRS und Trägheitssysteme": {
+   "h": "43f8c83a",
+   "src": "wp-attitudeandheadingreferencesystem,faaamta,wp-inertialnavigationsystem,faaifh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:i1:Triebwerks- und Rotorinstrumente": {
+   "h": "9eaca54d",
+   "src": "faahfh,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:i1:Warnsysteme": {
+   "h": "c91365f2",
+   "src": "cs27,faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3
+   ]
+  },
+  "txt:i1:Warnsysteme": {
+   "h": "7ef77ae6",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "txt:v1:Luftfahrtkarten": {
+   "h": "deadce63",
+   "src": "wp-lambertconformalconicprojection",
+   "date": "2026-12-31"
+  },
+  "kap:v1:Koordinaten und Zeit": {
+   "h": "20731b31",
+   "src": "faaphak,nm,sera25",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    5
+   ]
+  },
+  "txt:v1:Koordinaten und Zeit": {
+   "h": "0e6cd340",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "kap:n3:Außenlandung: Platz erkunden": {
+   "h": "190189b1",
+   "src": "faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:v1:Luftfahrtkarten": {
+   "h": "1ebd5e9f",
+   "src": "wp-mercatorprojection,wp-lambertconformalconicprojection,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "txt:n3:Außenlandung: Platz erkunden": {
+   "h": "a5fcf301",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:qgruppen:QTF, QGH und Peilklassen": {
+   "h": "39e05f9a",
+   "src": "wp-qcode,annex10",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "txt:qgruppen:QTF, QGH und Peilklassen": {
+   "h": "eb9c8949",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "kap:qgruppen:QNH, QFE, QNE und QFF": {
+   "h": "94508e31",
+   "src": "wp-qcode,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "txt:qgruppen:QNH, QFE, QNE und QFF": {
+   "h": "2c07a34d",
+   "src": "wp-qcode",
+   "date": "2026-12-31"
+  },
+  "txt:n2:Außenlast": {
+   "h": "4072d458",
+   "src": "ac133",
+   "date": "2026-12-31"
+  },
+  "kap:rn1:VOR, DME und Peiler im Detail": {
+   "h": "51c8986b",
+   "src": "wp-vhfomnidirectionalrange,cdiwiki,faaifh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:i22a:Kraftstoffmenge und Durchfluss": {
+   "h": "40fed4e9",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "kap:i22d:Autopilot und Modi": {
+   "h": "5480209b",
+   "src": "faahfh,faaifh",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:i22d:FMS und Datenlink": {
+   "h": "60aa5df4",
+   "src": "faaifh,easaaircrew",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    5
+   ]
+  },
+  "kap:i22d:Warnsysteme und Radarhöhe": {
+   "h": "274fcfce",
+   "src": "cs27,faaamta,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:i22d:HTAWS und ACAS": {
+   "h": "57f275ec",
+   "src": "wp-trafficcollisionavoidancesystem",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:s1:Vibrationen erkennen": {
+   "h": "a6644f5e",
+   "src": "faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "kap:bv1:ICAO Annex 6": {
+   "h": "f35223e3",
+   "src": "wpchicago",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:bv1:Luftsicherheit": {
+   "h": "b138e849",
+   "src": "wpchicago",
+   "date": "2026-12-31",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:k8:Ablauf der Flugvorbereitung": {
+   "h": "a24a3107",
+   "src": "faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    4
+   ]
+  },
+  "txt:lw3:Ein- und Ausreise": {
+   "h": "fdf77e07",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "kap:h8:Auslegung und Redundanz": {
+   "h": "2fd7e797",
+   "src": "wpsafelife,wpdamtol,cs27,cs29",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "txt:h8:Auslegung und Redundanz": {
+   "h": "3f771c17",
+   "src": "wpsafelife",
+   "date": "2026-12-31"
+  },
+  "kap:h7:Aufbau des Rotorblatts": {
+   "h": "6efa709e",
+   "src": "wprotor,wp-berp",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    6
+   ]
+  },
+  "kap:bv1:Notlandung und Notwasserung": {
+   "h": "339c5469",
+   "src": "skyditchrw,wpditching",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:lw2:Überwachungsdienst (Radar)": {
+   "h": "2e49e705",
+   "src": "easaatm,sera25",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:lw3:Ein- und Ausreise": {
+   "h": "cbe0c8d5",
+   "src": "annex09",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:lw2:Parallele Instrumentenpisten": {
+   "h": "cb7ae4c5",
+   "src": "easaadr,easaatm",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    5,
+    6
+   ]
+  },
+  "kap:p1:Alkohol, Medikamente und Schlaf": {
+   "h": "164a29cf",
+   "src": "sera25,easaairops,faaphak,easamed",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:i22d:Rekorder und Bordrechner": {
+   "h": "4b398e1d",
+   "src": "wp-flightrecorder,easaairops",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "kap:c1:Funkausfall im Sichtflug": {
+   "h": "518ed1bf",
+   "src": "sera25",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4
+   ]
+  },
+  "txt:h3:Vergaser": {
+   "h": "9d1505b7",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Gemisch und Leaning": {
+   "h": "72c337e3",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Leistung und Motorbedienung": {
+   "h": "d20a1180",
+   "src": "faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "txt:h3:Viertaktprinzip und Bauarten": {
+   "h": "29386149",
+   "src": "faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h4:Sicherungen, Kurzschluss und Statik": {
+   "h": "525bfd77",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h4:Elektromotor, Spule und Relais": {
+   "h": "4fd48d1f",
+   "src": "wpelmagnet,faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "kap:h5:Klimaanlage und Belüftung": {
+   "h": "c31b466b",
+   "src": "faaamta,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:h6:Lufteinlass und Filter": {
+   "h": "041b4477",
+   "src": "faaamtp,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    5
+   ]
+  },
+  "txt:h6:Lufteinlass und Filter": {
+   "h": "f32be62e",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Kraftstoffregelung und FADEC": {
+   "h": "3209f6cb",
+   "src": "wpfadec,faaamtp",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "txt:h6:Anlassen und Fehlstarts": {
+   "h": "c126fd87",
+   "src": "faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h7:Spurlauf, Unwucht und Frequenzen": {
+   "h": "cbcf5279",
+   "src": "faaamta,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    4,
+    5
+   ]
+  },
+  "kap:h8:Räder, Bremsen und Bugrad": {
+   "h": "03b347cc",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kap:h8:Rotorbremse und Heckantrieb": {
+   "h": "e7f40923",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    5
+   ]
+  },
+  "kap:h8:Feuerwarnung und Löschen": {
+   "h": "634b757e",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:mm3:Menschliche Fehler": {
+   "h": "4b328899",
+   "src": "wp-humanerror,easaaircrew,wp-swisscheesemodel",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  "kap:mm3:Kommunikation und Crew": {
+   "h": "be66e051",
+   "src": "sera25,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    6
+   ]
+  },
+  "kap:mm3:Arbeitslast und Stress": {
+   "h": "51065d7b",
+   "src": "wp-yerkesdodsonlaw,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "kap:mm3:Automation im Cockpit": {
+   "h": "0e69bb95",
+   "src": "faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    4
+   ]
+  },
+  "kap:ae1:Grundgesetze der Strömung": {
+   "h": "92ed82c9",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4
+   ]
+  },
+  "txt:ae1:Schallgeschwindigkeit und Blattspitze": {
+   "h": "14fa7cbb",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae2:Strahltheorie im Schwebeflug": {
+   "h": "a4f866bc",
+   "src": "wp-diskloading",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:rn1:Impulstechnik": {
+   "h": "809236ce",
+   "src": "wp-radar,wp-pulserepetitionfrequency,wp-distancemeasuringequipment,wp-secondarysurveillanceradar",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:i22a:Drehzahl- und Drehmomentmessung": {
+   "h": "0ea6bb2b",
+   "src": "faaamta",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "kap:i22d:Glascockpit und EFB": {
+   "h": "e35dd882",
+   "src": "faaifh,faaamta,wp-electronicflightbag",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    5
+   ]
+  },
+  "kap:p1:Informationsverarbeitung und Gedächtnis": {
+   "h": "da992f59",
+   "src": "wp-sensorymemory,wp-workingmemory,wp-shorttermmemory",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "txt:p1:Informationsverarbeitung und Gedächtnis": {
+   "h": "f3048b1a",
+   "src": "wp-shorttermmemory",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Hochs und nicht frontale Tiefs": {
+   "h": "c739413c",
+   "src": "wpanticyc",
+   "date": "2026-12-31",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:mm1:Threat and Error Management": {
+   "h": "73375d9b",
+   "src": "wp-threatanderrormanagement",
+   "date": "2026-12-31",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:mm1:Sicherheitskultur": {
+   "h": "eda794c1",
+   "src": "wp-safetyculture",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:mm3:Aufmerksamkeit und Vigilanz": {
+   "h": "7ca4bb14",
+   "src": "wp-vigilancepsychology,wp-yerkesdodsonlaw",
+   "date": "2026-12-31",
+   "punkte": [
+    3,
+    5
+   ]
+  },
+  "kap:n2:Außenlast": {
+   "h": "9ddfd366",
+   "src": "ac133",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:n3:Lärmarm fliegen": {
+   "h": "044fa828",
+   "src": "wp-bladevortexinteraction",
+   "date": "2026-12-31",
+   "punkte": [
+    3
+   ]
+  },
+  "txt:qgruppen:Umrechnen mit der Variation": {
+   "h": "a773f3f0",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:lw2:Höhenmesserverfahren": {
+   "h": "52391d28",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "kap:bv1:Vogelschlag und Gefahrgut": {
+   "h": "e1971841",
+   "src": "easaairops",
+   "date": "2026-12-31",
+   "punkte": [
+    6
+   ]
+  },
+  "ff-55": {
+   "h": "e18bc1e7",
+   "src": "tkg21",
+   "date": "2026-12-31"
+  },
+  "ff-236": {
+   "h": "64aa9d35",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "ff-107": {
+   "h": "ad5b6a7b",
+   "src": "airband",
+   "date": "2026-12-31"
+  },
+  "S-lw3-10": {
+   "h": "e6921b1c",
+   "src": "annex09",
+   "date": "2026-12-31"
+  },
+  "kap:met5:Warmfront": {
+   "h": "d52593ec",
+   "src": "warmfront,faaawx",
+   "date": "2026-12-31",
+   "punkte": [
+    2
+   ]
+  },
+  "txt:met5:Warmfront": {
+   "h": "3641fcd2",
+   "src": "warmfront",
+   "date": "2026-12-31"
+  },
+  "kap:met7:Wolken, Sicht und CAVOK": {
+   "h": "d7272faf",
+   "src": "easaatm,wpmetar",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3
+   ]
+  },
+  "regeln:pattern:Piste und Richtung": {
+   "h": "36a5d0cb",
+   "src": "sera25,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3
    ]
   }
  }

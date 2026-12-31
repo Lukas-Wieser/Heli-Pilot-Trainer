@@ -1387,8 +1387,8 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Einflugfreigabe in die Kontrollzone",
-  "a": "„Einflug in die Kontrollzone genehmigt“.",
-  "en": "“CLEARED TO ENTER CONTROL ZONE”."
+  "a": "„Fliegen Sie in die Kontrollzone“.",
+  "en": "“ENTER CONTROL ZONE”."
  },
  {
   "id": "ff-177",
@@ -1498,8 +1498,8 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Beginn einer Flugplanaufgabe über Funk?",
-  "a": "„Ich habe einen Flugplan“.",
-  "en": "“I HAVE A FLIGHT PLAN”."
+  "a": "„Erbitte Flugplanabgabe“.",
+  "en": "“REQUEST TO FILE A FLIGHT PLAN”."
  },
  {
   "id": "ff-191",
