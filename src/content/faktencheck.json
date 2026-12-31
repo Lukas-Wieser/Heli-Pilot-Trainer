@@ -758,6 +758,86 @@
   "easaatm": {
    "title": "EASA Easy Access Rules ATM/ANS (VO (EU) 2017/373)",
    "url": "https://www.easa.europa.eu/en/downloads/125141/en"
+  },
+  "faahfh": {
+   "title": "FAA Helicopter Flying Handbook (FAA-H-8083-21B)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/helicopter_flying_handbook.pdf"
+  },
+  "faaphak": {
+   "title": "FAA Pilot’s Handbook of Aeronautical Knowledge (FAA-H-8083-25C)",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf"
+  },
+  "faaifh": {
+   "title": "FAA Instrument Flying Handbook (FAA-H-8083-15B)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+  },
+  "faaamta": {
+   "title": "FAA Aviation Maintenance Technician Handbook, Airframe (FAA-H-8083-31B)",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-31B_Aviation_Maintenance_Technician_Handbook.pdf"
+  },
+  "faaamtp": {
+   "title": "FAA Aviation Maintenance Technician Handbook, Powerplant",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amt_powerplant_handbook.pdf"
+  },
+  "faawb": {
+   "title": "FAA Weight and Balance Handbook (FAA-H-8083-1)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-1.pdf"
+  },
+  "faaawx": {
+   "title": "FAA Aviation Weather Handbook (FAA-H-8083-28B)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28B.pdf"
+  },
+  "wpthermistor": {
+   "title": "Wikipedia, Thermistor",
+   "url": "https://en.wikipedia.org/wiki/Thermistor"
+  },
+  "wpstatic": {
+   "title": "Wikipedia, Static discharger",
+   "url": "https://en.wikipedia.org/wiki/Static_discharger"
+  },
+  "wprunaway": {
+   "title": "Wikipedia, Thermal runaway",
+   "url": "https://en.wikipedia.org/wiki/Thermal_runaway"
+  },
+  "wpalternator": {
+   "title": "Wikipedia, Alternator",
+   "url": "https://en.wikipedia.org/wiki/Alternator"
+  },
+  "wpelmagnet": {
+   "title": "Wikipedia, Electromagnet",
+   "url": "https://en.wikipedia.org/wiki/Electromagnet"
+  },
+  "wpstall": {
+   "title": "Wikipedia, Stall torque",
+   "url": "https://en.wikipedia.org/wiki/Stall_torque"
+  },
+  "wpsemi": {
+   "title": "Wikipedia, Semiconductor",
+   "url": "https://en.wikipedia.org/wiki/Semiconductor"
+  },
+  "wpservo": {
+   "title": "Wikipedia, Servo transparency",
+   "url": "https://en.wikipedia.org/wiki/Servo_transparency"
+  },
+  "wpcompstall": {
+   "title": "Wikipedia, Compressor stall",
+   "url": "https://en.wikipedia.org/wiki/Compressor_stall"
+  },
+  "wpcentri": {
+   "title": "Wikipedia, Centrifugal compressor",
+   "url": "https://en.wikipedia.org/wiki/Centrifugal_compressor"
+  },
+  "wpturbfail": {
+   "title": "Wikipedia, Turbine engine failure",
+   "url": "https://en.wikipedia.org/wiki/Turbine_engine_failure"
+  },
+  "wpturbblade": {
+   "title": "Wikipedia, Turbine blade",
+   "url": "https://en.wikipedia.org/wiki/Turbine_blade"
+  },
+  "wpfadec": {
+   "title": "Wikipedia, FADEC",
+   "url": "https://en.wikipedia.org/wiki/FADEC"
   }
  },
  "checked": {
@@ -4960,6 +5040,156 @@
    "h": "0320cb5c",
    "src": "sera25",
    "date": "2026-12-31"
+  },
+  "kap:h1:Zelle und Werkstoffe": {
+   "h": "94dd20de",
+   "src": "faahfh,faaphak,faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h1:Zelle und Werkstoffe": {
+   "h": "26b74d0b",
+   "src": "faahfh,faaphak,faaamta",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Viertaktprinzip und Bauarten": {
+   "h": "14eb6019",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Vergaservereisung": {
+   "h": "d942353a",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Vergaservereisung": {
+   "h": "76db342d",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Einspritzung und Kraftstoffpumpen": {
+   "h": "d6f2f26b",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Einspritzung und Kraftstoffpumpen": {
+   "h": "77c72c6e",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Gemisch und Leaning": {
+   "h": "24e12a76",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Kraftstoff, Klopfen und Glühzündung": {
+   "h": "28397c9d",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Kühlung": {
+   "h": "98496caa",
+   "src": "faaphak,faaamtp,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Zündanlage": {
+   "h": "8b9f11d6",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Zündanlage": {
+   "h": "555bee37",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Aufladung": {
+   "h": "75976e7a",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Aufladung": {
+   "h": "93e6a113",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Leistung und Motorbedienung": {
+   "h": "c6fbad38",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h4:Stromkreis, Ohm und Leistung": {
+   "h": "e56a4384",
+   "src": "faaamta,wpthermistor,wpsemi,wpparallel",
+   "date": "2026-12-31"
+  },
+  "kap:h4:Sicherungen, Kurzschluss und Statik": {
+   "h": "b72281fa",
+   "src": "faaamta,faaphak,wpstatic",
+   "date": "2026-12-31"
+  },
+  "kap:h4:Batterien": {
+   "h": "c97565f2",
+   "src": "faaamta,faaphak,wprunaway",
+   "date": "2026-12-31"
+  },
+  "kap:h4:Stromerzeugung": {
+   "h": "6e223924",
+   "src": "faaamta,faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h5:Hydraulik: Bauteile": {
+   "h": "8f0a0340",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31"
+  },
+  "txt:h5:Hydraulik: Bauteile": {
+   "h": "a7cdbbfa",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h5:Hydraulikausfall": {
+   "h": "c9f28b53",
+   "src": "faahfh,wpservo",
+   "date": "2026-12-31"
+  },
+  "kap:h5:Anti-Icing und De-Icing": {
+   "h": "bfa5f16f",
+   "src": "faahfh,faaphak,faaamta",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Freie Turbine und Arbeitsweise": {
+   "h": "d21a5b66",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Verdichterstall und Pumpen": {
+   "h": "7bd034f2",
+   "src": "wpcompstall,wpturbfail,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Brennkammer": {
+   "h": "2bab784e",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Brennkammer": {
+   "h": "23c75345",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Turbine und Abgas": {
+   "h": "19cf0f4d",
+   "src": "faaamtp,wpturbblade,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Turbine und Abgas": {
+   "h": "a8d2e6aa",
+   "src": "faaamtp,faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Schmierung und Hilfsgetriebe": {
+   "h": "02ed3881",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -4983,52 +5213,10 @@
     5
    ]
   },
-  "kap:h3:Viertaktprinzip und Bauarten": {
-   "h": "14eb6019",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    5
-   ]
-  },
   "kap:h3:Vergaser": {
    "h": "28406575",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  "kap:h3:Vergaservereisung": {
-   "h": "d942353a",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    6
-   ]
-  },
-  "kap:h3:Einspritzung und Kraftstoffpumpen": {
-   "h": "d6f2f26b",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    3,
-    4,
-    5
-   ]
-  },
-  "kap:h3:Gemisch und Leaning": {
-   "h": "24e12a76",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
@@ -5039,172 +5227,71 @@
   },
   "kap:h3:Kraftstoff, Klopfen und Glühzündung": {
    "h": "5c9a33b8",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    2,
     3,
+    4,
     6
    ]
   },
   "kap:h3:Schmierung": {
    "h": "62e563c0",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
-    3
-   ]
-  },
-  "kap:h3:Kühlung": {
-   "h": "98496caa",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    4,
-    5,
-    6
-   ]
-  },
-  "kap:h3:Zündanlage": {
-   "h": "8b9f11d6",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    4
-   ]
-  },
-  "kap:h3:Aufladung": {
-   "h": "75976e7a",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
     2,
     3,
     4,
     5
-   ]
-  },
-  "kap:h4:Stromerzeugung": {
-   "h": "6e223924",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    2
    ]
   },
   "kap:h4:Verteilung und Überwachung": {
    "h": "a3c6fa5f",
-   "src": "hfh04",
-   "date": "2026-12-27",
+   "src": "faaamta,faaphak",
+   "date": "2026-12-31",
    "punkte": [
-    1
-   ]
-  },
-  "kap:h5:Hydraulik: Bauteile": {
-   "h": "8f0a0340",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
-  "kap:h5:Hydraulikausfall": {
-   "h": "c9f28b53",
-   "src": "hfh04,hfh11",
-   "date": "2026-12-27",
-   "punkte": [
+    1,
     2,
-    4
+    4,
+    5
    ]
   },
   "kap:h5:Zapfluft und Heizung": {
    "h": "3bbc9140",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faahfh,faaamta",
+   "date": "2026-12-31",
    "punkte": [
-    4
-   ]
-  },
-  "kap:h5:Anti-Icing und De-Icing": {
-   "h": "bfa5f16f",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:h6:Freie Turbine und Arbeitsweise": {
-   "h": "d21a5b66",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
+    1,
     2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:h6:Verdichter": {
+   "h": "b1a8a9e6",
+   "src": "faaamtp,wpcentri",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
     3,
     4,
     5
    ]
   },
-  "kap:h6:Verdichter": {
-   "h": "b1a8a9e6",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    1
-   ]
-  },
-  "kap:h6:Verdichterstall und Pumpen": {
-   "h": "7bd034f2",
-   "src": "phak07,hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:h6:Brennkammer": {
-   "h": "2bab784e",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    1
-   ]
-  },
-  "kap:h6:Turbine und Abgas": {
-   "h": "19cf0f4d",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:h6:Schmierung und Hilfsgetriebe": {
-   "h": "02ed3881",
-   "src": "hfh04",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
   "kap:h6:Anlassen und Fehlstarts": {
    "h": "3f9ffb47",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaamtp,faaphak,faahfh",
+   "date": "2026-12-31",
    "punkte": [
-    3,
-    4
-   ]
-  },
-  "kap:h1:Zelle und Werkstoffe": {
-   "h": "94dd20de",
-   "src": "phak03",
-   "date": "2026-12-27",
-   "punkte": [
+    1,
     2,
-    4
+    3,
+    4,
+    6
    ]
   },
   "kap:lw2:Höhenmesserverfahren": {
@@ -5716,6 +5803,88 @@
    "date": "2026-12-31",
    "punkte": [
     4
+   ]
+  },
+  "txt:h3:Vergaser": {
+   "h": "9d1505b7",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h3:Gemisch und Leaning": {
+   "h": "72c337e3",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Leistung und Motorbedienung": {
+   "h": "d20a1180",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "txt:h3:Viertaktprinzip und Bauarten": {
+   "h": "29386149",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h4:Sicherungen, Kurzschluss und Statik": {
+   "h": "525bfd77",
+   "src": "faaamta,faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:h4:Elektromotor, Spule und Relais": {
+   "h": "4fd48d1f",
+   "src": "faaamta,wpelmagnet,wpstall",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:h5:Klimaanlage und Belüftung": {
+   "h": "c31b466b",
+   "src": "faahfh,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:h6:Lufteinlass und Filter": {
+   "h": "041b4477",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "txt:h6:Lufteinlass und Filter": {
+   "h": "f32be62e",
+   "src": "faahfh,faaamtp",
+   "date": "2026-12-31"
+  },
+  "txt:h6:Verdichter": {
+   "h": "49df5d8b",
+   "src": "faaamtp",
+   "date": "2026-12-31"
+  },
+  "kap:h6:Kraftstoffregelung und FADEC": {
+   "h": "3209f6cb",
+   "src": "faaamtp,wpfadec",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
    ]
   }
  }
