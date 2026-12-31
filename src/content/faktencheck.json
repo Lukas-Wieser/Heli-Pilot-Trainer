@@ -1074,6 +1074,54 @@
   "wp-nonverbalcommunication": {
    "title": "Wikipedia, Nonverbal communication",
    "url": "https://en.wikipedia.org/wiki/Nonverbal_communication"
+  },
+  "wp-autorotation": {
+   "title": "Wikipedia, Autorotation",
+   "url": "https://en.wikipedia.org/wiki/Autorotation"
+  },
+  "wp-diskloading": {
+   "title": "Wikipedia, Disk loading",
+   "url": "https://en.wikipedia.org/wiki/Disk_loading"
+  },
+  "wp-momentumtheory": {
+   "title": "Wikipedia, Momentum theory",
+   "url": "https://en.wikipedia.org/wiki/Momentum_theory"
+  },
+  "wp-dissymmetryoflift": {
+   "title": "Wikipedia, Dissymmetry of lift",
+   "url": "https://en.wikipedia.org/wiki/Dissymmetry_of_lift"
+  },
+  "wp-retreatingbladestall": {
+   "title": "Wikipedia, Retreating blade stall",
+   "url": "https://en.wikipedia.org/wiki/Retreating_blade_stall"
+  },
+  "wp-centerofpressurefluidmechanics": {
+   "title": "Wikipedia, Center of pressure (fluid mechanics)",
+   "url": "https://en.wikipedia.org/wiki/Center_of_pressure_(fluid_mechanics)"
+  },
+  "wp-chordaeronautics": {
+   "title": "Wikipedia, Chord (aeronautics)",
+   "url": "https://en.wikipedia.org/wiki/Chord_(aeronautics)"
+  },
+  "wp-speedofsound": {
+   "title": "Wikipedia, Speed of sound",
+   "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+  },
+  "wp-slowedrotor": {
+   "title": "Wikipedia, Slowed rotor",
+   "url": "https://en.wikipedia.org/wiki/Slowed_rotor"
+  },
+  "wp-flapback": {
+   "title": "Wikipedia, Flapback",
+   "url": "https://en.wikipedia.org/wiki/Flapback"
+  },
+  "wp-knotunit": {
+   "title": "Wikipedia, Knot (unit)",
+   "url": "https://en.wikipedia.org/wiki/Knot_(unit)"
+  },
+  "sotonsail": {
+   "title": "University of Southampton (Newman 1995), Blade sailing",
+   "url": "https://eprints.soton.ac.uk/458800/1/86973.pdf"
   }
  },
  "checked": {
@@ -5996,6 +6044,221 @@
    "h": "6a390b84",
    "src": "faaphak",
    "date": "2026-12-31"
+  },
+  "txt:ae1:Grundgesetze der Strömung": {
+   "h": "65584add",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Profil, Anstellwinkel und Beiwerte": {
+   "h": "3af26c9a",
+   "src": "faaphak,faahfh,wp-chordaeronautics",
+   "date": "2026-12-31"
+  },
+  "txt:ae1:Profil, Anstellwinkel und Beiwerte": {
+   "h": "7dcc9fe1",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Blattform und Umströmung in 3D": {
+   "h": "7ee2a19b",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:ae1:Blattform und Umströmung in 3D": {
+   "h": "0d23a434",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Schallgeschwindigkeit und Blattspitze": {
+   "h": "efdf0763",
+   "src": "wp-speedofsound,faahfh,wp-retreatingbladestall,wp-slowedrotor",
+   "date": "2026-12-31"
+  },
+  "kap:ae1:Bauarten des Drehflüglers": {
+   "h": "e1773923",
+   "src": "faahfh,wprotor,wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "txt:ae1:Bauarten des Drehflüglers": {
+   "h": "1a2c1dbc",
+   "src": "wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "txt:ae2:Strahltheorie im Schwebeflug": {
+   "h": "bf9764b4",
+   "src": "wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "kap:ae2:Senkrechter Steigflug": {
+   "h": "7e1bbc07",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:ae2:Senkrechter Steigflug": {
+   "h": "f3b35488",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:ae2:Leistungsanteile im Vorwärtsflug": {
+   "h": "0056d046",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae2:Aerodynamik der Autorotation": {
+   "h": "7d7af946",
+   "src": "faahfh,wp-autorotation",
+   "date": "2026-12-31"
+  },
+  "txt:ae2:Aerodynamik der Autorotation": {
+   "h": "0706942d",
+   "src": "faahfh,wp-autorotation",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Schwenken und Rotorsysteme": {
+   "h": "0ed3658d",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:ae3:Schwenken und Rotorsysteme": {
+   "h": "702dd23d",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Blade Sailing": {
+   "h": "56a44213",
+   "src": "sotonsail,faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:ae3:Blade Sailing": {
+   "h": "5d8580f9",
+   "src": "sotonsail",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Heckrotor und Wind": {
+   "h": "769ea0f5",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Gleichgewicht, Stabilität, Steuerung": {
+   "h": "d4069db5",
+   "src": "faaphak,faahfh,wp-flapback",
+   "date": "2026-12-31"
+  },
+  "kap:ae3:Flugbereichsgrenzen": {
+   "h": "845a1cfd",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-1": {
+   "h": "820701be",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-2": {
+   "h": "de72756c",
+   "src": "wp-knotunit",
+   "date": "2026-12-31"
+  },
+  "S-ae1-3": {
+   "h": "a14ccc03",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-4": {
+   "h": "ccb40104",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-5": {
+   "h": "30aa6de5",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-6": {
+   "h": "409f1641",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-7": {
+   "h": "7ba17c9a",
+   "src": "wp-speedofsound",
+   "date": "2026-12-31"
+  },
+  "S-ae1-8": {
+   "h": "c331c05c",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-9": {
+   "h": "b72a0c1a",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-10": {
+   "h": "0704063a",
+   "src": "wprotor,wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "S-ae2-1": {
+   "h": "99a65238",
+   "src": "wp-momentumtheory,wp-diskloading",
+   "date": "2026-12-31"
+  },
+  "S-ae2-3": {
+   "h": "22fbdb95",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae2-4": {
+   "h": "19f82c9f",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae2-6": {
+   "h": "11a707ed",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae2-8": {
+   "h": "63447acc",
+   "src": "faahfh,wp-autorotation",
+   "date": "2026-12-31"
+  },
+  "S-ae3-3": {
+   "h": "1e9d43b6",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae3-4": {
+   "h": "76c9bba1",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae3-5": {
+   "h": "1d69eb7e",
+   "src": "sotonsail",
+   "date": "2026-12-31"
+  },
+  "S-ae3-6": {
+   "h": "66d6ac41",
+   "src": "sotonsail",
+   "date": "2026-12-31"
+  },
+  "S-ae3-9": {
+   "h": "5f02dc84",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae3-10": {
+   "h": "a6979891",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae3-11": {
+   "h": "e2e99857",
+   "src": "faahfh",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6225,61 +6488,16 @@
     4
    ]
   },
-  "kap:ae2:Aerodynamik der Autorotation": {
-   "h": "7d7af946",
-   "src": "hfh02,hfh11",
-   "date": "2026-12-27",
+  "kap:ae2:Leistungsanteile im Vorwärtsflug": {
+   "h": "a8a5c4ee",
+   "src": "faahfh,faaphak",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     3,
     4,
-    5
-   ]
-  },
-  "kap:ae2:Leistungsanteile im Vorwärtsflug": {
-   "h": "a8a5c4ee",
-   "src": "hfh02",
-   "date": "2026-12-27",
-   "punkte": [
-    1
-   ]
-  },
-  "kap:ae3:Schwenken und Rotorsysteme": {
-   "h": "0ed3658d",
-   "src": "hfh02",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
-  "kap:ae3:Heckrotor und Wind": {
-   "h": "769ea0f5",
-   "src": "hfh02,hfh11",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  "kap:ae3:Flugbereichsgrenzen": {
-   "h": "845a1cfd",
-   "src": "hfh11",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:ae1:Blattform und Umströmung in 3D": {
-   "h": "7ee2a19b",
-   "src": "hfh02",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    4
+    6
    ]
   },
   "kap:k6:Kreisel und Kompass": {
@@ -6755,6 +6973,34 @@
    "punkte": [
     1,
     2,
+    4,
+    5
+   ]
+  },
+  "kap:ae1:Grundgesetze der Strömung": {
+   "h": "92ed82c9",
+   "src": "faaphak,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "txt:ae1:Schallgeschwindigkeit und Blattspitze": {
+   "h": "14fa7cbb",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:ae2:Strahltheorie im Schwebeflug": {
+   "h": "a4f866bc",
+   "src": "wp-momentumtheory,wp-diskloading",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
     4,
     5
    ]
