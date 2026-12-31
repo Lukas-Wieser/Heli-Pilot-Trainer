@@ -1342,6 +1342,58 @@
   "wp-inertialnavigationsystem": {
    "title": "Wikipedia, Inertial navigation system",
    "url": "https://en.wikipedia.org/wiki/Inertial_navigation_system"
+  },
+  "wp-workingmemory": {
+   "title": "Wikipedia, Working memory",
+   "url": "https://en.wikipedia.org/wiki/Working_memory"
+  },
+  "wp-shorttermmemory": {
+   "title": "Wikipedia, Short-term memory",
+   "url": "https://en.wikipedia.org/wiki/Short-term_memory"
+  },
+  "wp-sensorymemory": {
+   "title": "Wikipedia, Sensory memory",
+   "url": "https://en.wikipedia.org/wiki/Sensory_memory"
+  },
+  "wp-bladevortexinteraction": {
+   "title": "Wikipedia, Blade–vortex interaction",
+   "url": "https://en.wikipedia.org/wiki/Blade–vortex_interaction"
+  },
+  "wp-helicopternoisereduction": {
+   "title": "Wikipedia, Helicopter noise reduction",
+   "url": "https://en.wikipedia.org/wiki/Helicopter_noise_reduction"
+  },
+  "wp-qfe": {
+   "title": "Wikipedia, QFE",
+   "url": "https://en.wikipedia.org/wiki/QFE"
+  },
+  "wp-qne": {
+   "title": "Wikipedia, QNE",
+   "url": "https://en.wikipedia.org/wiki/QNE"
+  },
+  "wp-qff": {
+   "title": "Wikipedia, QFF",
+   "url": "https://en.wikipedia.org/wiki/QFF"
+  },
+  "wp-qnh": {
+   "title": "Wikipedia, QNH",
+   "url": "https://en.wikipedia.org/wiki/QNH"
+  },
+  "wp-qcode": {
+   "title": "Wikipedia, Q code",
+   "url": "https://en.wikipedia.org/wiki/Q_code"
+  },
+  "wp-cargohookhelicopter": {
+   "title": "Wikipedia, Cargo hook (helicopter)",
+   "url": "https://en.wikipedia.org/wiki/Cargo_hook_(helicopter)"
+  },
+  "faarfh": {
+   "title": "FAA Rotorcraft Flying Handbook (FAA-H-8083-21)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/faa-h-8083-21.pdf"
+  },
+  "ac133": {
+   "title": "FAA AC 133-1B, Rotorcraft External-Load Operations",
+   "url": "https://www.faa.gov/documentlibrary/media/advisory_circular/ac_133-1b.pdf"
   }
  },
  "checked": {
@@ -6934,6 +6986,161 @@
    "h": "4fba7cb6",
    "src": "faaamta",
    "date": "2026-12-31"
+  },
+  "S-p1-2": {
+   "h": "fa98e007",
+   "src": "wp-sensorymemory,wp-workingmemory",
+   "date": "2026-12-31"
+  },
+  "txt:n2:Außenlast": {
+   "h": "4072d458",
+   "src": "ac133",
+   "date": "2026-12-31"
+  },
+  "S-n2-6": {
+   "h": "9d17a184",
+   "src": "ac133",
+   "date": "2026-12-31"
+  },
+  "kap:n3:Außenlandung: Platz erkunden": {
+   "h": "190189b1",
+   "src": "faarfh",
+   "date": "2026-12-31"
+  },
+  "txt:n3:Außenlandung: Platz erkunden": {
+   "h": "a5fcf301",
+   "src": "faarfh",
+   "date": "2026-12-31"
+  },
+  "S-n3-7": {
+   "h": "e49ecab7",
+   "src": "faarfh",
+   "date": "2026-12-31"
+  },
+  "S-n3-8": {
+   "h": "f64b7f62",
+   "src": "faarfh",
+   "date": "2026-12-31"
+  },
+  "kap:n3:Regeln für den Flugbetrieb": {
+   "h": "00e93faa",
+   "src": "easaairops",
+   "date": "2026-12-31"
+  },
+  "txt:n3:Lärmarm fliegen": {
+   "h": "2523174e",
+   "src": "wp-helicopternoisereduction",
+   "date": "2026-12-31"
+  },
+  "S-n3-4": {
+   "h": "af392442",
+   "src": "wp-bladevortexinteraction",
+   "date": "2026-12-31"
+  },
+  "S-n3-3": {
+   "h": "868e4c29",
+   "src": "wp-helicopternoisereduction",
+   "date": "2026-12-31"
+  },
+  "QG-6": {
+   "h": "1c60d421",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "kap:qgruppen:QTF, QGH und Peilklassen": {
+   "h": "39e05f9a",
+   "src": "annex10,wp-qcode",
+   "date": "2026-12-31"
+  },
+  "txt:qgruppen:QTF, QGH und Peilklassen": {
+   "h": "eb9c8949",
+   "src": "annex10,wp-qcode",
+   "date": "2026-12-31"
+  },
+  "kap:qgruppen:QNH, QFE, QNE und QFF": {
+   "h": "94508e31",
+   "src": "wp-qcode,wp-qfe,wp-qne,wp-qff,wp-qnh",
+   "date": "2026-12-31"
+  },
+  "txt:qgruppen:QNH, QFE, QNE und QFF": {
+   "h": "2c07a34d",
+   "src": "wp-qcode,wp-qff,wp-qnh",
+   "date": "2026-12-31"
+  },
+  "txt:qgruppen:Die vier Peilungen": {
+   "h": "cb8ec90f",
+   "src": "wp-qcode",
+   "date": "2026-12-31"
+  },
+  "txt:f1:Wellenausbreitung und VHF": {
+   "h": "5898a7dd",
+   "src": "wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "S-f1-1": {
+   "h": "83973a2f",
+   "src": "wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "kap:f1:Radar und Transponder": {
+   "h": "bfb01274",
+   "src": "transponder,wp-secondarysurveillanceradar,wp-radar",
+   "date": "2026-12-31"
+  },
+  "txt:f1:Radar und Transponder": {
+   "h": "20f5f8bc",
+   "src": "transponder",
+   "date": "2026-12-31"
+  },
+  "kap:f1:VOR und DME": {
+   "h": "e2c02fef",
+   "src": "wp-vhfomnidirectionalrange,wp-distancemeasuringequipment,cdiwiki",
+   "date": "2026-12-31"
+  },
+  "txt:f1:VOR und DME": {
+   "h": "00196f6c",
+   "src": "wp-vhfomnidirectionalrange,cdiwiki",
+   "date": "2026-12-31"
+  },
+  "kap:f1:Satellitennavigation (GNSS)": {
+   "h": "3fd0e9da",
+   "src": "wp-satellitenavigation,wp-globalpositioningsystem,raim,wpspoof",
+   "date": "2026-12-31"
+  },
+  "txt:f1:Satellitennavigation (GNSS)": {
+   "h": "945c886a",
+   "src": "wp-satellitenavigation",
+   "date": "2026-12-31"
+  },
+  "kap:k14:Verfahren und Notfälle": {
+   "h": "91055268",
+   "src": "elt,brownout,wake,faarfh",
+   "date": "2026-12-31"
+  },
+  "txt:k14:Verfahren und Notfälle": {
+   "h": "e76bc5cc",
+   "src": "faarfh,brownout,wake,elt",
+   "date": "2026-12-31"
+  },
+  "kap:s1:Vibrationen erkennen": {
+   "h": "bd414912",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "txt:s1:Vibrationen erkennen": {
+   "h": "edc78e0d",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-s1-1": {
+   "h": "042a31e4",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-s1-2": {
+   "h": "20e47455",
+   "src": "faahfh",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -7032,25 +7239,6 @@
    "src": "easaairops,sera25",
    "date": "2026-12-27",
    "punkte": [
-    4
-   ]
-  },
-  "kap:k14:Verfahren und Notfälle": {
-   "h": "91055268",
-   "src": "faaaim74,easaairops",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    4
-   ]
-  },
-  "kap:n3:Regeln für den Flugbetrieb": {
-   "h": "00e93faa",
-   "src": "easaairopspdf",
-   "date": "2026-12-31",
-   "punkte": [
-    2,
-    3,
     4
    ]
   },
@@ -7221,23 +7409,6 @@
     6
    ]
   },
-  "kap:f1:VOR und DME": {
-   "h": "e2c02fef",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    5
-   ]
-  },
-  "kap:f1:Satellitennavigation (GNSS)": {
-   "h": "3fd0e9da",
-   "src": "faaaim11",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    3
-   ]
-  },
   "kap:lw2:Überwachungsdienst (Radar)": {
    "h": "2e49e705",
    "src": "easaatm,sera25",
@@ -7304,14 +7475,6 @@
     3,
     4,
     5
-   ]
-  },
-  "kap:f1:Radar und Transponder": {
-   "h": "bfb01274",
-   "src": "sera25",
-   "date": "2026-12-31",
-   "punkte": [
-    4
    ]
   },
   "txt:h3:Vergaser": {
@@ -7633,6 +7796,58 @@
     2,
     3,
     5
+   ]
+  },
+  "kap:p1:Informationsverarbeitung und Gedächtnis": {
+   "h": "da992f59",
+   "src": "wp-workingmemory,wp-shorttermmemory,wp-sensorymemory,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "txt:p1:Informationsverarbeitung und Gedächtnis": {
+   "h": "f3048b1a",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:n2:Außenlast": {
+   "h": "9ddfd366",
+   "src": "ac133,faarfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:n3:Lärmarm fliegen": {
+   "h": "044fa828",
+   "src": "wp-bladevortexinteraction,wp-helicopternoisereduction,faahfh",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    5
+   ]
+  },
+  "txt:qgruppen:Umrechnen mit der Variation": {
+   "h": "a773f3f0",
+   "src": "wp-qcode",
+   "date": "2026-12-31"
+  },
+  "kap:f1:Wellenausbreitung und VHF": {
+   "h": "7b20f4b6",
+   "src": "wp-radiopropagation,wp-radiohorizon,wp-radiospectrum,wp-veryhighfrequency,aim72",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
    ]
   }
  }
