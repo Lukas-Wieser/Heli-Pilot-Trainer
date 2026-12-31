@@ -954,6 +954,126 @@
   "wpgenoa": {
    "title": "Wikipedia, Genoa low",
    "url": "https://en.wikipedia.org/wiki/Genoa_low"
+  },
+  "wp-threatanderrormanagement": {
+   "title": "Wikipedia, Threat and error management",
+   "url": "https://en.wikipedia.org/wiki/Threat_and_error_management"
+  },
+  "wp-safetyculture": {
+   "title": "Wikipedia, Safety culture",
+   "url": "https://en.wikipedia.org/wiki/Safety_culture"
+  },
+  "wp-humanerror": {
+   "title": "Wikipedia, Human error",
+   "url": "https://en.wikipedia.org/wiki/Human_error"
+  },
+  "wp-situationawareness": {
+   "title": "Wikipedia, Situation awareness",
+   "url": "https://en.wikipedia.org/wiki/Situation_awareness"
+  },
+  "wp-yerkesdodsonlaw": {
+   "title": "Wikipedia, Yerkes–Dodson law",
+   "url": "https://en.wikipedia.org/wiki/Yerkes–Dodson_law"
+  },
+  "wp-swisscheesemodel": {
+   "title": "Wikipedia, Swiss cheese model",
+   "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model"
+  },
+  "wp-motionsickness": {
+   "title": "Wikipedia, Motion sickness",
+   "url": "https://en.wikipedia.org/wiki/Motion_sickness"
+  },
+  "wp-circadianrhythm": {
+   "title": "Wikipedia, Circadian rhythm",
+   "url": "https://en.wikipedia.org/wiki/Circadian_rhythm"
+  },
+  "wp-sleepdebt": {
+   "title": "Wikipedia, Sleep debt",
+   "url": "https://en.wikipedia.org/wiki/Sleep_debt"
+  },
+  "wp-autokineticeffect": {
+   "title": "Wikipedia, Autokinetic effect",
+   "url": "https://en.wikipedia.org/wiki/Autokinetic_effect"
+  },
+  "wp-vigilancepsychology": {
+   "title": "Wikipedia, Vigilance (psychology)",
+   "url": "https://en.wikipedia.org/wiki/Vigilance_(psychology)"
+  },
+  "wp-attentionalcontrol": {
+   "title": "Wikipedia, Attentional control",
+   "url": "https://en.wikipedia.org/wiki/Attentional_control"
+  },
+  "wp-cardiacoutput": {
+   "title": "Wikipedia, Cardiac output",
+   "url": "https://en.wikipedia.org/wiki/Cardiac_output"
+  },
+  "wp-carbonmonoxidepoisoning": {
+   "title": "Wikipedia, Carbon monoxide poisoning",
+   "url": "https://en.wikipedia.org/wiki/Carbon_monoxide_poisoning"
+  },
+  "wp-vestibularsystem": {
+   "title": "Wikipedia, Vestibular system",
+   "url": "https://en.wikipedia.org/wiki/Vestibular_system"
+  },
+  "wp-jetlag": {
+   "title": "Wikipedia, Jet lag",
+   "url": "https://en.wikipedia.org/wiki/Jet_lag"
+  },
+  "wp-powernap": {
+   "title": "Wikipedia, Power nap",
+   "url": "https://en.wikipedia.org/wiki/Power_nap"
+  },
+  "wp-controlofventilation": {
+   "title": "Wikipedia, Control of ventilation",
+   "url": "https://en.wikipedia.org/wiki/Control_of_ventilation"
+  },
+  "wp-daltonslaw": {
+   "title": "Wikipedia, Dalton's law",
+   "url": "https://en.wikipedia.org/wiki/Dalton's_law"
+  },
+  "wp-boyleslaw": {
+   "title": "Wikipedia, Boyle's law",
+   "url": "https://en.wikipedia.org/wiki/Boyle's_law"
+  },
+  "wp-henryslaw": {
+   "title": "Wikipedia, Henry's law",
+   "url": "https://en.wikipedia.org/wiki/Henry's_law"
+  },
+  "wp-decompressionsickness": {
+   "title": "Wikipedia, Decompression sickness",
+   "url": "https://en.wikipedia.org/wiki/Decompression_sickness"
+  },
+  "wp-circulatorysystem": {
+   "title": "Wikipedia, Circulatory system",
+   "url": "https://en.wikipedia.org/wiki/Circulatory_system"
+  },
+  "wp-hypertension": {
+   "title": "Wikipedia, Hypertension",
+   "url": "https://en.wikipedia.org/wiki/Hypertension"
+  },
+  "wp-ear": {
+   "title": "Wikipedia, Ear",
+   "url": "https://en.wikipedia.org/wiki/Ear"
+  },
+  "wp-noiseinducedhearingloss": {
+   "title": "Wikipedia, Noise-induced hearing loss",
+   "url": "https://en.wikipedia.org/wiki/Noise-induced_hearing_loss"
+  },
+  "wp-sleepcycle": {
+   "title": "Wikipedia, Sleep cycle",
+   "url": "https://en.wikipedia.org/wiki/Sleep_cycle"
+  },
+  "wp-caffeine": {
+   "title": "Wikipedia, Caffeine",
+   "url": "https://en.wikipedia.org/wiki/Caffeine"
+  },
+  "wp-tunnelvision": {
+   "title": "Wikipedia, Tunnel vision",
+   "url": "https://en.wikipedia.org/wiki/Tunnel_vision"
+  },
+  "wp-nonverbalcommunication": {
+   "title": "Wikipedia, Nonverbal communication",
+   "url": "https://en.wikipedia.org/wiki/Nonverbal_communication"
   }
  },
  "checked": {
@@ -5736,6 +5856,146 @@
    "h": "0a40d71e",
    "src": "aim76",
    "date": "2026-12-31"
+  },
+  "txt:mm1:Threat and Error Management": {
+   "h": "bf828a06",
+   "src": "wp-threatanderrormanagement",
+   "date": "2026-12-31"
+  },
+  "txt:mm1:Sicherheitskultur": {
+   "h": "b9d9294d",
+   "src": "eu376",
+   "date": "2026-12-31"
+  },
+  "txt:mm1:Atmosphäre und Atmung": {
+   "h": "5efcc0d6",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm1:Herz, Kreislauf und Blut": {
+   "h": "a7d60c46",
+   "src": "wp-circulatorysystem,wp-cardiacoutput,faaphak,wp-carbonmonoxidepoisoning,wp-hypertension",
+   "date": "2026-12-31"
+  },
+  "txt:mm1:Hypoxie und Hyperventilation": {
+   "h": "82879393",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm2:Hören und Gleichgewicht": {
+   "h": "5cdeb3c3",
+   "src": "wp-ear,wp-vestibularsystem,wp-noiseinducedhearingloss,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm2:Hören und Gleichgewicht": {
+   "h": "3d37df6b",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm2:Optische Täuschungen": {
+   "h": "6486cb75",
+   "src": "faahfh,faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm2:Reisekrankheit": {
+   "h": "9c42635c",
+   "src": "wp-motionsickness,faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm2:Biorhythmus und Schlaf": {
+   "h": "3697295a",
+   "src": "wp-circadianrhythm,wp-sleepcycle,wp-sleepdebt,wp-jetlag,wp-powernap",
+   "date": "2026-12-31"
+  },
+  "kap:mm3:Situationsbewusstsein": {
+   "h": "416d0a53",
+   "src": "wp-situationawareness,faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm3:Entscheiden": {
+   "h": "9ad1dcfe",
+   "src": "faaphak,wpfordec",
+   "date": "2026-12-31"
+  },
+  "txt:mm3:Entscheiden": {
+   "h": "93660190",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "kap:mm3:Persönlichkeit und Haltungen": {
+   "h": "ea48cc79",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm3:Persönlichkeit und Haltungen": {
+   "h": "caed85b9",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mm3:Arbeitslast und Stress": {
+   "h": "18e1ed62",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm1-2": {
+   "h": "1680e794",
+   "src": "wp-threatanderrormanagement,wp-swisscheesemodel",
+   "date": "2026-12-31"
+  },
+  "S-mm2-8": {
+   "h": "b2fd060f",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm2-9": {
+   "h": "4de70641",
+   "src": "wp-circadianrhythm",
+   "date": "2026-12-31"
+  },
+  "S-mm2-11": {
+   "h": "25f170ec",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-1": {
+   "h": "a8665c78",
+   "src": "wp-vigilancepsychology",
+   "date": "2026-12-31"
+  },
+  "S-mm3-2": {
+   "h": "b2f0770c",
+   "src": "wp-tunnelvision,faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-3": {
+   "h": "2cd4a515",
+   "src": "wp-humanerror",
+   "date": "2026-12-31"
+  },
+  "S-mm3-8": {
+   "h": "ec39ecbb",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-9": {
+   "h": "3c1032f2",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-14": {
+   "h": "0d9b7c7e",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-15": {
+   "h": "1444cc22",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-16": {
+   "h": "6a390b84",
+   "src": "faaphak",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6105,59 +6365,39 @@
     5
    ]
   },
-  "kap:mm1:Herz, Kreislauf und Blut": {
-   "h": "a7d60c46",
-   "src": "phak17",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
   "kap:mm1:Atmosphäre und Atmung": {
    "h": "29a5e5fa",
-   "src": "phak17",
-   "date": "2026-12-27",
+   "src": "faaphak,wp-controlofventilation,wp-daltonslaw,wp-boyleslaw,wp-henryslaw",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    4,
+    5,
     6
-   ]
-  },
-  "kap:mm2:Hören und Gleichgewicht": {
-   "h": "5cdeb3c3",
-   "src": "phak17",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    5
    ]
   },
   "kap:mm2:Optische Täuschungen": {
    "h": "c54540bf",
-   "src": "phak17",
-   "date": "2026-12-27",
+   "src": "faaphak,wp-autokineticeffect,faahfh",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     3,
-    4
-   ]
-  },
-  "kap:mm2:Reisekrankheit": {
-   "h": "9c42635c",
-   "src": "phak17",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
+    4,
     5
    ]
   },
   "kap:mm2:Gesundheit und Fitness": {
    "h": "48814928",
-   "src": "phak17",
-   "date": "2026-12-27",
+   "src": "faaphak,wp-caffeine,easamed",
+   "date": "2026-12-31",
    "punkte": [
-    3
+    1,
+    3,
+    4,
+    5,
+    6
    ]
   },
   "kap:f1:VOR und DME": {
@@ -6434,6 +6674,89 @@
     4,
     5,
     6
+   ]
+  },
+  "kap:mm1:Threat and Error Management": {
+   "h": "73375d9b",
+   "src": "wp-threatanderrormanagement",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:mm1:Sicherheitskultur": {
+   "h": "eda794c1",
+   "src": "wp-safetyculture,eu376,easaairops",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:mm3:Aufmerksamkeit und Vigilanz": {
+   "h": "7ca4bb14",
+   "src": "wp-vigilancepsychology,wp-attentionalcontrol,wp-tunnelvision,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:mm3:Menschliche Fehler": {
+   "h": "4b328899",
+   "src": "wp-humanerror,wp-swisscheesemodel",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:mm3:Kommunikation und Crew": {
+   "h": "be66e051",
+   "src": "faaphak,wp-nonverbalcommunication",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kap:mm3:Arbeitslast und Stress": {
+   "h": "51065d7b",
+   "src": "wp-yerkesdodsonlaw,faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:mm3:Automation im Cockpit": {
+   "h": "0e69bb95",
+   "src": "faaphak",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    4,
+    5
    ]
   }
  }
