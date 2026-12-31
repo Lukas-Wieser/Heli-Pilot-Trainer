@@ -6554,6 +6554,16 @@
    "h": "8544acd0",
    "src": "sera25,easaatm",
    "date": "2026-12-31"
+  },
+  "kap:h3:Viertaktprinzip und Bauarten": {
+   "h": "14eb6019",
+   "src": "faaphak,faaamtp,wptorque",
+   "date": "2026-12-31"
+  },
+  "kap:h3:Gemisch und Leaning": {
+   "h": "24e12a76",
+   "src": "faaphak",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6588,20 +6598,11 @@
   },
   "kap:h1:Zelle und Werkstoffe": {
    "h": "94dd20de",
-   "src": "phak03",
-   "date": "2026-12-27",
+   "src": "faaamta,faaphak",
+   "date": "2026-12-31",
    "punkte": [
     2,
     4
-   ]
-  },
-  "kap:h3:Viertaktprinzip und Bauarten": {
-   "h": "14eb6019",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    5
    ]
   },
   "kap:h3:Vergaservereisung": {
@@ -6626,24 +6627,13 @@
     5
    ]
   },
-  "kap:h3:Gemisch und Leaning": {
-   "h": "24e12a76",
-   "src": "phak07",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ]
-  },
   "kap:h3:Kühlung": {
    "h": "98496caa",
-   "src": "phak07",
-   "date": "2026-12-27",
+   "src": "faaphak,faaamtp",
+   "date": "2026-12-31",
    "punkte": [
     1,
+    3,
     4,
     5,
     6
