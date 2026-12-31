@@ -922,6 +922,38 @@
   "wptorque": {
    "title": "Wikipedia, Torque",
    "url": "https://en.wikipedia.org/wiki/Torque"
+  },
+  "skyterr": {
+   "title": "SKYbrary Altimeter Temperature Error Correction",
+   "url": "https://skybrary.aero/articles/altimeter-temperature-error-correction"
+  },
+  "skyset": {
+   "title": "SKYbrary Altimeter Pressure Settings",
+   "url": "https://skybrary.aero/articles/altimeter-pressure-settings"
+  },
+  "wpbora": {
+   "title": "Wikipedia, Bora (wind)",
+   "url": "https://en.wikipedia.org/wiki/Bora_(wind)"
+  },
+  "wpmistral": {
+   "title": "Wikipedia, Mistral (wind)",
+   "url": "https://en.wikipedia.org/wiki/Mistral_(wind)"
+  },
+  "wpsirocco": {
+   "title": "Wikipedia, Sirocco",
+   "url": "https://en.wikipedia.org/wiki/Sirocco"
+  },
+  "wptropop": {
+   "title": "Wikipedia, Tropopause",
+   "url": "https://en.wikipedia.org/wiki/Tropopause"
+  },
+  "wpanticyc": {
+   "title": "Wikipedia, Anticyclone",
+   "url": "https://en.wikipedia.org/wiki/Anticyclone"
+  },
+  "wpgenoa": {
+   "title": "Wikipedia, Genoa low",
+   "url": "https://en.wikipedia.org/wiki/Genoa_low"
   }
  },
  "checked": {
@@ -5469,6 +5501,241 @@
    "h": "93a9e994",
    "src": "faahfh",
    "date": "2026-12-31"
+  },
+  "kap:mt1:Temperatur und Wärmetransport": {
+   "h": "898dc6c5",
+   "src": "faaawx,faaphak",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Temperatur und Wärmetransport": {
+   "h": "10844052",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Druck, Dichte und Höhenmesserfehler": {
+   "h": "9b7a9691",
+   "src": "faaawx,skyterr",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Entstehung des Windes": {
+   "h": "ee207b2f",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt1:Globale Zirkulation und Jetstreams": {
+   "h": "f56941c9",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt1:Wasser in der Atmosphäre": {
+   "h": "94e19610",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "txt:mt1:Wasser in der Atmosphäre": {
+   "h": "8c161fe0",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Luftmassen": {
+   "h": "0e92d4b4",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Tropische Wirbelstürme": {
+   "h": "bc69c7dc",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "txt:mt2:Klimazonen und Tropen": {
+   "h": "df0bea12",
+   "src": "faaawx,wptropop",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Klimazonen und Tropen": {
+   "h": "0b1def49",
+   "src": "faaawx,wptropop",
+   "date": "2026-12-31"
+  },
+  "kap:mt2:Regionale Winde": {
+   "h": "271282e2",
+   "src": "faaawx,foehn,wpbora,wpmistral,wpsirocco",
+   "date": "2026-12-31"
+  },
+  "kap:mt3:Gefahren im Gebirge und Tornados": {
+   "h": "7c779520",
+   "src": "faaawx,aim76",
+   "date": "2026-12-31"
+  },
+  "txt:mt3:Gefahren im Gebirge und Tornados": {
+   "h": "212272b9",
+   "src": "faaawx,aim76",
+   "date": "2026-12-31"
+  },
+  "kap:mt3:Sicht und Sichtbehinderungen": {
+   "h": "05e3bafc",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "kap:mt3:Wetterkarten lesen": {
+   "h": "8d4f889d",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-3": {
+   "h": "470cd4c8",
+   "src": "faaawx,skyterr",
+   "date": "2026-12-31"
+  },
+  "S-mt1-4": {
+   "h": "9363af53",
+   "src": "skyterr",
+   "date": "2026-12-31"
+  },
+  "S-mt1-1": {
+   "h": "c715d0cb",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-2": {
+   "h": "c69d6124",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-5": {
+   "h": "2c76fe69",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-6": {
+   "h": "5a66f33a",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-8": {
+   "h": "be1b801d",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-9": {
+   "h": "1acc1d28",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-1": {
+   "h": "8c578bcc",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-2": {
+   "h": "f99dabe5",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-3": {
+   "h": "5f39e53d",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-4": {
+   "h": "ab414fcf",
+   "src": "lowp",
+   "date": "2026-12-31"
+  },
+  "S-mt2-5": {
+   "h": "4cbbab55",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-6": {
+   "h": "75bdbe7d",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-7": {
+   "h": "a711123c",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-8": {
+   "h": "6a6b7afc",
+   "src": "faaawx,wptropop",
+   "date": "2026-12-31"
+  },
+  "S-mt2-9": {
+   "h": "6ae6a4d3",
+   "src": "foehn",
+   "date": "2026-12-31"
+  },
+  "S-mt2-10": {
+   "h": "c9a27895",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-11": {
+   "h": "7279cd6f",
+   "src": "wpbora",
+   "date": "2026-12-31"
+  },
+  "S-mt2-12": {
+   "h": "e8b27eed",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-1": {
+   "h": "53ff1bad",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-2": {
+   "h": "83ae2af1",
+   "src": "faaawx,faahfh",
+   "date": "2026-12-31"
+  },
+  "S-mt3-4": {
+   "h": "627f01e3",
+   "src": "faaawx,aim76",
+   "date": "2026-12-31"
+  },
+  "S-mt3-5": {
+   "h": "5b3bca7e",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-6": {
+   "h": "edddaa7a",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-7": {
+   "h": "11139f03",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-8": {
+   "h": "5f82f8c8",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-9": {
+   "h": "9bd38d0b",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-10": {
+   "h": "4fc91fda",
+   "src": "wpmetar",
+   "date": "2026-12-31"
+  },
+  "kap:mt1:Entstehung des Windes": {
+   "h": "a0f6a273",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-3": {
+   "h": "0a40d71e",
+   "src": "aim76",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -5663,98 +5930,38 @@
     2
    ]
   },
-  "kap:mt1:Temperatur und Wärmetransport": {
-   "h": "898dc6c5",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    5
-   ]
-  },
   "kap:mt1:Druck, Dichte und Höhenmesserfehler": {
    "h": "ecbbd584",
-   "src": "phak12,phak08",
-   "date": "2026-12-27",
+   "src": "faaphak,skyterr,skyset,faaawx",
+   "date": "2026-12-31",
    "punkte": [
     1,
-    3
-   ]
-  },
-  "kap:mt1:Entstehung des Windes": {
-   "h": "a0f6a273",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    3
-   ]
-  },
-  "kap:mt1:Globale Zirkulation und Jetstreams": {
-   "h": "f56941c9",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    3
-   ]
-  },
-  "kap:mt1:Wasser in der Atmosphäre": {
-   "h": "94e19610",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    4
-   ]
-  },
-  "kap:mt2:Luftmassen": {
-   "h": "0e92d4b4",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    4
+    2,
+    3,
+    4,
+    5
    ]
   },
   "kap:mt3:Eisarten und Bedingungen": {
    "h": "21e8848f",
-   "src": "phak12",
-   "date": "2026-12-27",
+   "src": "faaawx,faaphak",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
+    3,
+    5,
     6
-   ]
-  },
-  "kap:mt3:Gefahren im Gebirge und Tornados": {
-   "h": "7c779520",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    5
-   ]
-  },
-  "kap:mt3:Sicht und Sichtbehinderungen": {
-   "h": "05e3bafc",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    2,
-    5
-   ]
-  },
-  "kap:mt3:Wetterkarten lesen": {
-   "h": "8d4f889d",
-   "src": "phak12",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    5
    ]
   },
   "kap:mt3:Flugwetterdienste": {
    "h": "29a96863",
-   "src": "phak12",
-   "date": "2026-12-27",
+   "src": "faaawx,wpmetar,wptaf",
+   "date": "2026-12-31",
    "punkte": [
+    1,
+    2,
+    3,
     4
    ]
   },
@@ -6204,6 +6411,28 @@
     2,
     3,
     4,
+    6
+   ]
+  },
+  "kap:mt2:Hochs und nicht frontale Tiefs": {
+   "h": "c739413c",
+   "src": "faaawx,wpanticyc,lowp",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "kap:mt2:Wetterlagen im Alpenraum": {
+   "h": "07ed2ea9",
+   "src": "faaawx,foehn",
+   "date": "2026-12-31",
+   "punkte": [
+    2,
+    3,
+    4,
+    5,
     6
    ]
   }
