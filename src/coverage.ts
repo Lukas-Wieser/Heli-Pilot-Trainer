@@ -7,20 +7,27 @@ export const coverage = data.subjects
 export const licences = ['PPL', 'CPL', 'ATPL'] as const
 export type Licence = typeof licences[number]
 export type Filter = Licence | 'all'
-export interface Topic { t: string; level: number; k: number[]; atpl?: number; cpl?: number; c?: string; g?: string }
+/** r: eine Ziffer je Prüfpunkt (0 offen, 1 teilweise, 2 abgedeckt), rc: dasselbe für CPL, wenn abweichend. */
+export interface Topic { t: string; k: number[]; r: string; rc?: string; atpl?: number; cpl?: number; c?: string; g?: string }
 
-/** Gewicht je Stufe: offen, angerissen, teilweise, gut. */
-export const levels = [['○', 'offen', 0], ['◔', 'angerissen', 0.25], ['◑', 'teilweise', 0.5], ['●', 'gut', 1]] as const
+/** Anzeige je Thema: offen, angerissen, teilweise, gut. */
+export const levels = [['○', 'offen'], ['◔', 'angerissen'], ['◑', 'teilweise'], ['●', 'gut']] as const
 
 export type Subject = typeof coverage[number]
 /** Themen eines Fachs, die zur Lizenz gehören. */
 export const topicsOf = (s: Subject, l: Licence): Topic[] => l === 'PPL' ? s.ppl : s.topics.filter(t => t[l === 'CPL' ? 'cpl' : 'atpl'] > 0)
-/** CPL und ATPL zählen je Lernziel, PPL je Thema (dort gibt es keine Lernzielliste). */
-const weight = (t: Topic, l: Licence) => l === 'PPL' ? 1 : (l === 'CPL' ? t.cpl : t.atpl) ?? 0
+/** Bewertungen der Prüfpunkte, die zur Lizenz gehören: Lernziele (CPL, ATPL) bzw. Syllabuszeilen (PPL). */
+const ratings = (t: Topic, l: Licence) => l === 'CPL' ? t.rc ?? t.r : t.r
+const points = (r: string) => [...r].reduce((sum, x) => sum + Number(x), 0)
+/** Stufe eines Themas: 0 offen, 1 unter 40 %, 2 unter 80 %, sonst 3. */
+export function level(t: Topic, l: Licence) {
+  const r = ratings(t, l), share = points(r) / (2 * r.length)
+  return share === 0 ? 0 : share < 0.4 ? 1 : share < 0.8 ? 2 : 3
+}
+/** Jeder Prüfpunkt zählt gleich viel, für alle drei Lizenzen. */
 export function percent(subjects: Subject[], l: Licence) {
-  let sum = 0, all = 0
-  for (const s of subjects) for (const t of topicsOf(s, l)) { all += weight(t, l); sum += weight(t, l) * levels[t.level][2] }
-  return all ? Math.round(100 * sum / all) : 0
+  const r = subjects.flatMap(s => topicsOf(s, l)).map(t => ratings(t, l)).join('')
+  return r ? Math.round(50 * points(r) / r.length) : 0
 }
 
 const byCard = new Map<number, Set<Licence>>()
