@@ -1450,8 +1450,8 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wann darf Hörbereitschaft unterbrochen werden?",
-  "a": "Nur mit Zustimmung der zuständigen Funkstelle.",
-  "en": "Only with the approval of the responsible station."
+  "a": "Nur aus Sicherheitsgründen oder nachdem die Flugverkehrsdienststelle informiert wurde.",
+  "en": "Only for reasons of safety, or after informing the ATS unit concerned."
  },
  {
   "id": "ff-185",
@@ -1797,7 +1797,7 @@
   "s": "090",
   "t": "AFZ",
   "q": "Welche Eintragung des Abflugplatzes und der Abblockzeit im Flugplan ist richtig?",
-  "a": "ICAO-Ortskennung des Flugplatzes und die voraussichtliche Abblockzeit in UTC (vierstellig).\nBeispiel: LOWW 0930",
+  "a": "ICAO-Ortskennung des Flugplatzes und direkt dahinter die voraussichtliche Abblockzeit in UTC (vierstellig).\nBeispiel: LOWW0930",
   "en": "ICAO location indicator of the aerodrome and the estimated off-block time in UTC (four digits). Example: LOWW 0930"
  },
  {
@@ -1805,7 +1805,7 @@
   "s": "090",
   "t": "AFZ",
   "q": "Welche Geschwindigkeits- und Reiseflughöheneintragung (in Flugfläche) im Flugplan ist richtig?",
-  "a": "Geschwindigkeit gefolgt von Flughöhenangabe.\nBeispiel: N0120 F100",
+  "a": "Geschwindigkeit, ohne Leerzeichen gefolgt von der Flughöhenangabe.\nBeispiel: N0120F100",
   "en": "Speed followed by the level. Example: N0120 F100"
  },
  {
@@ -1813,7 +1813,7 @@
   "s": "090",
   "t": "AFZ",
   "q": "Wie werden dreißigtausend Fuß in Flight Level und Altitude im Flugplan ausgedrückt?",
-  "a": "FL300 beziehungsweise A300."
+  "a": "F300 beziehungsweise A300."
  },
  {
   "id": "ff-232",
@@ -1841,9 +1841,9 @@
   "id": "ff-235",
   "s": "090",
   "t": "AFZ",
-  "q": "Wie lautet die Phrase für den Übergang vom Instrumentenflug zum Sichtflug und welcher Zeitparameter ist zu beachten?",
-  "a": "„Cancelling IFR“; der Zeitpunkt des Übergangs ist anzugeben.",
-  "en": "“CANCELLING IFR”; the time of the change must be stated."
+  "q": "Wie lautet die Phrase für den Übergang vom Instrumentenflug zum Sichtflug und was ist zusätzlich mitzuteilen?",
+  "a": "„CANCELLING MY IFR FLIGHT“, zusammen mit allfälligen Änderungen des laufenden Flugplans.",
+  "en": "“CANCELLING MY IFR FLIGHT”, together with any changes to the current flight plan."
  },
  {
   "id": "ff-236",
