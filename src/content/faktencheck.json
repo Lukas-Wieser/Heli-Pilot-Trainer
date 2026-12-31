@@ -6519,6 +6519,41 @@
    "h": "54c8d95e",
    "src": "wpdf",
    "date": "2026-12-31"
+  },
+  "010-5": {
+   "h": "59fcb427",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "QG-6": {
+   "h": "1c60d421",
+   "src": "aica825",
+   "date": "2026-12-31"
+  },
+  "kap:lw1:Mindesthöhen im Sichtflug": {
+   "h": "d647041e",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "kap:lw1:Lichter am Luftfahrzeug": {
+   "h": "9efd6f85",
+   "src": "sera25,cs27",
+   "date": "2026-12-31"
+  },
+  "kap:lw3:Hindernisse und gesperrte Flächen": {
+   "h": "3cec9c13",
+   "src": "easaadr",
+   "date": "2026-12-31"
+  },
+  "kap:lw3:Rettung, Feuerwehr und Vorfeld": {
+   "h": "93578fc0",
+   "src": "easaadr",
+   "date": "2026-12-31"
+  },
+  "kap:lw2:Staffelung": {
+   "h": "8544acd0",
+   "src": "sera25,easaatm",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6530,74 +6565,22 @@
     2
    ]
   },
-  "kap:lw1:Mindesthöhen im Sichtflug": {
-   "h": "d647041e",
-   "src": "sera25",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    3,
-    4
-   ]
-  },
-  "kap:lw1:Lichter am Luftfahrzeug": {
-   "h": "9efd6f85",
-   "src": "sera25",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    3,
-    4,
-    5
-   ]
-  },
   "kap:lw3:Anflugbefeuerung": {
    "h": "fac3dbaa",
    "src": "easaadr",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    4
-   ]
-  },
-  "kap:lw3:Hindernisse und gesperrte Flächen": {
-   "h": "3cec9c13",
-   "src": "easaadr",
-   "date": "2026-12-27",
-   "punkte": [
-    4,
-    5
-   ]
-  },
-  "kap:lw3:Rettung, Feuerwehr und Vorfeld": {
-   "h": "93578fc0",
-   "src": "easaadr",
-   "date": "2026-12-27",
+   "date": "2026-12-31",
    "punkte": [
     1,
     2,
     3,
     4
-   ]
-  },
-  "kap:lw2:Staffelung": {
-   "h": "8544acd0",
-   "src": "sera25",
-   "date": "2026-12-27",
-   "punkte": [
-    1,
-    2,
-    4,
-    5
    ]
   },
   "kap:bv1:Gewerblicher Betrieb und AOC": {
    "h": "376d1df7",
-   "src": "easaairops",
-   "date": "2026-12-27",
+   "src": "easaairopspdf",
+   "date": "2026-12-31",
    "punkte": [
-    1,
     2,
     3,
     4
