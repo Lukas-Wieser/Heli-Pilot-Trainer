@@ -27,11 +27,11 @@
      "title": "Die Schichten",
      "points": [
       "Troposphäre: hier findet das Wetter statt. Die Temperatur nimmt mit der Höhe ab.",
-      "Tropopause: Grenze, in ISA bei 11 km (36 090 ft). Am Pol tiefer (ca. 9 km / 30 000 ft), am Äquator höher (ca. 17 km / 56 000 ft).",
+      "Tropopause: Grenze, in ISA bei 11 km (36 090 ft). Am Pol tiefer (ca. 8 km / 26 000 ft), am Äquator höher (ca. 16 bis 18 km / 53 000 bis 59 000 ft).",
       "Darüber Stratosphäre (mit Ozonschicht), Mesosphäre, Thermosphäre."
      ],
      "fig": "schichten",
-     "text": "Die Atmosphäre ist in Schichten gegliedert. Ganz unten liegt die Troposphäre. Hier spielt sich das Wetter ab, und die Temperatur nimmt nach oben ab. Ihre Obergrenze heißt Tropopause. In der Normatmosphäre liegt sie bei 11 Kilometern oder 36 090 Fuß, über den Polen tiefer, bei etwa 9 Kilometern oder 30 000 Fuß, und über dem Äquator höher, bei etwa 17 Kilometern oder 56 000 Fuß. Darüber folgen die Stratosphäre mit der Ozonschicht, die Mesosphäre und die Thermosphäre."
+     "text": "Die Atmosphäre ist in Schichten gegliedert. Ganz unten liegt die Troposphäre. Hier spielt sich das Wetter ab, und die Temperatur nimmt nach oben ab. Ihre Obergrenze heißt Tropopause. In der Normatmosphäre liegt sie bei 11 Kilometern oder 36 090 Fuß, über den Polen tiefer, bei etwa 8 Kilometern oder 26 000 Fuß, und über dem Äquator höher, bei etwa 16 bis 18 Kilometern oder 53 000 bis 59 000 Fuß. Darüber folgen die Stratosphäre mit der Ozonschicht, die Mesosphäre und die Thermosphäre."
     }
    },
    {
@@ -947,7 +947,7 @@
       "Squall Lines und Easterly Waves in den Tropen.",
       "Staub- und Sandstürme senken die Sicht."
      ],
-     "text": "Die Tropopause liegt in den Tropen höher (etwa 17 km) als an den Polen (etwa 9 km)."
+     "text": "Die Tropopause liegt in den Tropen höher (etwa 16 bis 18 km) als an den Polen (etwa 8 km)."
     }
    },
    {

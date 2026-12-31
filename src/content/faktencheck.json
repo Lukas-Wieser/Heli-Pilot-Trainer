@@ -1598,6 +1598,58 @@
   "wp-icingprot": {
    "title": "Wikipedia, Ice protection system",
    "url": "https://en.wikipedia.org/wiki/Ice_protection_system"
+  },
+  "fzgris": {
+   "title": "RIS, Funker-Zeugnisgesetz 1998",
+   "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012896"
+  },
+  "wp-weatherfront": {
+   "title": "Wikipedia, Weather front",
+   "url": "https://en.wikipedia.org/wiki/Weather_front"
+  },
+  "faahazmat": {
+   "title": "FAA, What is HazMat",
+   "url": "https://www.faa.gov/hazmat/what_is_hazmat"
+  },
+  "wp-airtrafficcontrol": {
+   "title": "Wikipedia, Air traffic control",
+   "url": "https://en.wikipedia.org/wiki/Air_traffic_control"
+  },
+  "wp-proceduralmemory": {
+   "title": "Wikipedia, Procedural memory",
+   "url": "https://en.wikipedia.org/wiki/Procedural_memory"
+  },
+  "wp-listoftranspondercodes": {
+   "title": "Wikipedia, List of transponder codes",
+   "url": "https://en.wikipedia.org/wiki/List_of_transponder_codes"
+  },
+  "wp-typesofradioemissions": {
+   "title": "Wikipedia, Types of radio emissions",
+   "url": "https://en.wikipedia.org/wiki/Types_of_radio_emissions"
+  },
+  "wp-spuriousemission": {
+   "title": "Wikipedia, Spurious emission",
+   "url": "https://en.wikipedia.org/wiki/Spurious_emission"
+  },
+  "wp-frequencydrift": {
+   "title": "Wikipedia, Frequency drift",
+   "url": "https://en.wikipedia.org/wiki/Frequency_drift"
+  },
+  "wp-tropicalcyclone": {
+   "title": "Wikipedia, Tropical cyclone",
+   "url": "https://en.wikipedia.org/wiki/Tropical_cyclone"
+  },
+  "wp-airfieldtrafficpattern": {
+   "title": "Wikipedia, Airfield traffic pattern",
+   "url": "https://en.wikipedia.org/wiki/Airfield_traffic_pattern"
+  },
+  "wp-instrumentlandingsystem": {
+   "title": "Wikipedia, Instrument landing system",
+   "url": "https://en.wikipedia.org/wiki/Instrument_landing_system"
+  },
+  "wp-hardlanding": {
+   "title": "Wikipedia, Hard landing",
+   "url": "https://en.wikipedia.org/wiki/Hard_landing"
   }
  },
  "checked": {
@@ -7446,11 +7498,6 @@
    "src": "faaphak",
    "date": "2026-12-31"
   },
-  "txt:mt2:Klimazonen und Tropen": {
-   "h": "8a436bf7",
-   "src": "wptropop",
-   "date": "2026-12-31"
-  },
   "kap:mt2:Regionale Winde": {
    "h": "271282e2",
    "src": "foehn,wpbora,wpmistral,wpsirocco,faaawx",
@@ -7666,16 +7713,6 @@
    "src": "wptaf,easaatm",
    "date": "2026-12-31"
   },
-  "kap:met1:Die Schichten": {
-   "h": "01506ca7",
-   "src": "atmo,isa,wptropop",
-   "date": "2026-12-31"
-  },
-  "txt:met1:Die Schichten": {
-   "h": "1619bce9",
-   "src": "atmo,isa,wptropop",
-   "date": "2026-12-31"
-  },
   "txt:h4:Stromerzeugung": {
    "h": "e59b6861",
    "src": "faahfh",
@@ -7699,6 +7736,36 @@
   "txt:ae3:Gleichgewicht, Stabilität, Steuerung": {
    "h": "5bad700f",
    "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-mt3-7": {
+   "h": "11139f03",
+   "src": "wp-weatherfront",
+   "date": "2026-12-31"
+  },
+  "S-bv1-8": {
+   "h": "f5884635",
+   "src": "faahazmat",
+   "date": "2026-12-31"
+  },
+  "S-p1-2": {
+   "h": "fa98e007",
+   "src": "wp-proceduralmemory",
+   "date": "2026-12-31"
+  },
+  "ff-149": {
+   "h": "f3728dca",
+   "src": "wp-listoftranspondercodes",
+   "date": "2026-12-31"
+  },
+  "ff-103": {
+   "h": "7fef8484",
+   "src": "wp-spuriousemission",
+   "date": "2026-12-31"
+  },
+  "ff-117": {
+   "h": "ff72da00",
+   "src": "wp-instrumentlandingsystem",
    "date": "2026-12-31"
   }
  },
@@ -8316,11 +8383,6 @@
   "ff-57": {
    "h": "ab175653",
    "src": "wpsimplex",
-   "date": "2026-12-31"
-  },
-  "ff-117": {
-   "h": "ff72da00",
-   "src": "wpils",
    "date": "2026-12-31"
   },
   "ff-108": {
@@ -9179,6 +9241,73 @@
     2,
     3
    ]
+  },
+  "ff-201": {
+   "h": "4c5fdc7c",
+   "src": "wp-airtrafficcontrol",
+   "date": "2026-12-31"
+  },
+  "txt:mt2:Klimazonen und Tropen": {
+   "h": "df0bea12",
+   "src": "wptropop",
+   "date": "2026-12-31"
+  },
+  "kap:met1:Die Schichten": {
+   "h": "4945e050",
+   "src": "atmo,isa",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    3
+   ]
+  },
+  "txt:met1:Die Schichten": {
+   "h": "29291c4e",
+   "src": "atmo",
+   "date": "2026-12-31"
+  },
+  "ff-97": {
+   "h": "a311aaca",
+   "src": "wp-typesofradioemissions",
+   "date": "2026-12-31"
+  },
+  "ff-41": {
+   "h": "7f3748c8",
+   "src": "fzgris",
+   "date": "2026-12-31"
+  },
+  "ff-47": {
+   "h": "0f0002a1",
+   "src": "fzgris",
+   "date": "2026-12-31"
+  },
+  "ff-49": {
+   "h": "5da570c8",
+   "src": "fzgris",
+   "date": "2026-12-31"
+  },
+  "ff-102": {
+   "h": "6ff5b9d4",
+   "src": "wp-frequencydrift",
+   "date": "2026-12-31"
+  },
+  "txt:mt2:Tropische Wirbelstürme": {
+   "h": "43326ac1",
+   "src": "wp-tropicalcyclone",
+   "date": "2026-12-31"
+  },
+  "regeln:pattern:Kurs, Höhe und Meldung": {
+   "h": "4e628b51",
+   "src": "wp-airfieldtrafficpattern",
+   "date": "2026-12-31",
+   "punkte": [
+    1
+   ]
+  },
+  "txt:h8:Fahrwerk und Schwimmer": {
+   "h": "89f8a288",
+   "src": "wp-hardlanding",
+   "date": "2026-12-31"
   }
  }
 }

@@ -38,7 +38,7 @@ const schichten = (
     <Label x={164} y={144} s={13} c="#c9d9e8">Polarlicht</Label><Label x={164} y={226} s={13} c="#dbe8f0">leuchtende Nachtwolken</Label><Label x={164} y={502} s={14}>Wetter</Label>
     <Label x={398} y={60} a="middle" s={14} c="#ffb3a6">Temperatur</Label>
     <Label x={666} y={Y(100) - 7} a="end" s={13} c="#c9d9e8">Grenze zum Weltraum</Label>
-    <rect y="526" width="680" height="74" fill={K} /><Label x={340} y={553} a="middle" c={P.white} b s={16}>Tropopause: in ISA 36 090 ft (11 km)</Label><Label x={340} y={579} a="middle" c="#c4ced5" s={15}>Pol ca. 30 000 ft (9 km), Äquator ca. 56 000 ft (17 km)</Label>
+    <rect y="526" width="680" height="74" fill={K} /><Label x={340} y={553} a="middle" c={P.white} b s={16}>Tropopause: in ISA 36 090 ft (11 km)</Label><Label x={340} y={579} a="middle" c="#c4ced5" s={15}>Pol ca. 26 000 ft (8 km), Äquator 53 000–59 000 ft (16–18 km)</Label>
   </Bild>
 )
 
