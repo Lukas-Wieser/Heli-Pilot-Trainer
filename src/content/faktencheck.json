@@ -1214,6 +1214,86 @@
   "faaifh2": {
    "title": "FAA Instrument Flying Handbook (FAA-H-8083-15B)",
    "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+  },
+  "wp-bourdontube": {
+   "title": "Wikipedia, Bourdon tube",
+   "url": "https://en.wikipedia.org/wiki/Bourdon_tube"
+  },
+  "wp-pressuremeasurement": {
+   "title": "Wikipedia, Pressure measurement",
+   "url": "https://en.wikipedia.org/wiki/Pressure_measurement"
+  },
+  "wp-resistancethermometer": {
+   "title": "Wikipedia, Resistance thermometer",
+   "url": "https://en.wikipedia.org/wiki/Resistance_thermometer"
+  },
+  "wp-thermocouple": {
+   "title": "Wikipedia, Thermocouple",
+   "url": "https://en.wikipedia.org/wiki/Thermocouple"
+  },
+  "wp-fuelgauge": {
+   "title": "Wikipedia, Fuel gauge",
+   "url": "https://en.wikipedia.org/wiki/Fuel_gauge"
+  },
+  "wp-tachometer": {
+   "title": "Wikipedia, Tachometer",
+   "url": "https://en.wikipedia.org/wiki/Tachometer"
+  },
+  "wp-torquesensor": {
+   "title": "Wikipedia, Torque sensor",
+   "url": "https://en.wikipedia.org/wiki/Torque_sensor"
+  },
+  "wp-pitotstaticsystem": {
+   "title": "Wikipedia, Pitot–static system",
+   "url": "https://en.wikipedia.org/wiki/Pitot–static_system"
+  },
+  "wp-totalairtemperature": {
+   "title": "Wikipedia, Total air temperature",
+   "url": "https://en.wikipedia.org/wiki/Total_air_temperature"
+  },
+  "wp-phaseshifttorquemeasurement": {
+   "title": "Wikipedia, Phase shift torque measurement",
+   "url": "https://en.wikipedia.org/wiki/Phase_shift_torque_measurement"
+  },
+  "wp-stabilityaugmentationsystem": {
+   "title": "Wikipedia, Stability augmentation system",
+   "url": "https://en.wikipedia.org/wiki/Stability_augmentation_system"
+  },
+  "wp-autopilot": {
+   "title": "Wikipedia, Autopilot",
+   "url": "https://en.wikipedia.org/wiki/Autopilot"
+  },
+  "wp-flightmanagementsystem": {
+   "title": "Wikipedia, Flight management system",
+   "url": "https://en.wikipedia.org/wiki/Flight_management_system"
+  },
+  "wp-terrainawarenessandwarningsystem": {
+   "title": "Wikipedia, Terrain awareness and warning system",
+   "url": "https://en.wikipedia.org/wiki/Terrain_awareness_and_warning_system"
+  },
+  "wp-trafficcollisionavoidancesystem": {
+   "title": "Wikipedia, Traffic collision avoidance system",
+   "url": "https://en.wikipedia.org/wiki/Traffic_collision_avoidance_system"
+  },
+  "wp-electronicflightbag": {
+   "title": "Wikipedia, Electronic flight bag",
+   "url": "https://en.wikipedia.org/wiki/Electronic_flight_bag"
+  },
+  "wp-flightrecorder": {
+   "title": "Wikipedia, Flight recorder",
+   "url": "https://en.wikipedia.org/wiki/Flight_recorder"
+  },
+  "wp-attitudeandheadingreferencesystem": {
+   "title": "Wikipedia, Attitude and heading reference system",
+   "url": "https://en.wikipedia.org/wiki/Attitude_and_heading_reference_system"
+  },
+  "skyadc": {
+   "title": "SKYbrary Air Data Computer",
+   "url": "https://skybrary.aero/articles/air-data-computer-adc"
+  },
+  "pat5915273": {
+   "title": "US-Patent 5915273, Flight indicator for a helicopter (FLI)",
+   "url": "https://patents.google.com/patent/US5915273"
   }
  },
  "checked": {
@@ -6481,6 +6561,151 @@
    "h": "9fd1f982",
    "src": "wp-pulserepetitionfrequency",
    "date": "2026-12-31"
+  },
+  "kap:i22a:Druck- und Temperatursensoren": {
+   "h": "5ac98753",
+   "src": "faaamta,wp-bourdontube,wp-pressuremeasurement,wp-thermocouple,wp-resistancethermometer",
+   "date": "2026-12-31"
+  },
+  "kap:i22a:Kraftstoffmenge und Durchfluss": {
+   "h": "40fed4e9",
+   "src": "faaamta,wp-fuelgauge",
+   "date": "2026-12-31"
+  },
+  "kap:i22a:Pitot-Statik und Lufttemperatur": {
+   "h": "88b603cc",
+   "src": "faaamta,wp-pitotstaticsystem,wp-totalairtemperature,skyadc,faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22a-1": {
+   "h": "32456547",
+   "src": "wp-thermocouple",
+   "date": "2026-12-31"
+  },
+  "S-i22a-2": {
+   "h": "bc155d47",
+   "src": "wp-bourdontube",
+   "date": "2026-12-31"
+  },
+  "S-i22a-3": {
+   "h": "8814d038",
+   "src": "wp-fuelgauge",
+   "date": "2026-12-31"
+  },
+  "S-i22a-4": {
+   "h": "1c0ee56f",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-i22a-5": {
+   "h": "28da1f5f",
+   "src": "wptorque",
+   "date": "2026-12-31"
+  },
+  "S-i22a-6": {
+   "h": "9952c862",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22a-7": {
+   "h": "3bee875c",
+   "src": "skyadc",
+   "date": "2026-12-31"
+  },
+  "S-i22a-8": {
+   "h": "aa1e0608",
+   "src": "wp-totalairtemperature",
+   "date": "2026-12-31"
+  },
+  "kap:i22d:Stabilisierung: SAS und Trimm": {
+   "h": "f0a1ff8b",
+   "src": "faahfh,wp-stabilityaugmentationsystem,wp-autopilot,wp-attitudeandheadingreferencesystem",
+   "date": "2026-12-31"
+  },
+  "txt:i22d:Stabilisierung: SAS und Trimm": {
+   "h": "bb8d9400",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:i22d:Autopilot und Modi": {
+   "h": "5480209b",
+   "src": "faahfh,wp-autopilot",
+   "date": "2026-12-31"
+  },
+  "txt:i22d:Autopilot und Modi": {
+   "h": "214d9f36",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "kap:i22d:FMS und Datenlink": {
+   "h": "60aa5df4",
+   "src": "faaifh,wp-flightmanagementsystem",
+   "date": "2026-12-31"
+  },
+  "txt:i22d:FMS und Datenlink": {
+   "h": "b45e6b95",
+   "src": "faaifh",
+   "date": "2026-12-31"
+  },
+  "kap:i22d:Warnsysteme und Radarhöhe": {
+   "h": "274fcfce",
+   "src": "cs27,faaamta,faahfh,faaifh",
+   "date": "2026-12-31"
+  },
+  "kap:i22d:HTAWS und ACAS": {
+   "h": "57f275ec",
+   "src": "wp-terrainawarenessandwarningsystem,wp-trafficcollisionavoidancesystem",
+   "date": "2026-12-31"
+  },
+  "S-i22d-1": {
+   "h": "053ec06e",
+   "src": "wp-stabilityaugmentationsystem,wp-autopilot",
+   "date": "2026-12-31"
+  },
+  "S-i22d-2": {
+   "h": "7c244ba9",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-3": {
+   "h": "2adcee31",
+   "src": "faahfh,wp-autopilot",
+   "date": "2026-12-31"
+  },
+  "S-i22d-4": {
+   "h": "d3d95fd3",
+   "src": "faahfh,wp-autopilot",
+   "date": "2026-12-31"
+  },
+  "S-i22d-5": {
+   "h": "b8a9e6c0",
+   "src": "wp-flightmanagementsystem",
+   "date": "2026-12-31"
+  },
+  "S-i22d-7": {
+   "h": "1eb25c0b",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "S-i22d-9": {
+   "h": "c2dc51fa",
+   "src": "wp-trafficcollisionavoidancesystem",
+   "date": "2026-12-31"
+  },
+  "S-i22d-10": {
+   "h": "ec20b590",
+   "src": "wp-trafficcollisionavoidancesystem",
+   "date": "2026-12-31"
+  },
+  "S-i22d-11": {
+   "h": "04e273fe",
+   "src": "pat5915273",
+   "date": "2026-12-31"
+  },
+  "S-i22d-14": {
+   "h": "5cf3667d",
+   "src": "wp-flightrecorder",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6732,15 +6957,6 @@
     3
    ]
   },
-  "kap:i22a:Pitot-Statik und Lufttemperatur": {
-   "h": "88b603cc",
-   "src": "phak08",
-   "date": "2026-12-27",
-   "punkte": [
-    3,
-    6
-   ]
-  },
   "kap:i22b:Höhenmesser im Detail": {
    "h": "d14be8e0",
    "src": "phak08",
@@ -6906,11 +7122,12 @@
   },
   "kap:i22d:Rekorder und Bordrechner": {
    "h": "4b398e1d",
-   "src": "easaairopspdf",
+   "src": "wp-flightrecorder",
    "date": "2026-12-31",
    "punkte": [
     1,
-    2
+    2,
+    3
    ]
   },
   "kap:c1:Funkausfall im Sichtflug": {
@@ -7218,6 +7435,33 @@
   "kap:rn1:Impulstechnik": {
    "h": "809236ce",
    "src": "wp-radar,wp-pulserepetitionfrequency,wp-distancemeasuringequipment,wp-secondarysurveillanceradar",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "kap:i22a:Drehzahl- und Drehmomentmessung": {
+   "h": "0ea6bb2b",
+   "src": "faaamta,faahfh,wp-tachometer,wp-phaseshifttorquemeasurement,wp-torquesensor",
+   "date": "2026-12-31",
+   "punkte": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "txt:i22d:Warnsysteme und Radarhöhe": {
+   "h": "f21fb920",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "kap:i22d:Glascockpit und EFB": {
+   "h": "e35dd882",
+   "src": "faaphak,pat5915273,wp-electronicflightbag",
    "date": "2026-12-31",
    "punkte": [
     1,
