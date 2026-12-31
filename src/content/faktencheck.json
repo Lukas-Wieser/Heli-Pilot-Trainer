@@ -1566,6 +1566,18 @@
   "wpheterodyne": {
    "title": "Wikipedia, Heterodyne",
    "url": "https://en.wikipedia.org/wiki/Heterodyne"
+  },
+  "wptc": {
+   "title": "Wikipedia, Tropical cyclone",
+   "url": "https://en.wikipedia.org/wiki/Tropical_cyclone"
+  },
+  "wpswa": {
+   "title": "Wikipedia, Surface weather analysis",
+   "url": "https://en.wikipedia.org/wiki/Surface_weather_analysis"
+  },
+  "wpfog": {
+   "title": "Wikipedia, Fog",
+   "url": "https://en.wikipedia.org/wiki/Fog"
   }
  },
  "checked": {
@@ -5363,6 +5375,466 @@
    "h": "b2caf157",
    "src": "wpyerkes",
    "date": "2026-12-28"
+  },
+  "S-lw2-1": {
+   "h": "00ae153a",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "S-lw2-3": {
+   "h": "8e9ab88b",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "S-lw2-5": {
+   "h": "752fec14",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "S-lw2-11": {
+   "h": "b4f2262c",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "S-lw2-12": {
+   "h": "9b074440",
+   "src": "easaatm",
+   "date": "2026-12-31"
+  },
+  "S-lw2-9": {
+   "h": "4cb80905",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "S-lw2-10": {
+   "h": "c782a7b1",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "S-p1-3": {
+   "h": "a7bb8309",
+   "src": "easaairopspdf",
+   "date": "2026-12-31"
+  },
+  "S-n3-1": {
+   "h": "66a8bad7",
+   "src": "easaairopspdf",
+   "date": "2026-12-31"
+  },
+  "S-k8-9": {
+   "h": "37105a11",
+   "src": "easaairopspdf",
+   "date": "2026-12-31"
+  },
+  "S-h5-4": {
+   "h": "03857020",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h5-8": {
+   "h": "64708b8c",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h7-3": {
+   "h": "65de55fe",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h7-5": {
+   "h": "7ef819ad",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h7-6": {
+   "h": "6721b9fc",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-1": {
+   "h": "fa85c514",
+   "src": "wpsafelife",
+   "date": "2026-12-31"
+  },
+  "S-h8-2": {
+   "h": "b6acb831",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "S-h8-3": {
+   "h": "3000fd38",
+   "src": "easacaw",
+   "date": "2026-12-31"
+  },
+  "S-h8-6": {
+   "h": "7230e2e4",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-7": {
+   "h": "1656e13d",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-h8-8": {
+   "h": "93a9e994",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h8-9": {
+   "h": "dd36f0bd",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-13": {
+   "h": "ecddcbdc",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h8-15": {
+   "h": "5a5cce60",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-h8-17": {
+   "h": "3b3024dd",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-h8-18": {
+   "h": "7d13cb5a",
+   "src": "faaamta",
+   "date": "2026-12-31"
+  },
+  "S-mt1-3": {
+   "h": "470cd4c8",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mt1-6": {
+   "h": "5a66f33a",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-8": {
+   "h": "be1b801d",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-9": {
+   "h": "1acc1d28",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-lw2-6": {
+   "h": "3294846a",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "S-p1-4": {
+   "h": "c28ce9ae",
+   "src": "easaaircrew",
+   "date": "2026-12-31"
+  },
+  "S-h8-4": {
+   "h": "e8badc48",
+   "src": "easacaw",
+   "date": "2026-12-31"
+  },
+  "S-mt1-1": {
+   "h": "c715d0cb",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt1-5": {
+   "h": "2c76fe69",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-h8-16": {
+   "h": "deabbf15",
+   "src": "wptorque",
+   "date": "2026-12-31"
+  },
+  "S-mt2-2": {
+   "h": "f99dabe5",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-6": {
+   "h": "75bdbe7d",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-11": {
+   "h": "7279cd6f",
+   "src": "wpbora",
+   "date": "2026-12-31"
+  },
+  "S-mt3-1": {
+   "h": "53ff1bad",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt3-10": {
+   "h": "4fc91fda",
+   "src": "wpmetar",
+   "date": "2026-12-31"
+  },
+  "S-mt3-3": {
+   "h": "0a40d71e",
+   "src": "aim76",
+   "date": "2026-12-31"
+  },
+  "S-mt3-4": {
+   "h": "627f01e3",
+   "src": "aim76",
+   "date": "2026-12-31"
+  },
+  "S-mt2-4": {
+   "h": "ab414fcf",
+   "src": "lowp",
+   "date": "2026-12-31"
+  },
+  "S-mt2-7": {
+   "h": "a711123c",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-8": {
+   "h": "6a6b7afc",
+   "src": "wptropop",
+   "date": "2026-12-31"
+  },
+  "S-mt3-8": {
+   "h": "5f82f8c8",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mt2-9": {
+   "h": "6ae6a4d3",
+   "src": "foehn",
+   "date": "2026-12-31"
+  },
+  "S-mt3-5": {
+   "h": "5b3bca7e",
+   "src": "sera25",
+   "date": "2026-12-31"
+  },
+  "S-mt2-3": {
+   "h": "5f39e53d",
+   "src": "fogwiki",
+   "date": "2026-12-31"
+  },
+  "S-mt2-10": {
+   "h": "c9a27895",
+   "src": "faaawx",
+   "date": "2026-12-31"
+  },
+  "S-mm2-11": {
+   "h": "25f170ec",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-mm3-9": {
+   "h": "3c1032f2",
+   "src": "annex10",
+   "date": "2026-12-31"
+  },
+  "S-mm3-14": {
+   "h": "0d9b7c7e",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-mm3-16": {
+   "h": "6a390b84",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-1": {
+   "h": "820701be",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-2": {
+   "h": "de72756c",
+   "src": "wp-knotunit",
+   "date": "2026-12-31"
+  },
+  "S-ae1-3": {
+   "h": "a14ccc03",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-4": {
+   "h": "ccb40104",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-5": {
+   "h": "30aa6de5",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-6": {
+   "h": "409f1641",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-7": {
+   "h": "7ba17c9a",
+   "src": "wp-speedofsound",
+   "date": "2026-12-31"
+  },
+  "S-ae3-9": {
+   "h": "5f02dc84",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae3-10": {
+   "h": "a6979891",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-mm1-2": {
+   "h": "1680e794",
+   "src": "wp-swisscheesemodel",
+   "date": "2026-12-31"
+  },
+  "S-mm3-8": {
+   "h": "ec39ecbb",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-ae1-8": {
+   "h": "c331c05c",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae3-3": {
+   "h": "1e9d43b6",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae3-11": {
+   "h": "e2e99857",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae2-8": {
+   "h": "63447acc",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-9": {
+   "h": "b72a0c1a",
+   "src": "faarfh",
+   "date": "2026-12-31"
+  },
+  "S-ae1-10": {
+   "h": "0704063a",
+   "src": "faarfh",
+   "date": "2026-12-31"
+  },
+  "S-rn1-2": {
+   "h": "4579be06",
+   "src": "wp-veryhighfrequency",
+   "date": "2026-12-31"
+  },
+  "S-rn1-3": {
+   "h": "5198d33d",
+   "src": "wp-monopoleantenna",
+   "date": "2026-12-31"
+  },
+  "S-rn1-6": {
+   "h": "506ee86d",
+   "src": "wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "S-rn1-9": {
+   "h": "9b3ab8fb",
+   "src": "wp-distancemeasuringequipment",
+   "date": "2026-12-31"
+  },
+  "S-rn1-10": {
+   "h": "16b62323",
+   "src": "wp-vhfomnidirectionalrange",
+   "date": "2026-12-31"
+  },
+  "S-rn1-16": {
+   "h": "1984d0d3",
+   "src": "transponder",
+   "date": "2026-12-31"
+  },
+  "S-rn1-18": {
+   "h": "9fd1f982",
+   "src": "wp-pulserepetitionfrequency",
+   "date": "2026-12-31"
+  },
+  "S-rn1-5": {
+   "h": "07fbf59a",
+   "src": "wp-radiohorizon",
+   "date": "2026-12-31"
+  },
+  "S-i22a-1": {
+   "h": "32456547",
+   "src": "wp-thermocouple",
+   "date": "2026-12-31"
+  },
+  "S-i22a-2": {
+   "h": "bc155d47",
+   "src": "wp-bourdontube",
+   "date": "2026-12-31"
+  },
+  "S-i22a-5": {
+   "h": "28da1f5f",
+   "src": "wptorque",
+   "date": "2026-12-31"
+  },
+  "S-i22a-6": {
+   "h": "9952c862",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22b-1": {
+   "h": "eb8eff3e",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22a-7": {
+   "h": "3bee875c",
+   "src": "skyadc",
+   "date": "2026-12-31"
+  },
+  "S-i22b-2": {
+   "h": "20829e4a",
+   "src": "faaphak",
+   "date": "2026-12-31"
+  },
+  "S-i22d-2": {
+   "h": "7c244ba9",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-i22d-5": {
+   "h": "b8a9e6c0",
+   "src": "wp-flightmanagementsystem",
+   "date": "2026-12-31"
+  },
+  "S-i22d-7": {
+   "h": "1eb25c0b",
+   "src": "cs27",
+   "date": "2026-12-31"
+  },
+  "S-i22d-14": {
+   "h": "5cf3667d",
+   "src": "wp-flightrecorder",
+   "date": "2026-12-31"
+  },
+  "S-i22d-9": {
+   "h": "c2dc51fa",
+   "src": "wp-trafficcollisionavoidancesystem",
+   "date": "2026-12-31"
   }
  },
  "teil": {
@@ -6113,6 +6585,21 @@
    "punkte": [
     3
    ]
+  },
+  "S-i22a-3": {
+   "h": "8814d038",
+   "src": "wp-fuelgauge",
+   "date": "2026-12-31"
+  },
+  "S-i22d-4": {
+   "h": "d3d95fd3",
+   "src": "faahfh",
+   "date": "2026-12-31"
+  },
+  "S-ae2-3": {
+   "h": "22fbdb95",
+   "src": "faahfh",
+   "date": "2026-12-31"
   }
  }
 }
