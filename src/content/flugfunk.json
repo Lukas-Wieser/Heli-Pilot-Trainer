@@ -1798,7 +1798,7 @@
   "t": "AFZ",
   "q": "Welche Eintragung des Abflugplatzes und der Abblockzeit im Flugplan ist richtig?",
   "a": "ICAO-Ortskennung des Flugplatzes und direkt dahinter die voraussichtliche Abblockzeit in UTC (vierstellig).\nBeispiel: LOWW0930",
-  "en": "ICAO location indicator of the aerodrome and the estimated off-block time in UTC (four digits). Example: LOWW 0930"
+  "en": "ICAO location indicator of the aerodrome and the estimated off-block time in UTC (four digits) directly after it. Example: LOWW0930"
  },
  {
   "id": "ff-230",
@@ -1806,7 +1806,7 @@
   "t": "AFZ",
   "q": "Welche Geschwindigkeits- und Reiseflughöheneintragung (in Flugfläche) im Flugplan ist richtig?",
   "a": "Geschwindigkeit, ohne Leerzeichen gefolgt von der Flughöhenangabe.\nBeispiel: N0120F100",
-  "en": "Speed followed by the level. Example: N0120 F100"
+  "en": "Speed followed by the level, without a space. Example: N0120F100"
  },
  {
   "id": "ff-231",
