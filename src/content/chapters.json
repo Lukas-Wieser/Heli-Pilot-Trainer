@@ -3143,10 +3143,10 @@
      "points": [
       "Nur Vergasermotoren. Verdunstung des Kraftstoffs und Druckabfall im Venturi kühlen die Ansaugluft stark ab.",
       "Möglich auch weit über 0 °C, besonders bei hoher Luftfeuchte; im Sinkflug mit wenig Leistung selbst über 25 °C.",
-      "Hubschrauber: Der Ladedruck (manifold pressure) sinkt, die Drehzahl erst nach großem Leistungsverlust.",
+      "Hubschrauber: Ohne Drehzahlregler sinkt zuerst der Ladedruck (manifold pressure). Ein Regler kann Ladedruck und Drehzahl konstant halten: Vergaserlufttemperatur (CAT) beachten.",
       "Abhilfe: Vergaservorwärmung (carburetor heat) nach Flughandbuch."
      ],
-     "text": "Im Vergaser verdunstet Kraftstoff und der Druck sinkt. Beides kühlt die Ansaugluft stark ab, sodass auch bei Plusgraden Eis entstehen kann, im Sinkflug mit wenig Leistung sogar bei mehr als 25 Grad. Beim Hubschrauber erkennst du es am sinkenden Ladedruck. Die Drehzahl fällt erst, wenn schon viel Leistung fehlt. Die Abhilfe ist die Vergaservorwärmung, eingesetzt nach Flughandbuch."
+     "text": "Im Vergaser verdunstet Kraftstoff und der Druck sinkt. Beides kühlt die Ansaugluft stark ab, sodass auch bei Plusgraden Eis entstehen kann, im Sinkflug mit wenig Leistung sogar bei mehr als 25 Grad. Beim Hubschrauber ohne Drehzahlregler erkennst du es zuerst am sinkenden Ladedruck, die Drehzahl fällt erst, wenn schon viel Leistung fehlt. Ein Drehzahlregler kann beides konstant halten und das Eis verdecken, dann hilft der Blick auf die Vergaserlufttemperatur. Die Abhilfe ist die Vergaservorwärmung, eingesetzt nach Flughandbuch."
     }
    },
    {
@@ -3463,7 +3463,7 @@
       "Ursache: Abkühlung durch Verdunstung und Druckabfall, um 60 bis 70 °F (ca. 35 bis 40 °C).",
       "Am wahrscheinlichsten unter 70 °F (21 °C) bei über 80 % Feuchte, möglich bis 100 °F (38 °C) ab 50 %.",
       "Vergaserlufttemperatur (CAT): gelber Bereich −15 bis +5 °C.",
-      "Hubschrauber: der Drehzahlregler verdeckt den Leistungsverlust; fallender MAP und CAT beachten.",
+      "Hubschrauber: Ein Drehzahlregler kann das Eis verdecken, weil er MAP und Drehzahl konstant hält; CAT beachten.",
       "Vergaservorwärmung nach Flughandbuch, oft so, dass die CAT außerhalb des gelben Bereichs bleibt.",
       "Vorwärmung kostet Leistung (bis etwa 15 %) und macht das Gemisch fetter."
      ],

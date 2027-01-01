@@ -1670,6 +1670,22 @@
   "pat4120610": {
    "title": "US-Patent 4120610, Helicopter blade structure",
    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4120610"
+  },
+  "r44_poh_3": {
+   "title": "Robinson R44 POH, Section 3 Emergency Procedures",
+   "url": "https://www.robinsonheli.com/publications"
+  },
+  "r44_poh_4": {
+   "title": "Robinson R44 POH, Section 4 Normal Procedures",
+   "url": "https://www.robinsonheli.com/publications"
+  },
+  "r44_poh_7": {
+   "title": "Robinson R44 POH, Section 7 Systems",
+   "url": "https://www.robinsonheli.com/publications"
+  },
+  "r44_poh_10": {
+   "title": "Robinson R44 POH, Section 10 Safety Tips and Notices",
+   "url": "https://www.robinsonheli.com/publications"
   }
  },
  "checked": {
@@ -3269,19 +3285,19 @@
    "date": "2026-12-24"
   },
   "kap:k4:Vergaservereisung": {
-   "h": "fc9f4697",
-   "src": "egast,wpcarb",
-   "date": "2026-12-24"
+   "h": "b7f884de",
+   "src": "egast,r44_poh_10",
+   "date": "2027-01-01"
   },
   "txt:k4:Vergaservereisung": {
-   "h": "8a59e496",
-   "src": "egast,wpcarb",
-   "date": "2026-12-24"
+   "h": "86ee8467",
+   "src": "egast,r44_poh_10",
+   "date": "2027-01-01"
   },
   "P-k4-1": {
-   "h": "a64313d9",
-   "src": "egast,wpcarb",
-   "date": "2026-12-24"
+   "h": "d2fce958",
+   "src": "r44_poh_10,faahfh",
+   "date": "2027-01-01"
   },
   "kap:k5:Verstopfte Anschlüsse": {
    "h": "941e035c",
@@ -7822,6 +7838,31 @@
    "h": "9515bc9f",
    "src": "pat4120610",
    "date": "2027-01-01"
+  },
+  "S-s1-2": {
+   "h": "20e47455",
+   "src": "r44_poh_10",
+   "date": "2027-01-01"
+  },
+  "S-n1-5": {
+   "h": "0975e511",
+   "src": "r44_poh_3",
+   "date": "2027-01-01"
+  },
+  "S-h3-15": {
+   "h": "b8b9d2d4",
+   "src": "r44_poh_7",
+   "date": "2027-01-01"
+  },
+  "txt:h3:Kühlung": {
+   "h": "afb115e8",
+   "src": "r44_poh_7",
+   "date": "2027-01-01"
+  },
+  "kap:h3:Vergaservereisung": {
+   "h": "856b9cfe",
+   "src": "faaphak,faahfh",
+   "date": "2027-01-01"
   }
  },
  "teil": {
@@ -7853,17 +7894,6 @@
    "punkte": [
     2,
     4
-   ]
-  },
-  "kap:h3:Vergaservereisung": {
-   "h": "d942353a",
-   "src": "faaphak",
-   "date": "2026-12-31",
-   "punkte": [
-    1,
-    2,
-    3,
-    6
    ]
   },
   "kap:h3:Einspritzung und Kraftstoffpumpen": {
@@ -9349,6 +9379,16 @@
   "S-h7-2": {
    "h": "dde15636",
    "src": "aptrack",
+   "date": "2027-01-01"
+  },
+  "txt:h8:Verbindungen und Werkstoffschäden": {
+   "h": "84b22e71",
+   "src": "r44_poh_4",
+   "date": "2027-01-01"
+  },
+  "txt:h8:Steuerorgane und Trimmung": {
+   "h": "e7946a9a",
+   "src": "r44_poh_10",
    "date": "2027-01-01"
   }
  }
