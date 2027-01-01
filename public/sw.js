@@ -1,5 +1,6 @@
 // Offline-Betrieb. Die App kommt sofort aus dem Cache; eine neue Version wird im
-// Hintergrund geholt und gilt ab dem nächsten Start.
+// Hintergrund geholt und gilt ab dem nächsten Start oder, sobald die App sie
+// bemerkt (src/update.ts), nach dem Neuladen auf der Startseite.
 const APP = 'pilot-app'
 const CDN = 'pilot-cdn' // onnxruntime für die lokale Stimme, feste Version in der Adresse
 const SHELL = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'logo.svg',
@@ -26,6 +27,8 @@ self.addEventListener('fetch', e => {
     return
   }
   if (url.origin !== location.origin) return // Modell-Downloads speichert die App selbst
+  // Update-Prüfung (src/update.ts): am Cache vorbei
+  if (req.mode !== 'navigate' && (req.cache === 'no-store' || req.cache === 'reload')) return
   // Nur die App selbst unter './' ablegen, nicht die Seiten mit Datenschutz und Nutzungsbedingungen
   const isApp = req.mode === 'navigate' && /\/(index\.html)?$/.test(url.pathname)
   const key = isApp ? './' : req
