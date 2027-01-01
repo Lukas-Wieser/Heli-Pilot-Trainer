@@ -6,6 +6,7 @@ import { stamp } from './sync/merge'
 import { Sync, useSync } from './sync/useSync'
 import { useBackNavigation } from './ui/useBackNavigation'
 import { useStored } from './views/useStored'
+import { useUpdate } from './update'
 import { Training } from './views/Training'
 import { Exam } from './views/Exam'
 import { Cards } from './views/Cards'
@@ -62,6 +63,8 @@ export default function App() {
   // id des zuletzt gesehenen Versionshinweises, solange das Fenster offen ist
   const [newsSeen, setNewsSeen] = useState(() => welcomeSeen() && lastSeenNews() < news[0].id ? lastSeenNews() : null)
   useEffect(() => save(state), [state])
+  // Neuladen landet auf der Startseite, deshalb nur dort
+  useUpdate(view === 'home' && !menu && !welcome && newsSeen === null)
   const sync = useSync(state, setState)
   useBackNavigation({ view, chapter, model: model ?? null }, useCallback(p => {
     setView(p.view); setChapter(p.chapter); setModel(p.model ?? undefined); setMenu(false)

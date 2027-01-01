@@ -18,9 +18,20 @@ function lizenzhinweise(): Plugin {
   }
 }
 
+// Für die Update-Prüfung (src/update.ts): Version und Baudatum, als version.json neben der App
+// und als meta-Angabe in der App selbst.
+const { version } = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'))
+const stand = new Date().toISOString()
+const versionsdatei = (): Plugin => ({
+  name: 'versionsdatei',
+  generateBundle() { this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ version, stand }) }) },
+  transformIndexHtml: () => [{ tag: 'meta', attrs: { name: 'app-version', content: version }, injectTo: 'head' }],
+})
+
 // Der Build ist eine einzige HTML-Datei, die per Doppelklick offline läuft.
 export default defineConfig(({ mode }) => ({
-  plugins: [react(), viteSingleFile(), lizenzhinweise()],
+  plugins: [react(), viteSingleFile(), lizenzhinweise(), ...(mode === 'rotorkopf' ? [] : [versionsdatei()])],
+  define: { __STAND__: JSON.stringify(stand) },
   // Für das Handy: "npm run online", davor HTTPS per "tailscale serve" (siehe README).
   // host: "tailscale serve" verbindet zu 127.0.0.1, ohne die Angabe lauscht Vite unter Windows nur auf ::1.
   preview: { host: '127.0.0.1', port: 4173, strictPort: true, allowedHosts: ['.ts.net', '.ts.net.'] },
