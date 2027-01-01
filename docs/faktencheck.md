@@ -8,6 +8,7 @@ Regelmäßiger Durchlauf (wöchentlich):
 4. Nur vollständig gedeckte Inhalte eintragen: `npm run fakten -- belegt <quelle> <id...>`. Neue Quellen zuerst unter `sources` in `src/content/faktencheck.json` anlegen.
 5. Deckt die Quelle nur einen Teil eines Eintrags: `npm run fakten -- teil <quelle> <id> 1,3,4` (Nummern der vollständig gedeckten Stichpunkte; beim Erklärtext ohne Nummern, dann muss mindestens eine Aussage gedeckt sein). Die App zeigt „teilweise belegt“ mit den offenen Punkten.
 6. Was sich nicht belegen lässt, bleibt offen und wird in der App so angezeigt.
+7. Reine Lerntipps (keine prüfbare Aussage) stehen unter `tipp` im Beleg-Verzeichnis und zählen nicht als Fakt. Inhalte, die nur aus dem Kursskript stammen, stehen unter `skript`; die App zeigt „Laut Kursskript“. Beides gilt nur, solange der Text unverändert ist.
 
 ## Platzrundentrainer
 Monatlich die Angaben in `src/pattern/fields.ts`, `src/pattern/entry.ts` und `lowiSteps()` (`src/pattern/tasks.ts`) gegen die verlinkten Quellen prüfen und das Abrufdatum in `views/Pattern.tsx` nachziehen.

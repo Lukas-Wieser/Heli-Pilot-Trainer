@@ -27,11 +27,11 @@
      "title": "Die Schichten",
      "points": [
       "Troposphäre: hier findet das Wetter statt. Die Temperatur nimmt mit der Höhe ab.",
-      "Tropopause: Grenze, in ISA bei 11 km (36 090 ft). Am Pol tiefer (ca. 8 km / 26 000 ft), am Äquator höher (ca. 16 km / 52 000 ft).",
+      "Tropopause: Grenze, in ISA bei 11 km (36 090 ft). Am Pol tiefer (ca. 8 km / 26 000 ft), am Äquator höher (ca. 16 bis 18 km / 53 000 bis 59 000 ft).",
       "Darüber Stratosphäre (mit Ozonschicht), Mesosphäre, Thermosphäre."
      ],
      "fig": "schichten",
-     "text": "Die Atmosphäre ist in Schichten gegliedert. Ganz unten liegt die Troposphäre. Hier spielt sich das Wetter ab, und die Temperatur nimmt nach oben ab. Ihre Obergrenze heißt Tropopause. In der Normatmosphäre liegt sie bei 11 Kilometern oder 36 090 Fuß, über den Polen tiefer, bei etwa 8 Kilometern oder 26 000 Fuß, und über dem Äquator höher, bei etwa 16 Kilometern oder 52 000 Fuß. Darüber folgen die Stratosphäre mit der Ozonschicht, die Mesosphäre und die Thermosphäre."
+     "text": "Die Atmosphäre ist in Schichten gegliedert. Ganz unten liegt die Troposphäre. Hier spielt sich das Wetter ab, und die Temperatur nimmt nach oben ab. Ihre Obergrenze heißt Tropopause. In der Normatmosphäre liegt sie bei 11 Kilometern oder 36 090 Fuß, über den Polen tiefer, bei etwa 8 Kilometern oder 26 000 Fuß, und über dem Äquator höher, bei etwa 16 bis 18 Kilometern oder 53 000 bis 59 000 Fuß. Darüber folgen die Stratosphäre mit der Ozonschicht, die Mesosphäre und die Thermosphäre."
     }
    },
    {
@@ -3143,10 +3143,10 @@
      "points": [
       "Nur Vergasermotoren. Verdunstung des Kraftstoffs und Druckabfall im Venturi kühlen die Ansaugluft stark ab.",
       "Möglich auch weit über 0 °C, besonders bei hoher Luftfeuchte; im Sinkflug mit wenig Leistung selbst über 25 °C.",
-      "Hubschrauber: Der Ladedruck (manifold pressure) sinkt, die Drehzahl erst nach großem Leistungsverlust.",
+      "Hubschrauber: Ohne Drehzahlregler sinkt zuerst der Ladedruck (manifold pressure). Ein Regler kann Ladedruck und Drehzahl konstant halten: Vergaserlufttemperatur (CAT) beachten.",
       "Abhilfe: Vergaservorwärmung (carburetor heat) nach Flughandbuch."
      ],
-     "text": "Im Vergaser verdunstet Kraftstoff und der Druck sinkt. Beides kühlt die Ansaugluft stark ab, sodass auch bei Plusgraden Eis entstehen kann, im Sinkflug mit wenig Leistung sogar bei mehr als 25 Grad. Beim Hubschrauber erkennst du es am sinkenden Ladedruck. Die Drehzahl fällt erst, wenn schon viel Leistung fehlt. Die Abhilfe ist die Vergaservorwärmung, eingesetzt nach Flughandbuch."
+     "text": "Im Vergaser verdunstet Kraftstoff und der Druck sinkt. Beides kühlt die Ansaugluft stark ab, sodass auch bei Plusgraden Eis entstehen kann, im Sinkflug mit wenig Leistung sogar bei mehr als 25 Grad. Beim Hubschrauber ohne Drehzahlregler erkennst du es zuerst am sinkenden Ladedruck, die Drehzahl fällt erst, wenn schon viel Leistung fehlt. Ein Drehzahlregler kann beides konstant halten und das Eis verdecken, dann hilft der Blick auf die Vergaserlufttemperatur. Die Abhilfe ist die Vergaservorwärmung, eingesetzt nach Flughandbuch."
     }
    },
    {
@@ -3389,8 +3389,8 @@
      "fig": "vibrationen",
      "points": [
       "Niederfrequent: meist Hauptrotor (Spurlauf/tracking, Auswuchten/balance).",
-      "Mittelfrequent: Rotor oder lose Bauteile an der Zelle.",
-      "Hochfrequent: Heckrotor, Antriebswellen, Triebwerk oder Gebläse.",
+      "Mittelfrequent: Kühlgebläse, Nebenaggregate oder Antriebsstrang.",
+      "Hochfrequent: Heckrotor oder Triebwerk.",
       "Neue oder zunehmende Vibration ist ein Warnzeichen: landen und prüfen lassen."
      ],
      "text": "Ein Hubschrauber vibriert immer etwas. Wichtig ist, dass du das normale Gefühl kennst und Veränderungen ernst nimmst."
@@ -3463,7 +3463,7 @@
       "Ursache: Abkühlung durch Verdunstung und Druckabfall, um 60 bis 70 °F (ca. 35 bis 40 °C).",
       "Am wahrscheinlichsten unter 70 °F (21 °C) bei über 80 % Feuchte, möglich bis 100 °F (38 °C) ab 50 %.",
       "Vergaserlufttemperatur (CAT): gelber Bereich −15 bis +5 °C.",
-      "Hubschrauber: der Drehzahlregler verdeckt den Leistungsverlust; fallender MAP und CAT beachten.",
+      "Hubschrauber: Ein Drehzahlregler kann das Eis verdecken, weil er MAP und Drehzahl konstant hält; CAT beachten.",
       "Vergaservorwärmung nach Flughandbuch, oft so, dass die CAT außerhalb des gelben Bereichs bleibt.",
       "Vorwärmung kostet Leistung (bis etwa 15 %) und macht das Gemisch fetter."
      ],
@@ -5690,7 +5690,7 @@
      "title": "Biorhythmus und Schlaf",
      "fig": "hf_rhythmus",
      "points": [
-      "Circadianer Rhythmus: etwa 24 h, ohne Zeitgeber eher 25 h.",
+      "Circadianer Rhythmus: etwa 24 h; ohne Zeitgeber läuft er etwas länger (gut 24 h; ältere Lehrbücher nennen 25 h).",
       "Körpertemperatur tief am frühen Morgen, dort Leistungstief (WOCL).",
       "Schlaf in Zyklen von rund 90 min mit Tief- und REM-Schlaf.",
       "Schlafschuld summiert sich.",

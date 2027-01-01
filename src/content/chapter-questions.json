@@ -1174,14 +1174,14 @@
   "id": "P-k4-1",
   "s": "021",
   "t": "Triebwerk und Kraftstoff",
-  "q": "Woran erkennt man beim Hubschrauber mit Kolbenmotor beginnende Vergaservereisung zuerst?",
+  "q": "Warum kann Vergaservereisung beim Hubschrauber mit Drehzahlregler unbemerkt bleiben?",
   "a": [
-   "Am sinkenden Ladedruck",
-   "An steigender Rotordrehzahl",
-   "An steigendem Öldruck",
-   "An sinkender Außentemperatur"
+   "Der Regler hält Drehzahl und Ladedruck konstant",
+   "Mit Regler kann kein Eis entstehen",
+   "Der Regler beheizt den Vergaser",
+   "Der Regler senkt die Außentemperatur"
   ],
-  "e": "Die Drehzahl fällt erst nach größerem Leistungsverlust."
+  "e": "Deshalb die Vergaserlufttemperatur (CAT) beachten."
  },
  {
   "nr": 171,
@@ -3066,7 +3066,7 @@
   "t": "Vibrationen",
   "q": "Eine hochfrequente Vibration kommt am ehesten von …",
   "a": [
-   "Heckrotor, Antrieb oder Triebwerk",
+   "Heckrotor oder Triebwerk",
    "dem langsam drehenden Hauptrotor",
    "der Taumelscheibe im Stillstand",
    "dem Funkgerät"
