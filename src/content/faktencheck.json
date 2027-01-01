@@ -7863,6 +7863,41 @@
    "h": "856b9cfe",
    "src": "faaphak,faahfh",
    "date": "2027-01-01"
+  },
+  "ff-182": {
+   "h": "4dc1057a",
+   "src": "sera25",
+   "date": "2027-01-01"
+  },
+  "ff-163": {
+   "h": "4a5b3e8d",
+   "src": "aica825",
+   "date": "2027-01-01"
+  },
+  "ff-208": {
+   "h": "21fc3028",
+   "src": "aica825,sera25",
+   "date": "2027-01-01"
+  },
+  "ff-41": {
+   "h": "15c6140e",
+   "src": "fzgris",
+   "date": "2027-01-01"
+  },
+  "ff-49": {
+   "h": "ea9d1a84",
+   "src": "fzgris",
+   "date": "2027-01-01"
+  },
+  "ff-9": {
+   "h": "93f65ea5",
+   "src": "tkg21",
+   "date": "2027-01-01"
+  },
+  "ff-22": {
+   "h": "8870d08e",
+   "src": "tkg21",
+   "date": "2027-01-01"
   }
  },
  "teil": {
@@ -8581,11 +8616,6 @@
     6
    ]
   },
-  "txt:mt3:Gefahren im Gebirge und Tornados": {
-   "h": "212272b9",
-   "src": "aim76",
-   "date": "2027-01-01"
-  },
   "kap:mm2:Biorhythmus und Schlaf": {
    "h": "3697295a",
    "src": "wp-sleepcycle,wp-jetlag,wp-powernap",
@@ -8728,11 +8758,6 @@
     3,
     4
    ]
-  },
-  "txt:n3:Außenlandung: Platz erkunden": {
-   "h": "a5fcf301",
-   "src": "faahfh",
-   "date": "2027-01-01"
   },
   "kap:qgruppen:QTF, QGH und Peilklassen": {
    "h": "39e05f9a",
@@ -9032,11 +9057,6 @@
     3,
     5
    ]
-  },
-  "txt:h6:Lufteinlass und Filter": {
-   "h": "f32be62e",
-   "src": "faahfh",
-   "date": "2027-01-01"
   },
   "kap:h6:Kraftstoffregelung und FADEC": {
    "h": "3209f6cb",
@@ -9338,29 +9358,14 @@
    "src": "wp-typesofradioemissions",
    "date": "2027-01-01"
   },
-  "ff-41": {
-   "h": "7f3748c8",
-   "src": "fzgris",
-   "date": "2027-01-01"
-  },
   "ff-47": {
    "h": "0f0002a1",
-   "src": "fzgris",
-   "date": "2027-01-01"
-  },
-  "ff-49": {
-   "h": "5da570c8",
    "src": "fzgris",
    "date": "2027-01-01"
   },
   "ff-102": {
    "h": "6ff5b9d4",
    "src": "wp-frequencydrift",
-   "date": "2027-01-01"
-  },
-  "txt:mt2:Tropische Wirbelstürme": {
-   "h": "43326ac1",
-   "src": "wp-tropicalcyclone",
    "date": "2027-01-01"
   },
   "regeln:pattern:Kurs, Höhe und Meldung": {
@@ -9390,6 +9395,50 @@
    "h": "e7946a9a",
    "src": "r44_poh_10",
    "date": "2027-01-01"
+  },
+  "txt:mt3:Gefahren im Gebirge und Tornados": {
+   "h": "212272b9",
+   "src": "aim76",
+   "date": "2027-01-01"
+  },
+  "txt:n3:Außenlandung: Platz erkunden": {
+   "h": "a5fcf301",
+   "src": "faahfh",
+   "date": "2027-01-01"
+  },
+  "txt:h6:Lufteinlass und Filter": {
+   "h": "f32be62e",
+   "src": "faahfh",
+   "date": "2027-01-01"
+  },
+  "txt:mt2:Tropische Wirbelstürme": {
+   "h": "43326ac1",
+   "src": "wp-tropicalcyclone",
+   "date": "2027-01-01"
   }
+ },
+ "tipp": {
+  "txt:mt2:Luftmassen": "f1baedbb",
+  "txt:mt2:Tropische Wirbelstürme": "43326ac1",
+  "txt:mt3:Gefahren im Gebirge und Tornados": "212272b9",
+  "txt:mt3:Wetterkarten lesen": "36961a1c",
+  "txt:mt3:Flugwetterdienste": "0a3c64e5",
+  "txt:ae2:Leistungsanteile im Vorwärtsflug": "0056d046",
+  "txt:ae3:Flugbereichsgrenzen": "2dce1a69",
+  "txt:h6:Lufteinlass und Filter": "f32be62e",
+  "txt:i22d:FMS und Datenlink": "b45e6b95",
+  "txt:i22d:Warnsysteme und Radarhöhe": "f21fb920",
+  "txt:k8:Ablauf der Flugvorbereitung": "c8193a82",
+  "txt:p1:Alkohol, Medikamente und Schlaf": "3578f94c",
+  "txt:mm3:Menschliche Fehler": "d07b30a7",
+  "txt:mm3:Situationsbewusstsein": "523f980b",
+  "txt:n3:Lärmarm fliegen": "2523174e",
+  "txt:n3:Außenlandung: Platz erkunden": "a5fcf301",
+  "txt:bv1:Vereisung, Schnee und kontaminierte Flächen": "4d2a4b38"
+ },
+ "skript": {
+  "regeln:translate:So wird übersetzt": "66e3cf2b",
+  "regeln:translate:Wörter mit fester Übersetzung": "83f6d404",
+  "regeln:translate:Häufige Abkürzungen": "016b1e90"
  }
 }

@@ -67,9 +67,9 @@
   "id": "ff-9",
   "s": "090",
   "t": "Recht",
-  "q": "Eine Funkanlage stört eine andere. Welche Möglichkeiten hat die Fernmeldebehörde?",
-  "a": "Sie kann Auflagen erteilen, Änderungen verlangen oder den Betrieb untersagen.",
-  "en": "It can impose conditions, require modifications or prohibit operation."
+  "q": "Eine Telekommunikationsanlage stört eine andere. Was kann das Fernmeldebüro tun?",
+  "a": "Maßnahmen anordnen und vollziehen, die zum Schutz der gestörten Anlage notwendig sind.",
+  "en": "It can order and enforce the measures necessary to protect the installation suffering interference."
  },
  {
   "id": "ff-10",
@@ -171,7 +171,7 @@
   "id": "ff-22",
   "s": "090",
   "t": "Recht",
-  "q": "Innerhalb welcher Frist vom Tage der Bewilligungserteilung an ist eine Funkanlage in Betrieb zu nehmen?",
+  "q": "Innerhalb welcher Frist ab der Entscheidung der Fernmeldebehörde muss eine zugeteilte Frequenz genutzt werden?",
   "a": "Innerhalb von sechs Monaten, sonst kann die Frequenzzuteilung widerrufen werden.",
   "en": "Within six months, otherwise the frequency assignment can be revoked."
  },
@@ -324,8 +324,8 @@
   "s": "090",
   "t": "Recht",
   "q": "Ein Binnenflugfunkdienst ist ein Funkdienst zwischen",
-  "a": "Funkstellen innerhalb Österreichs in deutscher Sprache.",
-  "en": "Radio stations within Austria in the German language."
+  "a": "Funkstellen innerhalb Österreichs.",
+  "en": "Radio stations within Austria."
  },
  {
   "id": "ff-42",
@@ -387,9 +387,9 @@
   "id": "ff-49",
   "s": "090",
   "t": "Recht",
-  "q": "Wer stellt aufgrund einer polizeilichen Verlustmeldung ein Duplikat Ihres Funker-Zeugnisses aus?",
-  "a": "Die ausstellende Fernmeldebehörde.",
-  "en": "The issuing telecommunications authority."
+  "q": "Wer stellt eine Zweitausfertigung Ihres Funker-Zeugnisses aus, wenn Sie den Verlust glaubhaft machen?",
+  "a": "Das Fernmeldebüro (auf Antrag).",
+  "en": "The Telecommunications Office (on application)."
  },
  {
   "id": "ff-50",
@@ -1284,8 +1284,8 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Empfangsbestätigung bei Blindübermittlung und Senderausfall?",
-  "a": "„Quittieren durch Zeichen“.",
-  "en": "“ACKNOWLEDGE” (by signals)."
+  "a": "„Bestätigen Sie durch …“ mit dem verlangten Zeichen, z. B. Wackeln oder Blinken mit den Landescheinwerfern.",
+  "en": "“ACKNOWLEDGE BY …” with the requested signal, e.g. rocking wings or flashing landing lights."
  },
  {
   "id": "ff-164",
@@ -1434,8 +1434,8 @@
   "s": "090",
   "t": "Sonderbestimmungen",
   "q": "Wer hat Anspruch auf Fluginformationsdienst?",
-  "a": "Jeder Luftverkehrsteilnehmer.",
-  "en": "Every airspace user."
+  "a": "Luftfahrzeuge, die von der Information voraussichtlich betroffen sind und Flugverkehrskontrolle erhalten oder der ATS-Stelle sonst bekannt sind.",
+  "en": "Aircraft likely to be affected by the information that are provided with ATC service or otherwise known to the ATS units."
  },
  {
   "id": "ff-183",
@@ -1638,8 +1638,8 @@
   "s": "090",
   "t": "EFZ",
   "q": "Sie haben Senderausfall und erhalten die Landefreigabe als Blindübermittlung bei Tag. Mit welcher Verfahrenssprechgruppe wird der Tower eine Empfangsbestätigung verlangen?",
-  "a": "„Quittieren durch Zeichen“.",
-  "en": "“ACKNOWLEDGE” (by signals)."
+  "a": "„Bestätigen Sie durch Wackeln“.",
+  "en": "“ACKNOWLEDGE BY ROCKING WINGS”."
  },
  {
   "id": "ff-209",

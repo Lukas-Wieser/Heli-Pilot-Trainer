@@ -17,7 +17,10 @@ for (const m of ['rotorkopf', 'rotorkopf-vollgelenkig', 'rotorkopf-lagerlos']) f
 
 const ledger = read('faktencheck')
 const ok = id => ledger.checked[id]?.h === factHash(items.get(id))
-const open = [...items.keys()].filter(id => !ok(id))
+// Lerntipps zählen nicht als Fakt
+const tip = id => ledger.tipp?.[id] === factHash(items.get(id))
+const facts = [...items.keys()].filter(id => !tip(id))
+const open = facts.filter(id => !ok(id))
 const [cmd = 'status', ...args] = process.argv.slice(2)
 
 if (cmd === 'belegt') {
@@ -48,5 +51,6 @@ if (cmd === 'belegt') {
 } else {
   const stale = open.filter(id => ledger.checked[id])
   const teil = open.filter(id => ledger.teil?.[id]?.h === factHash(items.get(id))).length
-  console.log(`${items.size - open.length} von ${items.size} Inhalten belegt, ${teil} teilweise, ${open.length - teil} offen, davon ${stale.length} nach Änderung neu zu prüfen.`)
+  const skript = open.filter(id => ledger.skript?.[id] === factHash(items.get(id))).length
+  console.log(`${facts.length - open.length} von ${facts.length} Inhalten belegt, ${teil} teilweise, ${open.length - teil} offen (davon ${skript} laut Kursskript), ${stale.length} nach Änderung neu zu prüfen. ${items.size - facts.length} Lerntipps zählen nicht mit.`)
 }
