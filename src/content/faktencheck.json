@@ -1292,8 +1292,8 @@
    "url": "https://skybrary.aero/articles/air-data-computer-adc"
   },
   "pat5915273": {
-   "title": "US-Patent 5915273, Flight indicator for a helicopter (FLI)",
-   "url": "https://patents.google.com/patent/US5915273"
+   "title": "US-Patent 5915273, Flight indicator for a helicopter",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5915273"
   },
   "wp-greatcircle": {
    "title": "Wikipedia, Great circle",
@@ -1666,6 +1666,10 @@
   "rotatepilot": {
    "title": "RotatePilot, EASA Meteorology Practice Question 101",
    "url": "https://rotatepilot.com/pt/questions/meteorology/101"
+  },
+  "pat4120610": {
+   "title": "US-Patent 4120610, Helicopter blade structure",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4120610"
   }
  },
  "checked": {
@@ -7807,6 +7811,16 @@
   "txt:met1:Die Schichten": {
    "h": "29291c4e",
    "src": "rotatepilot,atmo,isa",
+   "date": "2027-01-01"
+  },
+  "S-i22d-11": {
+   "h": "04e273fe",
+   "src": "pat5915273",
+   "date": "2027-01-01"
+  },
+  "S-h7-1": {
+   "h": "9515bc9f",
+   "src": "pat4120610",
    "date": "2027-01-01"
   }
  },
