@@ -72,7 +72,7 @@ let chip = '' // womit das Modell rechnet, für die Meldung bei Pausen
 const styles: Record<string, Promise<any>> = {}
 
 async function createEngine(status: Status) {
-  status('Lade Sprachmodell …')
+  status('⏳ Lade Sprachmodell …')
   const gpu = !!(await (navigator as any).gpu?.requestAdapter().catch(() => null))
   const ort = await import(/* @vite-ignore */ `${ORT}ort.${gpu ? 'webgpu' : 'wasm'}.min.mjs`)
   ort.env.wasm.wasmPaths = ORT
@@ -86,7 +86,7 @@ async function createEngine(status: Status) {
   window.fetch = (input, init) => realFetch(typeof input === 'string' && input.startsWith('model:/') ? urls[input.slice(7)] : input, init)
   ort.InferenceSession.create = (path: string, options: unknown) => realCreate.call(ort.InferenceSession, urls[path.slice(7)], options)
   try {
-    status('Starte Sprachmodell …')
+    status('⏳ Starte Sprachmodell …')
     const { textToSpeech } = await loadTextToSpeech('model:', { executionProviders: [gpu ? 'webgpu' : 'wasm'] })
     return textToSpeech
   } finally {
@@ -157,6 +157,7 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
   let queue: Promise<unknown> = Promise.resolve() // das Modell rechnet nur einen Satz gleichzeitig
   const key = (text: string) => `${style}\n${text}`
   const pause = () => new Promise(resolve => setTimeout(resolve)) // Oberfläche zwischendurch reagieren lassen
+  const paint = () => new Promise(resolve => setTimeout(resolve, 50))
   let computedAll = () => {}
   let busy = Promise.resolve() // erfüllt, wenn der laufende Text ganz berechnet ist
 
@@ -230,6 +231,11 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
             fallback.say(parts, done)
             return
           }
+          // das Ladezeichen muss gezeichnet sein, bevor das Rechnen den Hauptthread belegt
+          if (parts.length && !made.has(key(parts[0]))) {
+            status('⏳ Stimme wird vorbereitet …')
+            await paint()
+          }
           // alle Sätze nacheinander erzeugen, ohne auf die Wiedergabe zu warten
           while (i < parts.length && mine === run) {
             const speech = await generate(parts[i], mine)
@@ -247,7 +253,7 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
               if (computed >= MAX_WAIT || enough({ ready, factor, rest })) await start()
               else status(`⏳ berechnet Vorlauf, damit ohne Pausen gelesen wird: Satz ${i} von ${parts.length} (${chip}, ${factor.toFixed(1).replace('.', ',')}-fache Sprechdauer)`)
             }
-            await pause()
+            await (started ? pause() : paint())
           }
           if (mine !== run) return
           await start()

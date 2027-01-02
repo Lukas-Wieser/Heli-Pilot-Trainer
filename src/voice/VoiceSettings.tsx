@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { browserSpeaker, germanVoices, Speaker } from './engines'
 import { CHANGED, loadVoiceSettings, readAnswers, saveReadAnswers, saveVoiceSettings, VoiceSettings as Settings } from './settings'
 import { download, isDownloaded, isDownloading, STYLES, supertonicSpeaker } from './supertonic/speaker'
+import { Status } from './Status'
 import { MIX } from './supertonic/mix'
 
 const SAMPLE = 'Die Wolkenbasis liegt bei ca. 3200 ft. Was bedeutet das für deinen Flug?'
@@ -45,6 +46,7 @@ export function VoiceSettings() {
   const missing = settings.engine === 'supertonic' && !downloaded
   const change = (patch: Partial<Settings>) => {
     speaker.current?.stop()
+    setStatus('')
     const next = { ...settings, ...patch }
     setSettings(next); saveVoiceSettings(next)
   }
@@ -90,7 +92,7 @@ export function VoiceSettings() {
         <input type="checkbox" checked={answers} onChange={e => { saveReadAnswers(e.target.checked); setAnswers(e.target.checked) }} />
         {' '}Bei Fragen auch die Antworten vorlesen
       </label>
-      {status && <p role="status">{status}</p>}
+      {status && <p><Status text={status} /></p>}
     </section>
   )
 }

@@ -1,5 +1,5 @@
 /** Eigene Mischstimme aus zwei Supertonic-Stimmen, mit eigenem Tempo und festem Seed. */
-export const MIX = { id: 'M5+M1', label: 'Mann, neu (Mischung aus 5 und 1)', parts: ['M5', 'M1'] as const }
+export const MIX = { id: 'M5+M1', label: 'Mann M1+M5', parts: ['M5', 'M1'] as const }
 
 export const voiceSettingsFor = (name: string): { speed: number; seed?: number } =>
   name === MIX.id ? { speed: 1.12, seed: 42 } : { speed: 1.1 }
