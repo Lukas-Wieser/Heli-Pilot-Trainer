@@ -5085,6 +5085,346 @@
   ]
  },
  {
+  "id": "mb-grenzen",
+  "s": "031",
+  "title": "Warum Massen- und Schwerpunktgrenzen",
+  "intro": "Struktur, Leistung und Steuerbarkeit.",
+  "steps": [
+   {
+    "card": {
+     "nr": 326,
+     "title": "Masse und Struktur",
+     "fig": "mb_struktur",
+     "points": [
+      "Die Zelle, der Rotor und das Landegestell sind für eine Höchstmasse mit bestimmten Lastvielfachen ausgelegt.",
+      "Im Kurvenflug oder in Böen wirkt Masse × Lastfaktor: bei 60° Querneigung das Doppelte.",
+      "Überladung kann bleibende Verformung oder Bruch verursachen und verkürzt die Lebensdauer dynamischer Teile (Ermüdung).",
+      "Die Grenze sichert Festigkeitsreserven."
+     ],
+     "text": "Jedes Kilogramm muss von Rotor und Zelle getragen werden, im Manöver sogar mehrfach. Deshalb begrenzt der Hersteller die Masse."
+    }
+   },
+   {
+    "card": {
+     "nr": 327,
+     "title": "Masse und Leistung",
+     "fig": "mb_leistung",
+     "points": [
+      "Mehr Masse braucht mehr Rotorschub und damit mehr Leistung.",
+      "Schwebehöhe, Steigleistung, Dienstgipfelhöhe und Reichweite sinken.",
+      "Bei hoher Dichtehöhe kann die zulässige Masse deutlich unter der strukturellen Höchstmasse liegen.",
+      "Autorotation: Masse beeinflusst Sinkrate und Rotordrehzahl."
+     ],
+     "text": "Die Masse entscheidet, ob die verfügbare Leistung reicht. An heißen Tagen in großer Höhe ist oft die Leistung die Grenze, nicht die Struktur."
+    }
+   },
+   {
+    "quiz": "mb-grenzen-1"
+   },
+   {
+    "quiz": "mb-grenzen-2"
+   },
+   {
+    "card": {
+     "nr": 328,
+     "title": "Schwerpunkt und Steuerbarkeit",
+     "fig": "mb_lage",
+     "points": [
+      "Der Schwerpunkt (CG) ist der Punkt, in dem man sich die Gewichtskraft angreifend denkt.",
+      "Vor der vorderen Grenze: Nase tief, Stick weit hinten; Abfangen und Verzögern (auch in der Autorotation) können unmöglich werden.",
+      "Hinter der hinteren Grenze: Heck tief, Stick weit vorne; die Höchstgeschwindigkeit ist nicht erreichbar, Böen können nicht mehr ausgesteuert werden.",
+      "Auch seitlich gibt es Grenzen.",
+      "Weit vom Mast entfernte Schwerpunkte kosten Leistung (Rumpfanstellung, Schlagbewegung): Geschwindigkeit, Flugdauer und Reichweite sinken, die Materialbelastung steigt."
+     ],
+     "text": "Der Rumpf hängt wie ein Pendel unter dem Rotor. Liegt der Schwerpunkt nicht unter dem Mast, muss der Stick das ausgleichen, und der verbleibende Steuerweg wird kleiner."
+    }
+   },
+   {
+    "quiz": "mb-grenzen-3"
+   },
+   {
+    "quiz": "mb-grenzen-4"
+   }
+  ]
+ },
+ {
+  "id": "mb-begriffe",
+  "s": "031",
+  "title": "Massenbegriffe und Höchstmassen",
+  "intro": "Von der Leermasse bis zur zulässigen Startmasse.",
+  "steps": [
+   {
+    "card": {
+     "nr": 329,
+     "title": "Massenbegriffe",
+     "fig": "mb_massen",
+     "points": [
+      "Basic Empty Mass (BEM): Hubschrauber mit fester Ausrüstung, nicht ausfliegbarem Kraftstoff und Betriebsflüssigkeiten.",
+      "Dry Operating Mass (DOM): einsatzbereit, ohne ausfliegbaren Kraftstoff und ohne Verkehrslast (also mit Crew, Crewgepäck, Einsatzausrüstung).",
+      "Operating Mass = DOM + Take-off Fuel. Zero Fuel Mass = DOM + Traffic Load.",
+      "Take-off Mass = Operating Mass + Traffic Load. Ramp/Taxi Mass = TOM + Taxi Fuel.",
+      "Landing Mass = TOM − Trip Fuel. In-flight (gross) Mass: Masse zu einem Zeitpunkt im Flug."
+     ],
+     "text": "Alle Massenbegriffe bauen aufeinander auf. Wer die Kette kennt, kann jede fehlende Größe berechnen."
+    }
+   },
+   {
+    "card": {
+     "nr": 330,
+     "title": "Verkehrslast und Kraftstoff",
+     "fig": "mb_last",
+     "points": [
+      "Traffic Load / Payload: Passagiere, Gepäck, Fracht, nicht zum Betrieb gehörende Ausrüstung und Ballast.",
+      "Block Fuel: gesamter Kraftstoff vor dem Anlassen. Take-off Fuel = Block Fuel − Taxi Fuel.",
+      "Reserven: Contingency, Alternate, Final Reserve, Additional; darüber hinaus Extra Fuel.",
+      "Masse = Volumen × Dichte. Jet A-1 etwa 0,80 kg/l, AVGAS etwa 0,72 kg/l.",
+      "1 US gal = 3,785 l; 1 Imp gal = 4,546 l; 1 lb = 0,4536 kg.",
+      "Beim Wiegen/Beladen die tatsächliche Dichte verwenden, sonst die im Betriebshandbuch festgelegte."
+     ],
+     "text": "Die Verkehrslast ist das, was befördert wird. Der Kraftstoff teilt sich in Roll-, Reise- und Reserveanteile."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-1"
+   },
+   {
+    "quiz": "mb-begriffe-2"
+   },
+   {
+    "quiz": "mb-begriffe-3"
+   },
+   {
+    "card": {
+     "nr": 331,
+     "title": "Höchstmassen",
+     "fig": "mb_grenzen",
+     "points": [
+      "Strukturell: Max. Ramp/Taxi Mass, Max. Take-off Mass, Max. Landing Mass, Max. Zero Fuel Mass (v. a. bei Flugzeugen).",
+      "Mit Außenlast gilt eine eigene, meist höhere maximale Fluggesamtmasse (external gross mass).",
+      "Performance-limited TOM/LM: höchste Masse, mit der die geforderten Leistungen unter den aktuellen Bedingungen erfüllt werden.",
+      "Regulated TOM/LM: der kleinere Wert aus struktureller und leistungsbedingter Grenze."
+     ],
+     "text": "Maßgeblich ist immer die strengste Grenze, getrennt für Start und Landung."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-4"
+   },
+   {
+    "card": {
+     "nr": 332,
+     "title": "Zulässige Last berechnen",
+     "fig": "mb_rechnung",
+     "points": [
+      "Allowed Mass for Take-off = Minimum aus Regulated TOM, Regulated LM + Trip Fuel und gegebenenfalls MZFM + Take-off Fuel.",
+      "Allowed Traffic Load = Allowed TOM − DOM − Take-off Fuel.",
+      "Underload = Allowed Traffic Load − tatsächliche Traffic Load (negativ: Overload).",
+      "Umgekehrt: höchster möglicher Kraftstoff = Allowed TOM − DOM − Traffic Load (höchstens Tankinhalt)."
+     ],
+     "text": "Erst die zulässige Startmasse bestimmen, dann davon abziehen, was schon feststeht."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-5"
+   },
+   {
+    "quiz": "mb-begriffe-6"
+   },
+   {
+    "card": {
+     "nr": 333,
+     "title": "Standardmassen",
+     "fig": "mb_standard",
+     "points": [
+      "Die Masse der Verkehrslast wird gewogen oder mit Standardmassen bestimmt.",
+      "Passagiere (Mann/Frau): 1–5 Sitze 104/86 kg, 6–9 Sitze 96/78 kg, 10–19 Sitze 92/74 kg, ab 20 Sitzen 88/70 kg; Kinder 35 kg.",
+      "Crew inklusive Handgepäck: Flight/Technical Crew 85 kg, Cabin Crew 75 kg.",
+      "Hubschrauber: 6 kg Abzug ohne Handgepäck in der Kabine, 3 kg Zuschlag für Überlebensanzug; Gepäck ab 20 Sitzen 13 kg Standard, darunter wiegen.",
+      "Unter 6 Sitzen darf die Angabe des Passagiers plus Zuschlag (mind. 4 kg Kleidung, 6 kg Handgepäck) verwendet werden."
+     ],
+     "text": "Die Tabellen stehen in den Bestimmungen zum gewerblichen Flugbetrieb und im Betriebshandbuch."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-7"
+   },
+   {
+    "quiz": "mb-begriffe-8"
+   }
+  ]
+ },
+ {
+  "id": "mb-unterlagen",
+  "s": "031",
+  "title": "Wiegen und Unterlagen",
+  "intro": "Leermasse bestimmen und Daten finden.",
+  "steps": [
+   {
+    "card": {
+     "nr": 334,
+     "title": "Wiegen",
+     "fig": "mb_wiegen",
+     "points": [
+      "Gewerblicher Betrieb: Wägung vor der ersten Inbetriebnahme, dann alle 4 Jahre (Einzelmassen) bzw. 9 Jahre (Flottenmassen); außerdem, wenn die Auswirkung von Änderungen nicht genau bekannt ist.",
+      "Änderungen und Reparaturen werden dokumentiert; Neuberechnung, wenn sich die DOM um mehr als 0,5 % der maximalen Landemasse ändert.",
+      "Durchführung durch Hersteller oder genehmigten Instandhaltungsbetrieb, in geschlossener Halle, Luftfahrzeug sauber, komplett und waagrecht.",
+      "Gesamtmasse = Summe der Auflagekräfte (abzüglich Tara).",
+      "CG-Arm = Σ (Kraft × Arm) / Σ Kraft."
+     ],
+     "text": "Die Wägung liefert Leermasse und Leerschwerpunkt. Beide stehen im Wiegebericht und sind der Ausgangspunkt jeder Beladerechnung."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-1"
+   },
+   {
+    "quiz": "mb-unterlagen-2"
+   },
+   {
+    "card": {
+     "nr": 335,
+     "title": "Unterlagen",
+     "fig": "mb_unterlagen",
+     "points": [
+      "Bezugsebene (datum) und Hebelarme: Flughandbuch (AFM/RFM), Kapitel Masse und Schwerpunkt.",
+      "Leermasse, Leerschwerpunkt bzw. Leermoment und Ausrüstung: Wiegebericht.",
+      "Grenzen längs und quer, Sitz- und Gepäckraumarme, Tankinhalte und Tankarme: Flughandbuch.",
+      "Abweichungen von der Standardkonfiguration (Doppelsteuer, Sitze, Zusatztank, Lasthaken, Crew) mit den dort angegebenen Massen und Momenten berücksichtigen.",
+      "Schwerpunktangabe als Arm vom Datum (oder bei Flugzeugen in % MAC); Moment oft reduziert (z. B. /100)."
+     ],
+     "text": "Vor jeder Rechnung prüfst du, welches Datum, welche Einheiten und welche Konfiguration gelten."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-3"
+   },
+   {
+    "card": {
+     "nr": 336,
+     "title": "Mass-and-Balance-Dokumentation und Ladeblatt",
+     "fig": "mb_blatt",
+     "points": [
+      "Vor jedem gewerblichen Flug: Dokumentation mit Kennzeichen, Flug, Datum, Kommandant, Ersteller, DOM, Kraftstoff, Zuladung, TOM, LM, ZFM, Schwerpunkt und Grenzwerten.",
+      "Die verladende Aufsicht und der Kommandant bestätigen sie per Unterschrift (oder gleichwertig).",
+      "Last-minute-Änderungen werden nachgetragen; über dem festgelegten Höchstmaß neue Dokumentation.",
+      "Ladeblatt Hubschrauber: Massen und Momente zeilenweise addieren, CG = Moment/Masse, Punkte für Zero Fuel, Take-off und Landung in die Hüllkurve eintragen.",
+      "Grafisches Verfahren: aus dem Ladediagramm je Posten das Moment ablesen, addieren, im CG-Diagramm prüfen.",
+      "In-flight-Änderungen (Kraftstoff, Absetzen von Personen, Winde, Außenlast) beim Hubschrauber mitrechnen."
+     ],
+     "text": "Das Ladeblatt zeigt, dass Masse und Schwerpunkt während des ganzen Fluges in den Grenzen bleiben."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-4"
+   },
+   {
+    "card": {
+     "nr": 337,
+     "title": "Indexmethode",
+     "fig": "mb_index",
+     "points": [
+      "Momente werden durch eine Konstante geteilt und um einen Referenzarm und eine Konstante verschoben.",
+      "Index = Masse × (Arm − Referenzarm) / C + K.",
+      "Dry Operating Index (DOI): Index der DOM.",
+      "Vorteil: kleine, handliche Zahlen, weniger Rechenfehler, einfache Grafiken."
+     ],
+     "text": "Ein Index ist ein umgerechnetes Moment. Formel und Konstanten stehen in den Flugzeugunterlagen."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-5"
+   }
+  ]
+ },
+ {
+  "id": "mb-verschieben",
+  "s": "031",
+  "title": "Schwerpunkt verlegen",
+  "intro": "Verschieben, Ballast und Entladen rechnen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 338,
+     "title": "Last verschieben",
+     "fig": "mb_schieben",
+     "points": [
+      "Verschobene Masse × Weg = Gesamtmasse × Schwerpunktänderung.",
+      "m = M × ΔCG / d bzw. d = M × ΔCG / m.",
+      "Die Gesamtmasse bleibt gleich.",
+      "Richtung: Soll der CG nach vorne, muss Masse nach vorne."
+     ],
+     "text": "Beim Umladen ändert sich nur die Momentensumme, nicht die Masse."
+    }
+   },
+   {
+    "quiz": "mb-verschieben-1"
+   },
+   {
+    "card": {
+     "nr": 339,
+     "title": "Ballast und Entladen",
+     "fig": "mb_ballast",
+     "points": [
+      "Zuladen: m = M × ΔCG / Abstand zwischen Ladearm und neuem CG.",
+      "Entfernen: gleiche Form, Abstand zwischen Arm der entfernten Last und neuem CG.",
+      "Gesucht ist die Ladeposition: Arm = ((M + m) × CG neu − M × CG alt) / m.",
+      "Danach immer Höchstmasse, Boden- und Fachgrenzen prüfen; Ballast sicher befestigen."
+     ],
+     "text": "Mit der Momentenbilanz lässt sich jede dieser Aufgaben lösen: altes Moment plus oder minus Änderung ergibt neue Masse mal neuem Schwerpunkt."
+    }
+   },
+   {
+    "quiz": "mb-verschieben-2"
+   }
+  ]
+ },
+ {
+  "id": "mb-fracht",
+  "s": "031",
+  "title": "Fracht und Sicherung",
+  "intro": "Frachtarten, Bodenbelastung und Verzurren.",
+  "steps": [
+   {
+    "card": {
+     "nr": 340,
+     "title": "Boden- und Streckenlast",
+     "fig": "mb_boden",
+     "points": [
+      "Maximum Floor Load: höchste Masse je Fläche (kg/m²).",
+      "Maximum Running Load: höchste Masse je Längeneinheit (kg/m).",
+      "Erforderliche Fläche = Masse / zulässige Flächenlast.",
+      "Höchste Containermasse = Kontaktfläche × zulässige Flächenlast.",
+      "Lastverteilerplatten vergrößern die Kontaktfläche."
+     ],
+     "text": "Auch unter der Höchstmasse kann ein kleiner, schwerer Gegenstand den Boden überlasten."
+    }
+   },
+   {
+    "quiz": "mb-fracht-1"
+   },
+   {
+    "quiz": "mb-fracht-2"
+   },
+   {
+    "card": {
+     "nr": 341,
+     "title": "Frachtarten und Sicherung",
+     "fig": "mb_sichern",
+     "points": [
+      "Frachtarten: Container (ULD), Paletten, Stückgut (bulk).",
+      "Vorteile von Containern und Paletten: schnelles Be- und Entladen, Schutz der Fracht, definierte Befestigung.",
+      "Sichern verhindert Verrutschen (CG-Änderung), Blockieren von Steuerung oder Ausgängen, Schäden und Verletzungen.",
+      "ULD: Riegel auf Rollenbahnen oder Gurte zu Zurrpunkten; Stückgut: Netze an Befestigungs- und Zurrpunkten."
+     ],
+     "text": "Alles an Bord muss so befestigt sein, dass es auch bei Turbulenz und harter Landung an seinem Platz bleibt."
+    }
+   },
+   {
+    "quiz": "mb-fracht-3"
+   }
+  ]
+ },
+ {
   "id": "k8",
   "s": "033",
   "title": "Kraftstoff und Flugzeit",

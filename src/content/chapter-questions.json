@@ -7482,5 +7482,313 @@
    "Keine Flüge im Winter"
   ],
   "e": "Vor dem Abflug."
+ },
+ {
+  "nr": 621,
+  "id": "mb-grenzen-1",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Wie groß ist das Lastvielfache im Kurvenflug mit 60° Querneigung?",
+  "a": [
+   "2,0",
+   "1,4",
+   "1,15",
+   "3,0"
+  ],
+  "e": "n = 1 / cos 60° = 2."
+ },
+ {
+  "nr": 622,
+  "id": "mb-grenzen-2",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Was begrenzt an einem heißen Tag auf einem hoch gelegenen Platz meist zuerst die Startmasse?",
+  "a": [
+   "Die Leistung",
+   "Die Struktur",
+   "Der Kraftstofftank",
+   "Die Sitzzahl"
+  ],
+  "e": "Hohe Dichtehöhe senkt Triebwerksleistung und Rotorschub."
+ },
+ {
+  "nr": 623,
+  "id": "mb-grenzen-3",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Schwerpunkt vor der vorderen Grenze: Was droht?",
+  "a": [
+   "Der Steuerweg nach hinten reicht nicht",
+   "Der Steuerweg nach vorne reicht nicht",
+   "Die Rotordrehzahl fällt ab",
+   "Der Heckrotor wird wirkungslos"
+  ],
+  "e": "Die Nase hängt tief, man braucht viel Zug am Stick."
+ },
+ {
+  "nr": 624,
+  "id": "mb-grenzen-4",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Was zeigt sich bei zu weit hinten liegendem Schwerpunkt im Schwebeflug?",
+  "a": [
+   "Heck tief, Stick weit vorne",
+   "Nase tief, Stick weit hinten",
+   "Rumpf waagrecht, Pedal am Anschlag",
+   "Starke seitliche Neigung"
+  ],
+  "e": "Der CG hinter dem Mast lässt das Heck hängen."
+ },
+ {
+  "nr": 625,
+  "id": "mb-begriffe-1",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "DOM 1800 kg, Traffic Load 500 kg, Take-off Fuel 400 kg. Wie groß ist die Zero Fuel Mass?",
+  "a": [
+   "2300 kg",
+   "2700 kg",
+   "2200 kg",
+   "1800 kg"
+  ],
+  "e": "ZFM = DOM + Traffic Load."
+ },
+ {
+  "nr": 626,
+  "id": "mb-begriffe-2",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Welche Masse gehört NICHT zur Dry Operating Mass?",
+  "a": [
+   "Ausfliegbarer Kraftstoff",
+   "Crew",
+   "Crewgepäck",
+   "Fest für den Einsatz benötigte Ausrüstung"
+  ],
+  "e": "DOM ist ohne ausfliegbaren Kraftstoff und ohne Verkehrslast."
+ },
+ {
+  "nr": 627,
+  "id": "mb-begriffe-3",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Wie viel wiegen 100 US gal Jet A-1 (0,80 kg/l) ungefähr?",
+  "a": [
+   "303 kg",
+   "364 kg",
+   "379 kg",
+   "273 kg"
+  ],
+  "e": "100 × 3,785 l × 0,80 = 303 kg."
+ },
+ {
+  "nr": 628,
+  "id": "mb-begriffe-4",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Struktur-MTOM 2800 kg, leistungsbegrenzte TOM 2700 kg. Wie groß ist die Regulated Take-off Mass?",
+  "a": [
+   "2700 kg",
+   "2800 kg",
+   "2750 kg",
+   "5500 kg"
+  ],
+  "e": "Der kleinere Wert gilt."
+ },
+ {
+  "nr": 629,
+  "id": "mb-begriffe-5",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Zulässige TOM 2700 kg, DOM 1800 kg, Take-off Fuel 400 kg, Traffic Load 440 kg. Underload?",
+  "a": [
+   "60 kg",
+   "460 kg",
+   "100 kg",
+   "0 kg"
+  ],
+  "e": "2700 − 1800 − 400 = 500 kg zulässig; 500 − 440 = 60 kg."
+ },
+ {
+  "nr": 630,
+  "id": "mb-begriffe-6",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Regulated LM 2500 kg, Trip Fuel 150 kg, Regulated TOM 2700 kg. Zulässige Startmasse?",
+  "a": [
+   "2650 kg",
+   "2700 kg",
+   "2500 kg",
+   "2850 kg"
+  ],
+  "e": "LM + Trip = 2650 kg ist kleiner als 2700 kg."
+ },
+ {
+  "nr": 631,
+  "id": "mb-begriffe-7",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Standardmasse eines männlichen Passagiers, Hubschrauber mit 1 bis 5 Passagiersitzen?",
+  "a": [
+   "104 kg",
+   "96 kg",
+   "88 kg",
+   "85 kg"
+  ],
+  "e": "Tabelle 2 der AMC zu CAT.POL.MAB.100."
+ },
+ {
+  "nr": 632,
+  "id": "mb-begriffe-8",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Welche Standardmasse gilt für ein Mitglied der Flugbesatzung inklusive Handgepäck?",
+  "a": [
+   "85 kg",
+   "75 kg",
+   "92 kg",
+   "104 kg"
+  ],
+  "e": "Flight/Technical Crew 85 kg, Cabin Crew 75 kg."
+ },
+ {
+  "nr": 633,
+  "id": "mb-unterlagen-1",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Auflagen: 500 kg bei 1,50 m und 800 kg bei 3,90 m. Wo liegt der Schwerpunkt?",
+  "a": [
+   "2,98 m",
+   "2,70 m",
+   "3,20 m",
+   "2,40 m"
+  ],
+  "e": "(750 + 3120) / 1300 = 2,98 m."
+ },
+ {
+  "nr": 634,
+  "id": "mb-unterlagen-2",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "In welchem Abstand muss ein einzeln gewogener Hubschrauber im gewerblichen Betrieb neu gewogen werden?",
+  "a": [
+   "Alle 4 Jahre",
+   "Jedes Jahr",
+   "Alle 9 Jahre",
+   "Alle 12 Jahre"
+  ],
+  "e": "CAT.POL.MAB.100(b): 4 Jahre; 9 Jahre gilt für Flottenmassen."
+ },
+ {
+  "nr": 635,
+  "id": "mb-unterlagen-3",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Wo findest du die Schwerpunktgrenzen eines Hubschraubers?",
+  "a": [
+   "Im Flughandbuch",
+   "Im Wiegebericht",
+   "Im Bordbuch",
+   "In der AIP"
+  ],
+  "e": "Grenzen sind Teil des zugelassenen Flughandbuchs."
+ },
+ {
+  "nr": 636,
+  "id": "mb-unterlagen-4",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Welche Zustände prüfst du mindestens in der Hüllkurve?",
+  "a": [
+   "Start, Landung und ohne Kraftstoff",
+   "Nur den Start",
+   "Nur die Leermasse",
+   "Nur die Landung"
+  ],
+  "e": "Der Schwerpunkt wandert mit dem Kraftstoffverbrauch."
+ },
+ {
+  "nr": 637,
+  "id": "mb-unterlagen-5",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Was ist der Hauptvorteil der Indexmethode?",
+  "a": [
+   "Kleinere Zahlen und weniger Rechenfehler",
+   "Höhere zulässige Masse",
+   "Man braucht keine Hebelarme",
+   "Der Kraftstoff muss nicht gerechnet werden"
+  ],
+  "e": "Der Index ist nur eine verkleinerte Darstellung des Moments."
+ },
+ {
+  "nr": 638,
+  "id": "mb-verschieben-1",
+  "s": "031",
+  "t": "Schwerpunkt verlegen",
+  "q": "2000 kg, CG 0,05 m zu weit hinten. Wie viel muss 3,00 m nach vorne verschoben werden?",
+  "a": [
+   "33 kg",
+   "100 kg",
+   "50 kg",
+   "17 kg"
+  ],
+  "e": "2000 × 0,05 / 3,00 = 33 kg."
+ },
+ {
+  "nr": 639,
+  "id": "mb-verschieben-2",
+  "s": "031",
+  "t": "Schwerpunkt verlegen",
+  "q": "2000 kg, CG soll von 3,45 auf 3,40 m. Ballastarm 1,00 m. Wie viel Ballast?",
+  "a": [
+   "41,7 kg",
+   "33,3 kg",
+   "62,5 kg",
+   "100 kg"
+  ],
+  "e": "2000 × 0,05 / (3,40 − 1,00) = 41,7 kg."
+ },
+ {
+  "nr": 640,
+  "id": "mb-fracht-1",
+  "s": "031",
+  "t": "Fracht und Sicherung",
+  "q": "300 kg stehen auf 0,80 m × 0,50 m. Wie groß ist die Flächenlast?",
+  "a": [
+   "750 kg/m²",
+   "375 kg/m²",
+   "600 kg/m²",
+   "120 kg/m²"
+  ],
+  "e": "300 / 0,40 = 750 kg/m²."
+ },
+ {
+  "nr": 641,
+  "id": "mb-fracht-2",
+  "s": "031",
+  "t": "Fracht und Sicherung",
+  "q": "Zulässig sind 600 kg/m². Welche Mindestfläche braucht eine Last von 450 kg?",
+  "a": [
+   "0,75 m²",
+   "1,33 m²",
+   "0,60 m²",
+   "0,45 m²"
+  ],
+  "e": "450 / 600 = 0,75 m²."
+ },
+ {
+  "nr": 642,
+  "id": "mb-fracht-3",
+  "s": "031",
+  "t": "Fracht und Sicherung",
+  "q": "Wie wird loses Stückgut typischerweise gesichert?",
+  "a": [
+   "Mit Rückhaltenetzen an Zurrpunkten",
+   "Durch sein Eigengewicht",
+   "Mit Klebeband am Boden",
+   "Durch die Kabinentür"
+  ],
+  "e": "Netze werden an den vorgesehenen Punkten befestigt."
  }
 ]
