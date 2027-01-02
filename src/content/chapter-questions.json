@@ -8014,5 +8014,285 @@
    "Autorotation außerhalb der FATO"
   ],
   "e": "Erst nach dem LDP ist man auf die Landung festgelegt."
+ },
+ {
+  "nr": 659,
+  "id": "nav-erde-1",
+  "s": "061",
+  "t": "Erde, Position und Richtung",
+  "q": "Wie groß ist der Erdumfang ungefähr?",
+  "a": [
+   "21 600 NM",
+   "10 800 NM",
+   "40 000 NM",
+   "21 600 km"
+  ],
+  "e": "360° × 60 NM."
+ },
+ {
+  "nr": 660,
+  "id": "nav-erde-2",
+  "s": "061",
+  "t": "Erde, Position und Richtung",
+  "q": "Wie groß ist die Längendifferenz zwischen 170° E und 160° W?",
+  "a": [
+   "30°",
+   "330°",
+   "10°",
+   "170°"
+  ],
+  "e": "170 + 160 = 330; 360 − 330 = 30°."
+ },
+ {
+  "nr": 661,
+  "id": "nav-erde-3",
+  "s": "061",
+  "t": "Erde, Position und Richtung",
+  "q": "True Heading 095°, VAR 4° E, DEV 1° W. Compass Heading?",
+  "a": [
+   "092°",
+   "100°",
+   "090°",
+   "098°"
+  ],
+  "e": "095 − 4 = 091 MH; + 1 = 092."
+ },
+ {
+  "nr": 662,
+  "id": "nav-wind-1",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "TAS 120 kt, XWC 16 kt. WCA ungefähr?",
+  "a": [
+   "8°",
+   "16°",
+   "2°",
+   "12°"
+  ],
+  "e": "SF = 2; 16 / 2 = 8°."
+ },
+ {
+  "nr": 663,
+  "id": "nav-wind-2",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "Wind 30 kt im Winkel von 30° zum Kurs. Querwindkomponente?",
+  "a": [
+   "15 kt",
+   "26 kt",
+   "30 kt",
+   "10 kt"
+  ],
+  "e": "30 × sin 30° = 15 kt."
+ },
+ {
+  "nr": 664,
+  "id": "nav-wind-3",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "Heading 090°, TAS 100 kt, Wind aus 360° mit 20 kt. Wohin wird man versetzt?",
+  "a": [
+   "Nach Süden (rechts)",
+   "Nach Norden (links)",
+   "Gar nicht",
+   "Nach Westen"
+  ],
+  "e": "Wind von links drückt nach rechts."
+ },
+ {
+  "nr": 665,
+  "id": "nav-wind-4",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "WCA −5° (nach links vorgehalten), Drift 8° rechts. Track Error?",
+  "a": [
+   "3° rechts",
+   "13° rechts",
+   "3° links",
+   "0°"
+  ],
+  "e": "Vorgehalten 5° links, versetzt 8° rechts: 3° rechts vom Soll."
+ },
+ {
+  "nr": 666,
+  "id": "nav-wind-5",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "Nach 30 NM ist man 2 NM rechts, noch 60 NM bis zum Ziel. Kursänderung zum Ziel?",
+  "a": [
+   "6° nach links",
+   "4° nach links",
+   "2° nach links",
+   "6° nach rechts"
+  ],
+  "e": "2/30 × 60 = 4°, plus 2/60 × 60 = 2°."
+ },
+ {
+  "nr": 667,
+  "id": "nav-rechnen-1",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "Wie weit ist es auf 60° N zwischen 010° E und 012° E entlang des Breitenkreises?",
+  "a": [
+   "60 NM",
+   "120 NM",
+   "104 NM",
+   "30 NM"
+  ],
+  "e": "120′ × cos 60° = 60 NM."
+ },
+ {
+  "nr": 668,
+  "id": "nav-rechnen-2",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "CAS 100 kt in 10 000 ft, Faustregel. TAS?",
+  "a": [
+   "120 kt",
+   "110 kt",
+   "102 kt",
+   "80 kt"
+  ],
+  "e": "+ 2 % × 10 = + 20 %."
+ },
+ {
+  "nr": 669,
+  "id": "nav-rechnen-3",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "Sinken um 3000 ft mit 500 ft/min bei GS 90 kt. Welche Strecke?",
+  "a": [
+   "9 NM",
+   "6 NM",
+   "15 NM",
+   "4,5 NM"
+  ],
+  "e": "6 min × 1,5 NM/min = 9 NM."
+ },
+ {
+  "nr": 670,
+  "id": "nav-rechnen-4",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "In welcher Höhe nimmt man den Wind für den Steigflug auf 9000 ft?",
+  "a": [
+   "6000 ft",
+   "4500 ft",
+   "9000 ft",
+   "3000 ft"
+  ],
+  "e": "2/3 der Reiseflughöhe."
+ },
+ {
+  "nr": 671,
+  "id": "nav-karten-1",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Welche Linie ist die kürzeste Verbindung zweier Orte auf der Kugel?",
+  "a": [
+   "Der Großkreisbogen",
+   "Die Loxodrome",
+   "Der Breitenkreis",
+   "Die Isogone"
+  ],
+  "e": "Nur der Großkreis ist die Orthodrome."
+ },
+ {
+  "nr": 672,
+  "id": "nav-karten-2",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "dLong 30°, mittlere Breite 30°. Konvergenz?",
+  "a": [
+   "15°",
+   "30°",
+   "7,5°",
+   "26°"
+  ],
+  "e": "30 × sin 30° = 15°."
+ },
+ {
+  "nr": 673,
+  "id": "nav-karten-3",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Auf welcher Karte ist die Loxodrome eine Gerade?",
+  "a": [
+   "Direct Mercator",
+   "Lambert",
+   "Polar stereografisch",
+   "Auf keiner"
+  ],
+  "e": "Die Meridiane sind dort parallel."
+ },
+ {
+  "nr": 674,
+  "id": "nav-karten-4",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Lambert-Karte mit n = 0,75. Entlang einer Geraden über 20° Länge ändert sich der Kurs um?",
+  "a": [
+   "15°",
+   "20°",
+   "7,5°",
+   "0°"
+  ],
+  "e": "20 × 0,75 = 15°."
+ },
+ {
+  "nr": 675,
+  "id": "nav-karten-5",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Auf einer Karte 1 : 500 000 misst du 7 cm. Welche Strecke ist das?",
+  "a": [
+   "35 km",
+   "70 km",
+   "3,5 km",
+   "14 km"
+  ],
+  "e": "7 × 5 km."
+ },
+ {
+  "nr": 676,
+  "id": "nav-sicht-1",
+  "s": "061",
+  "t": "Zeit und Sichtnavigation",
+  "q": "LMT ist 12:00 auf 030° E. Wie spät ist UTC?",
+  "a": [
+   "10:00",
+   "14:00",
+   "12:00",
+   "09:30"
+  ],
+  "e": "30° = 2 h; Ost: abziehen."
+ },
+ {
+  "nr": 677,
+  "id": "nav-sicht-2",
+  "s": "061",
+  "t": "Zeit und Sichtnavigation",
+  "q": "Du überquerst die Datumsgrenze von West nach Ost (ostwärts). Was passiert?",
+  "a": [
+   "Das Datum geht um einen Tag zurück",
+   "Das Datum geht um einen Tag vor",
+   "Nichts",
+   "Die UTC ändert sich um 12 h"
+  ],
+  "e": "Ostwärts −1 Tag."
+ },
+ {
+  "nr": 678,
+  "id": "nav-sicht-3",
+  "s": "061",
+  "t": "Zeit und Sichtnavigation",
+  "q": "Du erreichst die geplante Zeit für einen Wendepunkt, siehst ihn aber nicht. Was tun?",
+  "a": [
+   "Nach Plan auf den neuen Kurs drehen und die Position weiter prüfen",
+   "Sofort sinken und suchen",
+   "Bis zum Auftauchen geradeaus fliegen",
+   "Umkehren"
+  ],
+  "e": "DR gilt, bis ein Fix etwas anderes zeigt."
  }
 ]
