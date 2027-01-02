@@ -3064,6 +3064,436 @@
   ]
  },
  {
+  "id": "law-lizenz",
+  "s": "010",
+  "title": "Lizenzen und Medical (vertieft)",
+  "intro": "Part-FCL und Part-MED für CPL(H).",
+  "steps": [
+   {
+    "card": {
+     "nr": 391,
+     "title": "Begriffe aus Part-FCL",
+     "fig": "law_defs",
+     "points": [
+      "Dual instruction: Flug mit Lehrer; solo: Flugschüler allein an Bord; SPIC: Schüler als verantwortlicher Pilot unter Beobachtung des Lehrers.",
+      "Instrument flight time: Flug nur nach Instrumenten; instrument ground time: im Simulator; instrument time: Summe.",
+      "Skill test: Prüfung zur Erteilung; proficiency check: zum Verlängern (revalidation, vor Ablauf) oder Erneuern (renewal, nach Ablauf).",
+      "Night: vom Ende der bürgerlichen Abenddämmerung bis zum Beginn der bürgerlichen Morgendämmerung.",
+      "Category, class, type: Luftfahrzeugkategorie, Klasse, Muster; multi-pilot aircraft: mindestens zwei Piloten; MCC: Zusammenarbeit der Crew; rating: Berechtigung mit besonderen Bedingungen.",
+      "Private pilot: Lizenz ohne Flüge gegen Entgelt. Cross-country: Flug von Start zu Ziel nach Navigationsverfahren."
+     ],
+     "text": "Die Definitionen stehen in FCL.010."
+    }
+   },
+   {
+    "quiz": "law-lizenz-1"
+   },
+   {
+    "card": {
+     "nr": 392,
+     "title": "CPL, ATPL, MPL",
+     "fig": "law_lizenzen",
+     "points": [
+      "Part-FCL (Anhang I der VO 1178/2011) setzt ICAO Annex 1 in der EU um, teils strenger; Abweichungen werden an ICAO gemeldet.",
+      "Wer ein in der EU registriertes Luftfahrzeug führt, braucht Lizenz, Berechtigung und Medical nach Part-FCL/MED; Lizenzstufen LAPL, PPL, CPL, MPL, ATPL.",
+      "CPL(H): 18 Jahre; Theorieprüfung, Ausbildung, Mindestflugzeit (185 h modular, 135 h integriert) und Skill Test; Rechte: alle PPL-Rechte, PIC oder Copilot außerhalb CAT, PIC in Single-Pilot-CAT, Copilot in CAT.",
+      "ATPL(H): 21 Jahre, 1000 h; PIC und Copilot in jedem gewerblichen Betrieb.",
+      "MPL (nur Flugzeuge): 18 Jahre, integrierte Multi-Crew-Ausbildung; Copilot in Multi-Pilot-Betrieb.",
+      "Für die Ausübung zählen gültiges Rating und Medical."
+     ],
+     "text": "Die Lizenz ist die Grundberechtigung; Muster und Bedingungen kommen als Rating dazu."
+    }
+   },
+   {
+    "quiz": "law-lizenz-2"
+   },
+   {
+    "card": {
+     "nr": 393,
+     "title": "Ratings, Alter, Sprache, Dokumente",
+     "fig": "law_ratings",
+     "points": [
+      "Type rating je Hubschraubermuster, 1 Jahr gültig; Instrument Rating bzw. Basic IR 1 Jahr; Klassenberechtigungen (Flugzeug) meist 2 Jahre; weitere: Night, Mountain, Lehrer, Testflug.",
+      "Ab 60: im CAT nur in Multi-Pilot-Crew; ab 65: kein CAT.",
+      "Language proficiency-Vermerk für Sprechfunk erforderlich (mindestens Level 4).",
+      "Zwei Faktoren für das Ausüben der Rechte: gültige Berechtigungen und gültiges Medical.",
+      "Lizenz, Medical und Ausweis mitführen und der zuständigen Behörde (competent authority) vorlegen."
+     ],
+     "text": "Eine Lizenz allein reicht nicht: Rating, Medical und Sprachvermerk müssen gültig sein."
+    }
+   },
+   {
+    "quiz": "law-lizenz-3"
+   },
+   {
+    "card": {
+     "nr": 394,
+     "title": "Part-MED",
+     "fig": "law_medical",
+     "points": [
+      "CPL, MPL, ATPL verlangen ein Medical Klasse 1.",
+      "Gültigkeit 12 Monate; 6 Monate im Single-Pilot-CAT mit Passagieren ab 40 und für alle ab 60.",
+      "Ausstellung: AeMC (Erstuntersuchung Klasse 1) bzw. AME; Untersuchung, Befunde, Bescheinigung und Verlängerung regelt Part-MED.",
+      "Bei verminderter Tauglichkeit (Krankheit, Operation, Medikamente, Schwangerschaft, neue Sehhilfe, Klinikaufenthalt): Rechte nicht ausüben und AeMC/AME befragen."
+     ],
+     "text": "Das Medical entscheidet, ob die Lizenz genutzt werden darf."
+    }
+   },
+   {
+    "quiz": "law-lizenz-4"
+   }
+  ]
+ },
+ {
+  "id": "law-atm",
+  "s": "010",
+  "title": "Höhenmesser und Flugverkehrsdienste",
+  "intro": "Doc 8168, Annex 11 und Doc 4444.",
+  "steps": [
+   {
+    "card": {
+     "nr": 395,
+     "title": "Höhenmessereinstellung",
+     "fig": "law_hoehe",
+     "points": [
+      "Ziele: Hindernis-/Geländefreiheit und Höhenstaffelung.",
+      "QNH zeigt Höhe über MSL; QFE Höhe über dem Platz; 1013,2 hPa ergibt Flight Levels (FL 0 an diesem Druck, Abstufung mindestens 500 ft).",
+      "Transition altitude je Platz festgelegt (in der Regel mindestens 3000 ft über Platz), in AIP und Karten; transition level: tiefstes nutzbares FL darüber, von ATS bestimmt und in Anflug-/Landefreigabe bzw. ATIS mitgeteilt; der Pilot kann es verlangen.",
+      "Bis TA und unterhalb TRL: Altitude; ab TRL: FL. In der Übergangsschicht: im Steigen FL, im Sinken Altitude.",
+      "Vor dem Start mindestens ein Höhenmesser auf QNH (kommt mit der Rollfreigabe); bei Durchsteigen der TA auf 1013; beim Sinken durch das TRL auf QNH. Anfliegende erhalten QNH und TRL.",
+      "QNH wird auf ganze hPa abgerundet; ausreichend viele Meldestellen. Unterwegs: ab tiefstem nutzbarem FL Level, darunter Altitude. QFE-Höhen bei versetzter tiefer Schwelle beziehen sich auf die Schwelle."
+     ],
+     "text": "Richtige Einstellung verhindert Geländekollisionen und Konflikte."
+    }
+   },
+   {
+    "quiz": "law-atm-1"
+   },
+   {
+    "card": {
+     "nr": 396,
+     "title": "ATS und Lufträume",
+     "fig": "law_ats",
+     "points": [
+      "Ziele: Zusammenstöße zwischen Luftfahrzeugen und auf dem Rollfeld verhüten, Verkehr flüssig ordnen, informieren, SAR benachrichtigen.",
+      "Drei Dienste: ATC (Bezirks-, Anflug-, Platzkontrolle), FIS, Alarmdienst.",
+      "ATC in den Klassen A bis E; FIS und Alarmierung in FIR/UIR.",
+      "CTR und CTA innerhalb einer FIR gehören zu ihr; CTA-Untergrenze mindestens 700 ft (200 m) über Grund, nicht überall gleich; CTR seitlich mindestens 5 NM in Anflugrichtung, Obergrenze mindestens bis zur CTA-Untergrenze; UIR über mehreren FIR verringert Übergaben.",
+      "Übergabe von einer ATC-Stelle an die nächste an vereinbarten Punkten/Grenzen; Vorfeld: TWR oder Vorfeldkontrolle; Bewegungen auf dem Rollfeld genehmigt der TWR."
+     ],
+     "text": "FIR ist der große Rahmen, CTA und CTR sind die kontrollierten Teile darin."
+    }
+   },
+   {
+    "quiz": "law-atm-2"
+   },
+   {
+    "card": {
+     "nr": 397,
+     "title": "FIS und ATIS",
+     "fig": "law_atis",
+     "points": [
+      "FIS für alle Luftfahrzeuge, die ATC erhalten oder der ATS sonst bekannt sind.",
+      "Inhalt: SIGMET, AIRMET, Vulkanasche, Änderungen an Navigationsanlagen und Plätzen, unbemannte Ballone, für VFR auch Wetter entlang der Strecke, Kollisionsgefahren in C bis G.",
+      "ATIS: automatische Aussendung für stark genutzte Plätze, mit Kennbuchstaben, laufend aktualisiert, bei wesentlicher Änderung neu.",
+      "ATIS-Inhalt: Platz, Zeit, Anflugart, Piste, Zustand, Warten, TRL, Wind, Sicht/RVR, Wetter, Wolken, Temperatur, Taupunkt, QNH, Trend. Empfang mit Kennbuchstaben bestätigen."
+     ],
+     "text": "ATIS entlastet die Frequenz."
+    }
+   },
+   {
+    "quiz": "law-atm-3"
+   },
+   {
+    "card": {
+     "nr": 398,
+     "title": "Alarmierung, RNP, Routenkennungen",
+     "fig": "law_alarm",
+     "points": [
+      "Alarmdienst durch die ATS; FIC/ACC sammeln und melden an das RCC.",
+      "Für: alle mit Flugverkehrskontrolle, mit Flugplan oder sonst bekannt, und bei unrechtmäßigem Eingriff.",
+      "INCERFA: Ungewissheit (z. B. 30 min ohne Meldung); ALERFA: Besorgnis (z. B. Nachforschungen erfolglos, Landefreigabe ohne Landung binnen 5 min); DETRESFA: Notlage (z. B. Kraftstoff erschöpft, Notlandung wahrscheinlich).",
+      "Andere Luftfahrzeuge in der Nähe werden über Notfall oder Eingriff informiert (bei Eingriff zurückhaltend).",
+      "RNP: geforderte Navigationsleistung (Genauigkeit, Integrität, Kontinuität, Funktionen), Teil der Routenfestlegung.",
+      "Routenkennung: Buchstabe und Zahl, Vorsatz z. B. K (Hubschrauber), U (oberer Luftraum); dient Bezeichnung, Planung und Funk."
+     ],
+     "text": "Die Phasen bestimmen, wie dringend gesucht wird."
+    }
+   },
+   {
+    "quiz": "law-atm-4"
+   },
+   {
+    "card": {
+     "nr": 399,
+     "title": "ATC-Freigaben",
+     "fig": "law_clearance",
+     "points": [
+      "Freigaben beruhen nur auf bekanntem Verkehr und Platzbedingungen; Zweck: staffeln und Fluss beschleunigen. IFR-Freigaben enthalten keinen Geländeschutz (außer beim Vektorieren).",
+      "Bestandteile: Rufzeichen, Clearance Limit (Punkt, bis zu dem freigegeben ist), Route (z. B. via flight planned route, SID, STAR), Level, weitere Angaben.",
+      "Früh genug erteilen; ist sie ungeeignet, verlangt der PIC eine neue. Die Verantwortung für Regeln bleibt beim PIC.",
+      "Zurücklesen: Streckenfreigaben, Pistenfreigaben, Piste in Betrieb, QNH, SSR-Code, Level, Kurs, Geschwindigkeit, Transition Level.",
+      "Speed Control zur Staffelung/Reihung, Änderungen in kleinen Schritten (im Endanflug höchstens etwa 20 kt), nicht innerhalb 4 NM vor der Schwelle.",
+      "IFR nach VFR: PIC meldet „cancelling my IFR flight\"; ATC bestätigt mit Zeit. ATFM greift, wenn die Nachfrage die Kapazität übersteigt."
+     ],
+     "text": "Was zurückgelesen wird, ist gehört und verstanden."
+    }
+   },
+   {
+    "quiz": "law-atm-5"
+   },
+   {
+    "card": {
+     "nr": 400,
+     "title": "Wake-Kategorien und Meldungen",
+     "fig": "law_wakecat",
+     "points": [
+      "Kategorien nach MTOM: H ab 136 000 kg, M über 7000 bis unter 136 000 kg, L bis 7000 kg; J: A380.",
+      "Non-radar-Zeitstaffeln z. B. M hinter H 2 min, L hinter H oder M 3 min bei Landung; beim Start meist 2 min.",
+      "„Heavy\" (bzw. „Super\") beim ersten Kontakt mit dem Rufzeichen nennen.",
+      "Positionsmeldung beim Passieren festgelegter Punkte: Rufzeichen, Position, Zeit, Level, nächste Position mit Zeit, folgender Punkt; vereinfacht ohne letzte Punkte, wenn zulässig; Level mit „Flight Level\"; nach Frequenzwechsel Rufzeichen und Level; ADS meldet automatisch.",
+      "Special air-reports bei besonderen Erscheinungen."
+     ],
+     "text": "Die Kategorie entscheidet über den Abstand zum Nachfolgenden."
+    }
+   },
+   {
+    "quiz": "law-atm-6"
+   },
+   {
+    "card": {
+     "nr": 401,
+     "title": "Staffelung",
+     "fig": "law_staffel",
+     "points": [
+      "ATC staffelt vertikal oder horizontal (lateral, longitudinal); Art und Umfang hängen von Luftraumklasse und Flugregeln ab.",
+      "Vertikal: 1000 ft bis FL290, darüber 2000 ft bzw. 1000 ft im RVSM-Raum bis FL410; Reiseflughöhen zum selben Ziel in Anflugreihenfolge.",
+      "Beim Steigen/Sinken mit vertikaler Vorgabe muss der Abstand durchgehend gewahrt bleiben.",
+      "Lateral: verschiedene Orte (geografisch) oder Tracks (auch auf dasselbe Funkfeuer mit Mindestwinkel). Longitudinal: Zeit, Distanz (DME/GNSS) oder Mach-Technik.",
+      "Radar: meist 5 NM, unter Bedingungen 3 NM.",
+      "In VMC weicht der Pilot selbst aus (see and avoid)."
+     ],
+     "text": "Welche Staffelung gilt, hängt von den Mitteln zur Überwachung ab."
+    }
+   },
+   {
+    "quiz": "law-atm-7"
+   },
+   {
+    "card": {
+     "nr": 402,
+     "title": "Verkehr am Flugplatz",
+     "fig": "law_platzverkehr",
+     "points": [
+      "Essential local traffic: Verkehr auf dem Rollfeld oder in Platznähe, der gefährden kann.",
+      "Piste in Betrieb meist gegen den Wind; bei wenig Wind oder aus anderen Gründen anders; ungeeignet: PIC kann ablehnen bzw. verlangen.",
+      "Mindeststaffel zwischen Abflug und Anflug; verminderte Werte unter Sichtbedingungen; bei „maintain own separation\" in VMC ist der Pilot verantwortlich; essential traffic information, wenn Staffel unterschritten ist.",
+      "Visual approach: IFR mit Sicht, auf Wunsch/Vorschlag; ATC staffelt gegenüber anderen. Bei unbekanntem Verfahren kann nur der Endanflugkurs vorgegeben werden.",
+      "Warten: unterstes Level erhält, wer zuerst da ist; EAT (expected approach time) bei Verzögerung; wer auf Wetter warten will, meldet das.",
+      "Vorrang: Notfälle, dann Ambulanz u. a.; Landende vor Startenden.",
+      "Dem Anflug früh: Anflugart, Piste, Wetter, QNH; im Endanflug wesentliche Änderungen. Dem Abflug: wesentliche Wetteränderungen. Parallelbetrieb nur unter Bedingungen.",
+      "TWR meldet Ausfälle, überfällige Luftfahrzeuge, setzt VFR aus bei Bedarf; Wind magnetisch; vor Rollen/Start/Platzrunde Piste, Wind, QNH, Temperatur, Verkehr. „Runway vacated\": vollständig hinter der Haltelinie."
+     ],
+     "text": "Die Platzkontrolle ordnet alles auf dem Rollfeld und in der Platzrunde."
+    }
+   },
+   {
+    "quiz": "law-atm-8"
+   },
+   {
+    "card": {
+     "nr": 403,
+     "title": "Radar, Notfälle, Funkausfall",
+     "fig": "law_radar",
+     "points": [
+      "PSR: Primärradar (Echo). Identifizierung: Position kurz nach Start, Kursänderungen, SSR-Code oder Ident.",
+      "Positionsangaben (Peilung und Distanz zu Punkten) u. a. nach Identifizierung und bei Abweichung. Vectoring: Steuerkurse zur Staffelung, Führung, Wetterumgehung; Ende mit „resume own navigation\" und Position. SRA: Anflug nur mit Radarführung.",
+      "Notfall: 7700 (bisherigen Code beibehalten, wenn ATC es anordnet), Vorrang; bei Emergency-Descent-Rundruf Gebiet freimachen bzw. Anweisungen abwarten.",
+      "Funkausfall: ATS prüft Empfang (z. B. Kursänderung, Ident) und sendet auf benutzten Frequenzen, 121,5 und Navigationsanlagen.",
+      "Strayed (vom Kurs abgekommen bzw. verloren), unidentified (nicht identifiziert). Fuel dumping möglichst über 6000 ft. ATC kann Rufzeichenwechsel verlangen.",
+      "Advisory service: Beratung und Staffelung so weit möglich, keine Freigaben; AIRPROX und Vorfälle werden gemeldet und untersucht."
+     ],
+     "text": "Radar erlaubt engere Staffeln und Hilfe im Notfall."
+    }
+   },
+   {
+    "quiz": "law-atm-9"
+   }
+  ]
+ },
+ {
+  "id": "law-platz",
+  "s": "010",
+  "title": "Flugplätze",
+  "intro": "Annex 14 und EU-Aerodrome-Regeln.",
+  "steps": [
+   {
+    "card": {
+     "nr": 404,
+     "title": "Daten und erklärte Strecken",
+     "fig": "law_plan",
+     "points": [
+      "Referenzcode: Zahl (Bezugslänge) und Buchstabe (Spannweite/Spurweite).",
+      "Aerodrome reference point nahe der geometrischen Mitte, bleibt in der Regel fest.",
+      "Tragfähigkeit: ACN/PCN, seit 2024 ACR/PCR (Flugzeugzahl höchstens so groß wie Belagzahl); bis 5700 kg Vorfeldmasse: höchste Masse und Reifendruck.",
+      "TORA, TODA = TORA + Clearway, ASDA = TORA + Stopway, LDA.",
+      "Zustand des Bewegungsbereichs an AIS/ATS melden: Bauarbeiten, Schäden, Wasser, Schnee, Slush, Eis, Reif, Lichtausfälle; Codes 6 bis 0; vereistes/nasses Bahnmaterial verschlechtert die Bremswirkung."
+     ],
+     "text": "Die Daten stehen in der AIP AD und bilden die Basis der Leistungsrechnung."
+    }
+   },
+   {
+    "quiz": "law-platz-1"
+   },
+   {
+    "card": {
+     "nr": 405,
+     "title": "Pisten, Flächen, Rollwege",
+     "fig": "law_flaechen",
+     "points": [
+      "Schwelle normalerweise am Pistenende; versetzt bei Hindernissen.",
+      "Runway strip: Fläche um Piste und Stopway, die Schäden beim Abkommen mindert.",
+      "Runway end safety area: symmetrisch hinter dem Streifen, für Overrun oder Undershoot.",
+      "Clearway: Fläche für Teil des Anfangssteigflugs; Stopway: befestigte Bremsfläche nach Startabbruch.",
+      "Rapid exit taxiways verkürzen die Pistenbelegung; Rollwege in Kurven verbreitert; holding bays bei viel Verkehr; runway holding positions an Einmündungen und zum Schutz der ILS; road holding und intermediate holding positions."
+     ],
+     "text": "Sicherheitsflächen fangen Fehler ab."
+    }
+   },
+   {
+    "quiz": "law-platz-2"
+   },
+   {
+    "card": {
+     "nr": 406,
+     "title": "Signale und Anzeiger",
+     "fig": "law_signale",
+     "points": [
+      "Windrichtungsanzeiger (Windsack) an jedem Platz; Landerichtungsanzeiger: T.",
+      "Signalfeld: quadratisch, gut sichtbar.",
+      "Rotes Quadrat mit gelbem X: Landeverbot; mit einem gelben Diagonalstreifen: besondere Vorsicht; Hantel: nur Pisten und Rollwege benutzen; Doppelkreuz: Segelflug; H: Hubschrauber; abgewinkelter Pfeil: Rechtsplatzrunde.",
+      "Signalscheinwerfer: rot, grün, weiß, Dauer- oder Blinksignale."
+     ],
+     "text": "Auch ohne Funk sagt der Platz, was gilt."
+    }
+   },
+   {
+    "quiz": "law-platz-3"
+   },
+   {
+    "card": {
+     "nr": 407,
+     "title": "Markierungen und Schilder",
+     "fig": "law_markierung",
+     "points": [
+      "Pisten weiß; Rollwege und Abstellpositionen gelb; Vorfeld-Sicherheitslinien in Kontrastfarbe.",
+      "Pistenkennung: missweisende Richtung in Zehnergrad, bei Parallelpisten L, C, R; auf befestigten Pisten an der Schwelle.",
+      "Mittellinie, Schwellen-, Aufsetzzonen-, Randmarkierung; Rollleitlinie, Haltepositionen (Doppellinie durchgezogen und gestrichelt), Gebots- und Informationsmarkierungen.",
+      "Schilder: Gebot weiß auf rot; Standort gelb auf schwarz; Richtung/Information schwarz auf gelb."
+     ],
+     "text": "Die gestrichelte Seite der Haltelinie darf man frei queren, die durchgezogene nur mit Freigabe."
+    }
+   },
+   {
+    "quiz": "law-platz-4"
+   },
+   {
+    "card": {
+     "nr": 408,
+     "title": "Befeuerung",
+     "fig": "law_feuer",
+     "points": [
+      "Aerodrome beacon an Plätzen mit Nachtbetrieb, wenn zur Auffindung nötig.",
+      "Anflugbefeuerung je Pistenart: einfach (nicht-instrumentiert/NPA) bzw. Präzision CAT I/II/III.",
+      "PAPI: 4 Einheiten, auf Gleitpfad 2 weiß 2 rot; viel weiß zu hoch.",
+      "Rand weiß (letzte 600 m gelb), Schwelle grün, Pistenende rot, Mittellinie im letzten Teil rot-weiß und rot, Stopway rot; Rollweg Rand blau, Mitte grün; Stop bars rot; Runway guard lights gelb.",
+      "Erhöhte Feuer in Anflug, Piste und Rollweg sind leicht brechbar."
+     ],
+     "text": "Farben sagen, wo man ist."
+    }
+   },
+   {
+    "quiz": "law-platz-5"
+   },
+   {
+    "card": {
+     "nr": 409,
+     "title": "Hindernisse, Sperrflächen, Dienste",
+     "fig": "law_hindernis",
+     "points": [
+      "Hindernisse durch Anstrich (orange/rot-weiß), Marker, Flaggen und Feuer (niedrig, mittel, hoch) kennzeichnen.",
+      "Geschlossene Pisten weißes X, Rollwege gelbes X; unbrauchbare Flächen mit Flaggen, Kegeln, Lichtern; gelbe Pfeilspitzen vor der Schwelle: nicht zum Rollen oder Landen.",
+      "Rettungs- und Brandschutzkategorie nach Luftfahrzeuggröße; Reaktionszeit höchstens 3 min.",
+      "Vorfeldmanagement, Abfertigung, Vogelschlagverhütung."
+     ],
+     "text": "Was nicht benutzt werden darf, wird sichtbar gemacht."
+    }
+   },
+   {
+    "quiz": "law-platz-6"
+   }
+  ]
+ },
+ {
+  "id": "law-org",
+  "s": "010",
+  "title": "Organisationen, SAR, Security und AIS",
+  "intro": "Ergänzungen zu Annex 7, 8, 12, 13, 15, 17.",
+  "steps": [
+   {
+    "card": {
+     "nr": 410,
+     "title": "Organisationen und Kennzeichen",
+     "fig": "law_organisation",
+     "points": [
+      "ICAO: UN-Sonderorganisation; Assembly, Council, Air Navigation Commission, Sekretariat; Regeln als Standards and Recommended Practices in Anhängen.",
+      "Europa: EASA (Sicherheitsregeln, Zulassungen), EUROCONTROL (Flugsicherung), ECAC. IATA: Verband der Airlines.",
+      "Annex 7: Nationalitäts- und Eintragungszeichen (OE, D …), nicht mit Notsignalen verwechselbar, mit feuerfestem Schild; Eintragungszertifikat an Bord; nur ein Eintragungsstaat.",
+      "Annex 8: Certificate of Airworthiness vom Eintragungsstaat, von anderen anerkannt; gültig, solange die Lufttüchtigkeit erhalten wird; in der EU mit jährlichem Airworthiness Review Certificate."
+     ],
+     "text": "Der Eintragungsstaat trägt die Verantwortung für das Luftfahrzeug."
+    }
+   },
+   {
+    "quiz": "law-org-1"
+   },
+   {
+    "card": {
+     "nr": 411,
+     "title": "SAR, Security, Unfalluntersuchung",
+     "fig": "law_sar",
+     "points": [
+      "Annex 12: Staaten richten SAR-Regionen mit RCC (und ggf. RSC) und Rettungseinheiten ein, rund um die Uhr, mit Nachbarstaaten koordiniert.",
+      "Annex 17: Ziel ist Schutz von Passagieren, Crew, Bodenpersonal und Öffentlichkeit; nationales Programm, zuständige Behörde, Zugangskontrollen, Durchsuchung, Passagiere unter Bewachung nur mit Verfahren, Programme von Betreibern und Plätzen; Reaktion bei Eingriff: Luftfahrzeug unterstützen, Informationen weitergeben.",
+      "Annex 13: Accident (Tod, schwere Verletzung, erheblicher Schaden, vermisst), serious incident, incident; Ziel ist Verhütung, nicht Schuld; unverzüglich melden, Beweise sichern; in der EU VO 996/2010 mit unabhängiger Untersuchungsstelle."
+     ],
+     "text": "Drei Anhänge für den Fall, dass etwas schiefgeht."
+    }
+   },
+   {
+    "quiz": "law-org-2"
+   },
+   {
+    "card": {
+     "nr": 412,
+     "title": "Flugberatungsdienst",
+     "fig": "law_ais",
+     "points": [
+      "AIS sammelt und verteilt die Daten für Sicherheit, Ordnung und Wirtschaftlichkeit; der Staat ist verantwortlich.",
+      "Produkte: AIP (GEN, ENR, AD) mit Amendments und Supplements, NOTAM, AIC, Vorflug-Informationsbulletins, digitale Datensätze.",
+      "AIRAC: wesentliche Änderungen zu festen Terminen alle 28 Tage mit Vorlauf.",
+      "NOTAM: kurzfristige oder dringende Information; SNOWTAM und ASHTAM sind Sonderformen.",
+      "Vor dem Flug Briefing; nach dem Flug Mängel an Anlagen melden."
+     ],
+     "text": "AIP ist das Dauerwissen, NOTAM das Aktuelle."
+    }
+   },
+   {
+    "quiz": "law-org-3"
+   }
+  ]
+ },
+ {
   "id": "k3",
   "s": "021",
   "title": "Rotorsystem",

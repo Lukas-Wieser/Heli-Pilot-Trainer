@@ -8602,5 +8602,313 @@
    "Wetterradar"
   ],
   "e": "Die Last muss im Notfall abgeworfen werden können."
+ },
+ {
+  "nr": 701,
+  "id": "law-lizenz-1",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Wann ist ein Proficiency Check nötig, wenn die Berechtigung schon abgelaufen ist?",
+  "a": [
+   "Zur Erneuerung (renewal)",
+   "Zur Erteilung der Erstlizenz",
+   "Gar nicht",
+   "Nur beim Medical"
+  ],
+  "e": "Vor Ablauf: revalidation, danach: renewal."
+ },
+ {
+  "nr": 702,
+  "id": "law-lizenz-2",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Was darf ein CPL(H)-Inhaber im gewerblichen Luftverkehr?",
+  "a": [
+   "PIC im Single-Pilot-Betrieb",
+   "PIC im Multi-Pilot-Betrieb",
+   "Nichts Gewerbliches",
+   "Nur Rundflüge ohne AOC"
+  ],
+  "e": "FCL.305.CPL."
+ },
+ {
+  "nr": 703,
+  "id": "law-lizenz-3",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Wie lange ist ein Hubschrauber-Type-Rating gültig?",
+  "a": [
+   "12 Monate",
+   "24 Monate",
+   "6 Monate",
+   "Unbefristet"
+  ],
+  "e": "FCL.740.H."
+ },
+ {
+  "nr": 704,
+  "id": "law-lizenz-4",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Welches Medical braucht ein CPL-Inhaber?",
+  "a": [
+   "Klasse 1",
+   "Klasse 2",
+   "LAPL-Medical",
+   "Keines"
+  ],
+  "e": "MED.A.030."
+ },
+ {
+  "nr": 705,
+  "id": "law-atm-1",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wo wird im Steigflug von QNH auf 1013,2 hPa umgestellt?",
+  "a": [
+   "Beim Durchsteigen der Transition Altitude",
+   "Beim Transition Level",
+   "Direkt nach dem Abheben",
+   "Bei FL 100"
+  ],
+  "e": "TA im Steigen, TRL im Sinken."
+ },
+ {
+  "nr": 706,
+  "id": "law-atm-2",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wie heißen die drei grundlegenden Flugverkehrsdienste?",
+  "a": [
+   "ATC, FIS, Alarmdienst",
+   "ATC, AIS, MET",
+   "TWR, APP, ACC",
+   "SAR, FIS, CNS"
+  ],
+  "e": "Annex 11."
+ },
+ {
+  "nr": 707,
+  "id": "law-atm-3",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wann wird eine neue ATIS ausgegeben?",
+  "a": [
+   "Bei jeder wesentlichen Änderung",
+   "Genau alle 3 Stunden",
+   "Nur bei Pistenwechsel",
+   "Einmal täglich"
+  ],
+  "e": "Mit neuem Kennbuchstaben."
+ },
+ {
+  "nr": 708,
+  "id": "law-atm-4",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Welche Phase bedeutet Notlage?",
+  "a": [
+   "DETRESFA",
+   "ALERFA",
+   "INCERFA",
+   "PANFA"
+  ],
+  "e": "Detresse = Not."
+ },
+ {
+  "nr": 709,
+  "id": "law-atm-5",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Was muss immer zurückgelesen werden?",
+  "a": [
+   "SSR-Code und QNH",
+   "Windangabe",
+   "Verkehrsinformation",
+   "ATIS-Wetter"
+  ],
+  "e": "Readback-Pflicht nach SERA und Doc 4444."
+ },
+ {
+  "nr": 710,
+  "id": "law-atm-6",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Welche Wirbelschleppenkategorie hat ein Hubschrauber mit 2500 kg MTOM?",
+  "a": [
+   "Light",
+   "Medium",
+   "Heavy",
+   "Keine"
+  ],
+  "e": "Bis 7000 kg: L."
+ },
+ {
+  "nr": 711,
+  "id": "law-atm-7",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wie groß ist die vertikale Mindeststaffelung unterhalb FL290?",
+  "a": [
+   "1000 ft",
+   "500 ft",
+   "2000 ft",
+   "300 ft"
+  ],
+  "e": "Doc 4444."
+ },
+ {
+  "nr": 712,
+  "id": "law-atm-8",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "In welchem Bezug gibt der Tower den Bodenwind an?",
+  "a": [
+   "Magnetisch",
+   "Rechtweisend",
+   "Relativ zur Pistenschwelle in Grad GPS",
+   "Nach Kompass des Luftfahrzeugs"
+  ],
+  "e": "METAR ist rechtweisend, ATC magnetisch."
+ },
+ {
+  "nr": 713,
+  "id": "law-atm-9",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Was bedeutet „resume own navigation\"?",
+  "a": [
+   "Das Vektorieren ist beendet",
+   "Der Transponder ist auszuschalten",
+   "Der Anflug ist abzubrechen",
+   "Du darfst VFR weiterfliegen"
+  ],
+  "e": "Der Pilot navigiert wieder selbst."
+ },
+ {
+  "nr": 714,
+  "id": "law-platz-1",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "TORA 1200 m, Stopway 60 m. Wie groß ist die ASDA?",
+  "a": [
+   "1260 m",
+   "1200 m",
+   "1140 m",
+   "1320 m"
+  ],
+  "e": "ASDA = TORA + SWY."
+ },
+ {
+  "nr": 715,
+  "id": "law-platz-2",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Wozu dient eine Clearway?",
+  "a": [
+   "Teil des Anfangssteigflugs darf darüber erfolgen",
+   "Bremsen nach Startabbruch",
+   "Abstellen von Fahrzeugen",
+   "Landen mit Rückenwind"
+  ],
+  "e": "Bremsfläche ist der Stopway."
+ },
+ {
+  "nr": 716,
+  "id": "law-platz-3",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Was zeigt ein rotes Quadrat mit gelbem Andreaskreuz an?",
+  "a": [
+   "Landeverbot",
+   "Segelflugbetrieb",
+   "Rechtsplatzrunde",
+   "Hubschrauberbetrieb"
+  ],
+  "e": "SERA / Annex 2."
+ },
+ {
+  "nr": 717,
+  "id": "law-platz-4",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Welche Farbe haben Pistenmarkierungen?",
+  "a": [
+   "Weiß",
+   "Gelb",
+   "Rot",
+   "Blau"
+  ],
+  "e": "Gelb sind Rollwege."
+ },
+ {
+  "nr": 718,
+  "id": "law-platz-5",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "PAPI zeigt 4 rote Lichter. Was bedeutet das?",
+  "a": [
+   "Deutlich zu tief",
+   "Deutlich zu hoch",
+   "Auf dem Gleitpfad",
+   "Anlage defekt"
+  ],
+  "e": "Viel rot: zu tief."
+ },
+ {
+  "nr": 719,
+  "id": "law-platz-6",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Wie wird eine geschlossene Piste markiert?",
+  "a": [
+   "Mit einem weißen Kreuz",
+   "Mit roten Pfeilen",
+   "Mit gelben Punkten",
+   "Gar nicht"
+  ],
+  "e": "Rollwege: gelbes Kreuz."
+ },
+ {
+  "nr": 720,
+  "id": "law-org-1",
+  "s": "010",
+  "t": "Organisationen, SAR, Security und AIS",
+  "q": "Wer stellt das Lufttüchtigkeitszeugnis aus?",
+  "a": [
+   "Der Eintragungsstaat",
+   "ICAO",
+   "Der Hersteller",
+   "Der Flugplatzbetreiber"
+  ],
+  "e": "Annex 8."
+ },
+ {
+  "nr": 721,
+  "id": "law-org-2",
+  "s": "010",
+  "t": "Organisationen, SAR, Security und AIS",
+  "q": "Was ist das Ziel der Flugunfalluntersuchung nach Annex 13?",
+  "a": [
+   "Verhütung künftiger Unfälle",
+   "Feststellung der Schuld",
+   "Bestrafung der Crew",
+   "Regelung der Versicherung"
+  ],
+  "e": "Keine Schuldfrage."
+ },
+ {
+  "nr": 722,
+  "id": "law-org-3",
+  "s": "010",
+  "t": "Organisationen, SAR, Security und AIS",
+  "q": "Wie oft erscheinen AIRAC-Termine?",
+  "a": [
+   "Alle 28 Tage",
+   "Alle 14 Tage",
+   "Jährlich",
+   "Monatlich zum Ersten"
+  ],
+  "e": "Fester 28-Tage-Zyklus."
  }
 ]
