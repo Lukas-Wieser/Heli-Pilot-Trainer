@@ -61,6 +61,10 @@ export function Audiobook({ licence, setLicence }: Ctx) {
         if (expired.current) setPlaying(false)
       }
     })
+    // Die nächsten Abschnitte schon berechnen, während dieser läuft
+    const next = parts.slice(i + 1, i + 3)
+    if (!next.length && through && chapters[index + 1]) next.push(...episode(chapters[index + 1]).slice(0, 2))
+    speaker.current.prepare?.(next.flatMap(spoken))
     return () => speaker.current?.stop()
   }, [playing, chapter?.id, i, licence])
 

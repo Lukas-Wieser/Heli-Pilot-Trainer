@@ -1,4 +1,5 @@
 import { loadTextToSpeech, loadVoiceStyle, setOrt } from './helper.js'
+import { enough } from './ahead'
 import { MIX, mixStyles, voiceSettingsFor } from './mix'
 import { browserSpeaker, Speaker } from '../engines'
 import { ENGLISH, sentences } from '../speakable'
@@ -126,6 +127,25 @@ async function openQueue(audio: AudioContext) {
   return node
 }
 
+// Fertig berechnete Sätze: was vorbereitet oder gerade gehört wurde, kostet beim Abspielen nichts mehr
+const made = new Map<string, Float32Array>()
+const KEEP = 5 * 60 * RATE // höchstens fünf Minuten
+let kept = 0
+function keep(key: string, samples: Float32Array) {
+  made.set(key, samples)
+  kept += samples.length
+  for (const [k, v] of made) {
+    if (kept <= KEEP) break
+    made.delete(k)
+    kept -= v.length
+  }
+}
+
+// auf diesem Gerät gemessen, gilt auch für den nächsten Text
+let factor = 1 // Rechenzeit je Sekunde Sprache
+let perChar = 0.065 // Sekunden Sprache je Zeichen
+const MAX_WAIT = 45 // länger wird vor dem Start nicht gerechnet, auch wenn dann Pausen bleiben
+
 /** Lokale Stimme; bei Fehlern liest die Browser-Stimme weiter. */
 export function supertonicSpeaker(style: string, status: Status, fallbackVoice?: string): Speaker {
   const fallback = browserSpeaker(fallbackVoice)
@@ -135,6 +155,36 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
   let lastId = 0
   const silence = () => { output?.then(node => node.port.postMessage(null), () => {}) }
   let queue: Promise<unknown> = Promise.resolve() // das Modell rechnet nur einen Satz gleichzeitig
+  const key = (text: string) => `${style}\n${text}`
+  const pause = () => new Promise(resolve => setTimeout(resolve)) // Oberfläche zwischendurch reagieren lassen
+  let computedAll = () => {}
+  let busy = Promise.resolve() // erfüllt, wenn der laufende Text ganz berechnet ist
+
+  const generate = (text: string, mine: number) => {
+    const job = queue.then(async () => {
+      const known = made.get(key(text))
+      if (known) return { samples: known, took: 0 }
+      if (mine !== run) return undefined
+      engine ??= createEngine(status).catch(e => { engine = undefined; throw e })
+      const tts = await engine
+      styles[style] ??= voiceStyle(style, status)
+      const english = text.startsWith(ENGLISH)
+      const voice = await styles[style]
+      const from = performance.now()
+      const { wav } = await tts.call(english ? text.slice(1) : text, english ? 'en' : 'de', voice, STEPS, voiceSettingsFor(style).speed)
+      const took = (performance.now() - from) / 1000
+      const samples = trim(wav, tts.sampleRate).slice()
+      const seconds = samples.length / RATE
+      if (seconds > 0.5) {
+        factor = (factor + took / seconds) / 2
+        perChar = (perChar + seconds / text.length) / 2
+      }
+      keep(key(text), samples)
+      return { samples, took }
+    })
+    queue = job.catch(() => {})
+    return job
+  }
 
   return {
     say(input, done) {
@@ -142,19 +192,8 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
       const mine = ++run
       silence()
       fallback.stop()
-      const generate = (text: string) => {
-        const job = queue.then(async () => {
-          if (mine !== run) return undefined
-          engine ??= createEngine(status).catch(e => { engine = undefined; throw e })
-          const tts = await engine
-          styles[style] ??= voiceStyle(style, status)
-          const english = text.startsWith(ENGLISH)
-          const { wav } = await tts.call(english ? text.slice(1) : text, english ? 'en' : 'de', await styles[style], STEPS, voiceSettingsFor(style).speed)
-          return trim(wav, tts.sampleRate)
-        })
-        queue = job.catch(() => {})
-        return job
-      }
+      busy = new Promise(resolve => { computedAll = resolve })
+      const finished = computedAll
       let played = Promise.resolve()
       const append = async (speech: Float32Array, follows: boolean) => {
         const node = await (output ??= openQueue(audio))
@@ -171,6 +210,16 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
         })
         node.port.postMessage({ id, samples, follows }, [samples.buffer])
       }
+      // Gestartet wird erst, wenn der Rest voraussichtlich ohne Lücke nachkommt
+      const held: Float32Array[] = []
+      let started = false
+      let computed = 0
+      const start = async () => {
+        if (started) return
+        started = true
+        status('🔊 liest vor (Mikrofon pausiert)')
+        for (let n = 0; n < held.length; n++) await append(held[n], n > 0)
+      }
       void (async () => {
         let i = 0
         try {
@@ -182,23 +231,49 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
             return
           }
           // alle Sätze nacheinander erzeugen, ohne auf die Wiedergabe zu warten
-          for (; i < parts.length && mine === run; i++) {
-            const speech = await generate(parts[i])
+          while (i < parts.length && mine === run) {
+            const speech = await generate(parts[i], mine)
             if (!speech || mine !== run) return
-            if (i === 0) status('🔊 liest vor (Mikrofon pausiert)')
-            await append(speech, i > 0)
-            await new Promise(resolve => setTimeout(resolve)) // Oberfläche zwischendurch reagieren lassen
+            computed += speech.took
+            i++
+            if (started) await append(speech.samples, true)
+            else {
+              held.push(speech.samples)
+              const ready = held.reduce((sum, s) => sum + s.length / RATE + PAUSE, 0)
+              const rest = parts.slice(i).map(t => {
+                const known = made.get(key(t))
+                return { seconds: known ? known.length / RATE : t.length * perChar, cached: !!known }
+              })
+              if (computed >= MAX_WAIT || enough({ ready, factor, rest })) await start()
+              else status(`⏳ berechnet Vorlauf, damit ohne Pausen gelesen wird: Satz ${i} von ${parts.length} (${chip}, ${factor.toFixed(1).replace('.', ',')}-fache Sprechdauer)`)
+            }
+            await pause()
           }
+          if (mine !== run) return
+          await start()
+          finished()
           await played
           if (mine === run) done()
         } catch (e) {
           console.error(e)
-          await played // bereits angehängte Sätze zu Ende sprechen
+          await start().catch(() => {}) // schon berechnete Sätze noch sprechen
+          await played
           if (mine !== run) return
           status('Natürliche Stimme nicht verfügbar, nutze Browser-Stimme.')
           fallback.say(parts.slice(i), done)
         }
       })()
+    },
+    prepare(input) {
+      const mine = run
+      void (async () => {
+        await busy // der laufende Text geht vor
+        for (const text of sentences(input)) {
+          if (mine !== run || !engine) return
+          await generate(text, mine)
+          await pause()
+        }
+      })().catch(e => console.error(e))
     },
     stop() { run++; silence(); fallback.stop() },
   }
