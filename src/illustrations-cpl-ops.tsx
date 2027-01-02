@@ -67,7 +67,7 @@ const minima = (
 
 const ausruestung = (
   <Bild title="Ausrüstung: Instrumente, Recorder, Funk" h={420}>
-    <Drei h={190} k={[['VFR Tag', P.moss, ['Magnetkompass', 'Uhr (h, min, s)', 'Fahrtmesser', 'Höhenmesser', 'Variometer', 'Wendezeiger/Libelle', 'Außentemperatur']], ['zusätzlich IFR/Nacht', P.blue, ['Horizont + Reserve', 'Kurskreisel', 'Staurohrheizung', 'Ersatzstatik', 'Lichter', 'Funk/Navigation', 'redundant']], ['Funk', P.ochre, ['Senden/Empfangen', 'auch 121,5 MHz', 'Audio-Wahlschalter', 'Transponder', 'Bordsprechanlage', 'Navdatenbank', 'aktuell und geprüft']]]} />
+    <Drei h={190} k={[['VFR Tag', P.moss, ['Magnetkompass', 'Uhr (h, min, s)', 'Fahrtmesser', 'Höhenmesser', 'Variometer', 'Libelle (Slip)', 'Außentemperatur']], ['zusätzlich IFR/Nacht', P.blue, ['Horizont + Reserve', 'Kurskreisel', 'Staurohrheizung', 'Ersatzstatik', 'Lichter', 'Funk/Navigation', 'redundant']], ['Funk', P.ochre, ['Senden/Empfangen', 'auch 121,5 MHz', 'Audio-Wahlschalter', 'Transponder', 'Bordsprechanlage', 'Navdatenbank', 'aktuell und geprüft']]]} />
     <Tafel x={20} y={226} w={320} h={66} c={P.red} t="CVR-Pflicht" u="> 7000 kg, oder > 3175 kg ab CofA 1987" /><Tafel x={350} y={226} w={310} h={66} c={P.blue} t="FDR-Pflicht" u="> 3175 kg mit CofA ab 1.8.1999" />
     <Tafel x={20} y={306} w={640} h={66} c={P.moss} t="Recorder" u="beginnen vor der ersten Eigenbewegung, enden danach; absturzsicher" />
     <Leiste y={390} h={30}>Ersatzsicherungen an Bord; was fehlen darf, regelt die MEL</Leiste>

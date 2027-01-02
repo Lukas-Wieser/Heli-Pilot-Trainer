@@ -3559,7 +3559,7 @@
       "Freigaben beruhen nur auf bekanntem Verkehr und Platzbedingungen; Zweck: staffeln und Fluss beschleunigen. IFR-Freigaben enthalten keinen Geländeschutz (außer beim Vektorieren).",
       "Bestandteile: Rufzeichen, Clearance Limit (Punkt, bis zu dem freigegeben ist), Route (z. B. via flight planned route, SID, STAR), Level, weitere Angaben.",
       "Früh genug erteilen; ist sie ungeeignet, verlangt der PIC eine neue. Die Verantwortung für Regeln bleibt beim PIC.",
-      "Zurücklesen: Streckenfreigaben, Pistenfreigaben, Piste in Betrieb, QNH, SSR-Code, Level, Kurs, Geschwindigkeit, Transition Level.",
+      "Zurücklesen: Streckenfreigaben, Pistenfreigaben, Piste in Betrieb, QNH, SSR-Code, neu zugewiesene Frequenzen, Level, Kurs, Geschwindigkeit, Transition Level.",
       "Speed Control zur Staffelung/Reihung, Änderungen in kleinen Schritten (im Endanflug höchstens etwa 20 kt), nicht innerhalb 4 NM vor der Schwelle.",
       "IFR nach VFR: PIC meldet „cancelling my IFR flight\"; ATC bestätigt mit Zeit. ATFM greift, wenn die Nachfrage die Kapazität übersteigt."
      ],
@@ -7031,7 +7031,7 @@
      "points": [
       "PC1: Bei Ausfall des kritischen Triebwerks jederzeit Landung auf der verfügbaren Startabbruchstrecke oder sicherer Weiterflug. Verlangt Category A.",
       "PC2: Weiterflug ist möglich, außer früh im Start oder spät in der Landung; dann kann eine Notlandung nötig sein. Verlangt Category A.",
-      "PC3: Bei Triebwerkausfall ist eine Notlandung möglich (mehrmotorig) bzw. nötig (einmotorig). Category A oder B.",
+      "PC3: Bei Triebwerkausfall kann (mehrmotorig) bzw. wird (einmotorig) eine Notlandung nötig sein. Category A oder B.",
       "Welches Profil (PC1/2/3) möglich ist, hängt von Größe und Lage des Landeplatzes (ebenerdig, erhöht) und den AFM-Diagrammen ab."
      ],
      "text": "Die Leistungsklasse sagt, was nach einem Triebwerkausfall noch garantiert ist."
@@ -8982,7 +8982,7 @@
      "title": "Instrumente, Funk und Recorder",
      "fig": "ops_ausruestung",
      "points": [
-      "VFR Tag: Magnetkompass, Uhr, Fahrtmesser, Höhenmesser, Variometer, Wendezeiger bzw. Libelle, Außentemperatur; Nacht und IFR zusätzlich u. a. Horizont, Kurskreisel, Staurohrheizung, Lichter. Single-Pilot IFR: Autopilot mit mindestens Höhen- und Kurshaltung.",
+      "VFR Tag: Magnetkompass, Uhr, Fahrtmesser, Höhenmesser, Variometer, Libelle (Slip), Außentemperatur; Nacht und IFR zusätzlich u. a. Horizont, Kurskreisel, Staurohrheizung, Lichter. Single-Pilot IFR: Autopilot mit mindestens Höhen- und Kurshaltung.",
       "Manche Kleinteile (z. B. Taschenlampen, Uhr, Kartenhalter) brauchen keine eigene Zulassung; Ersatzsicherungen mitführen; Scheibenwischer für größere Hubschrauber; Fasten-seat-belt-Zeichen, wenn nicht alle Sitze vom Cockpit einsehbar sind.",
       "Funk: Senden und Empfangen am Boden und im Flug, auch auf 121,5 MHz; Audio-Wahlschalter; Navigation passend zu Strecke und Verfahren (auch redundant bei IFR), RVSM-Ausrüstung nur für Flugzeuge; Transponder, wo der Luftraum es verlangt; Navigationsdatenbanken aktuell.",
       "Bordsprechanlage bei mehr als einem Flight-Crew-Mitglied; Lautsprecheranlage bei größeren Kabinen.",
