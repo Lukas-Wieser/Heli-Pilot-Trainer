@@ -4854,6 +4854,601 @@
   ]
  },
  {
+  "id": "sys-zelle",
+  "s": "021",
+  "title": "Zelle, Fahrwerk und Steuerung",
+  "intro": "Belastungen, Werkstoffe, Fahrwerk, Steuerung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 413,
+     "title": "Lasten, Auslegung und Ermüdung",
+     "fig": "sys_zelle",
+     "points": [
+      "Spannung (stress) ist die innere Kraft je Fläche, Dehnung (strain) die Verformung; beides besteht auch am Boden. Lasten: statisch, dynamisch, zyklisch; durch sanftes Fliegen bleiben sie klein.",
+      "Safe life: Teil wird nach festgelegter Zeit getauscht. Fail-safe: mehrere Lastpfade. Damage tolerance: Schäden werden bis zur nächsten Kontrolle ertragen.",
+      "Ermüdung: Risse durch viele Lastwechsel; beschleunigt durch Korrosion, harte Manöver, hohe Spannung, schlechte Wartung.",
+      "Korrosion: gefördert durch Feuchte, Salz, Schmutz, aggressive Flüssigkeiten an Bord; abhilfe: waschen, schützen, unterstellen.",
+      "Wartung: hard time (fixe Frist), on-condition (nach Befund), condition monitoring (laufende Überwachung)."
+     ],
+     "text": "Beim Vorflugcheck sind Beschläge, Befestigungen und Übergänge die ersten Stellen für Risse, Beulen und Korrosion."
+    }
+   },
+   {
+    "quiz": "sys-zelle-1"
+   },
+   {
+    "quiz": "sys-zelle-2"
+   },
+   {
+    "card": {
+     "nr": 414,
+     "title": "Werkstoffe, Verbindungen, Rumpf",
+     "fig": "sys_zelle",
+     "points": [
+      "Composite: Fasern (Carbon, Glas, Kevlar/Aramid) in Harz; Vorteile: fest bei wenig Masse, Richtung der Festigkeit wählbar, wenig Korrosion und Ermüdung; Nachteile: Kosten, Schäden innen schwer zu sehen, Blitzschutz nötig (Glas/Aramid leiten nicht).",
+      "Verbindungen: Nieten, Schweißen, Schrauben, Bolzen, Stifte, Kleben; lockere Stellen zeigen sich durch Spuren, Risse, verschobene Markierungen, „rauchende“ Nieten.",
+      "Rumpf: Monocoque (Haut trägt), Semi-Monocoque (Haut mit Spanten und Längsgurten); Spanten, Schott, Firewall, Bodenträger.",
+      "Maximale Strukturmassen, z. B. MTOM, und die Lebensdauer (Lastzyklen) sind Grenzen."
+     ],
+     "text": "Die Struktur trägt Zug, Druck, Biegung, Schub und Torsion, meist mehrere gleichzeitig."
+    }
+   },
+   {
+    "quiz": "sys-zelle-3"
+   },
+   {
+    "card": {
+     "nr": 415,
+     "title": "Fahrwerk, Räder, Bremsen, Schwimmer",
+     "fig": "sys_fahrwerk",
+     "points": [
+      "Hubschrauber: Kufen, Bugrad- oder Heckradfahrwerk. Teile: Federbein (oleo), Achsen, Streben, Torsion links, Verriegelung, Klappen.",
+      "Einziehfahrwerk: Anzeige und Warnung; Sicherung am Boden (Pins); VLO und VLE einhalten; Notausfahren durch Schwerkraft, Gasdruck oder mechanisch.",
+      "Bugrad frei schwenkend: Lenken mit unterschiedlichem Bremsen; Shimmy (Flattern) dämpft ein Shimmy Damper.",
+      "Scheibenbremse (Stahl oder Carbon), hydraulisch oder elektrisch; Parkbremse, Bremsspeicher. Bremsenergie ist begrenzt (Hitze).",
+      "Reifen: schlauchlos, Diagonal/Radial; ply rating, Reifenwandern (creep), Schmelzsicherungen; vor dem Flug auf Schnitte und Flats prüfen.",
+      "Schwimmer: mit Gas aufgeblasen, manuell oder automatisch; IAS-Grenzen vor, bei und nach dem Auslösen."
+     ],
+     "text": "Das Fahrwerk wird bei jedem Vorflugcheck mit angeschaut."
+    }
+   },
+   {
+    "quiz": "sys-zelle-4"
+   },
+   {
+    "quiz": "sys-zelle-5"
+   },
+   {
+    "card": {
+     "nr": 416,
+     "title": "Steuerachsen und Taumelscheibe",
+     "fig": "sys_rotor",
+     "points": [
+      "Collective: alle Blattwinkel gleich; Cyclic: Blattwinkel je Umlauf verschieden (Nicken, Rollen); Pedale: Heckrotorschub (Gieren).",
+      "Taumelscheibe: feststehender und drehender Teil; Eingaben kippen oder heben sie. Manche Typen nutzen ein „Spider“-System im Mast.",
+      "Phasenverschiebung (ca. 90°): die Blattwinkelsteuerung eilt der Schlagbewegung voraus (advance angle).",
+      "Steuerübertragung: Stangen, Seile, Umlenkhebel, Servos; Anschläge begrenzen den Weg; Steuersperren am Boden.",
+      "Droop stops begrenzen das Durchhängen der Blätter am Boden.",
+      "Artificial feel bei Hydraulik; Trimm: Force-Trim-Schalter, Kraftgradient, Trimmaktuatoren, 4-Wege-Schalter, Anzeigen; Zusammenspiel mit SAS.",
+      "Leitwerke (Höhen-, Seitenflosse) haben je nach Aufgabe verschiedene Form und Stellung."
+     ],
+     "text": "Alle Steuerbefehle zum Hauptrotor gehen über die Taumelscheibe oder ein gleichwertiges System."
+    }
+   },
+   {
+    "quiz": "sys-zelle-6"
+   }
+  ]
+ },
+ {
+  "id": "sys-hydraulik",
+  "s": "021",
+  "title": "Hydraulik",
+  "intro": "Pascal, Flüssigkeit, Bauteile, Störungen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 417,
+     "title": "Grundlagen der Hydraulik",
+     "fig": "sys_pascal",
+     "points": [
+      "Druck = Kraft / Fläche; in ruhender Flüssigkeit pflanzt er sich in alle Richtungen gleich fort (Pascal).",
+      "Hydrostatischer Druck hängt von Höhe der Flüssigkeitssäule und Dichte ab.",
+      "Kraft wird vergrößert, der Weg im gleichen Verhältnis verkleinert; Energie wird nicht gewonnen.",
+      "Flüssigkeit gilt als inkompressibel."
+     ],
+     "text": "Mit kleiner Kraft und langem Weg entsteht große Kraft auf kurzem Weg."
+    }
+   },
+   {
+    "quiz": "sys-hydraulik-1"
+   },
+   {
+    "card": {
+     "nr": 418,
+     "title": "Hydraulikanlage und Störungen",
+     "fig": "sys_hydraulik",
+     "points": [
+      "Flüssigkeit: thermisch stabil, hoher Flammpunkt, wenig flüchtig, nicht korrosiv, passende Viskosität; synthetisch oder mineralisch, nie mischen; reizt Haut und Augen.",
+      "Behälter (offen oder druckbeaufschlagt), Pumpen (Zahnrad: mit Drehzahl; Axialkolben mit Schrägscheibe: konstanter Druck), Speicher, Filter, Rückschlag-, Überdruck-, Drossel-, Wege-, Bypass-, Shuttle-, Priority-, Fuse- und Brandhahnventile, Aktuatoren, Motoren, Leitungen.",
+      "Quellen: Hand, Triebwerk, Getriebe, Elektromotor, Druckluft, Ram Air Turbine, PTU.",
+      "Konstantdrucksystem steht immer unter Druck; bedarfsweise Systeme bauen ihn nur bei Anforderung auf. Passive Systeme haben keine Pumpe.",
+      "Niederdruck bis ca. 2000 psi, Hochdruck ab ca. 3000 psi: kleinere Bauteile, aber höhere Anforderungen an Dichtheit.",
+      "Störungen: Leck/niedriger Stand, Druckverlust, Übertemperatur; Redundanz durch zwei Systeme."
+     ],
+     "text": "Beim Ausfall steigen die Steuerkräfte, die AFM-Verfahren gelten."
+    }
+   },
+   {
+    "quiz": "sys-hydraulik-2"
+   },
+   {
+    "quiz": "sys-hydraulik-3"
+   }
+  ]
+ },
+ {
+  "id": "sys-elektrik",
+  "s": "021",
+  "title": "Elektrische Anlage",
+  "intro": "Grundlagen, Batterie, Erzeugung, Verteilung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 419,
+     "title": "Grundgrößen und Schutz",
+     "fig": "sys_strom",
+     "points": [
+      "Gleichstrom (DC) fließt in eine Richtung, Wechselstrom (AC) wechselt periodisch (Hz); AC ein- oder dreiphasig.",
+      "U = R × I; P = U × I (AC: Wirk-, Blind-, Scheinleistung; Phasenverschiebung bei L und C).",
+      "Reihenschaltung: Widerstände addieren, gleicher Strom; parallel: gleiche Spannung, Ströme addieren, Gesamtwiderstand kleiner.",
+      "Kurzschluss: Widerstand fast null, sehr hoher Strom.",
+      "Sicherung (fuse, mit Nennstrom) schmilzt; Circuit Breaker (auch thermisch) lässt sich zurücksetzen, nach AFM meist nur einmal.",
+      "Statische Aufladung: static discharger, Potenzialausgleich, Erden beim Tanken."
+     ],
+     "text": "Ohmsches Gesetz und Leistungsformel reichen für die meisten Rechenfragen."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-1"
+   },
+   {
+    "quiz": "sys-elektrik-2"
+   },
+   {
+    "card": {
+     "nr": 420,
+     "title": "Magnetismus, Halbleiter, Logik",
+     "fig": "sys_logik",
+     "points": [
+      "Stromdurchflossene Leiter erzeugen ein Magnetfeld; es wächst mit Strom und Windungszahl.",
+      "Relais und Solenoid schalten mit kleinem Strom große Ströme oder bewegen Ventile.",
+      "Induktion: ein veränderliches Feld erzeugt Spannung; Grundlage von Generator, Trafo und auch von Störungen.",
+      "Halbleiter (Diode, Transistor) leiten gerichtet bzw. schalten und sind temperaturempfindlich.",
+      "Logikgatter AND, OR, NOT, NAND, NOR verarbeiten die Zustände 0 und 1.",
+      "Leiter (Kupfer, Alu) und Isolatoren; Schalterarten mit Schutz gegen unbeabsichtigtes Betätigen."
+     ],
+     "text": "Viele Bordfunktionen sind heute Logikschaltungen."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-3"
+   },
+   {
+    "card": {
+     "nr": 421,
+     "title": "Batterien und Erzeugung",
+     "fig": "sys_batterie",
+     "points": [
+      "Batterie: Start, Notversorgung, Glättung; Zellen liefern Blei ca. 2,0 V, NiCd 1,2 V, Li-Ion ca. 3,6 V; Kapazität in Ah.",
+      "Ladespannung liegt über der Nennspannung; Kälte senkt Kapazität; NiCd und Li: thermal runaway möglich.",
+      "DC: Generator oder Alternator mit Gleichrichter, Spannungsregler, Rückstromschutz; Starter-Generator startet die Turbine und erzeugt danach Strom.",
+      "AC: dreiphasig, bürstenlos; Spannung über den Erregerstrom geregelt; Frequenz folgt der Drehzahl (frequency wild) oder wird durch CSD/IDG konstant gehalten.",
+      "Quellen: Triebwerk, Getriebe, APU, RAT, Bodenaggregat.",
+      "Wandler: Transformator (AC-Spannung), TRU (AC→DC), statischer Inverter (DC→AC)."
+     ],
+     "text": "Die Batterie ist die letzte Reserve, wenn alle Generatoren ausfallen."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-4"
+   },
+   {
+    "card": {
+     "nr": 422,
+     "title": "Stromverteilung",
+     "fig": "sys_verteilung",
+     "points": [
+      "Sammelschienen (busbar) verteilen den Strom: Battery/Hot Bus, Ground Service, Essential und Non-essential; Zelle oder Aluleiter als Masse.",
+      "Priorität der Quellen, Bus tie verbindet Netze.",
+      "Bei Ausfall: Lastabwurf (load shedding) entlastet; Load sharing verteilt die Last auf Generatoren.",
+      "Wechselstromgeneratoren parallel nur bei passender Spannung, Frequenz und Phase.",
+      "Generator Control Unit schützt gegen Über-/Unterspannung, Frequenz- und Differenzfehler.",
+      "Anzeigen: Volt-, Amperemeter, Warnleuchten; GEN- und BATT-Schalter."
+     ],
+     "text": "Wichtige Verbraucher hängen an der Essential Bus und bleiben am längsten versorgt."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-5"
+   },
+   {
+    "card": {
+     "nr": 423,
+     "title": "Elektromotoren und Anlassen",
+     "fig": "sys_motor",
+     "points": [
+      "Motor wandelt elektrische in mechanische Energie; Stator fest, Rotor dreht (AC oder DC).",
+      "Blockiert der Rotor, steigt der Strom stark: Überhitzung, Sicherung löst aus.",
+      "Durchgehender Motor (runaway), z. B. Trimm: abschalten bzw. Sicherung ziehen.",
+      "Turbinen werden mit Batterie, externer Quelle oder APU angelassen; Starterzeiten und Pausen laut AFM."
+     ],
+     "text": "Viele Aktuatoren, Pumpen und Gebläse sind Elektromotoren."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-6"
+   }
+  ]
+ },
+ {
+  "id": "sys-kolben",
+  "s": "021",
+  "title": "Kolbentriebwerk und Kraftstoff",
+  "intro": "Bauteile, Verbrennung, Gemisch, Zündung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 424,
+     "title": "Aufbau und Größen",
+     "fig": "sys_kolben",
+     "points": [
+      "Bauteile: Kurbelgehäuse und -welle, Pleuel, Kolben, Kolbenbolzen und -ringe, Zylinder mit Kopf, Ventile mit Federn und Stößeln, Nockenwelle, Nebenantriebsgetriebe.",
+      "Otto (Zündkerze, Gemisch) und Diesel (Selbstzündung, Luft verdichtet, direkt eingespritzt, Jet A-1); Viertakt.",
+      "Boxer, Reihe, Stern.",
+      "Hubraum (swept), Verdichtungsraum (clearance), Gesamtvolumen; Verdichtungsverhältnis = Gesamt / Verdichtungsraum.",
+      "Leistung = Drehmoment × Winkelgeschwindigkeit; SFC, mechanischer, thermischer und volumetrischer Wirkungsgrad; Saugrohrdruck MAP."
+     ],
+     "text": "Alles dreht sich um Luftmenge, Gemisch und Zündzeitpunkt."
+    }
+   },
+   {
+    "quiz": "sys-kolben-1"
+   },
+   {
+    "card": {
+     "nr": 425,
+     "title": "Gemisch, Klopfen und Vorentzündung",
+     "fig": "sys_klopfen",
+     "points": [
+      "Stöchiometrisch ≈ 15:1 (Luft:Kraftstoff); best power etwas fetter, best economy magerer.",
+      "EGT ist bei etwa stöchiometrischem Gemisch am höchsten; fetter oder magerer sinkt sie.",
+      "Zu fett bei hoher Leistung kostet Leistung; zu mager: heiß, Gefahr.",
+      "Detonation (Klopfen): schlagartiges Verbrennen des Restgemischs durch hohe Temperatur und Druck; Vorentzündung (pre-ignition): Zündung vor dem Funken durch heiße Stellen; beides kann den Motor zerstören.",
+      "Oktanzahl bzw. Performance Number beschreibt die Klopffestigkeit; AVGAS ist eingefärbt (100LL blau)."
+     ],
+     "text": "Anreichern und Leistung reduzieren kühlt die Verbrennung."
+    }
+   },
+   {
+    "quiz": "sys-kolben-2"
+   },
+   {
+    "card": {
+     "nr": 426,
+     "title": "Kraftstoffsorten und Anlage",
+     "fig": "sys_kraftstoff",
+     "points": [
+      "Kolbenmotor: AVGAS, MOGAS (nur wenn zugelassen), Diesel, Jet A-1 (Diesel-Flugmotoren). Turbine: Jet A, Jet A-1, Jet B.",
+      "Jet A-1 gefriert spätestens bei −47 °C, Flammpunkt mindestens 38 °C; AVGAS ist leicht entzündlich.",
+      "Aufgaben: speichern, sauber und blasenfrei in ausreichender Menge fördern, messen, absperren, entwässern.",
+      "Tanks (rigid, bladder, integral), Belüftung, Schwappwände (baffles), Sumpf, Drain, Leitungen, Boost Pumps, Filter, Absperrhahn, Crossfeed, Geber für Menge und Temperatur; Betankung und Dipsticks.",
+      "Unusable fuel ist im Flug nicht verwendbar. Schwerkraft- oder Druckförderung; bei Ausfall der Boost Pumps gelten Höhen- und Leistungsgrenzen (AFM).",
+      "Additive gegen Vereisen und Bakterien."
+     ],
+     "text": "Vor dem ersten Flug und nach dem Tanken: Proben auf Wasser und richtige Sorte."
+    }
+   },
+   {
+    "quiz": "sys-kolben-3"
+   },
+   {
+    "quiz": "sys-kolben-4"
+   },
+   {
+    "card": {
+     "nr": 427,
+     "title": "Vergaser, Einspritzung, Vereisung",
+     "fig": "sys_vergaser",
+     "points": [
+      "Vergaser: Schwimmerkammer, Venturi, Düsen, Drosselklappe, Diffusor, Beschleunigerpumpe, Anreicherung, Primer.",
+      "Mit der Höhe sinkt die Luftdichte: ohne Korrektur wird das Gemisch fetter, daher abmagern.",
+      "Einspritzung: gleichmäßige Verteilung, kein Vergasereis, aber Vorsicht beim Heißstart; Alternate Air gegen blockierten Einlass.",
+      "Vergaservereisung durch Abkühlung beim Verdampfen und Druckabfall, auch bei Temperaturen über 20 °C möglich; Carb Air Temp und Carb Heat.",
+      "Hubschrauber: Drehzahl wird geregelt, Vereisung zeigt sich durch sinkenden MAP."
+     ],
+     "text": "Carb Heat vorbeugend nach AFM einsetzen."
+    }
+   },
+   {
+    "quiz": "sys-kolben-5"
+   },
+   {
+    "card": {
+     "nr": 428,
+     "title": "Zündung, Aufladung und Leistung",
+     "fig": "sys_zuendung",
+     "points": [
+      "Magnet erzeugt unabhängig vom Bordnetz Hochspannung; zwei Zündkreise mit zwei Kerzen je Zylinder. Starthilfe: impulse coupling oder vibrator.",
+      "Check beider Magnete nach AFM; Zündschalter OFF erdet den Magneten.",
+      "Leistung sinkt bei niedrigem Druck, hoher Temperatur und Feuchte; Abgasgegendruck mindert sie.",
+      "Turbolader: Abgasturbine treibt Verdichter, Waste Gate regelt; ground- oder altitude-boosted; Turbo lag, Überwachung.",
+      "Take-off Power zeitlich begrenzt, Max. Continuous Power dauerhaft; Anlassen, Warmlaufen, Abstellen nach AFM. FADEC ersetzt Hebel- und Gemischarbeit durch Regelung."
+     ],
+     "text": "Ein ausgefallener Magnet lässt den Motor weiterlaufen, mit etwas weniger Leistung."
+    }
+   },
+   {
+    "quiz": "sys-kolben-6"
+   },
+   {
+    "card": {
+     "nr": 429,
+     "title": "Kühlung und Schmierung",
+     "fig": "sys_schmier",
+     "points": [
+      "Öl schmiert, kühlt, reinigt, dichtet ab und schützt vor Korrosion.",
+      "Dry sump: Öltank, Druck- und Rückförderpumpe; wet sump: Öl in der Wanne.",
+      "Viskosität sinkt mit steigender Temperatur; nur zugelassene Sorten.",
+      "Überwachung: Öldruck, -temperatur, -menge; niedriger Druck ist ein Notfallzeichen.",
+      "Luftkühlung mit Gebläse und Leitblechen (Hubschrauber hat wenig Fahrtwind), oder Flüssigkühlung; CHT überwachen."
+     ],
+     "text": "Ohne Öldruck wird der Motor in kurzer Zeit zerstört."
+    }
+   },
+   {
+    "quiz": "sys-kolben-7"
+   }
+  ]
+ },
+ {
+  "id": "sys-turbine",
+  "s": "021",
+  "title": "Turbinentriebwerk",
+  "intro": "Aufbau, Bauteile, Regelung und Anlassen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 430,
+     "title": "Arbeitsweise und Bauarten",
+     "fig": "sys_turbine",
+     "points": [
+      "Ansaugen, Verdichten, Verbrennen, Expandieren: Brayton-Kreisprozess, fortlaufend.",
+      "Module: Einlauf, Verdichter, Brennkammer, Turbine, Abgas, Nebenantrieb; Stationen z. B. P2/T2, TOT/ITT.",
+      "Turboshaft: fast die ganze Energie geht auf die Welle; meist freie Nutzturbine.",
+      "Verschiedene Bauarten mit Umkehrbrennkammer und Radialstufe sparen Baulänge; Reduktionsgetriebe senkt die Drehzahl.",
+      "Schub beim Strahltriebwerk: Massenstrom × Geschwindigkeitszuwachs."
+     ],
+     "text": "Die freie Turbine trennt Gaserzeuger und Rotorantrieb."
+    }
+   },
+   {
+    "quiz": "sys-turbine-1"
+   },
+   {
+    "card": {
+     "nr": 431,
+     "title": "Verdichter, Brennkammer, Turbine",
+     "fig": "sys_verdichter",
+     "points": [
+      "Axialverdichter: Rotor beschleunigt, Stator wandelt in Druck; radial: Impeller und Diffusor; Temperatur und Druck steigen.",
+      "Surge/Stall: Strömungsabriss im Verdichter; vermieden durch Regelung, Abblaseventile, verstellbare Leitschaufeln.",
+      "Brennkammer: Luft verlangsamen, Flamme stabilisieren (Swirler), verdünnen und kühlen; Druck fast konstant, Temperatur steigt.",
+      "Turbine: Gleichdruck- und Reaktionsprinzip; Druck und Temperatur sinken; Blätter hoch belastet (Fliehkraft, Hitze), Kriechen.",
+      "Turbineneintrittstemperatur begrenzt die Leistung, gemessen meist weiter hinten."
+     ],
+     "text": "Jede Stufe hebt den Druck ein wenig, zusammen viel."
+    }
+   },
+   {
+    "quiz": "sys-turbine-2"
+   },
+   {
+    "card": {
+     "nr": 432,
+     "title": "Kraftstoffregelung, Öl, Start",
+     "fig": "sys_fadec",
+     "points": [
+      "Kraftstoff: Niederdruckpumpe, Filter, Hochdruckpumpe, Regler (FCU oder EECU/FADEC), Einspritzdüsen, HP-Hahn.",
+      "Regler dosiert nach Anforderung, Drehzahlen, Temperaturen und Druck und verhindert Surge, Flame-out und Überschreitungen.",
+      "FADEC: volle Autorität, meist zwei Kanäle; vereinfacht Start und Betrieb.",
+      "Öl schmiert Lager und Getriebe, Kühler, Filter, Chip Detector, Dichtungen.",
+      "Start: Starter dreht Verdichter, Zündung, Kraftstoff; Hot start, Hung start, Wet start, Dry crank.",
+      "Überwachen: Torque, TOT/ITT, Ng, Nf, Öl, Vibration."
+     ],
+     "text": "Beim Anlassen stehen Temperatur und Drehzahl im Blick."
+    }
+   },
+   {
+    "quiz": "sys-turbine-3"
+   },
+   {
+    "quiz": "sys-turbine-4"
+   },
+   {
+    "card": {
+     "nr": 433,
+     "title": "Einlauf, Abgas, Leistung",
+     "fig": "sys_einlass",
+     "points": [
+      "Einlauf liefert gleichmäßige Strömung; Filter und Ablenker gegen Sand, Eis und FOD.",
+      "Abgasrohr führt das Gas ab; beim Turboshaft divergent, kaum Schub.",
+      "Leistung sinkt mit Temperatur, Höhe und Feuchte; flat rating begrenzt sie bei kühlem Wetter.",
+      "Zapfluft, Filter und Enteisung kosten Leistung.",
+      "Stufen: Take-off, Maximum Continuous, OEI (z. B. 30 Sekunden, 2 Minuten, Continuous)."
+     ],
+     "text": "OEI-Stufen dürfen nur bei Triebwerkausfall genutzt werden."
+    }
+   },
+   {
+    "quiz": "sys-turbine-5"
+   }
+  ]
+ },
+ {
+  "id": "sys-getriebe",
+  "s": "021",
+  "title": "Getriebe, Rotorkopf und Blätter",
+  "intro": "Antrieb, Rotorköpfe, Blätter, Heckrotor.",
+  "steps": [
+   {
+    "card": {
+     "nr": 434,
+     "title": "Getriebe, Kupplung, Freilauf, Bremse",
+     "fig": "sys_getriebe",
+     "points": [
+      "Hauptgetriebe senkt die Drehzahl, treibt Haupt- und Heckrotor, Generatoren, Pumpen, Lüfter; eigene Ölversorgung mit Druck, Temperatur, Chip Detector.",
+      "Antriebswellen mit Kupplungen gleichen kleine Fluchtfehler aus; bei gleicher Leistung: höhere Drehzahl, kleineres Moment.",
+      "Zwischen- und Heckgetriebe lenken um; im Heckgetriebe sitzt oft die Blattverstellung; Ölstand über Schauglas.",
+      "Zweimotorige Getriebe haben eigene Leistungsgrenzen bei OEI.",
+      "Freilauf (Sprag oder Rollen): Rotor kann schneller drehen als der Antrieb (Autorotation). Kupplung (Fliehkraft, Riemen) zum Anlassen ohne Last.",
+      "Rotorbremse (Scheibe, hydraulisch oder Seil): nur unter der Höchstdrehzahl; Blattsegeln bei Wind, Brandgefahr bei Überhitzung.",
+      "Getriebelager dämpfen Vibrationen."
+     ],
+     "text": "Fällt das Triebwerk aus, trennt der Freilauf den Rotor vom Antrieb."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-1"
+   },
+   {
+    "quiz": "sys-getriebe-2"
+   },
+   {
+    "card": {
+     "nr": 435,
+     "title": "Rotorköpfe",
+     "fig": "sys_koepfe",
+     "points": [
+      "Teetering (halbstarr): zwei Blätter auf einem gemeinsamen Schlaggelenk; negatives g kann Mast Bumping verursachen.",
+      "Gelenkig: Schlag-, Schwenk- und Blattverstellgelenk; Dämpfer begrenzen Lead/Lag.",
+      "Gelenklos: Bewegung durch biegsame Elemente, virtueller Schlaggelenkabstand groß: direkte Steuerung.",
+      "Lagerlos: Flexbeam, auch die Blattverstellung durch Verdrehen.",
+      "Werkstoffe: Composite, GFK, Legierungen, Elastomerlager (wartungsarm).",
+      "Schmierung: Fett, Öl (Sichtkontrolle) oder wartungsfrei; Risse und Spiel prüfen; Einstellung durch Lenkerlängen, Gewichte, Trim Tabs.",
+      "Anordnungen: Tandem, koaxial, nebeneinander (kein Heckrotor)."
+     ],
+     "text": "Die Bauart bestimmt Verhalten, Wartung und Grenzen."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-3"
+   },
+   {
+    "card": {
+     "nr": 436,
+     "title": "Blätter und Beanspruchung",
+     "fig": "sys_rotor",
+     "points": [
+      "Aufbau: Holm trägt, Wabe oder Schaum stützt, Haut formt; Nasenkante mit Erosionsschutz; Wurzelbeschlag, Gewichte, Trim Tabs; Torsionssteifigkeit nötig.",
+      "Fliehkraft zieht am Blattanschluss und wächst mit Masse und Quadrat der Drehzahl: Grenze der NR.",
+      "Starre Befestigung würde große Biegemomente übertragen; Schlaggelenke und Flexelemente vermeiden das.",
+      "Blattspitzenformen (rechteckig, zugespitzt, gepfeilt, BERP) beeinflussen Lärm und Kompressibilität.",
+      "Blattheizung zyklisch, nicht alle Blätter gleichzeitig."
+     ],
+     "text": "Rotorblätter sind hoch beansprucht und werden vor jedem Flug kontrolliert."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-4"
+   },
+   {
+    "card": {
+     "nr": 437,
+     "title": "Heckrotor, Fenestron, NOTAR",
+     "fig": "sys_rotor",
+     "points": [
+      "Heckrotor gleicht das Drehmoment aus; sein Schubbedarf steigt mit der Triebwerksleistung. Delta-3 koppelt Schlagen mit Blattwinkel.",
+      "Heckrotor-Drift und Rollneigung: Heckrotor höher setzen, Mast neigen, Cyclic-Vorhalt.",
+      "Seitenflosse entlastet den Heckrotor im Vorwärtsflug.",
+      "Fenestron: ummantelt, sicherer am Boden, leiser im Vorbeiflug; braucht im Schweben mehr Leistung, höhere Masse.",
+      "NOTAR: Gebläse, Coanda-Effekt am Heckausleger und verstellbare Düse; kein freier Rotor, wenig Lärm.",
+      "Blätter oft mit Stahlhaut, Wabe und Nasenschutz, Ballast; Schlagmarken prüfen; Bodenpersonal fernhalten."
+     ],
+     "text": "Giergrenzen laut AFM beachten, besonders bei Seitenwind."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-5"
+   },
+   {
+    "card": {
+     "nr": 438,
+     "title": "Vibrationen",
+     "fig": "sys_vibration",
+     "points": [
+      "Intakte N Blätter: Kraftschwankungen gelangen mit N/rev (und Vielfachen) an die Zelle.",
+      "Ein Blatt außer Spur: 1/rev vertikal; Massenunwucht: 1/rev seitlich.",
+      "Heckrotor: hochfrequent, oft in Pedalen.",
+      "Drei Messebenen: vertikal, seitlich, längs.",
+      "Folge: Ermüdung und Resonanzen in anderen Bauteilen; Abhilfe: Tracking, Balancing, Dämpfer, aktive Systeme mit Beschleunigungsgebern."
+     ],
+     "text": "Eine neue oder zunehmende Vibration ist ein Warnzeichen."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-6"
+   }
+  ]
+ },
+ {
+  "id": "sys-schutz",
+  "s": "021",
+  "title": "Enteisung, Brandschutz, Luft",
+  "intro": "Zapfluft, Klima, Eis, Feuer und Sicht.",
+  "steps": [
+   {
+    "card": {
+     "nr": 439,
+     "title": "Klimaanlage und Heizung",
+     "fig": "sys_klima",
+     "points": [
+      "Zweck: Temperatur, Lüftung, Entfeuchtung, beschlagfreie Scheiben.",
+      "Dampfkreisanlage: Verdichter, Kondensator, Expansionsventil, Verdampfer, Gebläse; Antrieb vom Hilfsgetriebe oder elektrisch.",
+      "Heizung: Zapfluft, Abgas-Wärmetauscher oder Brenner.",
+      "Anzeigen und Warnungen nach AFM; kostet Leistung."
+     ],
+     "text": "Bei Rauch oder Geruch Heizung und Lüftung nach AFM schalten."
+    }
+   },
+   {
+    "quiz": "sys-schutz-1"
+   },
+   {
+    "card": {
+     "nr": 440,
+     "title": "Zapfluft, Enteisung, Feuer, Sicht",
+     "fig": "sys_schutz",
+     "points": [
+      "Pneumatik: beim Kolbenmotor Kompressor oder Vakuumpumpe (Instrumente, Heizung, Enteisung); bei der Turbine Zapfluft aus Triebwerk, APU oder Bodengerät für Anti-Ice, Starter, Hydraulikbehälter; Ventile, Regler, Sensoren, Warnung bei Leck und Übertemperatur.",
+      "Anti-icing verhindert Eis, de-icing entfernt es; Heißluft, Elektrik, Flüssigkeit, aufblasbare Boots. Eisdetektoren: Druck oder Resonanzfrequenz.",
+      "Rauchmelder optisch oder Ionisation; Feuermelder als Bimetall, Dauerschleife oder gasgefüllt, oft doppelte Schleife; Testfunktion.",
+      "Löschanlage mit zwei Entladungen je Triebwerk, Hahn und Auslöser.",
+      "Regenschutz: Wischer, Flüssigkeit, Beschichtung. Pitot-/Static-Heizung."
+     ],
+     "text": "Alle Warnsysteme werden vor dem Flug getestet."
+    }
+   },
+   {
+    "quiz": "sys-schutz-2"
+   },
+   {
+    "quiz": "sys-schutz-3"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",
