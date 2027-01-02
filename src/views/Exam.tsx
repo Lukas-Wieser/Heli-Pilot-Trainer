@@ -52,6 +52,8 @@ export function Exam({ update, subject, licence }: Ctx) {
     else if (k === 'ArrowLeft') setI(Math.max(i - 1, 0))
   })
 
+  if (!max) return <section className="panel center" data-novoice><p>{subjectName(subject)}: Für diese Auswahl gibt es keine Fragen.</p></section>
+
   if (!exam) return (
     <section className="panel center" data-novoice>
       <h1>Prüfungssimulation</h1>
