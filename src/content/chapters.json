@@ -7477,6 +7477,428 @@
   ]
  },
  {
+  "id": "ops-recht",
+  "s": "070",
+  "title": "Regelwerk, AOC und Unterlagen",
+  "intro": "ICAO Annex 6, EU Air OPS und was mitzuführen ist.",
+  "steps": [
+   {
+    "card": {
+     "nr": 370,
+     "title": "ICAO Annex 6 und EU Air OPS",
+     "fig": "ops_annex",
+     "points": [
+      "Annex 6 Part I: Flugzeuge im internationalen gewerblichen Luftverkehr (CAT); Part II: internationale Allgemeine Luftfahrt (Flugzeuge); Part III: Hubschrauber (CAT und Allgemeine Luftfahrt, ohne Arbeitsflüge).",
+      "In der EU: Verordnung (EU) Nr. 965/2012 mit Part-CAT, Part-ORO, Part-SPA, Part-NCC, Part-NCO, Part-SPO.",
+      "CAT: Beförderung von Passagieren, Fracht oder Post gegen Entgelt; Ausnahmen (z. B. bestimmte Rundflüge, Flugschulung) sind keine CAT.",
+      "Wer CAT betreibt, muss die Anforderungen erfüllen, weil Fluggäste ein höheres Schutzniveau erwarten; Gesetze, Vorschriften und Verfahren aller überflogenen Staaten sind einzuhalten."
+     ],
+     "text": "ICAO gibt den Rahmen, die EU-Verordnung die verbindlichen Regeln."
+    }
+   },
+   {
+    "quiz": "ops-recht-1"
+   },
+   {
+    "card": {
+     "nr": 371,
+     "title": "Begriffe und Lichter",
+     "fig": "ops_begriffe",
+     "points": [
+      "Flight time (Hubschrauber): vom Beginn der Rotorblattdrehung bis zum Stillstand am Ende des Flugs mit stehenden Rotoren.",
+      "Alternate heliport: Ausweichplatz, wenn Weiterflug zum oder Landung am vorgesehenen Ort nicht möglich oder ratsam ist (Start-, Strecken-, Zielausweichplatz).",
+      "Maintenance release: Bescheinigung, dass die Instandhaltung ordnungsgemäß durchgeführt wurde.",
+      "Flight safety documents system: geordnete, zusammenhängende Betriebsunterlagen. Ein Flugdatenanalyse-Programm (bei größeren Luftfahrzeugen) ist Teil des Sicherheitsmanagements.",
+      "Lichter: rot links, grün rechts, weiß nach hinten, dazu Anti-Collision-Licht."
+     ],
+     "text": "Diese Definitionen werden gern wörtlich abgefragt."
+    }
+   },
+   {
+    "quiz": "ops-recht-2"
+   },
+   {
+    "card": {
+     "nr": 372,
+     "title": "AOC und Managementsystem",
+     "fig": "ops_aoc",
+     "points": [
+      "CAT nur mit Air Operator Certificate (AOC) der zuständigen Behörde.",
+      "Voraussetzungen: Sitz im Staat, geeignete Organisation, benanntes Personal, Handbücher, Luftfahrzeuge, Instandhaltung; Erhalt nur bei fortlaufender Erfüllung.",
+      "Operations specifications: Muster, Gebiete, Betriebsarten, Genehmigungen.",
+      "Managementsystem: klare Verantwortlichkeiten, Safety Policy, Gefahrenerkennung und Risikomanagement, Schulung, Compliance Monitoring; dazu Unfallverhütung und Flugsicherheitsprogramm mit Meldewesen.",
+      "Kommunikationssprache der Crew und Sprache des Betriebshandbuchs müssen von allen verstanden werden."
+     ],
+     "text": "Das AOC ist die Betriebserlaubnis eines Luftfahrtunternehmens."
+    }
+   },
+   {
+    "quiz": "ops-recht-3"
+   },
+   {
+    "card": {
+     "nr": 373,
+     "title": "Dokumente an Bord und am Boden",
+     "fig": "ops_dokumente",
+     "points": [
+      "An Bord u. a.: AFM, Eintragungs- und Lufttüchtigkeitszeugnis (Original), Lärmzeugnis, AOC-Kopie mit Ops Specs, Funklizenz, Haftpflichtversicherung, Bordbuch, technisches Logbuch, Lizenzen/Medicals, ATS-Flugplan, NOTAM, Wetter, Karten, Masse/Schwerpunkt, relevante Handbuchteile.",
+      "Zusätzlich: Operational Flight Plan, Passagier- und Sonderladungsinformationen.",
+      "Am Boden (mindestens für die Flugdauer): Kopie OFP, Teile des technischen Logbuchs, NOTAM-Zusammenstellung, Masse/Schwerpunkt, besondere Ladung.",
+      "Nach Unfall oder schwerer Störung: Flugschreiberdaten 60 Tage (oder länger auf Anordnung) sichern.",
+      "Der Kommandant muss Unterlagen auf Verlangen vorlegen."
+     ],
+     "text": "Vor jedem Flug wird geprüft, ob die Unterlagen vollständig und gültig sind."
+    }
+   },
+   {
+    "quiz": "ops-recht-4"
+   },
+   {
+    "card": {
+     "nr": 374,
+     "title": "Betriebshandbuch, MEL und Flugplan",
+     "fig": "ops_handbuch",
+     "points": [
+      "Betriebshandbuch: Part A (allgemein: u. a. Enteisen, gefährliche Wetterlagen, Wake Turbulence, Incapacitation, MEL/CDL-Anwendung, Security, Unfälle, GPWS/ACAS/Höhenwarnung, Rotor Downwash), Part B (typbezogen: Normal-, abnormale und Notverfahren, MEL, CDL, Evakuierung), Part C (Strecken, Plätze), Part D (Training).",
+      "MMEL: Herstellerliste, was ausfallen darf; MEL: betreibereigene, nie weniger strenge Liste, von der Behörde genehmigt. Inoperative: Gerät erfüllt seine Funktion nicht; Rectification interval: Frist zur Behebung. Gilt bis Flugbeginn; der Kommandant entscheidet, ob er startet.",
+      "Journey log: Flug, Zeiten, Crew, Vorkommnisse. Operational Flight Plan: Route, Zeiten, Kraftstoff.",
+      "Aufbewahrung z. B. OFP und Journey Log 3 Monate.",
+      "Persönliche Elektronik, Rauchen, Alkohol und Drogen sowie Gefährdung: im Handbuch geregelt; Kommandant darf Personen ausschließen."
+     ],
+     "text": "Das Handbuch sagt, wie im Unternehmen geflogen wird."
+    }
+   },
+   {
+    "quiz": "ops-recht-5"
+   },
+   {
+    "quiz": "ops-recht-6"
+   }
+  ]
+ },
+ {
+  "id": "ops-flug",
+  "s": "070",
+  "title": "Flugbetrieb und Ausrüstung",
+  "intro": "Vorbereitung, Minima, Instrumente und Notausrüstung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 375,
+     "title": "Flugvorbereitung und Pflichten des Kommandanten",
+     "fig": "ops_vorbereitung",
+     "points": [
+      "Nur vom Betreiber zugelassene Plätze/Heliports mit festgelegten Minima (Gelände, Länge, Hindernisse, Befeuerung, Anflughilfen, Können der Crew); Strecken mit Mindestflughöhen (Gelände, Hindernisse, Navigationsgenauigkeit, Wetter, Notlandemöglichkeit), nicht über als gefährlich gemeldete Gebiete.",
+      "Start und Fortsetzung nur, wenn Wetterberichte die Minima am Ziel oder Ausweichplatz erwarten lassen; kein Start mit Eis oder Belag an kritischen Flächen.",
+      "Vor dem Flug: Flugplan, Wetter, NOTAM, Masse/Schwerpunkt, Leistung, Kraftstoff, Lufttüchtigkeit prüfen; Reserven im Flug überwachen.",
+      "Passagiere: Briefing über Gurte, Notausgänge, Ausrüstung; Personen mit eingeschränkter Mobilität nicht an Ausgängen; abgeschobene oder in Gewahrsam befindliche Personen nur nach Verfahren und mit Information des Kommandanten.",
+      "Crew am Platz und angeschnallt bei Start und Landung; Kabine und Galley gesichert; Rauchverbot nach Handbuch.",
+      "Betanken mit Passagieren nur nach Verfahren, nie mit AVGAS oder Wide-Cut.",
+      "Sauerstoff: Flight Crew bei Kabinenhöhe über 10 000 ft länger als 30 min und immer über 13 000 ft.",
+      "Besondere Vorkommnisse und Notfälle werden gemeldet."
+     ],
+     "text": "Der Kommandant entscheidet, ob ein Flug sicher begonnen und fortgesetzt werden kann."
+    }
+   },
+   {
+    "quiz": "ops-flug-1"
+   },
+   {
+    "card": {
+     "nr": 376,
+     "title": "Betriebsminima und Low Visibility",
+     "fig": "ops_minima",
+     "points": [
+      "Der Betreiber legt je Platz Aerodrome Operating Minima fest: abhängig von Hubschrauber, Crew, Anflughilfen, Befeuerung, Hindernissen, Wetterdienst.",
+      "Take-off-Minima: Sicht oder RVR, abhängig von Befeuerung, Markierung und Leistungsklasse.",
+      "NPA: MDA/H; Precision Approach: DA/H. Darunter nur mit ausreichender Sichtreferenz weiterfliegen.",
+      "CAT I: DH mindestens 200 ft; CAT II: unter 200 bis 100 ft; CAT III: unter 100 ft oder keine DH, mit entsprechender RVR.",
+      "Circling: Sichtmanöver nach Instrumentenanflug; visual approach: Anflug mit Bodensicht.",
+      "LVTO: Start bei RVR unter 550 m; LVP: besondere Platzverfahren. Nur mit Genehmigung, geschulter Crew und geforderter Ausrüstung.",
+      "Fail-passive Autopilot: Ausfall ohne gefährliche Abweichung, Crew übernimmt; fail-operational: Landung kann trotz eines Ausfalls automatisch vollendet werden.",
+      "FATO: Fläche für Endanflug und Start."
+     ],
+     "text": "Minima schützen davor, ohne Sicht zu tief zu kommen."
+    }
+   },
+   {
+    "quiz": "ops-flug-2"
+   },
+   {
+    "card": {
+     "nr": 377,
+     "title": "Instrumente, Funk und Recorder",
+     "fig": "ops_ausruestung",
+     "points": [
+      "VFR Tag: Magnetkompass, Uhr, Fahrtmesser, Höhenmesser, Variometer, Wendezeiger bzw. Libelle, Außentemperatur; Nacht und IFR zusätzlich u. a. Horizont, Kurskreisel, Staurohrheizung, Lichter. Single-Pilot IFR: Autopilot mit mindestens Höhen- und Kurshaltung.",
+      "Manche Kleinteile (z. B. Taschenlampen, Uhr, Kartenhalter) brauchen keine eigene Zulassung; Ersatzsicherungen mitführen; Scheibenwischer für größere Hubschrauber; Fasten-seat-belt-Zeichen, wenn nicht alle Sitze vom Cockpit einsehbar sind.",
+      "Funk: Senden und Empfangen am Boden und im Flug, auch auf 121,5 MHz; Audio-Wahlschalter; Navigation passend zu Strecke und Verfahren (auch redundant bei IFR), RVSM-Ausrüstung nur für Flugzeuge; Transponder, wo der Luftraum es verlangt; Navigationsdatenbanken aktuell.",
+      "Bordsprechanlage bei mehr als einem Flight-Crew-Mitglied; Lautsprecheranlage bei größeren Kabinen.",
+      "CVR: Hubschrauber über 7000 kg, und über 3175 kg mit erstem CofA ab 1987. FDR: über 3175 kg mit CofA ab 1.8.1999. Beide absturzsicher, beginnen vor der ersten Eigenbewegung.",
+      "Radarhöhenmesser bei Überwasserflug außer Sicht zum Land u. a. Fällen; Wetterradar bei IFR oder Nacht mit mehr als 9 Passagiersitzen bei erwarteten Gewittern; TAWS und ACAS sind vor allem Flugzeugvorschriften."
+     ],
+     "text": "Was mitmuss, hängt von Flugregeln, Gewicht, Sitzzahl und Gebiet ab."
+    }
+   },
+   {
+    "quiz": "ops-flug-3"
+   },
+   {
+    "card": {
+     "nr": 378,
+     "title": "Notfall- und Überlebensausrüstung",
+     "fig": "ops_notausruestung",
+     "points": [
+      "Mindestens ein Verbandkasten, Handfeuerlöscher im Cockpit und je nach Sitzzahl in der Kabine; zusätzliche Erste-Hilfe-/Sauerstoffausrüstung und Atemschutz nach Größe und Einsatz.",
+      "Mindestens ein automatischer ELT; Sendefrequenzen 121,5 und 406 MHz.",
+      "Einbruchstellen am Rumpf markiert (rot oder gelb), Axt bzw. Brechstange, Notausstiege, Notbeleuchtung, Megafone je nach Größe; Innentüren und Vorhänge dürfen Ausstiege nicht blockieren.",
+      "Über Wasser: Rettungswesten; Life rafts und Survival-ELTs bei mehr als 10 min (PC1/2) bzw. 3 min (PC3) Flugzeit vom Land; Überlebensanzüge je nach Wassertemperatur und Einsatz; Notschwimmer (flotation).",
+      "Helidecks in hostile sea areas: zusätzliche Anforderungen (Schwimmer, Anzüge, Fensteröffnungen).",
+      "Überlebensausrüstung über abgelegenem Gebiet passend zum Gelände."
+     ],
+     "text": "Die Ausrüstung soll Brand, Unfall und Wassern überlebbar machen."
+    }
+   },
+   {
+    "quiz": "ops-flug-4"
+   },
+   {
+    "card": {
+     "nr": 379,
+     "title": "Besatzung, Training und Flugzeiten",
+     "fig": "ops_crew",
+     "points": [
+      "Zusammensetzung nach AFM und Betriebsart; der Kommandant hat die Entscheidungsgewalt an Bord und entscheidet über Zutritt zum Cockpit; keine unbefugten Personen oder Güter.",
+      "Conversion Training vor Einsatz auf neuem Typ bzw. bei neuem Betreiber; Differences/Familiarisation bei Varianten; Command Course beim Upgrade; Mindestqualifikation und Strecken-/Platzkenntnis für Kommandanten.",
+      "Recurrent Training und Checks: OPC alle 6 Monate, Line Check und Notfalltraining alle 12 Monate; CRM (Erstschulung und wiederkehrend).",
+      "Recency: 3 Starts, Anflüge und Landungen in den letzten 90 Tagen; Fliegen von jedem Sitz nur mit Schulung; bei Flugzeug und Hubschrauber höchstens je ein Typ; mehrere Typen nur nach Verfahren.",
+      "Aufzeichnungen über Training und Qualifikation.",
+      "Cabin Crew: ab MOPSC über 19, Anzahl nach Sitzen, mit Senior Cabin Crew; andere Personen (Task Specialist) sind klar zu unterscheiden.",
+      "FTL: Flight Duty Period, Rest, Standby; Verlängerung bei Unvorhergesehenem im Ermessen des Kommandanten, Bordruhe kann FDP verlängern. Für Hubschrauber gelten nationale FTL-Regeln."
+     ],
+     "text": "Training und Ruhezeiten halten die Crew leistungsfähig."
+    }
+   },
+   {
+    "quiz": "ops-flug-5"
+   }
+  ]
+ },
+ {
+  "id": "ops-gefahren",
+  "s": "070",
+  "title": "Besondere Verfahren und Gefahren",
+  "intro": "Eis, Vögel, Feuer, Security, Gefahrgut und Pisten.",
+  "steps": [
+   {
+    "card": {
+     "nr": 380,
+     "title": "Vereisung und Enteisen",
+     "fig": "ops_eis",
+     "points": [
+      "De-icing entfernt Eis, Schnee, Reif; anti-icing schützt vor Neubildung; one-step oder two-step; Holdover Time = Schutzdauer, verkürzt durch starken Niederschlag, Wind, Temperatur; nach Ablauf neu behandeln.",
+      "Fluids Type I (dünn) und II bis IV (verdickt).",
+      "Clean Aircraft Concept: kein Start mit Belag auf kritischen Flächen; Pre-take-off check kurz vor dem Start; symmetrisch behandeln.",
+      "Wirkung unberechenbar: Auftrieb bis 30 % weniger, Widerstand bis 40 % mehr, Vibration, Eisaufnahme durch Triebwerke, Falschanzeigen an Pitot/Statik.",
+      "Bodeneis wirkt anders als im Flug gebildetes Eis.",
+      "Flug in Vereisung nur mit Zulassung; Grenzen und Verfahren in AFM und OM Part B.",
+      "Sicherheit geht vor Zeit- und Kostendruck; der Betreiber regelt Inspektion und Verfahren."
+     ],
+     "text": "Schon eine dünne Reifschicht kann die Leistung stark verschlechtern."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-1"
+   },
+   {
+    "card": {
+     "nr": 381,
+     "title": "Vogelschlag und Lärm",
+     "fig": "ops_voegel",
+     "points": [
+      "Vogelgefahr gehört zur Flugvorbereitung; AIP ENR 5.6 zu Vogelzug; ICAO Doc 9137 zu Bekämpfung; beobachtete Schwärme an ATS/AIS melden.",
+      "Vögel sammeln sich bei Nahrung: Deponien, Kläranlagen, gepflügte Felder, Gewässer.",
+      "Schäden: Scheiben, Rotorblätter, Triebwerke, Sonden, Sicht.",
+      "Vogelschlag meldet der Kommandant.",
+      "Lärmminderung: Verfahren legt der Betreiber fest (NADP 1 schützt nahe am Platz, NADP 2 weiter entfernt; Flugzeuge); Details AIP AD 2/AD 3; Anfluglichter können die Führung unterstützen.",
+      "Keine Lärmverfahren, wenn Sicherheit entgegensteht (Eis, Belag, Wind, Windshear, Gewitter, geringe Sicht); der Kommandant kann ablehnen."
+     ],
+     "text": "Beides wird vorab geplant, aber die Sicherheit geht vor."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-2"
+   },
+   {
+    "card": {
+     "nr": 382,
+     "title": "Feuer und Rauch",
+     "fig": "ops_feuer",
+     "points": [
+      "Halon bzw. Ersatzmittel und CO₂ für Flüssigkeits- und Elektrobrände; Wasser nur für feste Stoffe; Pulver wirksam, nimmt aber Sicht; Metallbrände mit Spezialpulver.",
+      "Im engen Raum Atemschutz und Lüftung beachten.",
+      "Vergaser- und Triebwerkbrand: typabhängige AFM-Verfahren auswendig kennen.",
+      "Kabinen-/Cockpitbrand oder Rauch: Quelle finden und abschalten, Lüftung nach Verfahren, so rasch wie möglich landen.",
+      "Löscher in Cockpit, Kabine, Galleys und zugänglichen Frachträumen passend zum Brandrisiko.",
+      "Überhitzte Bremsen (Radfahrwerk): nicht von der Seite nähern, Brandgefahr; Carbonbremsen vertragen Wärme besser als Stahl."
+     ],
+     "text": "Feuer an Bord lässt kaum Zeit. Landen hat Vorrang."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-3"
+   },
+   {
+    "card": {
+     "nr": 383,
+     "title": "Security und Transponder",
+     "fig": "ops_security",
+     "points": [
+      "ICAO Annex 17; in der EU VO (EG) 300/2008 setzt gemeinsame Regeln um. Ziel: Schutz vor unrechtmäßigen Eingriffen.",
+      "Screening: Durchsuchung mit technischen Mitteln; aircraft security check: Kontrolle des Luftfahrzeugs; security-restricted area; unidentified baggage wird nicht befördert.",
+      "Schulungsprogramm für Crew, Suchverfahren für das Luftfahrzeug, Meldung jedes Eingriffs an die Behörde.",
+      "Code 7500 unrechtmäßiger Eingriff, 7600 Funkausfall, 7700 Notfall; Abweichungen von Kurs oder Höhe möglichst an ATS melden; ATS bittet zur Bestätigung von 7500, Schweigen gilt als Bestätigung."
+     ],
+     "text": "Der Transponder kann melden, was man nicht sagen kann."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-4"
+   },
+   {
+    "card": {
+     "nr": 384,
+     "title": "Gefahrgut",
+     "fig": "ops_gefahrgut",
+     "points": [
+      "Dangerous goods: Gegenstände/Stoffe, die Gesundheit, Sicherheit, Eigentum oder Umwelt gefährden; 9 Klassen, UN-Nummer, Gefahrzettel.",
+      "Grundlage: ICAO Annex 18 und Technical Instructions (Doc 9284): Liste, Verpackung, Verträglichkeit und Trennung, Sonderregeln für radioaktive Stoffe.",
+      "EU: Betreiber braucht eine Genehmigung (SPA.DG) für Gefahrgut; Annahme nur mit Checkliste und Papieren; vor dem Verladen auf Schäden und Lecks prüfen; Kommandant schriftlich informieren.",
+      "Manches ist ganz verboten, manches nur in Frachtflugzeugen erlaubt; Ausnahmen für Bordausrüstung und Ambulanzflüge.",
+      "Dangerous goods accident/incident, falsch oder nicht deklarierte Güter (auch im Gepäck) werden gemeldet; im Notfall ATC informieren."
+     ],
+     "text": "Gefahrgut ist nicht verboten, aber streng geregelt."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-5"
+   },
+   {
+    "card": {
+     "nr": 385,
+     "title": "Pisten, Bremswirkung, Aquaplaning",
+     "fig": "ops_pisten",
+     "points": [
+      "Runway Condition Codes 6 (trocken) bis 0; 5 = gute Bremswirkung.",
+      "SNOWTAM meldet Belag, Bedeckung, Tiefe und Code für Pisten, Rollwege, Vorfeld; zusammen mit METAR Gefahren erkennen.",
+      "Special air-report, wenn die angetroffene Bremswirkung schlechter ist als gemeldet.",
+      "Aquaplaning (Radfahrwerk): dynamisch, viskos, reverted rubber; Geschwindigkeit 9 × √psi (drehendes Rad) bzw. 7,7 × √psi (stehendes Rad, maßgeblich beim Aufsetzen).",
+      "Kufen: Anfrieren und Einsinken, White-out beim Schweben."
+     ],
+     "text": "Auch Hubschrauber rollen auf Rädern oder stehen auf Kufen auf glattem Untergrund."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-6"
+   }
+  ]
+ },
+ {
+  "id": "ops-heli",
+  "s": "070",
+  "title": "Gefahren und Sonderflüge beim Hubschrauber",
+  "intro": "Wake, Downwash, Wetter, Notlandung und Arbeitsflüge.",
+  "steps": [
+   {
+    "card": {
+     "nr": 386,
+     "title": "Wirbelschleppen",
+     "fig": "ops_wake",
+     "points": [
+      "Randwirbel aus dem Druckausgleich an den Flügel- bzw. Blattspitzen; Flugzeug: ab Rotation bis zum Aufsetzen. Hubschrauber erzeugen sie im Vorwärtsflug, beim Schweben den Downwash.",
+      "Stärkste Wirbel: schwer, langsam, glatte Konfiguration.",
+      "Sie sinken und driften; am Boden laufen sie nach außen; leichter Querwind kann einen Wirbel über der Bahn halten, Windstille lässt sie lange bestehen.",
+      "Vermeiden: Abstände bzw. Zeitstaffelung einhalten, oberhalb der Flugbahn bleiben, hinter Landenden jenseits des Aufsetzpunkts aufsetzen, vor der Rotationsstelle Startender abheben."
+     ],
+     "text": "Wirbel sind unsichtbar, ihr Verhalten ist aber vorhersagbar."
+    }
+   },
+   {
+    "quiz": "ops-heli-1"
+   },
+   {
+    "card": {
+     "nr": 387,
+     "title": "Rotor Downwash",
+     "fig": "ops_downwash",
+     "points": [
+      "Luftstrom, den der Rotor nach unten beschleunigt; am Boden breitet er sich nach außen aus.",
+      "Wirkungen: Bodenerosion, aufgewirbeltes Wasser (Gischt), Rezirkulation in den Rotor, Sachschäden, herumfliegende lose Gegenstände, gefährdete Personen und kleine Luftfahrzeuge.",
+      "Vorbeugen: Landestelle sichern, Abstand, Anflugweg wählen, Bodenpersonal briefen."
+     ],
+     "text": "Je schwerer der Hubschrauber, desto stärker der Abwind."
+    }
+   },
+   {
+    "quiz": "ops-heli-2"
+   },
+   {
+    "card": {
+     "nr": 388,
+     "title": "White-out, Wind und Gebirge",
+     "fig": "ops_wetter",
+     "points": [
+      "White-out: keine Unterscheidung von Boden und Himmel bzw. Verlust der Sicht durch aufgewirbelten Schnee (brown-out: Staub, Sand); Folge: räumliche Desorientierung.",
+      "Techniken: Landung mit festem Bezugspunkt oder ohne Schweben durchziehen, Start zügig aus der Wolke, Abbruchplan.",
+      "Starker Wind: Windgrenzen laut AFM (wind envelope) für Start, Landung, Anlassen; Blade sailing bei niedriger Drehzahl; Böen und Abwinde beeinflussen Sink- und Steigrate.",
+      "Gebirge: hohe Dichtehöhe, Fallwinde und Rotoren in Lee, Turbulenz, Kabel, schnelle Wetterwechsel, falscher Horizont; Erkundungsanflug und Ausweg planen."
+     ],
+     "text": "Beim Hubschrauber entscheidet oft die Sicht kurz vor dem Boden."
+    }
+   },
+   {
+    "quiz": "ops-heli-3"
+   },
+   {
+    "card": {
+     "nr": 389,
+     "title": "Ditching, Vorsorge- und Notlandung",
+     "fig": "ops_notlandung",
+     "points": [
+      "Ditching: beabsichtigte Notwasserung; precautionary landing: vorsorgliche Landung bei noch beherrschbarer Lage; emergency landing: sofort nötig.",
+      "Ursachen z. B. Triebwerk-, Getriebe- oder Heckrotorprobleme, Feuer, Kraftstoffmangel, Wetter, medizinischer Notfall.",
+      "Vorsorgelandung: Platz auswählen, überfliegen, Wind und Hindernisse prüfen, Meldung, Landung mit Reserve.",
+      "Ditching: gegen den Wind bzw. entlang der Dünung, geringe Fahrt und Sinkrate, Schwimmer, Ausstieg nach Rotorstillstand.",
+      "Passagiere briefen (Gurte, Brace, Westen erst draußen aufblasen, Ausstiege).",
+      "Vor der Evakuierung Luftfahrzeug anhalten und Triebwerk abstellen; Crew führt, sammelt, hilft, meldet. Die CS-25-Evakuierungszeit (90 s) gilt für große Flugzeuge.",
+      "Treibstoffschnellablass (jettison): zum Erreichen der zulässigen Landemasse, mit ATC koordiniert, fern von Städten."
+     ],
+     "text": "Früh entscheiden hält die meisten Optionen offen."
+    }
+   },
+   {
+    "quiz": "ops-heli-4"
+   },
+   {
+    "card": {
+     "nr": 390,
+     "title": "Arbeitsflüge, Außenlast und Task Specialists",
+     "fig": "ops_spo",
+     "points": [
+      "Part-SPO regelt Arbeitsflüge (specialised operations); gewerbliche SPO und CAT verlangen wiederkehrende Trainings und Operator Proficiency Checks.",
+      "Task Specialist: führt Aufgaben am oder vom Luftfahrzeug aus; befolgt Anweisungen und SOP, sichert sich und Ausrüstung, meldet Gefahren.",
+      "HESLO: Verfahren, Lastaufnahmemittel mit Notabwurf, Gewichtsermittlung, Kommunikation mit Bodenpersonal, Flugwege ohne Überflug Unbeteiligter.",
+      "HEC: Personen außen am Haken nur mit dafür zugelassener, redundanter Ausrüstung, Leistungsreserve und Training."
+     ],
+     "text": "Arbeitsflüge haben eigene Risiken und deshalb eigene Verfahren."
+    }
+   },
+   {
+    "quiz": "ops-heli-5"
+   }
+  ]
+ },
+ {
   "id": "k15",
   "s": "090",
   "title": "Sprechfunk",

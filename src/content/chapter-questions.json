@@ -8294,5 +8294,313 @@
    "Umkehren"
   ],
   "e": "DR gilt, bis ein Fix etwas anderes zeigt."
+ },
+ {
+  "nr": 679,
+  "id": "ops-recht-1",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Welcher Teil von ICAO Annex 6 gilt für Hubschrauber?",
+  "a": [
+   "Part III",
+   "Part I",
+   "Part II",
+   "Part IV"
+  ],
+  "e": "Part III: International Operations, Helicopters."
+ },
+ {
+  "nr": 680,
+  "id": "ops-recht-2",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Wann beginnt die Flight Time eines Hubschraubers?",
+  "a": [
+   "Wenn die Rotorblätter zu drehen beginnen",
+   "Beim Abheben",
+   "Beim Anlassen der Avionik",
+   "Beim ersten Rollen"
+  ],
+  "e": "ICAO Annex 6 Part III."
+ },
+ {
+  "nr": 681,
+  "id": "ops-recht-3",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Was braucht ein Unternehmen für gewerblichen Luftverkehr?",
+  "a": [
+   "Ein Air Operator Certificate (AOC)",
+   "Nur eine ATO-Genehmigung",
+   "Nur ein Lufttüchtigkeitszeugnis",
+   "Eine Lärmgenehmigung"
+  ],
+  "e": "Ohne AOC keine CAT."
+ },
+ {
+  "nr": 682,
+  "id": "ops-recht-4",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Wie lange sind Flugschreiberdaten nach einem Unfall mindestens zu bewahren?",
+  "a": [
+   "60 Tage",
+   "7 Tage",
+   "30 Tage",
+   "1 Jahr"
+  ],
+  "e": "CAT.GEN.MPA.195."
+ },
+ {
+  "nr": 683,
+  "id": "ops-recht-5",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "In welchem Teil des Betriebshandbuchs stehen typbezogene Notverfahren?",
+  "a": [
+   "Part B",
+   "Part A",
+   "Part C",
+   "Part D"
+  ],
+  "e": "B = type-related."
+ },
+ {
+  "nr": 684,
+  "id": "ops-recht-6",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Wie verhält sich die MEL zur MMEL?",
+  "a": [
+   "Sie darf nicht weniger streng sein",
+   "Sie darf beliebig abweichen",
+   "Sie ist vom Hersteller",
+   "Sie gilt nur am Boden"
+  ],
+  "e": "Die MEL wird aus der MMEL abgeleitet."
+ },
+ {
+  "nr": 685,
+  "id": "ops-flug-1",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Ab welcher Kabinenhöhe muss die Flight Crew ununterbrochen Sauerstoff nehmen, auch bei kurzer Dauer?",
+  "a": [
+   "Über 13 000 ft",
+   "Über 8000 ft",
+   "Über 10 000 ft",
+   "Über 25 000 ft"
+  ],
+  "e": "10 000 bis 13 000 ft erst nach 30 min."
+ },
+ {
+  "nr": 686,
+  "id": "ops-flug-2",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Was gilt unterhalb der Decision Height ohne Sichtreferenz?",
+  "a": [
+   "Durchstarten",
+   "Weiterfliegen bis 50 ft",
+   "Warten auf Sicht",
+   "Landen nach Instrumenten"
+  ],
+  "e": "Ohne Sichtreferenz kein Weiterflug."
+ },
+ {
+  "nr": 687,
+  "id": "ops-flug-3",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Welche Notfrequenz muss das Funkgerät nutzen können?",
+  "a": [
+   "121,5 MHz",
+   "118,0 MHz",
+   "123,45 MHz",
+   "406 MHz"
+  ],
+  "e": "406 MHz ist die ELT-Satellitenfrequenz."
+ },
+ {
+  "nr": 688,
+  "id": "ops-flug-4",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Ab welcher Flugzeit vom Land braucht ein PC3-Hubschrauber Life rafts?",
+  "a": [
+   "Mehr als 3 Minuten",
+   "Mehr als 10 Minuten",
+   "Mehr als 30 Minuten",
+   "Immer über Wasser"
+  ],
+  "e": "PC1/2: 10 min, PC3: 3 min."
+ },
+ {
+  "nr": 689,
+  "id": "ops-flug-5",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Wie viele Starts und Landungen in 90 Tagen verlangt die Recency für Passagierflüge?",
+  "a": [
+   "3",
+   "1",
+   "5",
+   "10"
+  ],
+  "e": "FCL.060 und Betriebsregeln."
+ },
+ {
+  "nr": 690,
+  "id": "ops-gefahren-1",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Was ist die Holdover Time?",
+  "a": [
+   "Die Zeit, in der das Anti-icing-Fluid voraussichtlich schützt",
+   "Die Dauer des Enteisens",
+   "Die Wartezeit am Rollhalt",
+   "Die Zeit bis zum Triebwerkstart"
+  ],
+  "e": "Danach ist neu zu behandeln bzw. zu prüfen."
+ },
+ {
+  "nr": 691,
+  "id": "ops-gefahren-2",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Wo stehen Angaben zu Vogelzügen in der AIP?",
+  "a": [
+   "ENR 5.6",
+   "GEN 1.2",
+   "AD 2.24",
+   "ENR 1.1"
+  ],
+  "e": "ENR 5.6: Bird migration and areas with sensitive fauna."
+ },
+ {
+  "nr": 692,
+  "id": "ops-gefahren-3",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Welches Löschmittel eignet sich NICHT für Elektrobrände?",
+  "a": [
+   "Wasser",
+   "CO₂",
+   "Halon-Ersatz",
+   "Löschpulver"
+  ],
+  "e": "Wasser leitet Strom."
+ },
+ {
+  "nr": 693,
+  "id": "ops-gefahren-4",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Welcher Transpondercode steht für unrechtmäßigen Eingriff?",
+  "a": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "e": "Hijack: 7500."
+ },
+ {
+  "nr": 694,
+  "id": "ops-gefahren-5",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Wo stehen die detaillierten Vorschriften für Gefahrgut im Luftverkehr?",
+  "a": [
+   "In den ICAO Technical Instructions (Doc 9284)",
+   "In ICAO Annex 14",
+   "In der AIP GEN 4",
+   "In CS-27"
+  ],
+  "e": "Annex 18 verweist darauf."
+ },
+ {
+  "nr": 695,
+  "id": "ops-gefahren-6",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Ein Reifen hat 100 psi. Ab welcher Geschwindigkeit droht Aquaplaning beim Aufsetzen (stehendes Rad)?",
+  "a": [
+   "77 kt",
+   "90 kt",
+   "54 kt",
+   "100 kt"
+  ],
+  "e": "7,7 × √100 = 77 kt."
+ },
+ {
+  "nr": 696,
+  "id": "ops-heli-1",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Welche Konfiguration erzeugt die stärksten Wirbel?",
+  "a": [
+   "Schwer, langsam, clean",
+   "Leicht, schnell, Klappen aus",
+   "Schwer, schnell, Klappen aus",
+   "Leicht, langsam, clean"
+  ],
+  "e": "Heavy, slow, clean."
+ },
+ {
+  "nr": 697,
+  "id": "ops-heli-2",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was beschreibt die Rezirkulation?",
+  "a": [
+   "Abgelenkte Luft wird erneut vom Rotor angesaugt",
+   "Luft strömt im Vorwärtsflug von hinten an",
+   "Der Heckrotor saugt Abgase an",
+   "Wirbel hinter Flugzeugen"
+  ],
+  "e": "Sie kostet Auftrieb und bringt Fremdkörper in den Rotor."
+ },
+ {
+  "nr": 698,
+  "id": "ops-heli-3",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was ist bei einer Landung im Neuschnee die Hauptgefahr?",
+  "a": [
+   "Verlust der Sichtreferenzen (white-out)",
+   "Aquaplaning",
+   "Blade stall",
+   "Mast bumping"
+  ],
+  "e": "Der Downwash wirbelt den Schnee auf."
+ },
+ {
+  "nr": 699,
+  "id": "ops-heli-4",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was ist eine precautionary landing?",
+  "a": [
+   "Eine vorsorgliche Landung, solange die Lage noch beherrschbar ist",
+   "Eine Landung nach Triebwerkausfall ohne Wahl",
+   "Eine Notwasserung",
+   "Eine Übungslandung"
+  ],
+  "e": "Man landet, bevor aus dem Problem ein Notfall wird."
+ },
+ {
+  "nr": 700,
+  "id": "ops-heli-5",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was verlangt eine Außenlast am Lasthaken mindestens?",
+  "a": [
+   "Eine Möglichkeit zum Notabwurf",
+   "Einen zweiten Piloten immer",
+   "IFR-Ausrüstung",
+   "Wetterradar"
+  ],
+  "e": "Die Last muss im Notfall abgeworfen werden können."
  }
 ]
