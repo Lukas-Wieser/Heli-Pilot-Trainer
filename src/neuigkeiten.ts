@@ -2,6 +2,7 @@
 // Vor jedem Merge auf main oben einen Eintrag ergänzen: nur kurz, was Nutzer merken.
 // id fortlaufend; version ist die, die der Merge vergibt (Version auf main, letzte Stelle + 1).
 export const news = [
+  { id: 16, version: '0.1.15', date: '02.01.2027', items: ['Neue natürliche Vorlesestimme „Mann, neu“ (KI-erzeugt). Die bisherigen Stimmen bleiben wählbar.'] },
   { id: 15, version: '0.1.14', date: '01.01.2027', items: ['Updates kommen jetzt von selbst: Die App sucht beim Öffnen und Zurückkehren danach und lädt sie auf der Startseite.', 'Starts werden ohne Cookies und ohne Nutzerkennung gezählt (siehe Datenschutz).'] },
   { id: 14, version: '0.1.13', date: '01.01.2027', items: ['Korrigiert: Vergaservereisung beim Hubschrauber. Ein Drehzahlregler kann das Eis verdecken.', 'Korrigiert: Höhe der Tropopause, Flugplan- und Kontrollzonen-Sprechgruppen und weitere Flugfunk-Antworten.', 'Lerntipps und Inhalte aus dem Kursskript sind jetzt als solche gekennzeichnet.', 'Viele weitere Inhalte sind jetzt mit Quellen belegt.'] },
   { id: 13, version: '0.1.12', date: '31.12.2026', items: ['„Abdeckung“ bewertet PPL(H), CPL(H) und ATPL(H) jetzt nach demselben, strengeren Maßstab.', 'Flugfunk: sechs Antworten korrigiert.', 'Viele weitere Inhalte sind jetzt mit Quellen belegt.'] },

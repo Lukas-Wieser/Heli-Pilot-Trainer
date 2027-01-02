@@ -1,4 +1,5 @@
 import { loadTextToSpeech, loadVoiceStyle, setOrt } from './helper.js'
+import { MIX, mixStyles, voiceSettingsFor } from './mix'
 import { browserSpeaker, Speaker } from '../engines'
 import { ENGLISH, sentences } from '../speakable'
 import queueSource from './queue.js?raw'
@@ -6,7 +7,7 @@ import queueSource from './queue.js?raw'
 // Modell: Supertonic 3 (OpenRAIL-M), fester Stand
 const MODEL = 'https://huggingface.co/supertone-oss-archive/supertonic-3/resolve/aafc6e32416a594460b32413efc49d7fe4ce6d46'
 const ORT = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/'
-const STEPS = 5, SPEED = 1.1, PAUSE = 0.15
+const STEPS = 5, PAUSE = 0.15
 const RATE = 44100 // Abtastrate des Modells (tts.json)
 
 type Status = (text: string) => void
@@ -95,8 +96,15 @@ async function createEngine(status: Status) {
 }
 
 async function voiceStyle(name: string, status: Status) {
-  const url = URL.createObjectURL(await (await cached(styleUrl(name), status)).blob())
-  try { return await loadVoiceStyle([url]) } finally { URL.revokeObjectURL(url) }
+  const load = async (n: string) => (await cached(styleUrl(n), status)).json()
+  // die Mischstimme entsteht auf dem Gerät aus zwei schon geladenen Stimmen
+  const data = name === MIX.id ? mixStyles(await load(MIX.parts[0]), await load(MIX.parts[1])) : await load(name)
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data)]))
+  try {
+    const style = await loadVoiceStyle([url])
+    style.seed = voiceSettingsFor(name).seed
+    return style
+  } finally { URL.revokeObjectURL(url) }
 }
 
 /** Stille am Anfang und Ende abschneiden (40 ms Rand bleiben). */
@@ -141,7 +149,7 @@ export function supertonicSpeaker(style: string, status: Status, fallbackVoice?:
           const tts = await engine
           styles[style] ??= voiceStyle(style, status)
           const english = text.startsWith(ENGLISH)
-          const { wav } = await tts.call(english ? text.slice(1) : text, english ? 'en' : 'de', await styles[style], STEPS, SPEED)
+          const { wav } = await tts.call(english ? text.slice(1) : text, english ? 'en' : 'de', await styles[style], STEPS, voiceSettingsFor(style).speed)
           return trim(wav, tts.sampleRate)
         })
         queue = job.catch(() => {})
