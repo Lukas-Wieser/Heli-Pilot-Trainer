@@ -55,7 +55,7 @@ Themen zum Anhören (`src/audiobook/script.ts`, `src/views/Audiobook.tsx`): jede
 Knopf „🎤 Sprache“. Die App liest vor und hört zu. Sie versteht die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.
 Spracherkennung: Chrome oder Edge, am besten über `npm run dev` (localhost). Ohne lokales Sprachpaket geht die Aufnahme an den Dienst des Browserherstellers und braucht Internet.
 
-Stimme (unter Einstellungen): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT). „Mann, neu“ mischt M5 und M1 je zur Hälfte (Tempo 1,12, fester Seed, `src/voice/supertonic/mix.ts`).
+Stimme (unter Einstellungen): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT). „Mann M1+M5“ mischt M5 und M1 je zur Hälfte (Tempo 1,12, fester Seed, `src/voice/supertonic/mix.ts`).
 
 ## Fernsteuerung durch Claude Desktop (MCP)
 1. `claude_desktop_config.json` (Claude Desktop: Einstellungen → Entwickler → Konfiguration bearbeiten):

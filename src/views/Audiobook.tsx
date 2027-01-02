@@ -6,6 +6,7 @@ import { en } from '../en'
 import { illustrations } from '../illustrations'
 import { episode, spoken } from '../audiobook/script'
 import type { Speaker } from '../voice/engines'
+import { Status } from '../voice/Status'
 import { loadVoiceSettings } from '../voice/settings'
 import { createSpeaker } from '../voice/VoiceSettings'
 import { LicenceSelect } from './LicenceSelect'
@@ -117,6 +118,7 @@ export function Audiobook({ licence, setLicence }: Ctx) {
           <button className="primary" onClick={toggle}>{playing ? 'Pause' : 'Abspielen'}</button>
           <button disabled={i === parts.length - 1 && !chapters[index + 1]} onClick={forward}>Weiter</button>
         </div>
+        {playing && status && <p><small><Status text={status} /></small></p>}
         <label><input type="checkbox" checked={!!through} onChange={e => setThrough(e.target.checked ? 1 : 0)} /> Danach mit dem nächsten Thema weitermachen</label>
         <div className="row">
           <label>Timer: <select data-novoice value={minutes} onChange={e => chooseTimer(Number(e.target.value))}>
@@ -126,7 +128,6 @@ export function Audiobook({ licence, setLicence }: Ctx) {
         </div>
         {part.fig && illustrations[part.fig] && <div className="figure">{illustrations[part.fig]}</div>}
         {part.lines.map(l => <p key={l} className={part.kind === 'card' ? 'lead' : ''}>{l}</p>)}
-        {playing && status && <p><small role="status">{status}</small></p>}
       </section>
       {subjects.filter(s => chapters.some(c => c.s === s.id)).map(s => (
         <section key={s.id} className="subject">

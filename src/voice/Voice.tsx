@@ -4,6 +4,7 @@ import { parseBearing, parseDuration, parseNumber } from '../calc/parse'
 import { parse } from './commands'
 import { browserListener } from './engines'
 import { loadVoiceSettings, readAnswers, saveVoiceSettings, voiceChosen } from './settings'
+import { Status } from './Status'
 import { download, isDownloaded } from './supertonic/speaker'
 import { createSpeaker } from './VoiceSettings'
 
@@ -183,7 +184,7 @@ export function Voice() {
         {ask === 'ready' && <div className="voicepack"><span>✓ Stimme geladen.</span><button onClick={start}>Sprache starten</button></div>}
       </div>}
       {on && <div className="voicebar">
-        <span role="status">{status}</span>
+        <Status text={status} />
         {reading && <button className="stop" onClick={() => stopReading.current()}>⏹ Vorlesen stoppen</button>}
         {pack && <div className="voicepack">
           <span>Deutsches Sprachpaket für die Offline-Erkennung herunterladen? Ohne Paket verarbeitet der Browserhersteller die Aufnahme online.</span>
