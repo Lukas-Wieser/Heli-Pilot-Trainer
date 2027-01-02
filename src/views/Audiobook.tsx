@@ -6,12 +6,15 @@ import { en } from '../en'
 import { illustrations } from '../illustrations'
 import { episode, spoken } from '../audiobook/script'
 import type { Speaker } from '../voice/engines'
+import { Status } from '../voice/Status'
 import { loadVoiceSettings } from '../voice/settings'
 import { createSpeaker } from '../voice/VoiceSettings'
 import { LicenceSelect } from './LicenceSelect'
 import { useStored } from './useStored'
 
 const POSITION = 'pilot-trainer:hoerbuch'
+/** Wählbare Dauer des Timers in Minuten, 0 = aus. */
+const TIMER = [0, 5, 10, 15, 20, 30, 45, 60]
 
 /** Wo zuletzt gehört wurde. */
 function lastPosition(): { id: string; i: number } {
@@ -26,6 +29,11 @@ export function Audiobook({ licence, setLicence }: Ctx) {
   const [status, setStatus] = useState('')
   const [through, setThrough] = useStored('hoerbuch-weiter', 1, [0, 1])
   const speaker = useRef<Speaker>(undefined)
+  const [minutes, setMinutes] = useStored('hoerbuch-timer', 0, TIMER)
+  const [left, setLeft] = useState(minutes * 60)
+  // Für das Ende eines Abschnitts: dort zählt der Stand von jetzt, nicht der vom Beginn
+  const expired = useRef(false)
+  expired.current = minutes > 0 && left === 0
 
   const index = Math.max(0, chapters.findIndex(c => c.id === pos.id))
   const chapter = chapters[index]
@@ -47,11 +55,29 @@ export function Audiobook({ licence, setLicence }: Ctx) {
     speaker.current ??= createSpeaker(loadVoiceSettings(), t => setStatus(t.replace(' (Mikrofon pausiert)', '')))
     speaker.current.say(spoken(part), () => {
       // Ende der Folge: nur auf Wunsch mit dem nächsten Thema weitermachen
+      // Timer abgelaufen: der Abschnitt ist zu Ende gesprochen, beim nächsten Mal kommt der folgende
       if (i === parts.length - 1 && !through) setPlaying(false)
-      else forward()
+      else {
+        forward()
+        if (expired.current) setPlaying(false)
+      }
     })
+    // Die nächsten Abschnitte schon berechnen, während dieser läuft
+    const next = parts.slice(i + 1, i + 3)
+    if (!next.length && through && chapters[index + 1]) next.push(...episode(chapters[index + 1]).slice(0, 2))
+    speaker.current.prepare?.(next.flatMap(spoken))
     return () => speaker.current?.stop()
   }, [playing, chapter?.id, i, licence])
+
+  // Der Timer läuft nur, solange abgespielt wird. Nach dem Ablauf beginnt er beim nächsten Start von vorne.
+  useEffect(() => {
+    if (!playing) { if (expired.current) setLeft(minutes * 60); return }
+    if (!minutes) return
+    const end = Date.now() + left * 1000
+    const tick = window.setInterval(() => setLeft(Math.max(0, Math.ceil((end - Date.now()) / 1000))), 500)
+    return () => clearInterval(tick)
+  }, [playing, minutes])
+  const chooseTimer = (m: number) => { setMinutes(m); setLeft(m * 60) }
 
   // Bildschirm anlassen: bei gesperrtem Handy liest der Browser nicht verlässlich weiter
   useEffect(() => {
@@ -92,10 +118,16 @@ export function Audiobook({ licence, setLicence }: Ctx) {
           <button className="primary" onClick={toggle}>{playing ? 'Pause' : 'Abspielen'}</button>
           <button disabled={i === parts.length - 1 && !chapters[index + 1]} onClick={forward}>Weiter</button>
         </div>
+        {playing && status && <p><small><Status text={status} /></small></p>}
         <label><input type="checkbox" checked={!!through} onChange={e => setThrough(e.target.checked ? 1 : 0)} /> Danach mit dem nächsten Thema weitermachen</label>
+        <div className="row">
+          <label>Timer: <select data-novoice value={minutes} onChange={e => chooseTimer(Number(e.target.value))}>
+            {TIMER.map(m => <option key={m} value={m}>{m ? `${m} Minuten` : 'aus'}</option>)}
+          </select></label>
+          {minutes > 0 && <small role="timer">{left ? `noch ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : 'stoppt nach diesem Abschnitt'}</small>}
+        </div>
         {part.fig && illustrations[part.fig] && <div className="figure">{illustrations[part.fig]}</div>}
         {part.lines.map(l => <p key={l} className={part.kind === 'card' ? 'lead' : ''}>{l}</p>)}
-        {playing && status && <p><small role="status">{status}</small></p>}
       </section>
       {subjects.filter(s => chapters.some(c => c.s === s.id)).map(s => (
         <section key={s.id} className="subject">

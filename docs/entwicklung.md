@@ -49,13 +49,13 @@ Jeder Trainer hat den Knopf „Regeln nachlesen“ (`src/views/Rules.tsx`). Er �
 Trainer für die Halbkreisflugregel (VFR, Österreich; `src/calc/semi.ts`, Bild in `src/illustrations-halbkreis.tsx`): Kurs und Höhe zuordnen, Missweisung, Steuerkurs, Gelände, QNH oder Flugfläche, IFR zum Vergleich. Regel nach SERA.5005 (g), SERA Anlage 3 und AIP Austria ENR 1.2/1.7. Das Kapitel „Halbkreisflugregel“ (010) erklärt sie.
 
 ## Hörbuch
-Themen zum Anhören (`src/audiobook/script.ts`, `src/views/Audiobook.tsx`): jedes Kapitel wird von einer Stimme fortlaufend erzählt, aus den Erklärtexten seiner Lernkarten mit kurzen Überleitungen, nach je drei Karten eine Zwischenzusammenfassung, am Ende ein Rückblick (Merksatz, sonst erster Stichpunkt je Karte). Gelesen wird mit der unter Einstellungen gewählten Stimme.
+Themen zum Anhören (`src/audiobook/script.ts`, `src/views/Audiobook.tsx`): jedes Kapitel wird von einer Stimme fortlaufend erzählt, aus den Erklärtexten seiner Lernkarten mit kurzen Überleitungen, nach je drei Karten eine Zwischenzusammenfassung, am Ende ein Rückblick (Merksatz, sonst erster Stichpunkt je Karte). Gelesen wird mit der unter Einstellungen gewählten Stimme. Ein Timer (5 bis 60 Minuten) läuft während des Abspielens und stoppt nach dem Abschnitt, in dem er abläuft.
 
 ## Sprachbedienung
 Knopf „🎤 Sprache“. Die App liest vor und hört zu. Sie versteht die Antwort selbst oder „eins“ bis „vier“, „weiter“, „zurück“, „nochmal“, „stopp“, „hilfe“, „Fach …“, „Sprache aus“ und die Beschriftung jedes Knopfs oder Kapitels. Esc bricht das Vorlesen ab.
 Spracherkennung: Chrome oder Edge, am besten über `npm run dev` (localhost). Ohne lokales Sprachpaket geht die Aufnahme an den Dienst des Browserherstellers und braucht Internet.
 
-Stimme (unter Einstellungen): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT).
+Stimme (unter Einstellungen): beste deutsche Browser-Stimme oder lokal Supertonic 3 (Modell OpenRAIL-M von Hugging Face, onnxruntime-web von jsDelivr, Code aus supertone-inc/supertonic, MIT). „Mann M1+M5“ mischt M5 und M1 je zur Hälfte (Tempo 1,12, fester Seed, `src/voice/supertonic/mix.ts`).
 
 ## Fernsteuerung durch Claude Desktop (MCP)
 1. `claude_desktop_config.json` (Claude Desktop: Einstellungen → Entwickler → Konfiguration bearbeiten):
