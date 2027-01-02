@@ -234,7 +234,7 @@ const schutz = (
 const kraftstoff = (
   <Bild title="Kraftstoffanlage und Sorten" h={420}>
     {(['Tank', 'Boost Pump', 'Shut-off', 'Filter', 'Motor'] as const).map((t, i) => <g key={t}><Box x={14 + i * 134} y={36} w={110} t={t} c={i === 4 ? D : W} />{i < 4 && <Pfeil from={[127 + i * 134, 59]} to={[144 + i * 134, 59]} c={OEL} w={4} />}</g>)}
-    <Tabelle x={20} y={104} w={640} cols={[14, 250, 370, 490, 626]} sum={false} rows={[['Sorte', 'Dichte kg/l', 'Flammpunkt', 'Gefriert', ''], ['AVGAS 100LL', '≈ 0,72', '≈ −40 °C', '< −58 °C', ''], ['JET A', '≈ 0,80', '≥ 38 °C', '≤ −40 °C', ''], ['JET A-1', '≈ 0,80', '≥ 38 °C', '≤ −47 °C', ''], ['JET B (wide cut)', '≈ 0,76', 'unter 0 °C', '≤ −50 °C', '']]} />
+    <Tabelle x={20} y={104} w={640} cols={[14, 250, 370, 490, 626]} sum={false} rows={[['Sorte', 'Dichte kg/l', 'Flammpunkt', 'Gefriert', ''], ['AVGAS 100LL', '≈ 0,71', '≈ −40 °C', '< −58 °C', ''], ['JET A', '≈ 0,80', '≥ 38 °C', '≤ −40 °C', ''], ['JET A-1', '≈ 0,79', '≥ 38 °C', '≤ −47 °C', ''], ['JET B (wide cut)', '≈ 0,76', 'unter 0 °C', '≤ −50 °C', '']]} />
     <Karte x={20} y={254} w={205} h={122} t="Tanks" c={P.blue} z={['rigid, bladder,', 'integral', 'Belüftung, Sumpf,', 'Drain, Baffles']} />
     <Karte x={238} y={254} w={205} h={122} t="Förderung" c={P.ochre} z={['Schwerkraft oder', 'Pumpen', 'Crossfeed', 'unusable fuel']} />
     <Karte x={456} y={254} w={204} h={122} t="Anzeigen" c={P.red} z={['Menge, Low level,', 'Druck, Temperatur', 'Additiv gegen Eis', '(FSII)']} />

@@ -50,8 +50,8 @@ const beladung = (
     <Karte x={20} y={20} w={200} h={200} t="Traffic Load (Payload)" c={P.blue} z={['Passagiere', 'Gepäck', 'Fracht', 'nicht-gewerbliche', 'Spezialausrüstung', 'Ballast']} />
     <g>{([['Rollen (taxi)', P.soft, 30], ['Reise (trip)', P.blue, 90], ['Contingency', P.ochre, 26], ['Alternate', P.moss, 40], ['Final Reserve', P.red, 34], ['Additional / Extra', P.redDark, 24]] as const).reduce<{ y: number; e: ReactNode[] }>((a, [t, c, h]) => { a.e.push(<g key={t}><rect x="260" y={a.y} width="110" height={h} fill={c} stroke={W} strokeWidth="1.5" /><Label x={384} y={a.y + h / 2 + 5} s={14}>{t}</Label></g>); a.y += h; return a }, { y: 20, e: [] }).e}</g>
     <path d="M536 20 h14 v244 h-14" fill="none" stroke={K} strokeWidth="2.5" /><Label x={560} y={138} b>Block Fuel</Label><path d="M506 50 h10 v214 h-10" fill="none" stroke={P.red} strokeWidth="2" /><Label x={560} y={165} c={P.red} b s={13}>Take-off Fuel</Label><Label x={560} y={182} c={P.red} s={12}>= Block − Taxi</Label>
-    <Tafel x={20} y={288} w={320} h={66} c={P.blue} t="Liter → kg" u="400 l Jet A-1 × 0,80 = 320 kg" /><Tafel x={350} y={288} w={310} h={66} c={P.ochre} t="1 US gal = 3,785 l" u="1 lb = 0,4536 kg" />
-    <Leiste>Dichte: Jet A-1 rund 0,80 kg/l, AVGAS rund 0,72 kg/l</Leiste>
+    <Tafel x={20} y={288} w={320} h={66} c={P.blue} t="Liter → kg" u="400 l Jet A-1 × 0,79 = 316 kg" /><Tafel x={350} y={288} w={310} h={66} c={P.ochre} t="1 US gal = 3,785 l" u="1 lb = 0,4536 kg" />
+    <Leiste>Standardwerte: Jet A-1 0,79 kg/l, AVGAS 0,71 kg/l</Leiste>
   </Bild>
 )
 
@@ -155,7 +155,7 @@ const ballast = (
 const boden = (
   <Bild title="Flächenlast und Streckenlast im Frachtraum">
     <path d="M40 210 L130 150 H520 L430 210 Z" fill={G} stroke={K} strokeWidth="2.5" /><path d="M40 210 H430 V228 H40 Z M430 210 L520 150 V168 L430 228 Z" fill="#8d979e" stroke={K} strokeWidth="2" />
-    <path d="M190 190 L230 162 H340 L300 190 Z M190 190 V120 H300 V190 M300 120 L340 92 V162 M190 120 L230 92 H340" fill="#d9a35c" stroke={K} strokeWidth="2.5" />
+    <path d="M190 120 H300 V190 H190 Z M190 120 L230 92 H340 L300 120 Z M300 120 L340 92 V162 L300 190 Z" fill="#d9a35c" stroke={K} strokeWidth="2.5" />
     <Label x={245} y={162} a="middle" b>300 kg</Label><Pfeil from={[190, 248]} to={[300, 248]} c={P.red} w={3} both /><Label x={245} y={270} a="middle" b c={P.red}>0,80 m lang</Label><Label x={360} y={130} b c={P.blue}>0,50 m breit</Label>
     <Tafel x={20} y={290} w={320} h={66} c={P.blue} t="Flächenlast: 750 kg/m²" u="300 kg / (0,80 × 0,50 m²)" /><Tafel x={350} y={290} w={310} h={66} c={P.red} t="Streckenlast: 375 kg/m" u="300 kg / 0,80 m" />
     <Label x={600} y={60} a="middle" b>Grenze 600 kg/m²?</Label><Label x={600} y={82} a="middle" s={13}>min. 0,50 m² Fläche:</Label><Label x={600} y={100} a="middle" s={13}>Lastverteilerplatte</Label>

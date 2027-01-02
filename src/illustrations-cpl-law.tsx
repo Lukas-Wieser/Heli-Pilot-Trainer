@@ -50,7 +50,7 @@ const hoehe = (
     <rect width="680" height="330" fill={HIMMEL} /><path d="M0 330 C120 260 200 320 320 300 S520 250 680 300 V330 Z" fill="#b7c890" />
     {([[70, 'FL: 1013,2 hPa', P.blue], [130, 'Transition Level (TRL)', P.blue], [200, 'Transition Altitude (TA)', P.red], [260, 'Altitude: QNH', P.red]] as const).map(([y, t, c]) => <g key={t}><path d={`M0 ${y} H680`} stroke={c} strokeWidth="3" strokeDasharray={y === 130 || y === 200 ? '0' : '6 6'} /><Label x={14} y={y - 8} b c={c}>{t}</Label></g>)}
     <rect y="131" width="680" height="68" fill={P.ochre} opacity="0.2" /><Label x={14} y={172} b s={14}>Transition Layer</Label>
-    <Linie d="M250 290 L420 60" c={P.moss} w={4} /><Label x={300} y={120} b c={P.moss} s={13}>Steigen: bei TA auf 1013</Label><Linie d="M460 60 L650 270" c={P.ochre} w={4} /><Label x={500} y={224} b c={P.ochre} s={13}>Sinken: bei TRL auf QNH</Label><HeliSeite x={420} y={56} s={0.4} />
+    <Linie d="M250 290 L420 60" c={P.moss} w={4} /><Label x={330} y={192} b c={P.moss} s={13}>Steigen: TA → 1013</Label><Linie d="M460 60 L650 270" c={P.ochre} w={4} /><Label x={672} y={120} a="end" b c={P.ochre} s={13}>Sinken: TRL → QNH</Label><HeliSeite x={420} y={56} s={0.4} />
     <Tafel x={20} y={346} w={320} h={62} c={P.red} t="QNH: Höhe über MSL" u="QFE: Höhe über Platz (am Boden 0)" /><Tafel x={350} y={346} w={310} h={62} c={P.blue} t="FL: in 100 ft über 1013,2" u="Abstand mind. 500 ft" />
   </Bild>
 )
@@ -107,9 +107,9 @@ const wakecat = (
 
 const staffel = (
   <Bild title="Staffelung: vertikal, lateral, longitudinal" h={420}>
-    <rect width="680" height="210" fill={HIMMEL} /><HeliSeite x={130} y={56} s={0.4} /><HeliSeite x={130} y={166} s={0.4} /><Pfeil from={[130, 92]} to={[130, 134]} c={P.red} w={3} both /><Label x={142} y={118} b c={P.red} s={13}>1000 ft</Label>
-    <HeliSeite x={330} y={70} s={0.4} /><HeliSeite x={400} y={150} s={0.4} /><Pfeil from={[330, 106]} to={[390, 124]} c={P.blue} w={3} both /><HeliSeite x={520} y={110} s={0.4} /><HeliSeite x={620} y={110} s={0.4} /><Pfeil from={[522, 146]} to={[620, 146]} c={P.moss} w={3} both />
-    <Label x={110} y={196} a="middle" b>vertikal</Label><Label x={365} y={196} a="middle" b>lateral</Label><Label x={570} y={196} a="middle" b>longitudinal</Label>
+    <rect width="680" height="210" fill={HIMMEL} /><HeliSeite x={130} y={44} s={0.4} /><HeliSeite x={130} y={144} s={0.4} /><Pfeil from={[130, 76]} to={[130, 116]} c={P.red} w={3} both /><Label x={142} y={100} b c={P.red} s={13}>1000 ft</Label>
+    <HeliSeite x={330} y={70} s={0.4} /><HeliSeite x={400} y={150} s={0.4} /><Pfeil from={[330, 106]} to={[390, 124]} c={P.blue} w={3} both /><HeliSeite x={515} y={110} s={0.3} /><HeliSeite x={625} y={110} s={0.3} /><Pfeil from={[522, 146]} to={[620, 146]} c={P.moss} w={3} both />
+    <Label x={110} y={202} a="middle" b>vertikal</Label><Label x={365} y={202} a="middle" b>lateral</Label><Label x={570} y={202} a="middle" b>longitudinal</Label>
     <Karte x={20} y={222} w={205} h={150} t="vertikal" c={P.red} z={['1000 ft bis FL290,', 'darüber 2000 ft', '(RVSM: 1000 ft', 'bis FL410)']} />
     <Karte x={238} y={222} w={205} h={150} t="lateral" c={P.blue} z={['verschiedene Orte,', 'Tracks oder', 'geografische Punkte']} />
     <Karte x={456} y={222} w={204} h={150} t="longitudinal" c={P.moss} z={['Zeit, Distanz oder', 'Mach-Technik', 'Radar: meist 5 NM', '(auch 3 NM)']} />

@@ -4285,7 +4285,7 @@
       "Oktanzahl: Widerstand gegen Klopfen.",
       "Klopfen (detonation): Restgemisch explodiert; Ursachen: zu niedrige Oktanzahl, hoher MAP bei niedriger Drehzahl, mageres Gemisch bei hoher Leistung, schlechte Kühlung.",
       "Glühzündung (pre-ignition): heiße Stelle (Ablagerung, defekte Kerze) zündet vor dem Funken.",
-      "AVGAS 100 grün, 100LL blau; Dichte etwa 0,72 kg/l.",
+      "AVGAS 100 grün, 100LL blau; Dichte etwa 0,71 kg/l.",
       "Niemals niedrigere Sorte; keinen Turbinenkraftstoff in den Ottomotor.",
       "Vor dem Flug drainen: Wasser ist schwerer und sammelt sich unten."
      ],
@@ -6529,7 +6529,7 @@
       "Traffic Load / Payload: Passagiere, Gepäck, Fracht, nicht zum Betrieb gehörende Ausrüstung und Ballast.",
       "Block Fuel: gesamter Kraftstoff vor dem Anlassen. Take-off Fuel = Block Fuel − Taxi Fuel.",
       "Reserven: Contingency, Alternate, Final Reserve, Additional; darüber hinaus Extra Fuel.",
-      "Masse = Volumen × Dichte. Jet A-1 etwa 0,80 kg/l, AVGAS etwa 0,72 kg/l.",
+      "Masse = Volumen × Dichte. Standardwerte, wenn die tatsächliche Dichte unbekannt ist: Jet A-1 0,79 kg/l, AVGAS 0,71 kg/l.",
       "1 US gal = 3,785 l; 1 Imp gal = 4,546 l; 1 lb = 0,4536 kg.",
       "Beim Wiegen/Beladen die tatsächliche Dichte verwenden, sonst die im Betriebshandbuch festgelegte."
      ],
