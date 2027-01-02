@@ -41,6 +41,8 @@ export function Training({ state, update, subject, open, licence }: Ctx) {
     else if (k === 'ArrowRight' || chosen && (k === 'Enter' || k === ' ')) next()
   })
 
+  if (!round.length) return <section className="panel center" data-novoice><p>{subjectName(subject)}: Für diese Auswahl gibt es keine Fragen.</p></section>
+
   if (!q) return (
     <section className="panel center">
       <h1>{score} / {round.length - start}</h1>

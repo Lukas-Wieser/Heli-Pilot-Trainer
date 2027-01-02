@@ -8,7 +8,7 @@ const chapterOf = (nr: number) => pathChapters.find(c => c.steps.some(s => 'card
 const cardTitle = new Map([...pathChapters.flatMap(c => c.steps.flatMap(s => 'card' in s ? [s.card] : [])), ...Object.values(trainerRules).flatMap(r => r.cards)].map(c => [c.nr, c.title]))
 
 export function Coverage({ open, licence }: Ctx) {
-  const [shown, setShown] = useStored('abdeckung', licence === 'all' ? 'CPL' : licence, licences as unknown as string[])
+  const [shown, setShown] = useStored('abdeckung', licence === 'all' || licence === 'CPL-PPL' ? 'CPL' : licence, licences as unknown as string[])
   const l = shown as Licence
   const all = coverage.flatMap(s => topicsOf(s, l))
   const item = (t: Topic) => (

@@ -1120,6 +1120,333 @@
   ]
  },
  {
+  "id": "mh-wind",
+  "s": "050",
+  "title": "Wind, Jets und Turbulenz",
+  "intro": "Kräfte, Reibungsschicht, Jetstreams und Turbulenz.",
+  "steps": [
+   {
+    "card": {
+     "nr": 441,
+     "title": "Druckgradient, Coriolis, Reibung",
+     "fig": "wx_druck",
+     "points": [
+      "Horizontaler Druckgradient: Druckänderung je Strecke; die Gradientkraft wirkt vom hohen zum tiefen Druck, senkrecht zu den Isobaren.",
+      "Corioliskraft: auf der Nordhalbkugel nach rechts, auf der Südhalbkugel nach links; sie wächst mit Windgeschwindigkeit und geografischer Breite.",
+      "Geostrophischer Wind: beide Kräfte im Gleichgewicht, parallel zu den Isobaren; bei gleichem Gradienten in niedrigen Breiten stärker.",
+      "Gradientwind: bei gekrümmten Isobaren; um Tiefs schwächer, um Hochs stärker als der geostrophische Wind.",
+      "Reibungsschicht: Wind gebremst und zum Tief abgelenkt (grobe Richtwerte: über See 70 % und 10°, über Land 50 % und 30°); nach oben dreht der Wind (NH) nach rechts und nimmt zu; nachts schwächer und stärker abgelenkt.",
+      "Konvergenz am Boden lässt Luft aufsteigen, Divergenz sinken."
+     ],
+     "text": "Nordhalbkugel: mit dem Wind im Rücken liegt das Tief links."
+    }
+   },
+   {
+    "quiz": "mh-wind-1"
+   },
+   {
+    "quiz": "mh-wind-2"
+   },
+   {
+    "card": {
+     "nr": 442,
+     "title": "Jetstreams",
+     "fig": "wx_jet",
+     "points": [
+      "Jetstream: Starkwindband ab 60 kt; tausende Kilometer lang, einige hundert Kilometer breit, wenige Kilometer dick.",
+      "Polarfront-Jet an der Polarfront, Subtropen-Jet nahe 30°, Arktik-Jet, tropischer Ostjet im Sommer.",
+      "Höchste Werte im Winter; Lage wandert jahreszeitlich.",
+      "Stärkste Windscherung und CAT meist auf der kalten (polwärtigen) Seite, nahe der Tropopause."
+     ],
+     "text": "Jets entstehen durch große horizontale Temperaturgegensätze."
+    }
+   },
+   {
+    "quiz": "mh-wind-3"
+   },
+   {
+    "card": {
+     "nr": 443,
+     "title": "Turbulenz und Windscherung",
+     "fig": "wx_turbulenz",
+     "points": [
+      "Turbulenz: konvektiv (Thermik), mechanisch (Reibung an Gelände), orografisch (Leewellen, Rotoren), frontal, CAT (ohne Wolken, nahe Jet und Höhentrog).",
+      "Vorhersage begrenzt, Satelliten erkennen CAT nicht; Pilotenmeldungen sind wertvoll.",
+      "Wind shear: Änderung von Richtung oder Stärke auf kurzer Strecke, vertikal oder horizontal; low-level wind shear in Bodennähe (unter etwa 1600 ft).",
+      "Ursachen: Gewitter, Squall line, Front, Inversion, Land-/Seewind, Reibung, Relief.",
+      "Folgen: Fahrt- und Auftriebsänderung, Sinkraten, Kontrollprobleme.",
+      "Vermeiden: Briefing, Höhe und Route wählen, Fahrt nach AFM, Cb und Lee meiden."
+     ],
+     "text": "Eine Windscherung wirkt sich im Anflug und Start am stärksten aus."
+    }
+   },
+   {
+    "quiz": "mh-wind-4"
+   }
+  ]
+ },
+ {
+  "id": "mh-massen",
+  "s": "050",
+  "title": "Luftmassen, Fronten und Druckgebiete",
+  "intro": "Luftmassen, Fronten, Hochs und Lagen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 444,
+     "title": "Luftmassen",
+     "fig": "wx_luftmasse",
+     "points": [
+      "Luftmasse: großräumige Luft mit einheitlicher Temperatur und Feuchte aus einem Ursprungsgebiet (Quellgebiet mit wenig Wind).",
+      "Nach Herkunft: arktisch (A), polar (P), tropisch (T); maritim (m) oder kontinental (c).",
+      "mP bringt Schauer und gute Sicht, cP sehr kalt und trocken, mT Stratus und Nebel im Winter, cT heiß und dunstig.",
+      "Über wärmerem Untergrund wird sie labil (Cumulus), über kälterem stabil (Stratus, Nebel).",
+      "Luftmassengrenzen sind Fronten."
+     ],
+     "text": "Die Herkunft bestimmt Temperatur und Feuchte, der Weg die Stabilität."
+    }
+   },
+   {
+    "quiz": "mh-massen-1"
+   },
+   {
+    "card": {
+     "nr": 445,
+     "title": "Fronten und Okklusion",
+     "fig": "wx_fronten",
+     "points": [
+      "Warmfront: warme Luft gleitet auf Kaltluft auf, Neigung flach, Ci bis Ns, lang anhaltender Niederschlag, schlechte Sicht.",
+      "Kaltfront: Kaltluft schiebt sich unter, steil, Cu und Cb, Schauer, Böen, Gewitter.",
+      "Warmsektor: im Sommer oft heiter und dunstig, im Winter Stratus und Niesel; dahinter gute Sicht, Schauer.",
+      "Okklusion: Kaltfront holt die Warmfront ein; Kalt- oder Warmokklusion.",
+      "Stationäre Front: kaum Bewegung, anhaltendes Wetter.",
+      "Lebenslauf der Wellenzyklone: Welle, offener Warmsektor, Okklusion, Auflösung; Zug meist mit dem Wind im Warmsektor, Kaltfront schneller.",
+      "Am Durchgang ändern sich Druck, Temperatur, Wind (NH nach rechts drehend)."
+     ],
+     "text": "Wo Fronten liegen, wechseln Wolken, Sicht und Wind."
+    }
+   },
+   {
+    "quiz": "mh-massen-2"
+   },
+   {
+    "quiz": "mh-massen-3"
+   },
+   {
+    "card": {
+     "nr": 446,
+     "title": "Hoch, Westlage, Kaltlufttropfen",
+     "fig": "wx_hochtief",
+     "points": [
+      "Antizyklonen: warme (dynamisch, hochreichend, z. B. subtropisch) und kalte (flach, z. B. winterlich über Kontinenten).",
+      "Konvergenz in der Höhe und Absinken am Rand: Luft erwärmt sich, Inversion, Dunst, Hochnebel.",
+      "Keil (ridge) und blockierendes Hoch: Wetterlagen bleiben lange.",
+      "Westwindlage: Tiefs mit Fronten ziehen nacheinander nach Osten.",
+      "Cold air drop: abgeschnürte Kaltluft in der Höhe, am Boden kaum sichtbar; labil, Schauer und Gewitter, schwer vorherzusagen."
+     ],
+     "text": "Ein Blick auf die Höhenkarte zeigt, was am Boden verborgen bleibt."
+    }
+   },
+   {
+    "quiz": "mh-massen-4"
+   },
+   {
+    "card": {
+     "nr": 447,
+     "title": "Wirbelstürme und Tornados",
+     "fig": "wx_tornado",
+     "points": [
+      "Tropischer Wirbelsturm: warmes Meer (ab etwa 26 °C), Coriolis (nicht direkt am Äquator), geringe Windscherung, Störung; Auge ruhig, Eyewall am stärksten.",
+      "Stufen: disturbance, depression, tropical storm, severe tropical storm, tropical revolving storm; Namen Hurricane, Typhoon, Cyclone; vor allem Spätsommer bis Herbst.",
+      "Zug meist westwärts, dann polwärts; genaue Vorhersage unsicher, großen Abstand halten.",
+      "Tornado: heftiger Wirbel an einer Gewitterwolke, meist wenige hundert Meter, sehr hohe Windgeschwindigkeit; häufig in den USA, auch in Europa.",
+      "Dust devil: kleiner Wirbel durch überhitzten Boden, ohne Gewitter."
+     ],
+     "text": "Beide sind für Luftfahrzeuge extrem gefährlich."
+    }
+   },
+   {
+    "quiz": "mh-massen-5"
+   }
+  ]
+ },
+ {
+  "id": "mh-klima",
+  "s": "050",
+  "title": "Klima, Tropen und Sicht",
+  "intro": "Klimazonen, Tropen, Gebirge und Sichtminderung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 448,
+     "title": "Klimazonen und Tropen",
+     "fig": "wx_klima",
+     "points": [
+      "Klimazonen: tropisch feucht, trocken, gemäßigt, subarktisch, polar; Übergänge durch jahreszeitlichen Sonnenstand.",
+      "ITCZ: Passate aus NE und SE treffen sich, Konvergenz mit Cu und Cb; im Juli nördlicher, im Januar südlicher.",
+      "Doldrums windschwach und gewittrig; Roßbreiten (subtropisches Hoch) trocken.",
+      "Tropische Gewitter: feuchtwarme Luft, hohe Tropopause, Cluster, Squall lines; Easterly waves verstärken Schauer.",
+      "Monsun: Windwechsel zwischen Sommer und Winter (Indien, Westafrika, Fernost/Nordaustralien).",
+      "Harmattan und Sandstürme mindern die Sicht; Kaltausbrüche (Blizzard, Pampero) bringen Polarluft in warme Zonen."
+     ],
+     "text": "In den Tropen bestimmt die ITCZ das Wetter."
+    }
+   },
+   {
+    "quiz": "mh-klima-1"
+   },
+   {
+    "card": {
+     "nr": 449,
+     "title": "Sichtminderung und Gebirge",
+     "fig": "wx_sicht",
+     "points": [
+      "Niederschlag mindert die Sicht: Niesel und Schnee stark, Regen meist weniger.",
+      "BR, FG, HZ, Rauch, Vulkanasche, Sand und Staub; treibender Schnee und Sand; Sandsturm.",
+      "Boden-, Flug-, Schräg- und Vertikalsicht unterscheiden sich; über Dunst wirkt die Sicht gut, schräg aber schlecht.",
+      "Tiefstehende Sonne und Reflexion an Wolken oder Dunst blenden; vereiste Scheiben.",
+      "Talinversion: Kaltluftabfluss nachts oder Warmluft darüber; Nebel und Dunst halten sich; Windsprung beim Steigen.",
+      "Gebirge: Stau und Vereisung, Wellen, Rotoren; Fronten werden gebremst und verstärkt."
+     ],
+     "text": "Die gemeldete Bodensicht sagt wenig über die Sicht im Anflug."
+    }
+   },
+   {
+    "quiz": "mh-klima-2"
+   },
+   {
+    "card": {
+     "nr": 450,
+     "title": "Gewitter und Downburst",
+     "fig": "wx_gewitter",
+     "points": [
+      "Vorboten: Cu con, Altocumulus castellanus.",
+      "Stadien: Wachstum (Aufwind), Reife (Auf- und Abwinde, Niederschlag, Blitz), Auflösung (Abwinde).",
+      "Typen: Luftmassen-, Front-, Gewitterlinie, Multizelle, Superzelle (rotierender Aufwind, Tornados möglich), orografisch.",
+      "Downburst: starker Fallwind; Microburst unter 4 km Ausdehnung und meist 5 bis 15 Minuten, Macroburst größer. Beim Durchflug erst Gegen-, dann Rückenwind.",
+      "Blitze: Wolke-Boden, innerhalb der Wolke, Wolke-Wolke; Elmsfeuer; Schäden, Blendung, Kompass.",
+      "Vorausplanen mit Briefing, Radar, Blitzortung und Beobachtung; großen Abstand halten."
+     ],
+     "text": "Gewitter sind die größte Wettergefahr für Hubschrauber."
+    }
+   },
+   {
+    "quiz": "mh-klima-3"
+   }
+  ]
+ },
+ {
+  "id": "mh-eis",
+  "s": "050",
+  "title": "Vereisung",
+  "intro": "Eisarten, Bedingungen und Vermeidung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 451,
+     "title": "Eisarten und Bedingungen",
+     "fig": "wx_eis",
+     "points": [
+      "Voraussetzungen: Zellentemperatur unter 0 °C und unterkühltes Wasser (Wolken, Nebel, Regen, Niesel) oder Sublimation.",
+      "Clear ice: große Tropfen, etwa 0 bis −10 °C, fließt vor dem Gefrieren, glasig und fest, schwer zu entfernen.",
+      "Rime ice: kleine Tropfen, kälter, friert sofort, weiß und rau.",
+      "Mixed ice: Mischung; nasser Schnee kann ebenfalls haften.",
+      "Hoar frost: Reif durch Sublimation auf kalten Flächen; vor dem Start vollständig entfernen.",
+      "Beim Gefrieren wird latente Wärme frei."
+     ],
+     "text": "Schon wenig Eis ändert Auftrieb und Widerstand der Rotorblätter."
+    }
+   },
+   {
+    "quiz": "mh-eis-1"
+   },
+   {
+    "card": {
+     "nr": 452,
+     "title": "Gefahr und Vermeidung",
+     "fig": "wx_eisgefahr",
+     "points": [
+      "ICAO-Stufen: light, moderate, severe.",
+      "Größte Gefahr: Cu, Cb bis weit unter 0 °C, Warmfront mit gefrierendem Regen, Stau an Bergen.",
+      "Folgen: Gewicht, Widerstand, Auftriebsverlust, Unwucht, Messfehler, Eis im Triebwerkseinlauf.",
+      "Ice crystals in hohen Lagen nahe Cb: Gefahr für Triebwerk und Sensoren, im Radar schwach.",
+      "Vermeiden: Briefing, Route und Höhe, Vereisungszonen im Flug erkennen und verlassen."
+     ],
+     "text": "Ohne Zulassung nie in bekannte Vereisung fliegen."
+    }
+   },
+   {
+    "quiz": "mh-eis-2"
+   }
+  ]
+ },
+ {
+  "id": "mh-info",
+  "s": "050",
+  "title": "Beobachtung, Karten und Dienste",
+  "intro": "Wie Wetterdaten entstehen und zur Crew kommen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 453,
+     "title": "Beobachtung",
+     "fig": "wx_beobachten",
+     "points": [
+      "METAR: Wind (10-Minuten-Mittel, Böen), Sicht, prevailing visibility, RVR (Transmissometer oder Vorwärtsstreuung), Wolken mit Untergrenze (Ceilometer), Temperatur, Taupunkt.",
+      "Vertical visibility, wenn die Untergrenze nicht erkennbar ist.",
+      "Radiosonde: Temperatur, Feuchte, Wind mit der Höhe (T-p-Diagramm).",
+      "Satellit: VIS, IR, Wasserdampf; Wolkenarten, Fronten, Jets aus Bewegungsvektoren.",
+      "Wetterradar: zeigt Niederschlag; am Bordradar Dämpfung und Abschattung hinter starken Echos.",
+      "Flugzeugmeldungen (air-report, special air-report) ergänzen die Daten."
+     ],
+     "text": "Jede Messung hat Grenzen, deshalb mehrere Quellen nutzen."
+    }
+   },
+   {
+    "quiz": "mh-info-1"
+   },
+   {
+    "card": {
+     "nr": 454,
+     "title": "Wetterkarten",
+     "fig": "wx_karten",
+     "points": [
+      "Bodenkarte: Isobaren, Hoch, Tief, Keil, Trog, Sattel, Fronten; Wind aus Windfiedern oder Isobarenabstand.",
+      "Barometer: Quecksilber oder Aneroid.",
+      "SWC (low, medium, high): Wolken, CB, Vereisung, Turbulenz, Jet, Tropopause für einen Gültigkeitszeitpunkt.",
+      "Höhenkarten: Druckfläche mit Isohypsen, Wind und Temperatur.",
+      "Gridded forecasts: 3D-Gitter der WAFC (Wind, Temperatur, Feuchte, Tropopause, CB, Eis, Turbulenz)."
+     ],
+     "text": "Karten zeigen den Zustand zu einer festen Zeit; Vorhersagen mit Gültigkeit lesen."
+    }
+   },
+   {
+    "quiz": "mh-info-2"
+   },
+   {
+    "card": {
+     "nr": 455,
+     "title": "Meldungen, Warnungen und Stellen",
+     "fig": "wx_dienste",
+     "points": [
+      "WAFC: Höhenvorhersagen; MET office: Flugplatzprognosen und Briefing; MWO: SIGMET und AIRMET; Wetterstation: METAR; VAAC: Vulkanasche; TCAC: Wirbelstürme.",
+      "Meldungen: METAR, SPECI, TREND, TAF, SIGMET, AIRMET, GAMET, ARS, Vulkanaschen- und Zyklonhinweise, MET REPORT, Runway state.",
+      "SIGMET z. B. bei Gewittern, schwerer Turbulenz oder Vereisung, Vulkanasche, Wirbelsturm; AIRMET für tiefe Flüge.",
+      "Im Flug: ATIS, VOLMET, FIS; Warnungen für Flugplatz und Windscherung.",
+      "ICAO und WMO setzen die internationalen Regeln."
+     ],
+     "text": "Vor dem Flug: Briefing mit Karten, METAR, TAF, SIGMET und Höhenwind."
+    }
+   },
+   {
+    "quiz": "mh-info-3"
+   },
+   {
+    "quiz": "mh-info-4"
+   }
+  ]
+ },
+ {
   "id": "poh1",
   "s": "082",
   "title": "Auftrieb am Rotor",
@@ -3064,6 +3391,436 @@
   ]
  },
  {
+  "id": "law-lizenz",
+  "s": "010",
+  "title": "Lizenzen und Medical (vertieft)",
+  "intro": "Part-FCL und Part-MED für CPL(H).",
+  "steps": [
+   {
+    "card": {
+     "nr": 391,
+     "title": "Begriffe aus Part-FCL",
+     "fig": "law_defs",
+     "points": [
+      "Dual instruction: Flug mit Lehrer; solo: Flugschüler allein an Bord; SPIC: Schüler als verantwortlicher Pilot unter Beobachtung des Lehrers.",
+      "Instrument flight time: Flug nur nach Instrumenten; instrument ground time: im Simulator; instrument time: Summe.",
+      "Skill test: Prüfung zur Erteilung; proficiency check: zum Verlängern (revalidation, vor Ablauf) oder Erneuern (renewal, nach Ablauf).",
+      "Night: vom Ende der bürgerlichen Abenddämmerung bis zum Beginn der bürgerlichen Morgendämmerung.",
+      "Category, class, type: Luftfahrzeugkategorie, Klasse, Muster; multi-pilot aircraft: mindestens zwei Piloten; MCC: Zusammenarbeit der Crew; rating: Berechtigung mit besonderen Bedingungen.",
+      "Private pilot: Lizenz ohne Flüge gegen Entgelt. Cross-country: Flug von Start zu Ziel nach Navigationsverfahren."
+     ],
+     "text": "Die Definitionen stehen in FCL.010."
+    }
+   },
+   {
+    "quiz": "law-lizenz-1"
+   },
+   {
+    "card": {
+     "nr": 392,
+     "title": "CPL, ATPL, MPL",
+     "fig": "law_lizenzen",
+     "points": [
+      "Part-FCL (Anhang I der VO 1178/2011) setzt ICAO Annex 1 in der EU um, teils strenger; Abweichungen werden an ICAO gemeldet.",
+      "Wer ein in der EU registriertes Luftfahrzeug führt, braucht Lizenz, Berechtigung und Medical nach Part-FCL/MED; Lizenzstufen LAPL, PPL, CPL, MPL, ATPL.",
+      "CPL(H): 18 Jahre; Theorieprüfung, Ausbildung, Mindestflugzeit (185 h modular, 135 h integriert) und Skill Test; Rechte: alle PPL-Rechte, PIC oder Copilot außerhalb CAT, PIC in Single-Pilot-CAT, Copilot in CAT.",
+      "ATPL(H): 21 Jahre, 1000 h; PIC und Copilot in jedem gewerblichen Betrieb.",
+      "MPL (nur Flugzeuge): 18 Jahre, integrierte Multi-Crew-Ausbildung; Copilot in Multi-Pilot-Betrieb.",
+      "Für die Ausübung zählen gültiges Rating und Medical."
+     ],
+     "text": "Die Lizenz ist die Grundberechtigung; Muster und Bedingungen kommen als Rating dazu."
+    }
+   },
+   {
+    "quiz": "law-lizenz-2"
+   },
+   {
+    "card": {
+     "nr": 393,
+     "title": "Ratings, Alter, Sprache, Dokumente",
+     "fig": "law_ratings",
+     "points": [
+      "Type rating je Hubschraubermuster, 1 Jahr gültig; Instrument Rating bzw. Basic IR 1 Jahr; Klassenberechtigungen (Flugzeug) meist 2 Jahre; weitere: Night, Mountain, Lehrer, Testflug.",
+      "Ab 60: im CAT nur in Multi-Pilot-Crew; ab 65: kein CAT.",
+      "Language proficiency-Vermerk für Sprechfunk erforderlich (mindestens Level 4).",
+      "Zwei Faktoren für das Ausüben der Rechte: gültige Berechtigungen und gültiges Medical.",
+      "Lizenz, Medical und Ausweis mitführen und der zuständigen Behörde (competent authority) vorlegen."
+     ],
+     "text": "Eine Lizenz allein reicht nicht: Rating, Medical und Sprachvermerk müssen gültig sein."
+    }
+   },
+   {
+    "quiz": "law-lizenz-3"
+   },
+   {
+    "card": {
+     "nr": 394,
+     "title": "Part-MED",
+     "fig": "law_medical",
+     "points": [
+      "CPL, MPL, ATPL verlangen ein Medical Klasse 1.",
+      "Gültigkeit 12 Monate; 6 Monate im Single-Pilot-CAT mit Passagieren ab 40 und für alle ab 60.",
+      "Ausstellung: AeMC (Erstuntersuchung Klasse 1) bzw. AME; Untersuchung, Befunde, Bescheinigung und Verlängerung regelt Part-MED.",
+      "Bei verminderter Tauglichkeit (Krankheit, Operation, Medikamente, Schwangerschaft, neue Sehhilfe, Klinikaufenthalt): Rechte nicht ausüben und AeMC/AME befragen."
+     ],
+     "text": "Das Medical entscheidet, ob die Lizenz genutzt werden darf."
+    }
+   },
+   {
+    "quiz": "law-lizenz-4"
+   }
+  ]
+ },
+ {
+  "id": "law-atm",
+  "s": "010",
+  "title": "Höhenmesser und Flugverkehrsdienste",
+  "intro": "Doc 8168, Annex 11 und Doc 4444.",
+  "steps": [
+   {
+    "card": {
+     "nr": 395,
+     "title": "Höhenmessereinstellung",
+     "fig": "law_hoehe",
+     "points": [
+      "Ziele: Hindernis-/Geländefreiheit und Höhenstaffelung.",
+      "QNH zeigt Höhe über MSL; QFE Höhe über dem Platz; 1013,2 hPa ergibt Flight Levels (FL 0 an diesem Druck, Abstufung mindestens 500 ft).",
+      "Transition altitude je Platz festgelegt (in der Regel mindestens 3000 ft über Platz), in AIP und Karten; transition level: tiefstes nutzbares FL darüber, von ATS bestimmt und in Anflug-/Landefreigabe bzw. ATIS mitgeteilt; der Pilot kann es verlangen.",
+      "Bis TA und unterhalb TRL: Altitude; ab TRL: FL. In der Übergangsschicht: im Steigen FL, im Sinken Altitude.",
+      "Vor dem Start mindestens ein Höhenmesser auf QNH (kommt mit der Rollfreigabe); bei Durchsteigen der TA auf 1013; beim Sinken durch das TRL auf QNH. Anfliegende erhalten QNH und TRL.",
+      "QNH wird auf ganze hPa abgerundet; ausreichend viele Meldestellen. Unterwegs: ab tiefstem nutzbarem FL Level, darunter Altitude. QFE-Höhen bei versetzter tiefer Schwelle beziehen sich auf die Schwelle."
+     ],
+     "text": "Richtige Einstellung verhindert Geländekollisionen und Konflikte."
+    }
+   },
+   {
+    "quiz": "law-atm-1"
+   },
+   {
+    "card": {
+     "nr": 396,
+     "title": "ATS und Lufträume",
+     "fig": "law_ats",
+     "points": [
+      "Ziele: Zusammenstöße zwischen Luftfahrzeugen und auf dem Rollfeld verhüten, Verkehr flüssig ordnen, informieren, SAR benachrichtigen.",
+      "Drei Dienste: ATC (Bezirks-, Anflug-, Platzkontrolle), FIS, Alarmdienst.",
+      "ATC in den Klassen A bis E; FIS und Alarmierung in FIR/UIR.",
+      "CTR und CTA innerhalb einer FIR gehören zu ihr; CTA-Untergrenze mindestens 700 ft (200 m) über Grund, nicht überall gleich; CTR seitlich mindestens 5 NM in Anflugrichtung, Obergrenze mindestens bis zur CTA-Untergrenze; UIR über mehreren FIR verringert Übergaben.",
+      "Übergabe von einer ATC-Stelle an die nächste an vereinbarten Punkten/Grenzen; Vorfeld: TWR oder Vorfeldkontrolle; Bewegungen auf dem Rollfeld genehmigt der TWR."
+     ],
+     "text": "FIR ist der große Rahmen, CTA und CTR sind die kontrollierten Teile darin."
+    }
+   },
+   {
+    "quiz": "law-atm-2"
+   },
+   {
+    "card": {
+     "nr": 397,
+     "title": "FIS und ATIS",
+     "fig": "law_atis",
+     "points": [
+      "FIS für alle Luftfahrzeuge, die ATC erhalten oder der ATS sonst bekannt sind.",
+      "Inhalt: SIGMET, AIRMET, Vulkanasche, Änderungen an Navigationsanlagen und Plätzen, unbemannte Ballone, für VFR auch Wetter entlang der Strecke, Kollisionsgefahren in C bis G.",
+      "ATIS: automatische Aussendung für stark genutzte Plätze, mit Kennbuchstaben, laufend aktualisiert, bei wesentlicher Änderung neu.",
+      "ATIS-Inhalt: Platz, Zeit, Anflugart, Piste, Zustand, Warten, TRL, Wind, Sicht/RVR, Wetter, Wolken, Temperatur, Taupunkt, QNH, Trend. Empfang mit Kennbuchstaben bestätigen."
+     ],
+     "text": "ATIS entlastet die Frequenz."
+    }
+   },
+   {
+    "quiz": "law-atm-3"
+   },
+   {
+    "card": {
+     "nr": 398,
+     "title": "Alarmierung, RNP, Routenkennungen",
+     "fig": "law_alarm",
+     "points": [
+      "Alarmdienst durch die ATS; FIC/ACC sammeln und melden an das RCC.",
+      "Für: alle mit Flugverkehrskontrolle, mit Flugplan oder sonst bekannt, und bei unrechtmäßigem Eingriff.",
+      "INCERFA: Ungewissheit (z. B. 30 min ohne Meldung); ALERFA: Besorgnis (z. B. Nachforschungen erfolglos, Landefreigabe ohne Landung binnen 5 min); DETRESFA: Notlage (z. B. Kraftstoff erschöpft, Notlandung wahrscheinlich).",
+      "Andere Luftfahrzeuge in der Nähe werden über Notfall oder Eingriff informiert (bei Eingriff zurückhaltend).",
+      "RNP: geforderte Navigationsleistung (Genauigkeit, Integrität, Kontinuität, Funktionen), Teil der Routenfestlegung.",
+      "Routenkennung: Buchstabe und Zahl, Vorsatz z. B. K (Hubschrauber), U (oberer Luftraum); dient Bezeichnung, Planung und Funk."
+     ],
+     "text": "Die Phasen bestimmen, wie dringend gesucht wird."
+    }
+   },
+   {
+    "quiz": "law-atm-4"
+   },
+   {
+    "card": {
+     "nr": 399,
+     "title": "ATC-Freigaben",
+     "fig": "law_clearance",
+     "points": [
+      "Freigaben beruhen nur auf bekanntem Verkehr und Platzbedingungen; Zweck: staffeln und Fluss beschleunigen. IFR-Freigaben enthalten keinen Geländeschutz (außer beim Vektorieren).",
+      "Bestandteile: Rufzeichen, Clearance Limit (Punkt, bis zu dem freigegeben ist), Route (z. B. via flight planned route, SID, STAR), Level, weitere Angaben.",
+      "Früh genug erteilen; ist sie ungeeignet, verlangt der PIC eine neue. Die Verantwortung für Regeln bleibt beim PIC.",
+      "Zurücklesen: Streckenfreigaben, Pistenfreigaben, Piste in Betrieb, QNH, SSR-Code, neu zugewiesene Frequenzen, Level, Kurs, Geschwindigkeit, Transition Level.",
+      "Speed Control zur Staffelung/Reihung, Änderungen in kleinen Schritten (im Endanflug höchstens etwa 20 kt), nicht innerhalb 4 NM vor der Schwelle.",
+      "IFR nach VFR: PIC meldet „cancelling my IFR flight\"; ATC bestätigt mit Zeit. ATFM greift, wenn die Nachfrage die Kapazität übersteigt."
+     ],
+     "text": "Was zurückgelesen wird, ist gehört und verstanden."
+    }
+   },
+   {
+    "quiz": "law-atm-5"
+   },
+   {
+    "card": {
+     "nr": 400,
+     "title": "Wake-Kategorien und Meldungen",
+     "fig": "law_wakecat",
+     "points": [
+      "Kategorien nach MTOM: H ab 136 000 kg, M über 7000 bis unter 136 000 kg, L bis 7000 kg; J: A380.",
+      "Non-radar-Zeitstaffeln z. B. M hinter H 2 min, L hinter H oder M 3 min bei Landung; beim Start meist 2 min.",
+      "„Heavy\" (bzw. „Super\") beim ersten Kontakt mit dem Rufzeichen nennen.",
+      "Positionsmeldung beim Passieren festgelegter Punkte: Rufzeichen, Position, Zeit, Level, nächste Position mit Zeit, folgender Punkt; vereinfacht ohne letzte Punkte, wenn zulässig; Level mit „Flight Level\"; nach Frequenzwechsel Rufzeichen und Level; ADS meldet automatisch.",
+      "Special air-reports bei besonderen Erscheinungen."
+     ],
+     "text": "Die Kategorie entscheidet über den Abstand zum Nachfolgenden."
+    }
+   },
+   {
+    "quiz": "law-atm-6"
+   },
+   {
+    "card": {
+     "nr": 401,
+     "title": "Staffelung",
+     "fig": "law_staffel",
+     "points": [
+      "ATC staffelt vertikal oder horizontal (lateral, longitudinal); Art und Umfang hängen von Luftraumklasse und Flugregeln ab.",
+      "Vertikal: 1000 ft bis FL290, darüber 2000 ft bzw. 1000 ft im RVSM-Raum bis FL410; Reiseflughöhen zum selben Ziel in Anflugreihenfolge.",
+      "Beim Steigen/Sinken mit vertikaler Vorgabe muss der Abstand durchgehend gewahrt bleiben.",
+      "Lateral: verschiedene Orte (geografisch) oder Tracks (auch auf dasselbe Funkfeuer mit Mindestwinkel). Longitudinal: Zeit, Distanz (DME/GNSS) oder Mach-Technik.",
+      "Radar: meist 5 NM, unter Bedingungen 3 NM.",
+      "In VMC weicht der Pilot selbst aus (see and avoid)."
+     ],
+     "text": "Welche Staffelung gilt, hängt von den Mitteln zur Überwachung ab."
+    }
+   },
+   {
+    "quiz": "law-atm-7"
+   },
+   {
+    "card": {
+     "nr": 402,
+     "title": "Verkehr am Flugplatz",
+     "fig": "law_platzverkehr",
+     "points": [
+      "Essential local traffic: Verkehr auf dem Rollfeld oder in Platznähe, der gefährden kann.",
+      "Piste in Betrieb meist gegen den Wind; bei wenig Wind oder aus anderen Gründen anders; ungeeignet: PIC kann ablehnen bzw. verlangen.",
+      "Mindeststaffel zwischen Abflug und Anflug; verminderte Werte unter Sichtbedingungen; bei „maintain own separation\" in VMC ist der Pilot verantwortlich; essential traffic information, wenn Staffel unterschritten ist.",
+      "Visual approach: IFR mit Sicht, auf Wunsch/Vorschlag; ATC staffelt gegenüber anderen. Bei unbekanntem Verfahren kann nur der Endanflugkurs vorgegeben werden.",
+      "Warten: unterstes Level erhält, wer zuerst da ist; EAT (expected approach time) bei Verzögerung; wer auf Wetter warten will, meldet das.",
+      "Vorrang: Notfälle, dann Ambulanz u. a.; Landende vor Startenden.",
+      "Dem Anflug früh: Anflugart, Piste, Wetter, QNH; im Endanflug wesentliche Änderungen. Dem Abflug: wesentliche Wetteränderungen. Parallelbetrieb nur unter Bedingungen.",
+      "TWR meldet Ausfälle, überfällige Luftfahrzeuge, setzt VFR aus bei Bedarf; Wind magnetisch; vor Rollen/Start/Platzrunde Piste, Wind, QNH, Temperatur, Verkehr. „Runway vacated\": vollständig hinter der Haltelinie."
+     ],
+     "text": "Die Platzkontrolle ordnet alles auf dem Rollfeld und in der Platzrunde."
+    }
+   },
+   {
+    "quiz": "law-atm-8"
+   },
+   {
+    "card": {
+     "nr": 403,
+     "title": "Radar, Notfälle, Funkausfall",
+     "fig": "law_radar",
+     "points": [
+      "PSR: Primärradar (Echo). Identifizierung: Position kurz nach Start, Kursänderungen, SSR-Code oder Ident.",
+      "Positionsangaben (Peilung und Distanz zu Punkten) u. a. nach Identifizierung und bei Abweichung. Vectoring: Steuerkurse zur Staffelung, Führung, Wetterumgehung; Ende mit „resume own navigation\" und Position. SRA: Anflug nur mit Radarführung.",
+      "Notfall: 7700 (bisherigen Code beibehalten, wenn ATC es anordnet), Vorrang; bei Emergency-Descent-Rundruf Gebiet freimachen bzw. Anweisungen abwarten.",
+      "Funkausfall: ATS prüft Empfang (z. B. Kursänderung, Ident) und sendet auf benutzten Frequenzen, 121,5 und Navigationsanlagen.",
+      "Strayed (vom Kurs abgekommen bzw. verloren), unidentified (nicht identifiziert). Fuel dumping möglichst über 6000 ft. ATC kann Rufzeichenwechsel verlangen.",
+      "Advisory service: Beratung und Staffelung so weit möglich, keine Freigaben; AIRPROX und Vorfälle werden gemeldet und untersucht."
+     ],
+     "text": "Radar erlaubt engere Staffeln und Hilfe im Notfall."
+    }
+   },
+   {
+    "quiz": "law-atm-9"
+   }
+  ]
+ },
+ {
+  "id": "law-platz",
+  "s": "010",
+  "title": "Flugplätze",
+  "intro": "Annex 14 und EU-Aerodrome-Regeln.",
+  "steps": [
+   {
+    "card": {
+     "nr": 404,
+     "title": "Daten und erklärte Strecken",
+     "fig": "law_plan",
+     "points": [
+      "Referenzcode: Zahl (Bezugslänge) und Buchstabe (Spannweite/Spurweite).",
+      "Aerodrome reference point nahe der geometrischen Mitte, bleibt in der Regel fest.",
+      "Tragfähigkeit: ACN/PCN, seit 2024 ACR/PCR (Flugzeugzahl höchstens so groß wie Belagzahl); bis 5700 kg Vorfeldmasse: höchste Masse und Reifendruck.",
+      "TORA, TODA = TORA + Clearway, ASDA = TORA + Stopway, LDA.",
+      "Zustand des Bewegungsbereichs an AIS/ATS melden: Bauarbeiten, Schäden, Wasser, Schnee, Slush, Eis, Reif, Lichtausfälle; Codes 6 bis 0; vereistes/nasses Bahnmaterial verschlechtert die Bremswirkung."
+     ],
+     "text": "Die Daten stehen in der AIP AD und bilden die Basis der Leistungsrechnung."
+    }
+   },
+   {
+    "quiz": "law-platz-1"
+   },
+   {
+    "card": {
+     "nr": 405,
+     "title": "Pisten, Flächen, Rollwege",
+     "fig": "law_flaechen",
+     "points": [
+      "Schwelle normalerweise am Pistenende; versetzt bei Hindernissen.",
+      "Runway strip: Fläche um Piste und Stopway, die Schäden beim Abkommen mindert.",
+      "Runway end safety area: symmetrisch hinter dem Streifen, für Overrun oder Undershoot.",
+      "Clearway: Fläche für Teil des Anfangssteigflugs; Stopway: befestigte Bremsfläche nach Startabbruch.",
+      "Rapid exit taxiways verkürzen die Pistenbelegung; Rollwege in Kurven verbreitert; holding bays bei viel Verkehr; runway holding positions an Einmündungen und zum Schutz der ILS; road holding und intermediate holding positions."
+     ],
+     "text": "Sicherheitsflächen fangen Fehler ab."
+    }
+   },
+   {
+    "quiz": "law-platz-2"
+   },
+   {
+    "card": {
+     "nr": 406,
+     "title": "Signale und Anzeiger",
+     "fig": "law_signale",
+     "points": [
+      "Windrichtungsanzeiger (Windsack) an jedem Platz; Landerichtungsanzeiger: T.",
+      "Signalfeld: quadratisch, gut sichtbar.",
+      "Rotes Quadrat mit gelbem X: Landeverbot; mit einem gelben Diagonalstreifen: besondere Vorsicht; Hantel: nur Pisten und Rollwege benutzen; Doppelkreuz: Segelflug; H: Hubschrauber; abgewinkelter Pfeil: Rechtsplatzrunde.",
+      "Signalscheinwerfer: rot, grün, weiß, Dauer- oder Blinksignale."
+     ],
+     "text": "Auch ohne Funk sagt der Platz, was gilt."
+    }
+   },
+   {
+    "quiz": "law-platz-3"
+   },
+   {
+    "card": {
+     "nr": 407,
+     "title": "Markierungen und Schilder",
+     "fig": "law_markierung",
+     "points": [
+      "Pisten weiß; Rollwege und Abstellpositionen gelb; Vorfeld-Sicherheitslinien in Kontrastfarbe.",
+      "Pistenkennung: missweisende Richtung in Zehnergrad, bei Parallelpisten L, C, R; auf befestigten Pisten an der Schwelle.",
+      "Mittellinie, Schwellen-, Aufsetzzonen-, Randmarkierung; Rollleitlinie, Haltepositionen (Doppellinie durchgezogen und gestrichelt), Gebots- und Informationsmarkierungen.",
+      "Schilder: Gebot weiß auf rot; Standort gelb auf schwarz; Richtung/Information schwarz auf gelb."
+     ],
+     "text": "Die gestrichelte Seite der Haltelinie darf man frei queren, die durchgezogene nur mit Freigabe."
+    }
+   },
+   {
+    "quiz": "law-platz-4"
+   },
+   {
+    "card": {
+     "nr": 408,
+     "title": "Befeuerung",
+     "fig": "law_feuer",
+     "points": [
+      "Aerodrome beacon an Plätzen mit Nachtbetrieb, wenn zur Auffindung nötig.",
+      "Anflugbefeuerung je Pistenart: einfach (nicht-instrumentiert/NPA) bzw. Präzision CAT I/II/III.",
+      "PAPI: 4 Einheiten, auf Gleitpfad 2 weiß 2 rot; viel weiß zu hoch.",
+      "Rand weiß (letzte 600 m gelb), Schwelle grün, Pistenende rot, Mittellinie im letzten Teil rot-weiß und rot, Stopway rot; Rollweg Rand blau, Mitte grün; Stop bars rot; Runway guard lights gelb.",
+      "Erhöhte Feuer in Anflug, Piste und Rollweg sind leicht brechbar."
+     ],
+     "text": "Farben sagen, wo man ist."
+    }
+   },
+   {
+    "quiz": "law-platz-5"
+   },
+   {
+    "card": {
+     "nr": 409,
+     "title": "Hindernisse, Sperrflächen, Dienste",
+     "fig": "law_hindernis",
+     "points": [
+      "Hindernisse durch Anstrich (orange/rot-weiß), Marker, Flaggen und Feuer (niedrig, mittel, hoch) kennzeichnen.",
+      "Geschlossene Pisten weißes X, Rollwege gelbes X; unbrauchbare Flächen mit Flaggen, Kegeln, Lichtern; gelbe Pfeilspitzen vor der Schwelle: nicht zum Rollen oder Landen.",
+      "Rettungs- und Brandschutzkategorie nach Luftfahrzeuggröße; Reaktionszeit höchstens 3 min.",
+      "Vorfeldmanagement, Abfertigung, Vogelschlagverhütung."
+     ],
+     "text": "Was nicht benutzt werden darf, wird sichtbar gemacht."
+    }
+   },
+   {
+    "quiz": "law-platz-6"
+   }
+  ]
+ },
+ {
+  "id": "law-org",
+  "s": "010",
+  "title": "Organisationen, SAR, Security und AIS",
+  "intro": "Ergänzungen zu Annex 7, 8, 12, 13, 15, 17.",
+  "steps": [
+   {
+    "card": {
+     "nr": 410,
+     "title": "Organisationen und Kennzeichen",
+     "fig": "law_organisation",
+     "points": [
+      "ICAO: UN-Sonderorganisation; Assembly, Council, Air Navigation Commission, Sekretariat; Regeln als Standards and Recommended Practices in Anhängen.",
+      "Europa: EASA (Sicherheitsregeln, Zulassungen), EUROCONTROL (Flugsicherung), ECAC. IATA: Verband der Airlines.",
+      "Annex 7: Nationalitäts- und Eintragungszeichen (OE, D …), nicht mit Notsignalen verwechselbar, mit feuerfestem Schild; Eintragungszertifikat an Bord; nur ein Eintragungsstaat.",
+      "Annex 8: Certificate of Airworthiness vom Eintragungsstaat, von anderen anerkannt; gültig, solange die Lufttüchtigkeit erhalten wird; in der EU mit jährlichem Airworthiness Review Certificate."
+     ],
+     "text": "Der Eintragungsstaat trägt die Verantwortung für das Luftfahrzeug."
+    }
+   },
+   {
+    "quiz": "law-org-1"
+   },
+   {
+    "card": {
+     "nr": 411,
+     "title": "SAR, Security, Unfalluntersuchung",
+     "fig": "law_sar",
+     "points": [
+      "Annex 12: Staaten richten SAR-Regionen mit RCC (und ggf. RSC) und Rettungseinheiten ein, rund um die Uhr, mit Nachbarstaaten koordiniert.",
+      "Annex 17: Ziel ist Schutz von Passagieren, Crew, Bodenpersonal und Öffentlichkeit; nationales Programm, zuständige Behörde, Zugangskontrollen, Durchsuchung, Passagiere unter Bewachung nur mit Verfahren, Programme von Betreibern und Plätzen; Reaktion bei Eingriff: Luftfahrzeug unterstützen, Informationen weitergeben.",
+      "Annex 13: Accident (Tod, schwere Verletzung, erheblicher Schaden, vermisst), serious incident, incident; Ziel ist Verhütung, nicht Schuld; unverzüglich melden, Beweise sichern; in der EU VO 996/2010 mit unabhängiger Untersuchungsstelle."
+     ],
+     "text": "Drei Anhänge für den Fall, dass etwas schiefgeht."
+    }
+   },
+   {
+    "quiz": "law-org-2"
+   },
+   {
+    "card": {
+     "nr": 412,
+     "title": "Flugberatungsdienst",
+     "fig": "law_ais",
+     "points": [
+      "AIS sammelt und verteilt die Daten für Sicherheit, Ordnung und Wirtschaftlichkeit; der Staat ist verantwortlich.",
+      "Produkte: AIP (GEN, ENR, AD) mit Amendments und Supplements, NOTAM, AIC, Vorflug-Informationsbulletins, digitale Datensätze.",
+      "AIRAC: wesentliche Änderungen zu festen Terminen alle 28 Tage mit Vorlauf.",
+      "NOTAM: kurzfristige oder dringende Information; SNOWTAM und ASHTAM sind Sonderformen.",
+      "Vor dem Flug Briefing; nach dem Flug Mängel an Anlagen melden."
+     ],
+     "text": "AIP ist das Dauerwissen, NOTAM das Aktuelle."
+    }
+   },
+   {
+    "quiz": "law-org-3"
+   }
+  ]
+ },
+ {
   "id": "k3",
   "s": "021",
   "title": "Rotorsystem",
@@ -3528,7 +4285,7 @@
       "Oktanzahl: Widerstand gegen Klopfen.",
       "Klopfen (detonation): Restgemisch explodiert; Ursachen: zu niedrige Oktanzahl, hoher MAP bei niedriger Drehzahl, mageres Gemisch bei hoher Leistung, schlechte Kühlung.",
       "Glühzündung (pre-ignition): heiße Stelle (Ablagerung, defekte Kerze) zündet vor dem Funken.",
-      "AVGAS 100 grün, 100LL blau; Dichte etwa 0,72 kg/l.",
+      "AVGAS 100 grün, 100LL blau; Dichte etwa 0,71 kg/l.",
       "Niemals niedrigere Sorte; keinen Turbinenkraftstoff in den Ottomotor.",
       "Vor dem Flug drainen: Wasser ist schwerer und sammelt sich unten."
      ],
@@ -4424,6 +5181,601 @@
   ]
  },
  {
+  "id": "sys-zelle",
+  "s": "021",
+  "title": "Zelle, Fahrwerk und Steuerung",
+  "intro": "Belastungen, Werkstoffe, Fahrwerk, Steuerung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 413,
+     "title": "Lasten, Auslegung und Ermüdung",
+     "fig": "sys_zelle",
+     "points": [
+      "Spannung (stress) ist die innere Kraft je Fläche, Dehnung (strain) die Verformung; beides besteht auch am Boden. Lasten: statisch, dynamisch, zyklisch; durch sanftes Fliegen bleiben sie klein.",
+      "Safe life: Teil wird nach festgelegter Zeit getauscht. Fail-safe: mehrere Lastpfade. Damage tolerance: Schäden werden bis zur nächsten Kontrolle ertragen.",
+      "Ermüdung: Risse durch viele Lastwechsel; beschleunigt durch Korrosion, harte Manöver, hohe Spannung, schlechte Wartung.",
+      "Korrosion: gefördert durch Feuchte, Salz, Schmutz, aggressive Flüssigkeiten an Bord; abhilfe: waschen, schützen, unterstellen.",
+      "Wartung: hard time (fixe Frist), on-condition (nach Befund), condition monitoring (laufende Überwachung)."
+     ],
+     "text": "Beim Vorflugcheck sind Beschläge, Befestigungen und Übergänge die ersten Stellen für Risse, Beulen und Korrosion."
+    }
+   },
+   {
+    "quiz": "sys-zelle-1"
+   },
+   {
+    "quiz": "sys-zelle-2"
+   },
+   {
+    "card": {
+     "nr": 414,
+     "title": "Werkstoffe, Verbindungen, Rumpf",
+     "fig": "sys_zelle",
+     "points": [
+      "Composite: Fasern (Carbon, Glas, Kevlar/Aramid) in Harz; Vorteile: fest bei wenig Masse, Richtung der Festigkeit wählbar, wenig Korrosion und Ermüdung; Nachteile: Kosten, Schäden innen schwer zu sehen, Blitzschutz nötig (Glas/Aramid leiten nicht).",
+      "Verbindungen: Nieten, Schweißen, Schrauben, Bolzen, Stifte, Kleben; lockere Stellen zeigen sich durch Spuren, Risse, verschobene Markierungen, „rauchende“ Nieten.",
+      "Rumpf: Monocoque (Haut trägt), Semi-Monocoque (Haut mit Spanten und Längsgurten); Spanten, Schott, Firewall, Bodenträger.",
+      "Maximale Strukturmassen, z. B. MTOM, und die Lebensdauer (Lastzyklen) sind Grenzen."
+     ],
+     "text": "Die Struktur trägt Zug, Druck, Biegung, Schub und Torsion, meist mehrere gleichzeitig."
+    }
+   },
+   {
+    "quiz": "sys-zelle-3"
+   },
+   {
+    "card": {
+     "nr": 415,
+     "title": "Fahrwerk, Räder, Bremsen, Schwimmer",
+     "fig": "sys_fahrwerk",
+     "points": [
+      "Hubschrauber: Kufen, Bugrad- oder Heckradfahrwerk. Teile: Federbein (oleo), Achsen, Streben, Torsion links, Verriegelung, Klappen.",
+      "Einziehfahrwerk: Anzeige und Warnung; Sicherung am Boden (Pins); VLO und VLE einhalten; Notausfahren durch Schwerkraft, Gasdruck oder mechanisch.",
+      "Bugrad frei schwenkend: Lenken mit unterschiedlichem Bremsen; Shimmy (Flattern) dämpft ein Shimmy Damper.",
+      "Scheibenbremse (Stahl oder Carbon), hydraulisch oder elektrisch; Parkbremse, Bremsspeicher. Bremsenergie ist begrenzt (Hitze).",
+      "Reifen: schlauchlos, Diagonal/Radial; ply rating, Reifenwandern (creep), Schmelzsicherungen; vor dem Flug auf Schnitte und Flats prüfen.",
+      "Schwimmer: mit Gas aufgeblasen, manuell oder automatisch; IAS-Grenzen vor, bei und nach dem Auslösen."
+     ],
+     "text": "Das Fahrwerk wird bei jedem Vorflugcheck mit angeschaut."
+    }
+   },
+   {
+    "quiz": "sys-zelle-4"
+   },
+   {
+    "quiz": "sys-zelle-5"
+   },
+   {
+    "card": {
+     "nr": 416,
+     "title": "Steuerachsen und Taumelscheibe",
+     "fig": "sys_rotor",
+     "points": [
+      "Collective: alle Blattwinkel gleich; Cyclic: Blattwinkel je Umlauf verschieden (Nicken, Rollen); Pedale: Heckrotorschub (Gieren).",
+      "Taumelscheibe: feststehender und drehender Teil; Eingaben kippen oder heben sie. Manche Typen nutzen ein „Spider“-System im Mast.",
+      "Phasenverschiebung (ca. 90°): die Blattwinkelsteuerung eilt der Schlagbewegung voraus (advance angle).",
+      "Steuerübertragung: Stangen, Seile, Umlenkhebel, Servos; Anschläge begrenzen den Weg; Steuersperren am Boden.",
+      "Droop stops begrenzen das Durchhängen der Blätter am Boden.",
+      "Artificial feel bei Hydraulik; Trimm: Force-Trim-Schalter, Kraftgradient, Trimmaktuatoren, 4-Wege-Schalter, Anzeigen; Zusammenspiel mit SAS.",
+      "Leitwerke (Höhen-, Seitenflosse) haben je nach Aufgabe verschiedene Form und Stellung."
+     ],
+     "text": "Alle Steuerbefehle zum Hauptrotor gehen über die Taumelscheibe oder ein gleichwertiges System."
+    }
+   },
+   {
+    "quiz": "sys-zelle-6"
+   }
+  ]
+ },
+ {
+  "id": "sys-hydraulik",
+  "s": "021",
+  "title": "Hydraulik",
+  "intro": "Pascal, Flüssigkeit, Bauteile, Störungen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 417,
+     "title": "Grundlagen der Hydraulik",
+     "fig": "sys_pascal",
+     "points": [
+      "Druck = Kraft / Fläche; in ruhender Flüssigkeit pflanzt er sich in alle Richtungen gleich fort (Pascal).",
+      "Hydrostatischer Druck hängt von Höhe der Flüssigkeitssäule und Dichte ab.",
+      "Kraft wird vergrößert, der Weg im gleichen Verhältnis verkleinert; Energie wird nicht gewonnen.",
+      "Flüssigkeit gilt als inkompressibel."
+     ],
+     "text": "Mit kleiner Kraft und langem Weg entsteht große Kraft auf kurzem Weg."
+    }
+   },
+   {
+    "quiz": "sys-hydraulik-1"
+   },
+   {
+    "card": {
+     "nr": 418,
+     "title": "Hydraulikanlage und Störungen",
+     "fig": "sys_hydraulik",
+     "points": [
+      "Flüssigkeit: thermisch stabil, hoher Flammpunkt, wenig flüchtig, nicht korrosiv, passende Viskosität; synthetisch oder mineralisch, nie mischen; reizt Haut und Augen.",
+      "Behälter (offen oder druckbeaufschlagt), Pumpen (Zahnrad: mit Drehzahl; Axialkolben mit Schrägscheibe: konstanter Druck), Speicher, Filter, Rückschlag-, Überdruck-, Drossel-, Wege-, Bypass-, Shuttle-, Priority-, Fuse- und Brandhahnventile, Aktuatoren, Motoren, Leitungen.",
+      "Quellen: Hand, Triebwerk, Getriebe, Elektromotor, Druckluft, Ram Air Turbine, PTU.",
+      "Konstantdrucksystem steht immer unter Druck; bedarfsweise Systeme bauen ihn nur bei Anforderung auf. Passive Systeme haben keine Pumpe.",
+      "Nieder- und Hochdruckanlagen: höherer Druck erlaubt kleinere Bauteile, stellt aber höhere Anforderungen an die Dichtheit.",
+      "Störungen: Leck/niedriger Stand, Druckverlust, Übertemperatur; Redundanz durch zwei Systeme."
+     ],
+     "text": "Beim Ausfall steigen die Steuerkräfte, die AFM-Verfahren gelten."
+    }
+   },
+   {
+    "quiz": "sys-hydraulik-2"
+   },
+   {
+    "quiz": "sys-hydraulik-3"
+   }
+  ]
+ },
+ {
+  "id": "sys-elektrik",
+  "s": "021",
+  "title": "Elektrische Anlage",
+  "intro": "Grundlagen, Batterie, Erzeugung, Verteilung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 419,
+     "title": "Grundgrößen und Schutz",
+     "fig": "sys_strom",
+     "points": [
+      "Gleichstrom (DC) fließt in eine Richtung, Wechselstrom (AC) wechselt periodisch (Hz); AC ein- oder dreiphasig.",
+      "U = R × I; P = U × I (AC: Wirk-, Blind-, Scheinleistung; Phasenverschiebung bei L und C).",
+      "Reihenschaltung: Widerstände addieren, gleicher Strom; parallel: gleiche Spannung, Ströme addieren, Gesamtwiderstand kleiner.",
+      "Kurzschluss: Widerstand fast null, sehr hoher Strom.",
+      "Sicherung (fuse, mit Nennstrom) schmilzt; Circuit Breaker (auch thermisch) lässt sich zurücksetzen, nach AFM meist nur einmal.",
+      "Statische Aufladung: static discharger, Potenzialausgleich, Erden beim Tanken."
+     ],
+     "text": "Ohmsches Gesetz und Leistungsformel reichen für die meisten Rechenfragen."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-1"
+   },
+   {
+    "quiz": "sys-elektrik-2"
+   },
+   {
+    "card": {
+     "nr": 420,
+     "title": "Magnetismus, Halbleiter, Logik",
+     "fig": "sys_logik",
+     "points": [
+      "Stromdurchflossene Leiter erzeugen ein Magnetfeld; es wächst mit Strom und Windungszahl.",
+      "Relais und Solenoid schalten mit kleinem Strom große Ströme oder bewegen Ventile.",
+      "Induktion: ein veränderliches Feld erzeugt Spannung; Grundlage von Generator, Trafo und auch von Störungen.",
+      "Halbleiter (Diode, Transistor) leiten gerichtet bzw. schalten und sind temperaturempfindlich.",
+      "Logikgatter AND, OR, NOT, NAND, NOR verarbeiten die Zustände 0 und 1.",
+      "Leiter (Kupfer, Alu) und Isolatoren; Schalterarten mit Schutz gegen unbeabsichtigtes Betätigen."
+     ],
+     "text": "Viele Bordfunktionen sind heute Logikschaltungen."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-3"
+   },
+   {
+    "card": {
+     "nr": 421,
+     "title": "Batterien und Erzeugung",
+     "fig": "sys_batterie",
+     "points": [
+      "Batterie: Start, Notversorgung, Glättung; Zellen liefern Blei ca. 2,0 V, NiCd 1,2 V, Li-Ion ca. 3,6 V; Kapazität in Ah.",
+      "Ladespannung liegt über der Nennspannung; Kälte senkt Kapazität; NiCd und Li: thermal runaway möglich.",
+      "DC: Generator oder Alternator mit Gleichrichter, Spannungsregler, Rückstromschutz; Starter-Generator startet die Turbine und erzeugt danach Strom.",
+      "AC: dreiphasig, bürstenlos; Spannung über den Erregerstrom geregelt; Frequenz folgt der Drehzahl (frequency wild) oder wird durch CSD/IDG konstant gehalten.",
+      "Quellen: Triebwerk, Getriebe, APU, RAT, Bodenaggregat.",
+      "Wandler: Transformator (AC-Spannung), TRU (AC→DC), statischer Inverter (DC→AC)."
+     ],
+     "text": "Die Batterie ist die letzte Reserve, wenn alle Generatoren ausfallen."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-4"
+   },
+   {
+    "card": {
+     "nr": 422,
+     "title": "Stromverteilung",
+     "fig": "sys_verteilung",
+     "points": [
+      "Sammelschienen (busbar) verteilen den Strom: Battery/Hot Bus, Ground Service, Essential und Non-essential; Zelle oder Aluleiter als Masse.",
+      "Priorität der Quellen, Bus tie verbindet Netze.",
+      "Bei Ausfall: Lastabwurf (load shedding) entlastet; Load sharing verteilt die Last auf Generatoren.",
+      "Wechselstromgeneratoren parallel nur bei passender Spannung, Frequenz und Phase.",
+      "Generator Control Unit schützt gegen Über-/Unterspannung, Frequenz- und Differenzfehler.",
+      "Anzeigen: Volt-, Amperemeter, Warnleuchten; GEN- und BATT-Schalter."
+     ],
+     "text": "Wichtige Verbraucher hängen an der Essential Bus und bleiben am längsten versorgt."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-5"
+   },
+   {
+    "card": {
+     "nr": 423,
+     "title": "Elektromotoren und Anlassen",
+     "fig": "sys_motor",
+     "points": [
+      "Motor wandelt elektrische in mechanische Energie; Stator fest, Rotor dreht (AC oder DC).",
+      "Blockiert der Rotor, steigt der Strom stark: Überhitzung, Sicherung löst aus.",
+      "Durchgehender Motor (runaway), z. B. Trimm: abschalten bzw. Sicherung ziehen.",
+      "Turbinen werden mit Batterie, externer Quelle oder APU angelassen; Starterzeiten und Pausen laut AFM."
+     ],
+     "text": "Viele Aktuatoren, Pumpen und Gebläse sind Elektromotoren."
+    }
+   },
+   {
+    "quiz": "sys-elektrik-6"
+   }
+  ]
+ },
+ {
+  "id": "sys-kolben",
+  "s": "021",
+  "title": "Kolbentriebwerk und Kraftstoff",
+  "intro": "Bauteile, Verbrennung, Gemisch, Zündung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 424,
+     "title": "Aufbau und Größen",
+     "fig": "sys_kolben",
+     "points": [
+      "Bauteile: Kurbelgehäuse und -welle, Pleuel, Kolben, Kolbenbolzen und -ringe, Zylinder mit Kopf, Ventile mit Federn und Stößeln, Nockenwelle, Nebenantriebsgetriebe.",
+      "Otto (Zündkerze, Gemisch) und Diesel (Selbstzündung, Luft verdichtet, direkt eingespritzt, Jet A-1); Viertakt.",
+      "Boxer, Reihe, Stern.",
+      "Hubraum (swept), Verdichtungsraum (clearance), Gesamtvolumen; Verdichtungsverhältnis = Gesamt / Verdichtungsraum.",
+      "Leistung = Drehmoment × Winkelgeschwindigkeit; SFC, mechanischer, thermischer und volumetrischer Wirkungsgrad; Saugrohrdruck MAP."
+     ],
+     "text": "Alles dreht sich um Luftmenge, Gemisch und Zündzeitpunkt."
+    }
+   },
+   {
+    "quiz": "sys-kolben-1"
+   },
+   {
+    "card": {
+     "nr": 425,
+     "title": "Gemisch, Klopfen und Vorentzündung",
+     "fig": "sys_klopfen",
+     "points": [
+      "Stöchiometrisch ≈ 15:1 (Luft:Kraftstoff); best power etwas fetter, best economy magerer.",
+      "EGT ist bei etwa stöchiometrischem Gemisch am höchsten; fetter oder magerer sinkt sie.",
+      "Zu fett bei hoher Leistung kostet Leistung; zu mager: heiß, Gefahr.",
+      "Detonation (Klopfen): schlagartiges Verbrennen des Restgemischs durch hohe Temperatur und Druck; Vorentzündung (pre-ignition): Zündung vor dem Funken durch heiße Stellen; beides kann den Motor zerstören.",
+      "Oktanzahl bzw. Performance Number beschreibt die Klopffestigkeit; AVGAS ist eingefärbt (100LL blau)."
+     ],
+     "text": "Anreichern und Leistung reduzieren kühlt die Verbrennung."
+    }
+   },
+   {
+    "quiz": "sys-kolben-2"
+   },
+   {
+    "card": {
+     "nr": 426,
+     "title": "Kraftstoffsorten und Anlage",
+     "fig": "sys_kraftstoff",
+     "points": [
+      "Kolbenmotor: AVGAS, MOGAS (nur wenn zugelassen), Diesel, Jet A-1 (Diesel-Flugmotoren). Turbine: Jet A, Jet A-1, Jet B.",
+      "Jet A-1 gefriert spätestens bei −47 °C, Flammpunkt mindestens 38 °C; AVGAS ist leicht entzündlich.",
+      "Aufgaben: speichern, sauber und blasenfrei in ausreichender Menge fördern, messen, absperren, entwässern.",
+      "Tanks (rigid, bladder, integral), Belüftung, Schwappwände (baffles), Sumpf, Drain, Leitungen, Boost Pumps, Filter, Absperrhahn, Crossfeed, Geber für Menge und Temperatur; Betankung und Dipsticks.",
+      "Unusable fuel ist im Flug nicht verwendbar. Schwerkraft- oder Druckförderung; bei Ausfall der Boost Pumps gelten Höhen- und Leistungsgrenzen (AFM).",
+      "Additive gegen Vereisen und Bakterien."
+     ],
+     "text": "Vor dem ersten Flug und nach dem Tanken: Proben auf Wasser und richtige Sorte."
+    }
+   },
+   {
+    "quiz": "sys-kolben-3"
+   },
+   {
+    "quiz": "sys-kolben-4"
+   },
+   {
+    "card": {
+     "nr": 427,
+     "title": "Vergaser, Einspritzung, Vereisung",
+     "fig": "sys_vergaser",
+     "points": [
+      "Vergaser: Schwimmerkammer, Venturi, Düsen, Drosselklappe, Diffusor, Beschleunigerpumpe, Anreicherung, Primer.",
+      "Mit der Höhe sinkt die Luftdichte: ohne Korrektur wird das Gemisch fetter, daher abmagern.",
+      "Einspritzung: gleichmäßige Verteilung, kein Vergasereis, aber Vorsicht beim Heißstart; Alternate Air gegen blockierten Einlass.",
+      "Vergaservereisung durch Abkühlung beim Verdampfen und Druckabfall, auch bei Temperaturen über 20 °C möglich; Carb Air Temp und Carb Heat.",
+      "Hubschrauber: Drehzahl wird geregelt, Vereisung zeigt sich durch sinkenden MAP."
+     ],
+     "text": "Carb Heat vorbeugend nach AFM einsetzen."
+    }
+   },
+   {
+    "quiz": "sys-kolben-5"
+   },
+   {
+    "card": {
+     "nr": 428,
+     "title": "Zündung, Aufladung und Leistung",
+     "fig": "sys_zuendung",
+     "points": [
+      "Magnet erzeugt unabhängig vom Bordnetz Hochspannung; zwei Zündkreise mit zwei Kerzen je Zylinder. Starthilfe: impulse coupling oder vibrator.",
+      "Check beider Magnete nach AFM; Zündschalter OFF erdet den Magneten.",
+      "Leistung sinkt bei niedrigem Druck, hoher Temperatur und Feuchte; Abgasgegendruck mindert sie.",
+      "Turbolader: Abgasturbine treibt Verdichter, Waste Gate regelt; ground- oder altitude-boosted; Turbo lag, Überwachung.",
+      "Take-off Power zeitlich begrenzt, Max. Continuous Power dauerhaft; Anlassen, Warmlaufen, Abstellen nach AFM. FADEC ersetzt Hebel- und Gemischarbeit durch Regelung."
+     ],
+     "text": "Ein ausgefallener Magnet lässt den Motor weiterlaufen, mit etwas weniger Leistung."
+    }
+   },
+   {
+    "quiz": "sys-kolben-6"
+   },
+   {
+    "card": {
+     "nr": 429,
+     "title": "Kühlung und Schmierung",
+     "fig": "sys_schmier",
+     "points": [
+      "Öl schmiert, kühlt, reinigt, dichtet ab und schützt vor Korrosion.",
+      "Dry sump: Öltank, Druck- und Rückförderpumpe; wet sump: Öl in der Wanne.",
+      "Viskosität sinkt mit steigender Temperatur; nur zugelassene Sorten.",
+      "Überwachung: Öldruck, -temperatur, -menge; niedriger Druck ist ein Notfallzeichen.",
+      "Luftkühlung mit Gebläse und Leitblechen (Hubschrauber hat wenig Fahrtwind), oder Flüssigkühlung; CHT überwachen."
+     ],
+     "text": "Ohne Öldruck wird der Motor in kurzer Zeit zerstört."
+    }
+   },
+   {
+    "quiz": "sys-kolben-7"
+   }
+  ]
+ },
+ {
+  "id": "sys-turbine",
+  "s": "021",
+  "title": "Turbinentriebwerk",
+  "intro": "Aufbau, Bauteile, Regelung und Anlassen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 430,
+     "title": "Arbeitsweise und Bauarten",
+     "fig": "sys_turbine",
+     "points": [
+      "Ansaugen, Verdichten, Verbrennen, Expandieren: Brayton-Kreisprozess, fortlaufend.",
+      "Module: Einlauf, Verdichter, Brennkammer, Turbine, Abgas, Nebenantrieb; Stationen z. B. P2/T2, TOT/ITT.",
+      "Turboshaft: fast die ganze Energie geht auf die Welle; meist freie Nutzturbine.",
+      "Bauarten mit Umkehrbrennkammer und Radialstufe sparen Baulänge; ein Reduktionsgetriebe senkt die Drehzahl.",
+      "Schub beim Strahltriebwerk: Massenstrom × Geschwindigkeitszuwachs."
+     ],
+     "text": "Die freie Turbine trennt Gaserzeuger und Rotorantrieb."
+    }
+   },
+   {
+    "quiz": "sys-turbine-1"
+   },
+   {
+    "card": {
+     "nr": 431,
+     "title": "Verdichter, Brennkammer, Turbine",
+     "fig": "sys_verdichter",
+     "points": [
+      "Axialverdichter: Rotor beschleunigt, Stator wandelt in Druck; radial: Impeller und Diffusor; Temperatur und Druck steigen.",
+      "Surge/Stall: Strömungsabriss im Verdichter; vermieden durch Regelung, Abblaseventile, verstellbare Leitschaufeln.",
+      "Brennkammer: Luft verlangsamen, Flamme stabilisieren (Swirler), verdünnen und kühlen; Druck fast konstant, Temperatur steigt.",
+      "Turbine: Gleichdruck- und Reaktionsprinzip; Druck und Temperatur sinken; Blätter hoch belastet (Fliehkraft, Hitze), Kriechen.",
+      "Turbineneintrittstemperatur begrenzt die Leistung, gemessen meist weiter hinten."
+     ],
+     "text": "Jede Stufe hebt den Druck ein wenig, zusammen viel."
+    }
+   },
+   {
+    "quiz": "sys-turbine-2"
+   },
+   {
+    "card": {
+     "nr": 432,
+     "title": "Kraftstoffregelung, Öl, Start",
+     "fig": "sys_fadec",
+     "points": [
+      "Kraftstoff: Niederdruckpumpe, Filter, Hochdruckpumpe, Regler (FCU oder EECU/FADEC), Einspritzdüsen, HP-Hahn.",
+      "Regler dosiert nach Anforderung, Drehzahlen, Temperaturen und Druck und verhindert Surge, Flame-out und Überschreitungen.",
+      "FADEC: volle Autorität, meist zwei Kanäle; vereinfacht Start und Betrieb.",
+      "Öl schmiert Lager und Getriebe, Kühler, Filter, Chip Detector, Dichtungen.",
+      "Start: Starter dreht Verdichter, Zündung, Kraftstoff; Hot start, Hung start, Wet start, Dry crank.",
+      "Überwachen: Torque, TOT/ITT, Ng, Nf, Öl, Vibration."
+     ],
+     "text": "Beim Anlassen stehen Temperatur und Drehzahl im Blick."
+    }
+   },
+   {
+    "quiz": "sys-turbine-3"
+   },
+   {
+    "quiz": "sys-turbine-4"
+   },
+   {
+    "card": {
+     "nr": 433,
+     "title": "Einlauf, Abgas, Leistung",
+     "fig": "sys_einlass",
+     "points": [
+      "Einlauf liefert gleichmäßige Strömung; Filter und Ablenker gegen Sand, Eis und FOD.",
+      "Abgasrohr führt das Gas ab; beim Turboshaft divergent, kaum Schub.",
+      "Leistung sinkt mit Temperatur, Höhe und Feuchte; flat rating begrenzt sie bei kühlem Wetter.",
+      "Zapfluft, Filter und Enteisung kosten Leistung.",
+      "Stufen: Take-off, Maximum Continuous, OEI (z. B. 30 Sekunden, 2 Minuten, Continuous)."
+     ],
+     "text": "OEI-Stufen dürfen nur bei Triebwerkausfall genutzt werden."
+    }
+   },
+   {
+    "quiz": "sys-turbine-5"
+   }
+  ]
+ },
+ {
+  "id": "sys-getriebe",
+  "s": "021",
+  "title": "Getriebe, Rotorkopf und Blätter",
+  "intro": "Antrieb, Rotorköpfe, Blätter, Heckrotor.",
+  "steps": [
+   {
+    "card": {
+     "nr": 434,
+     "title": "Getriebe, Kupplung, Freilauf, Bremse",
+     "fig": "sys_getriebe",
+     "points": [
+      "Hauptgetriebe senkt die Drehzahl, treibt Haupt- und Heckrotor, Generatoren, Pumpen, Lüfter; eigene Ölversorgung mit Druck, Temperatur, Chip Detector.",
+      "Antriebswellen mit Kupplungen gleichen kleine Fluchtfehler aus; bei gleicher Leistung: höhere Drehzahl, kleineres Moment.",
+      "Zwischen- und Heckgetriebe lenken um; im Heckgetriebe sitzt oft die Blattverstellung; Ölstand über Schauglas.",
+      "Getriebe zweimotoriger Hubschrauber haben eigene Leistungsgrenzen bei OEI.",
+      "Freilauf (Sprag oder Rollen): Rotor kann schneller drehen als der Antrieb (Autorotation). Kupplung (Fliehkraft, Riemen) zum Anlassen ohne Last.",
+      "Rotorbremse (Scheibe, hydraulisch oder Seil): nur unter der Höchstdrehzahl; Blattsegeln bei Wind, Brandgefahr bei Überhitzung.",
+      "Getriebelager dämpfen Vibrationen."
+     ],
+     "text": "Fällt das Triebwerk aus, trennt der Freilauf den Rotor vom Antrieb."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-1"
+   },
+   {
+    "quiz": "sys-getriebe-2"
+   },
+   {
+    "card": {
+     "nr": 435,
+     "title": "Rotorköpfe",
+     "fig": "sys_koepfe",
+     "points": [
+      "Teetering (halbstarr): zwei Blätter auf einem gemeinsamen Schlaggelenk; negatives g kann Mast Bumping verursachen.",
+      "Gelenkig: Schlag-, Schwenk- und Blattverstellgelenk; Dämpfer begrenzen Lead/Lag.",
+      "Gelenklos: Bewegung durch biegsame Elemente, virtueller Schlaggelenkabstand groß: direkte Steuerung.",
+      "Lagerlos: Flexbeam, auch die Blattverstellung durch Verdrehen.",
+      "Werkstoffe: Composite, GFK, Legierungen, Elastomerlager (wartungsarm).",
+      "Schmierung: Fett, Öl (Sichtkontrolle) oder wartungsfrei; Risse und Spiel prüfen; Einstellung durch Lenkerlängen, Gewichte, Trim Tabs.",
+      "Anordnungen: Tandem, koaxial, nebeneinander (kein Heckrotor)."
+     ],
+     "text": "Die Bauart bestimmt Verhalten, Wartung und Grenzen."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-3"
+   },
+   {
+    "card": {
+     "nr": 436,
+     "title": "Blätter und Beanspruchung",
+     "fig": "sys_rotor",
+     "points": [
+      "Aufbau: Holm trägt, Wabe oder Schaum stützt, Haut formt; Nasenkante mit Erosionsschutz; Wurzelbeschlag, Gewichte, Trim Tabs; Torsionssteifigkeit nötig.",
+      "Fliehkraft zieht am Blattanschluss und wächst mit Masse und Quadrat der Drehzahl: Grenze der NR.",
+      "Starre Befestigung würde große Biegemomente übertragen; Schlaggelenke und Flexelemente vermeiden das.",
+      "Blattspitzenformen (rechteckig, zugespitzt, gepfeilt, BERP) beeinflussen Lärm und Kompressibilität.",
+      "Blattheizung zyklisch, nicht alle Blätter gleichzeitig."
+     ],
+     "text": "Rotorblätter sind hoch beansprucht und werden vor jedem Flug kontrolliert."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-4"
+   },
+   {
+    "card": {
+     "nr": 437,
+     "title": "Heckrotor, Fenestron, NOTAR",
+     "fig": "sys_rotor",
+     "points": [
+      "Heckrotor gleicht das Drehmoment aus; sein Schubbedarf steigt mit der Triebwerksleistung. Delta-3 koppelt Schlagen mit Blattwinkel.",
+      "Heckrotor-Drift und Rollneigung: Heckrotor höher setzen, Mast neigen, Cyclic-Vorhalt.",
+      "Seitenflosse entlastet den Heckrotor im Vorwärtsflug.",
+      "Fenestron: ummantelt, sicherer am Boden, leiser im Vorbeiflug; braucht im Schweben mehr Leistung, höhere Masse.",
+      "NOTAR: Gebläse, Coanda-Effekt am Heckausleger und verstellbare Düse; kein freier Rotor, wenig Lärm.",
+      "Blätter oft mit Stahlhaut, Wabe und Nasenschutz, Ballast; Schlagmarken prüfen; Bodenpersonal fernhalten."
+     ],
+     "text": "Giergrenzen laut AFM beachten, besonders bei Seitenwind."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-5"
+   },
+   {
+    "card": {
+     "nr": 438,
+     "title": "Vibrationen",
+     "fig": "sys_vibration",
+     "points": [
+      "Intakte N Blätter: Kraftschwankungen gelangen mit N/rev (und Vielfachen) an die Zelle.",
+      "Ein Blatt außer Spur: 1/rev vertikal; Massenunwucht: 1/rev seitlich.",
+      "Heckrotor: hochfrequent, oft in Pedalen.",
+      "Drei Messebenen: vertikal, seitlich, längs.",
+      "Folge: Ermüdung und Resonanzen in anderen Bauteilen; Abhilfe: Tracking, Balancing, Dämpfer, aktive Systeme mit Beschleunigungsgebern."
+     ],
+     "text": "Eine neue oder zunehmende Vibration ist ein Warnzeichen."
+    }
+   },
+   {
+    "quiz": "sys-getriebe-6"
+   }
+  ]
+ },
+ {
+  "id": "sys-schutz",
+  "s": "021",
+  "title": "Enteisung, Brandschutz, Luft",
+  "intro": "Zapfluft, Klima, Eis, Feuer und Sicht.",
+  "steps": [
+   {
+    "card": {
+     "nr": 439,
+     "title": "Klimaanlage und Heizung",
+     "fig": "sys_klima",
+     "points": [
+      "Zweck: Temperatur, Lüftung, Entfeuchtung, beschlagfreie Scheiben.",
+      "Dampfkreisanlage: Verdichter, Kondensator, Expansionsventil, Verdampfer, Gebläse; Antrieb vom Hilfsgetriebe oder elektrisch.",
+      "Heizung: Zapfluft, Abgas-Wärmetauscher oder Brenner.",
+      "Anzeigen und Warnungen nach AFM; kostet Leistung."
+     ],
+     "text": "Bei Rauch oder Geruch Heizung und Lüftung nach AFM schalten."
+    }
+   },
+   {
+    "quiz": "sys-schutz-1"
+   },
+   {
+    "card": {
+     "nr": 440,
+     "title": "Zapfluft, Enteisung, Feuer, Sicht",
+     "fig": "sys_schutz",
+     "points": [
+      "Pneumatik: beim Kolbenmotor Kompressor oder Vakuumpumpe (Instrumente, Heizung, Enteisung); bei der Turbine Zapfluft aus Triebwerk, APU oder Bodengerät für Anti-Ice, Starter, Hydraulikbehälter; Ventile, Regler, Sensoren, Warnung bei Leck und Übertemperatur.",
+      "Anti-icing verhindert Eis, de-icing entfernt es; Heißluft, Elektrik, Flüssigkeit, aufblasbare Boots. Eisdetektoren: Druck oder Resonanzfrequenz.",
+      "Rauchmelder optisch oder Ionisation; Feuermelder als Bimetall, Dauerschleife oder gasgefüllt, oft doppelte Schleife; Testfunktion.",
+      "Löschanlage mit zwei Entladungen je Triebwerk, Hahn und Auslöser.",
+      "Regenschutz: Wischer, Flüssigkeit, Beschichtung. Pitot-/Static-Heizung."
+     ],
+     "text": "Alle Warnsysteme werden vor dem Flug getestet."
+    }
+   },
+   {
+    "quiz": "sys-schutz-2"
+   },
+   {
+    "quiz": "sys-schutz-3"
+   }
+  ]
+ },
+ {
   "id": "k5",
   "s": "022",
   "title": "Druckinstrumente",
@@ -5085,6 +6437,346 @@
   ]
  },
  {
+  "id": "mb-grenzen",
+  "s": "031",
+  "title": "Warum Massen- und Schwerpunktgrenzen",
+  "intro": "Struktur, Leistung und Steuerbarkeit.",
+  "steps": [
+   {
+    "card": {
+     "nr": 326,
+     "title": "Masse und Struktur",
+     "fig": "mb_struktur",
+     "points": [
+      "Die Zelle, der Rotor und das Landegestell sind für eine Höchstmasse mit bestimmten Lastvielfachen ausgelegt.",
+      "Im Kurvenflug oder in Böen wirkt Masse × Lastfaktor: bei 60° Querneigung das Doppelte.",
+      "Überladung kann bleibende Verformung oder Bruch verursachen und verkürzt die Lebensdauer dynamischer Teile (Ermüdung).",
+      "Die Grenze sichert Festigkeitsreserven."
+     ],
+     "text": "Jedes Kilogramm muss von Rotor und Zelle getragen werden, im Manöver sogar mehrfach. Deshalb begrenzt der Hersteller die Masse."
+    }
+   },
+   {
+    "card": {
+     "nr": 327,
+     "title": "Masse und Leistung",
+     "fig": "mb_leistung",
+     "points": [
+      "Mehr Masse braucht mehr Rotorschub und damit mehr Leistung.",
+      "Schwebehöhe, Steigleistung, Dienstgipfelhöhe und Reichweite sinken.",
+      "Bei hoher Dichtehöhe kann die zulässige Masse deutlich unter der strukturellen Höchstmasse liegen.",
+      "Autorotation: Masse beeinflusst Sinkrate und Rotordrehzahl."
+     ],
+     "text": "Die Masse entscheidet, ob die verfügbare Leistung reicht. An heißen Tagen in großer Höhe ist oft die Leistung die Grenze, nicht die Struktur."
+    }
+   },
+   {
+    "quiz": "mb-grenzen-1"
+   },
+   {
+    "quiz": "mb-grenzen-2"
+   },
+   {
+    "card": {
+     "nr": 328,
+     "title": "Schwerpunkt und Steuerbarkeit",
+     "fig": "mb_lage",
+     "points": [
+      "Der Schwerpunkt (CG) ist der Punkt, in dem man sich die Gewichtskraft angreifend denkt.",
+      "Vor der vorderen Grenze: Nase tief, Stick weit hinten; Abfangen und Verzögern (auch in der Autorotation) können unmöglich werden.",
+      "Hinter der hinteren Grenze: Heck tief, Stick weit vorne; die Höchstgeschwindigkeit ist nicht erreichbar, Böen können nicht mehr ausgesteuert werden.",
+      "Auch seitlich gibt es Grenzen.",
+      "Weit vom Mast entfernte Schwerpunkte kosten Leistung (Rumpfanstellung, Schlagbewegung): Geschwindigkeit, Flugdauer und Reichweite sinken, die Materialbelastung steigt."
+     ],
+     "text": "Der Rumpf hängt wie ein Pendel unter dem Rotor. Liegt der Schwerpunkt nicht unter dem Mast, muss der Stick das ausgleichen, und der verbleibende Steuerweg wird kleiner."
+    }
+   },
+   {
+    "quiz": "mb-grenzen-3"
+   },
+   {
+    "quiz": "mb-grenzen-4"
+   }
+  ]
+ },
+ {
+  "id": "mb-begriffe",
+  "s": "031",
+  "title": "Massenbegriffe und Höchstmassen",
+  "intro": "Von der Leermasse bis zur zulässigen Startmasse.",
+  "steps": [
+   {
+    "card": {
+     "nr": 329,
+     "title": "Massenbegriffe",
+     "fig": "mb_massen",
+     "points": [
+      "Basic Empty Mass (BEM): Hubschrauber mit fester Ausrüstung, nicht ausfliegbarem Kraftstoff und Betriebsflüssigkeiten.",
+      "Dry Operating Mass (DOM): einsatzbereit, ohne ausfliegbaren Kraftstoff und ohne Verkehrslast (also mit Crew, Crewgepäck, Einsatzausrüstung).",
+      "Operating Mass = DOM + Take-off Fuel. Zero Fuel Mass = DOM + Traffic Load.",
+      "Take-off Mass = Operating Mass + Traffic Load. Ramp/Taxi Mass = TOM + Taxi Fuel.",
+      "Landing Mass = TOM − Trip Fuel. In-flight (gross) Mass: Masse zu einem Zeitpunkt im Flug."
+     ],
+     "text": "Alle Massenbegriffe bauen aufeinander auf. Wer die Kette kennt, kann jede fehlende Größe berechnen."
+    }
+   },
+   {
+    "card": {
+     "nr": 330,
+     "title": "Verkehrslast und Kraftstoff",
+     "fig": "mb_last",
+     "points": [
+      "Traffic Load / Payload: Passagiere, Gepäck, Fracht, nicht zum Betrieb gehörende Ausrüstung und Ballast.",
+      "Block Fuel: gesamter Kraftstoff vor dem Anlassen. Take-off Fuel = Block Fuel − Taxi Fuel.",
+      "Reserven: Contingency, Alternate, Final Reserve, Additional; darüber hinaus Extra Fuel.",
+      "Masse = Volumen × Dichte. Standardwerte, wenn die tatsächliche Dichte unbekannt ist: Jet A-1 0,79 kg/l, AVGAS 0,71 kg/l.",
+      "1 US gal = 3,785 l; 1 Imp gal = 4,546 l; 1 lb = 0,4536 kg.",
+      "Beim Wiegen/Beladen die tatsächliche Dichte verwenden, sonst die im Betriebshandbuch festgelegte."
+     ],
+     "text": "Die Verkehrslast ist das, was befördert wird. Der Kraftstoff teilt sich in Roll-, Reise- und Reserveanteile."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-1"
+   },
+   {
+    "quiz": "mb-begriffe-2"
+   },
+   {
+    "quiz": "mb-begriffe-3"
+   },
+   {
+    "card": {
+     "nr": 331,
+     "title": "Höchstmassen",
+     "fig": "mb_grenzen",
+     "points": [
+      "Strukturell: Max. Ramp/Taxi Mass, Max. Take-off Mass, Max. Landing Mass, Max. Zero Fuel Mass (v. a. bei Flugzeugen).",
+      "Mit Außenlast gilt eine eigene, meist höhere maximale Fluggesamtmasse (external gross mass).",
+      "Performance-limited TOM/LM: höchste Masse, mit der die geforderten Leistungen unter den aktuellen Bedingungen erfüllt werden.",
+      "Regulated TOM/LM: der kleinere Wert aus struktureller und leistungsbedingter Grenze."
+     ],
+     "text": "Maßgeblich ist immer die strengste Grenze, getrennt für Start und Landung."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-4"
+   },
+   {
+    "card": {
+     "nr": 332,
+     "title": "Zulässige Last berechnen",
+     "fig": "mb_rechnung",
+     "points": [
+      "Allowed Mass for Take-off = Minimum aus Regulated TOM, Regulated LM + Trip Fuel und gegebenenfalls MZFM + Take-off Fuel.",
+      "Allowed Traffic Load = Allowed TOM − DOM − Take-off Fuel.",
+      "Underload = Allowed Traffic Load − tatsächliche Traffic Load (negativ: Overload).",
+      "Umgekehrt: höchster möglicher Kraftstoff = Allowed TOM − DOM − Traffic Load (höchstens Tankinhalt)."
+     ],
+     "text": "Erst die zulässige Startmasse bestimmen, dann davon abziehen, was schon feststeht."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-5"
+   },
+   {
+    "quiz": "mb-begriffe-6"
+   },
+   {
+    "card": {
+     "nr": 333,
+     "title": "Standardmassen",
+     "fig": "mb_standard",
+     "points": [
+      "Die Masse der Verkehrslast wird gewogen oder mit Standardmassen bestimmt.",
+      "Passagiere (Mann/Frau): 1–5 Sitze 104/86 kg, 6–9 Sitze 96/78 kg, 10–19 Sitze 92/74 kg, ab 20 Sitzen 88/70 kg; Kinder 35 kg.",
+      "Crew inklusive Handgepäck: Flight/Technical Crew 85 kg, Cabin Crew 75 kg.",
+      "Hubschrauber: 6 kg Abzug ohne Handgepäck in der Kabine, 3 kg Zuschlag für Überlebensanzug; Gepäck ab 20 Sitzen 13 kg Standard, darunter wiegen.",
+      "Unter 6 Sitzen darf die Angabe des Passagiers plus Zuschlag (mind. 4 kg Kleidung, 6 kg Handgepäck) verwendet werden."
+     ],
+     "text": "Die Tabellen stehen in den Bestimmungen zum gewerblichen Flugbetrieb und im Betriebshandbuch."
+    }
+   },
+   {
+    "quiz": "mb-begriffe-7"
+   },
+   {
+    "quiz": "mb-begriffe-8"
+   }
+  ]
+ },
+ {
+  "id": "mb-unterlagen",
+  "s": "031",
+  "title": "Wiegen und Unterlagen",
+  "intro": "Leermasse bestimmen und Daten finden.",
+  "steps": [
+   {
+    "card": {
+     "nr": 334,
+     "title": "Wiegen",
+     "fig": "mb_wiegen",
+     "points": [
+      "Gewerblicher Betrieb: Wägung vor der ersten Inbetriebnahme, dann alle 4 Jahre (Einzelmassen) bzw. 9 Jahre (Flottenmassen); außerdem, wenn die Auswirkung von Änderungen nicht genau bekannt ist.",
+      "Änderungen und Reparaturen werden dokumentiert; Neuberechnung, wenn sich die DOM um mehr als 0,5 % der maximalen Landemasse ändert.",
+      "Durchführung durch Hersteller oder genehmigten Instandhaltungsbetrieb, in geschlossener Halle, Luftfahrzeug sauber, komplett und waagrecht.",
+      "Gesamtmasse = Summe der Auflagekräfte (abzüglich Tara).",
+      "CG-Arm = Σ (Kraft × Arm) / Σ Kraft."
+     ],
+     "text": "Die Wägung liefert Leermasse und Leerschwerpunkt. Beide stehen im Wiegebericht und sind der Ausgangspunkt jeder Beladerechnung."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-1"
+   },
+   {
+    "quiz": "mb-unterlagen-2"
+   },
+   {
+    "card": {
+     "nr": 335,
+     "title": "Unterlagen",
+     "fig": "mb_unterlagen",
+     "points": [
+      "Bezugsebene (datum) und Hebelarme: Flughandbuch (AFM/RFM), Kapitel Masse und Schwerpunkt.",
+      "Leermasse, Leerschwerpunkt bzw. Leermoment und Ausrüstung: Wiegebericht.",
+      "Grenzen längs und quer, Sitz- und Gepäckraumarme, Tankinhalte und Tankarme: Flughandbuch.",
+      "Abweichungen von der Standardkonfiguration (Doppelsteuer, Sitze, Zusatztank, Lasthaken, Crew) mit den dort angegebenen Massen und Momenten berücksichtigen.",
+      "Schwerpunktangabe als Arm vom Datum (oder bei Flugzeugen in % MAC); Moment oft reduziert (z. B. /100)."
+     ],
+     "text": "Vor jeder Rechnung prüfst du, welches Datum, welche Einheiten und welche Konfiguration gelten."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-3"
+   },
+   {
+    "card": {
+     "nr": 336,
+     "title": "Mass-and-Balance-Dokumentation und Ladeblatt",
+     "fig": "mb_blatt",
+     "points": [
+      "Vor jedem gewerblichen Flug: Dokumentation mit Kennzeichen, Flug, Datum, Kommandant, Ersteller, DOM, Kraftstoff, Zuladung, TOM, LM, ZFM, Schwerpunkt und Grenzwerten.",
+      "Die verladende Aufsicht und der Kommandant bestätigen sie per Unterschrift (oder gleichwertig).",
+      "Last-minute-Änderungen werden nachgetragen; über dem festgelegten Höchstmaß neue Dokumentation.",
+      "Ladeblatt Hubschrauber: Massen und Momente zeilenweise addieren, CG = Moment/Masse, Punkte für Zero Fuel, Take-off und Landung in die Hüllkurve eintragen.",
+      "Grafisches Verfahren: aus dem Ladediagramm je Posten das Moment ablesen, addieren, im CG-Diagramm prüfen.",
+      "In-flight-Änderungen (Kraftstoff, Absetzen von Personen, Winde, Außenlast) beim Hubschrauber mitrechnen."
+     ],
+     "text": "Das Ladeblatt zeigt, dass Masse und Schwerpunkt während des ganzen Fluges in den Grenzen bleiben."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-4"
+   },
+   {
+    "card": {
+     "nr": 337,
+     "title": "Indexmethode",
+     "fig": "mb_index",
+     "points": [
+      "Momente werden durch eine Konstante geteilt und um einen Referenzarm und eine Konstante verschoben.",
+      "Index = Masse × (Arm − Referenzarm) / C + K.",
+      "Dry Operating Index (DOI): Index der DOM.",
+      "Vorteil: kleine, handliche Zahlen, weniger Rechenfehler, einfache Grafiken."
+     ],
+     "text": "Ein Index ist ein umgerechnetes Moment. Formel und Konstanten stehen in den Flugzeugunterlagen."
+    }
+   },
+   {
+    "quiz": "mb-unterlagen-5"
+   }
+  ]
+ },
+ {
+  "id": "mb-verschieben",
+  "s": "031",
+  "title": "Schwerpunkt verlegen",
+  "intro": "Verschieben, Ballast und Entladen rechnen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 338,
+     "title": "Last verschieben",
+     "fig": "mb_schieben",
+     "points": [
+      "Verschobene Masse × Weg = Gesamtmasse × Schwerpunktänderung.",
+      "m = M × ΔCG / d bzw. d = M × ΔCG / m.",
+      "Die Gesamtmasse bleibt gleich.",
+      "Richtung: Soll der CG nach vorne, muss Masse nach vorne."
+     ],
+     "text": "Beim Umladen ändert sich nur die Momentensumme, nicht die Masse."
+    }
+   },
+   {
+    "quiz": "mb-verschieben-1"
+   },
+   {
+    "card": {
+     "nr": 339,
+     "title": "Ballast und Entladen",
+     "fig": "mb_ballast",
+     "points": [
+      "Zuladen: m = M × ΔCG / Abstand zwischen Ladearm und neuem CG.",
+      "Entfernen: gleiche Form, Abstand zwischen Arm der entfernten Last und neuem CG.",
+      "Gesucht ist die Ladeposition: Arm = ((M + m) × CG neu − M × CG alt) / m.",
+      "Danach immer Höchstmasse, Boden- und Fachgrenzen prüfen; Ballast sicher befestigen."
+     ],
+     "text": "Mit der Momentenbilanz lässt sich jede dieser Aufgaben lösen: altes Moment plus oder minus Änderung ergibt neue Masse mal neuem Schwerpunkt."
+    }
+   },
+   {
+    "quiz": "mb-verschieben-2"
+   }
+  ]
+ },
+ {
+  "id": "mb-fracht",
+  "s": "031",
+  "title": "Fracht und Sicherung",
+  "intro": "Frachtarten, Bodenbelastung und Verzurren.",
+  "steps": [
+   {
+    "card": {
+     "nr": 340,
+     "title": "Boden- und Streckenlast",
+     "fig": "mb_boden",
+     "points": [
+      "Maximum Floor Load: höchste Masse je Fläche (kg/m²).",
+      "Maximum Running Load: höchste Masse je Längeneinheit (kg/m).",
+      "Erforderliche Fläche = Masse / zulässige Flächenlast.",
+      "Höchste Containermasse = Kontaktfläche × zulässige Flächenlast.",
+      "Lastverteilerplatten vergrößern die Kontaktfläche."
+     ],
+     "text": "Auch unter der Höchstmasse kann ein kleiner, schwerer Gegenstand den Boden überlasten."
+    }
+   },
+   {
+    "quiz": "mb-fracht-1"
+   },
+   {
+    "quiz": "mb-fracht-2"
+   },
+   {
+    "card": {
+     "nr": 341,
+     "title": "Frachtarten und Sicherung",
+     "fig": "mb_sichern",
+     "points": [
+      "Frachtarten: Container (ULD), Paletten, Stückgut (bulk).",
+      "Vorteile von Containern und Paletten: schnelles Be- und Entladen, Schutz der Fracht, definierte Befestigung.",
+      "Sichern verhindert Verrutschen (CG-Änderung), Blockieren von Steuerung oder Ausgängen, Schäden und Verletzungen.",
+      "ULD: Riegel auf Rollenbahnen oder Gurte zu Zurrpunkten; Stückgut: Netze an Befestigungs- und Zurrpunkten."
+     ],
+     "text": "Alles an Bord muss so befestigt sein, dass es auch bei Turbulenz und harter Landung an seinem Platz bleibt."
+    }
+   },
+   {
+    "quiz": "mb-fracht-3"
+   }
+  ]
+ },
+ {
   "id": "k8",
   "s": "033",
   "title": "Kraftstoff und Flugzeit",
@@ -5301,6 +6993,284 @@
    },
    {
     "quiz": "S-l1-2"
+   }
+  ]
+ },
+ {
+  "id": "perf-recht",
+  "s": "034",
+  "title": "Zulassung und Leistungsklassen",
+  "intro": "CS-27/29, Kategorie A und B, Performance Class 1 bis 3.",
+  "steps": [
+   {
+    "card": {
+     "nr": 342,
+     "title": "CS-27, CS-29, Kategorie A und B",
+     "fig": "perf_cs",
+     "points": [
+      "CS-27 (Small Rotorcraft): bis 3175 kg höchste Masse und höchstens 9 Passagiersitze.",
+      "CS-29 (Large Rotorcraft): darüber, mit strengeren Forderungen an Struktur, Systeme und Leistung; über 9072 kg und ab 10 Passagiersitzen ist Kategorie A Pflicht.",
+      "Category A: mehrmotorig mit getrennten Triebwerken und Systemen; Leistungsdaten sichern bei Ausfall des kritischen Triebwerks die Weiterflug- oder Abbruchmöglichkeit.",
+      "Category B: ein- oder mehrmotorig ohne diese Garantie; bei Ausfall wird eine ungeplante Landung angenommen.",
+      "Für die Einhaltung der Betriebsverfahren ist der Kommandant verantwortlich."
+     ],
+     "text": "Die Bauvorschrift beschreibt, was der Hubschrauber kann. Die Leistungsklasse beschreibt, wie er betrieben wird."
+    }
+   },
+   {
+    "quiz": "perf-recht-1"
+   },
+   {
+    "quiz": "perf-recht-2"
+   },
+   {
+    "card": {
+     "nr": 343,
+     "title": "Performance Class 1, 2 und 3",
+     "fig": "perf_klassen",
+     "points": [
+      "PC1: Bei Ausfall des kritischen Triebwerks jederzeit Landung auf der verfügbaren Startabbruchstrecke oder sicherer Weiterflug. Verlangt Category A.",
+      "PC2: Weiterflug ist möglich, außer früh im Start oder spät in der Landung; dann kann eine Notlandung nötig sein. Verlangt Category A.",
+      "PC3: Bei Triebwerkausfall kann (mehrmotorig) bzw. wird (einmotorig) eine Notlandung nötig sein. Category A oder B.",
+      "Welche Leistungsklasse möglich ist, hängt von Hubschrauber und AFM-Daten, Betriebsart, Landeplatz und Umgebung ab."
+     ],
+     "text": "Die Leistungsklasse sagt, was nach einem Triebwerkausfall noch garantiert ist."
+    }
+   },
+   {
+    "quiz": "perf-recht-3"
+   },
+   {
+    "card": {
+     "nr": 344,
+     "title": "Wind, Hindernisse und AFM-Daten",
+     "fig": "perf_diagramm",
+     "points": [
+      "Maßgeblich sind die zugelassenen Leistungsdaten des Flughandbuchs (AFM).",
+      "Gegenwind darf für Start, Steigflugbahn und Landung höchstens zu 50 % angerechnet werden (bei ≥ 5 kt gemeldet); Rückenwind ist mindestens zu 150 % zu berücksichtigen.",
+      "Diagramm lesen: mit Druckhöhe beginnen, zur Temperatur gehen, Masse ablesen; Windkorrektur zuletzt.",
+      "Nur innerhalb der angegebenen Bereiche ablesen, nicht extrapolieren.",
+      "Ebenso liest man maximale Windkomponente, Start- und Landemasse, HV-Grenzen, Zeit, Strecke und Kraftstoff im Steig- und Sinkflug, Steigrate bei VY, Reisegeschwindigkeit und Verbrauch."
+     ],
+     "text": "Jede Leistungsaufgabe beginnt mit den richtigen Eingangswerten: Druckhöhe, Temperatur, Masse, Wind."
+    }
+   },
+   {
+    "quiz": "perf-recht-4"
+   },
+   {
+    "quiz": "perf-recht-5"
+   }
+  ]
+ },
+ {
+  "id": "perf-pc3",
+  "s": "034",
+  "title": "Performance Class 3",
+  "intro": "Einmotorig: Bedingungen, Massen, Reise.",
+  "steps": [
+   {
+    "card": {
+     "nr": 345,
+     "title": "Betrieb in PC3",
+     "fig": "perf_klasse3",
+     "points": [
+      "Nur über nicht feindlichem Gelände (non-hostile environment), wo eine sichere Notlandung möglich ist; Ausnahmen mit Genehmigung (CAT.POL.H.305 für Start/Landung, H.420 über feindlichem Gelände außerhalb dicht besiedelter Gebiete).",
+      "Nicht ohne Bodensicht, nicht bei Nacht, nicht bei Wolkenuntergrenze unter 600 ft oder Sicht unter 800 m.",
+      "Startmasse: höchstens MCTOM und die Masse für Schweben im Bodeneffekt (HIGE) mit Startleistung; ist HIGE unwahrscheinlich (z. B. Hindernis), die HOGE-Masse. Landung sinngemäß.",
+      "Auf der Strecke nie unter der Mindestflughöhe; bei Ausfall sichere Notlandung möglich."
+     ],
+     "text": "Mit einem Triebwerk muss immer ein Platz für die Autorotation erreichbar sein."
+    }
+   },
+   {
+    "quiz": "perf-pc3-1"
+   },
+   {
+    "quiz": "perf-pc3-2"
+   },
+   {
+    "card": {
+     "nr": 346,
+     "title": "Reichweite und Flugdauer",
+     "fig": "perf_reichweite",
+     "points": [
+      "Flugdauer = nutzbarer Kraftstoff (ohne Reserve) / Verbrauch je Stunde.",
+      "Reichweite = Flugdauer × Geschwindigkeit über Grund.",
+      "Maximale Flugdauer: Geschwindigkeit des kleinsten Leistungsbedarfs (VmaxEnd).",
+      "Maximale Reichweite: Geschwindigkeit mit dem kleinsten Verbrauch je Strecke (VmaxRange); Gegenwind erhöht, Rückenwind senkt sie.",
+      "Größere Höhe: Turbine verbraucht weniger, die TAS für maximale Flugdauer steigt meist etwas; VNE sinkt."
+     ],
+     "text": "Aus Kraftstoff und Verbrauch folgen Zeit und Strecke. Die Reserve wird immer zuerst abgezogen."
+    }
+   },
+   {
+    "quiz": "perf-pc3-3"
+   }
+  ]
+ },
+ {
+  "id": "perf-theorie",
+  "s": "034",
+  "title": "Leistungstheorie",
+  "intro": "Flugphasen, Kurven, HV-Diagramm und Einflüsse.",
+  "steps": [
+   {
+    "card": {
+     "nr": 347,
+     "title": "Leistungsbedarf und Leistungsangebot",
+     "fig": "perf_kurve",
+     "points": [
+      "Flugphasen: Start, Steigflug, Horizontalflug, Sinkflug, Anflug und Landung; je nach Platz und Hindernissen sind unterschiedliche Start- und Landeverfahren nötig.",
+      "Bedarf hoch im Schwebeflug, Minimum bei mittlerer Fahrt, dann starker Anstieg.",
+      "VY: größter Leistungsüberschuss, beste Steigrate; nahe VmaxEnd (geringster Verbrauch je Stunde).",
+      "VmaxRange: Tangente vom Ursprung an die Bedarfskurve.",
+      "Schnittpunkt von Bedarf und Angebot: höchste Horizontalgeschwindigkeit (sofern nicht VNE früher begrenzt).",
+      "Maximale Reisegeschwindigkeit: bei höchster Dauerleistung."
+     ],
+     "text": "Aus dem Abstand zwischen beiden Kurven ergibt sich, was der Hubschrauber bei welcher Fahrt kann."
+    }
+   },
+   {
+    "quiz": "perf-theorie-1"
+   },
+   {
+    "card": {
+     "nr": 348,
+     "title": "Höhen-Geschwindigkeits-Diagramm",
+     "fig": "perf_hv",
+     "points": [
+      "Zeigt Kombinationen aus Höhe und Fahrt, aus denen nach Triebwerkausfall keine sichere Autorotationslandung gewährleistet ist.",
+      "Oberer Bereich: langsam und mittlere Höhe; unterer: schnell und sehr tief.",
+      "Das „Knie“ ist die höchste Fahrt des oberen Bereichs.",
+      "Hohe Dichtehöhe und Masse vergrößern die Bereiche.",
+      "Start- und Landeprofile führen außen herum."
+     ],
+     "text": "Man nennt es auch Dead Man’s Curve. Wer außerhalb bleibt, hat genug Höhe oder Fahrt, um die Autorotation einzuleiten."
+    }
+   },
+   {
+    "quiz": "perf-theorie-2"
+   },
+   {
+    "card": {
+     "nr": 349,
+     "title": "Einflüsse auf die Leistung",
+     "fig": "perf_einfluss",
+     "points": [
+      "Druckhöhe und Temperatur erhöhen die Dichtehöhe: weniger Triebwerksleistung und Rotorschub.",
+      "Feuchte Luft ist etwas weniger dicht.",
+      "Masse: mehr Bedarf; Gegenwind: früher Übergangsauftrieb, Rückenwind verschlechtert Start und Steigen.",
+      "Konfiguration: Außenlasten, Partikelfilter, Zapfluft (bleed air), Heizung kosten Leistung oder erhöhen den Widerstand.",
+      "Schwerpunkt weit außerhalb der Mitte begrenzt Fahrt und erhöht den Widerstand.",
+      "Steigen, Reise und Sinken: hohe Temperatur und Höhe senken Steigrate und VNE; Wind ändert Gradient und Reichweite über Grund."
+     ],
+     "text": "Vor jedem Flug wird für die erwarteten Bedingungen geprüft, ob die Leistung reicht."
+    }
+   },
+   {
+    "quiz": "perf-theorie-3"
+   },
+   {
+    "card": {
+     "nr": 350,
+     "title": "Gipfelhöhen und Bodeneffekt",
+     "fig": "perf_gipfel",
+     "points": [
+      "Absolute ceiling: Höhe, in der die Steigrate 0 ist.",
+      "Service ceiling: Höhe mit festgelegter Reststeigrate (üblich 100 ft/min).",
+      "OEI service ceiling: Dienstgipfelhöhe mit ausgefallenem Triebwerk; Reststeigrate und Leistungsstufe laut AFM.",
+      "Operational ceiling: höchste im Betrieb nutzbare Höhe, laut AFM und Betriebsvorgaben.",
+      "HIGE: Schweben im Bodeneffekt (Höhe unter etwa einem Rotordurchmesser) braucht weniger Leistung als HOGE; die HOGE-Gipfelhöhe ist deshalb niedriger."
+     ],
+     "text": "Gipfelhöhen zeigen, wo die Leistungsreserve endet."
+    }
+   },
+   {
+    "quiz": "perf-theorie-4"
+   },
+   {
+    "card": {
+     "nr": 351,
+     "title": "Steigwinkel und Gradient",
+     "fig": "perf_gradient",
+     "points": [
+      "Climb angle: Winkel der Flugbahn gegen die Horizontale (in ruhender Luft).",
+      "Climb gradient: Höhengewinn / Horizontalstrecke in Prozent, ohne Wind.",
+      "Flight path angle und gradient: dasselbe über Grund, also mit Wind.",
+      "Gradient (%) ≈ Steigrate (ft/min) / (GS in kt × 1,013).",
+      "Er folgt aus dem Leistungsüberschuss, geteilt durch Gewicht und Geschwindigkeit: Wind und Masse verändern ihn."
+     ],
+     "text": "Für Hindernisse zählt, wie steil man steigt, nicht nur wie schnell."
+    }
+   },
+   {
+    "quiz": "perf-theorie-5"
+   }
+  ]
+ },
+ {
+  "id": "perf-begriffe",
+  "s": "034",
+  "title": "Begriffe und Category-A-Verfahren",
+  "intro": "Definitionen, TDP, LDP und Distanzen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 352,
+     "title": "Gelände, Plätze, Geschwindigkeiten",
+     "fig": "perf_begriffe",
+     "points": [
+      "Hostile environment: sichere Notlandung nicht möglich, Insassen nicht ausreichend vor den Elementen geschützt oder kein angemessener Such- und Rettungsdienst.",
+      "Congested area: Stadt- oder Siedlungsgebiet mit Wohn-, Gewerbe- oder Erholungsnutzung.",
+      "Elevated heliport (FATO mindestens 3 m über Umgebung), helideck (auf Offshore-Bauwerk), TLOF: Aufsetz- und Abhebefläche. Obstacle: Hindernis.",
+      "Safe forced landing: unvermeidbare Landung oder Notwasserung ohne zu erwartende Verletzte an Bord und am Boden.",
+      "MOPSC: höchste betrieblich genutzte Passagiersitzzahl. Take-off mass: Masse beim Start. R: Rotorradius.",
+      "AEO: alle Triebwerke arbeiten; OEI: ein Triebwerk ausgefallen.",
+      "VY, VNE, VLE (höchste Fahrt mit ausgefahrenem Fahrwerk), VLO (Fahrwerk ein-/ausfahren)."
+     ],
+     "text": "Diese Begriffe tauchen in Prüfungsfragen wörtlich auf."
+    }
+   },
+   {
+    "quiz": "perf-begriffe-1"
+   },
+   {
+    "card": {
+     "nr": 353,
+     "title": "Category A: Start",
+     "fig": "perf_start",
+     "points": [
+      "TDP (take-off decision point): Bei Erkennen des Ausfalls davor oder dort kann abgebrochen werden; ab TDP ist auch der Weiterflug sicher.",
+      "RTODRH: Strecke vom Startbeginn bis zum Stillstand nach Abbruch; ≤ RTODAH.",
+      "TODRH: Strecke bis VTOSS, 35 ft und positivem Steiggradienten; ≤ TODAH (oder Hindernisse mit mindestens 35 ft überfliegen).",
+      "Reported headwind: gemeldete Gegenwindkomponente. Bis TDP in Sicht zum Boden.",
+      "PC2: statt TDP-Logik gilt DPATO (defined point after take-off): davor kann eine Notlandung nötig sein. RP (rotation point) ist der Punkt des Drehens in die Vorwärtsbeschleunigung, CP (committal point) der Punkt, ab dem man auf die Plattform festgelegt ist.",
+      "DR: horizontale Strecke ab Ende der TODAH (für Hindernisfreiheit)."
+     ],
+     "text": "Der Entscheidungspunkt trennt Abbruch und Weiterflug."
+    }
+   },
+   {
+    "quiz": "perf-begriffe-2"
+   },
+   {
+    "card": {
+     "nr": 354,
+     "title": "Category A: Landung",
+     "fig": "perf_landung",
+     "points": [
+      "LDP (landing decision point): Bei Ausfall davor oder dort kann sicher gelandet oder durchgestartet werden (35 ft Hindernisfreiheit).",
+      "Ausfall nach dem LDP: Hindernisse überfliegen und in der FATO landen.",
+      "Der Teil nach dem LDP wird mit Bodensicht geflogen.",
+      "LDRH: horizontale Strecke von 50 ft über der Fläche bis zum Stillstand; ≤ LDAH (FATO plus erklärte Zusatzfläche).",
+      "PC2: DPBL (defined point before landing) markiert, ab wann bei Ausfall eine Notlandung nötig sein kann."
+     ],
+     "text": "Der LDP ist das Gegenstück zum TDP."
+    }
+   },
+   {
+    "quiz": "perf-begriffe-3"
    }
   ]
  },
@@ -6036,6 +8006,337 @@
   ]
  },
  {
+  "id": "nav-erde",
+  "s": "061",
+  "title": "Erde, Position und Richtung",
+  "intro": "Gestalt der Erde, Koordinaten und die drei Nordrichtungen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 355,
+     "title": "Gestalt und Drehung",
+     "fig": "nav_erde",
+     "points": [
+      "Das Geoid (Form der Meeresoberfläche nur unter Schwerkraft und Fliehkraft) ist unregelmäßig; Navigation nutzt Ellipsoide, für Koordinaten WGS-84.",
+      "Umfang etwa 40 000 km bzw. 21 600 NM.",
+      "Die Erde dreht sich von West nach Ost um ihre Achse; diese ist etwa 23,4° gegen die Senkrechte zur Bahnebene (Ekliptik) geneigt.",
+      "Die Neigung bestimmt Sonneneinstrahlung, Tageslänge und damit die Jahreszeiten."
+     ],
+     "text": "Für die Navigation rechnet man mit einem Ellipsoid, in Überschlägen mit einer Kugel."
+    }
+   },
+   {
+    "quiz": "nav-erde-1"
+   },
+   {
+    "card": {
+     "nr": 356,
+     "title": "Breite und Länge",
+     "fig": "nav_position",
+     "points": [
+      "Geodätische Breite: Winkel zwischen Äquatorebene und der Senkrechten auf das Ellipsoid, 0° bis 90° N/S; Breitenkreise verlaufen parallel zum Äquator.",
+      "Länge: Winkel zwischen Nullmeridian (Greenwich) und dem Ortsmeridian, 0° bis 180° E/W; Meridiane verlaufen von Pol zu Pol.",
+      "Differenzen: gleiche Halbkugel subtrahieren, verschiedene addieren; ergibt die Längendifferenz mehr als 180°, von 360° abziehen.",
+      "1° = 60′."
+     ],
+     "text": "Mit Breite und Länge ist jeder Ort eindeutig."
+    }
+   },
+   {
+    "quiz": "nav-erde-2"
+   },
+   {
+    "card": {
+     "nr": 357,
+     "title": "Nordrichtungen, Variation, Deviation",
+     "fig": "nav_nord",
+     "points": [
+      "True North: zum geografischen Nordpol; rechtweisende Richtungen werden an Meridianen gemessen.",
+      "Magnetic North: Richtung der horizontalen Komponente des Erdmagnetfelds. Variation = Winkel TN zu MN (Ost oder West); Linien gleicher Variation sind Isogonen.",
+      "Variation ändert sich mit dem Ort und langsam mit der Zeit.",
+      "Compass North: wohin der eingebaute Kompass zeigt. Deviation = Abweichung durch Bordmagnetfelder (Deviationstabelle).",
+      "True → Compass: östliche Werte abziehen, westliche addieren."
+     ],
+     "text": "Vom Kartenkurs zum Kompasskurs führt der Weg über Variation und Deviation."
+    }
+   },
+   {
+    "quiz": "nav-erde-3"
+   }
+  ]
+ },
+ {
+  "id": "nav-wind",
+  "s": "061",
+  "title": "Wind, Kurs und Winddreieck",
+  "intro": "WCA, Drift, Dreieck und die 1-in-60-Regel.",
+  "steps": [
+   {
+    "card": {
+     "nr": 358,
+     "title": "Querwind, Gegenwind, WCA",
+     "fig": "nav_wind",
+     "points": [
+      "Querwindkomponente XWC = W × sin α, Längskomponente = W × cos α (α: Winkel zwischen Wind und Kurs).",
+      "MDR-Näherung für sin α: 15° ≈ 0,25; 30° ≈ 0,5; 45° ≈ 0,7; 60° ≈ 0,9; ab etwa 75° ≈ 1.",
+      "Speed Factor SF = TAS / 60; WCA (°) = XWC / SF.",
+      "Die Drift ist die Versetzung durch den Wind; der WCA gleicht sie aus.",
+      "GS ≈ TAS − Gegenwind bzw. + Rückenwind; bei großem WCA ist die GS zusätzlich etwas kleiner (TAS × cos WCA)."
+     ],
+     "text": "Im Kopf rechnet man mit Faktoren, genau mit dem Navigationsrechner oder der Trigonometrie."
+    }
+   },
+   {
+    "quiz": "nav-wind-1"
+   },
+   {
+    "quiz": "nav-wind-2"
+   },
+   {
+    "card": {
+     "nr": 359,
+     "title": "Winddreieck",
+     "fig": "nav_dreieck",
+     "points": [
+      "Drei Vektoren: Heading/TAS (Markierung: ein Pfeil), Track/GS (zwei Pfeile), Windrichtung/-geschwindigkeit (drei Pfeile).",
+      "Heading + Wind = Track über Grund.",
+      "Gesucht meist: Heading und GS (Flugplanung), Wind (aus Heading/TAS und Track/GS) oder Track und GS (aus Heading/TAS und Wind).",
+      "Lösung grafisch, mit dem mechanischen Navigationsrechner oder mit MDR.",
+      "Drift: Winkel zwischen Heading und Track. Track Error (TKE): Winkel zwischen Soll- und Ist-Track; er ergibt sich aus WCA und Drift (mit Vorzeichen addiert)."
+     ],
+     "text": "Wer zwei der drei Vektoren kennt, findet den dritten."
+    }
+   },
+   {
+    "quiz": "nav-wind-3"
+   },
+   {
+    "quiz": "nav-wind-4"
+   },
+   {
+    "card": {
+     "nr": 360,
+     "title": "1-in-60-Regel",
+     "fig": "nav_sechzig",
+     "points": [
+      "1 NM Versatz auf 60 NM entspricht etwa 1°.",
+      "Track Error Angle = Versatz / geflogene Strecke × 60.",
+      "Closing Angle = Versatz / Reststrecke × 60.",
+      "Direkt zum nächsten Wegpunkt: Kursänderung = Track Error + Closing Angle.",
+      "Der Track Error bei einem Fix zeigt auch die tatsächliche mittlere Drift."
+     ],
+     "text": "Die Regel macht Kurskorrekturen im Kopf möglich."
+    }
+   },
+   {
+    "quiz": "nav-wind-5"
+   }
+  ]
+ },
+ {
+  "id": "nav-rechnen",
+  "s": "061",
+  "title": "Strecken, Geschwindigkeiten, Profile",
+  "intro": "Gradnetz, Einheiten, TAS/GS und Steig- oder Sinkflug.",
+  "steps": [
+   {
+    "card": {
+     "nr": 361,
+     "title": "Entfernungen und Einheiten",
+     "fig": "nav_distanz",
+     "points": [
+      "1 NM = 1,852 km, der Mittelwert einer Breitenminute auf WGS-84; eine Längenminute am Äquator ist ebenfalls etwa 1 NM.",
+      "Auf demselben Meridian: dLat in Minuten = NM. Auf Gegenmeridianen: über den Pol.",
+      "Auf demselben Breitenkreis: Departure (NM) = dLong in Minuten × cos φ.",
+      "1 SM = 1,609 km; 1 ft = 0,3048 m; 1 in = 2,54 cm; 1 NM ≈ 6076 ft.",
+      "Neue Koordinaten: Nord-Süd-Strecke /60 = dLat; Ost-West-Strecke / (60 × cos φ) = dLong.",
+      "Luftstrecke NAM = NM × TAS / GS: Gegenwind vergrößert sie; Höhe ändert die TAS und damit den Einfluss des Windes."
+     ],
+     "text": "Das Gradnetz ist zugleich ein Maßstab."
+    }
+   },
+   {
+    "quiz": "nav-rechnen-1"
+   },
+   {
+    "card": {
+     "nr": 362,
+     "title": "CAS, TAS, Mach, GS",
+     "fig": "nav_speed",
+     "points": [
+      "TAS aus CAS: mit dem Rechner (Druckhöhe, Temperatur) oder Faustregel +2 % je 1000 ft.",
+      "Mach M = TAS / Schallgeschwindigkeit a; a (kt) = 38,95 × √T (K).",
+      "Steigen mit konstanter CAS: TAS und Mach steigen; Sinken: umgekehrt. Bei konstantem Mach nimmt die CAS im Steigen ab.",
+      "GS = TAS ± Längswindkomponente; Zeit = Strecke / GS.",
+      "Revidierte GS = Reststrecke / verfügbare Zeit; mittlere GS aus zwei Fixen.",
+      "Im Flugdurchführungsplan neue GS, ETA und Verbrauch nachtragen."
+     ],
+     "text": "Gemessen wird die CAS, navigiert wird mit der GS."
+    }
+   },
+   {
+    "quiz": "nav-rechnen-2"
+   },
+   {
+    "card": {
+     "nr": 363,
+     "title": "Steig- und Sinkflug",
+     "fig": "nav_profil",
+     "points": [
+      "Gradient in Grad = (Höhe in ft / 100) / Strecke in NM; in % = (ft / 60) / NM; genau: arctan(Höhe/Strecke).",
+      "ROD (ft/min) = Gleitwinkel (°) × GS (NM/min) × 100 = Gradient (%) × GS (kt). Bei 3°: ≈ GS × 10 / 2.",
+      "Vertikalgeschwindigkeit = GS (kt) × ft/NM / 60.",
+      "Steigflug: TAS und Wind für 2/3 der Reiseflughöhe verwenden; Sinkflug: für die halbe Sinkhöhe.",
+      "Zeit = Höhenunterschied / Rate; Strecke = GS × Zeit. Flughandbücher enthalten dafür Diagramme.",
+      "Vor Beginn des Sinkflugs Position genau bestimmen."
+     ],
+     "text": "Mit wenigen Faustregeln lassen sich Beginn und Rate eines Sinkflugs im Kopf planen."
+    }
+   },
+   {
+    "quiz": "nav-rechnen-3"
+   },
+   {
+    "quiz": "nav-rechnen-4"
+   }
+  ]
+ },
+ {
+  "id": "nav-karten",
+  "s": "061",
+  "title": "Großkreis, Loxodrome und Karten",
+  "intro": "Kugelgeometrie, Projektionen und Kartenarbeit.",
+  "steps": [
+   {
+    "card": {
+     "nr": 364,
+     "title": "Großkreis und Loxodrome",
+     "fig": "nav_grosskreis",
+     "points": [
+      "Großkreis: Schnitt einer Ebene durch den Erdmittelpunkt; kürzeste Verbindung auf der Kugel (Äquator, Meridianpaare).",
+      "Kleinkreis: Ebene nicht durch den Mittelpunkt (Breitenkreise außer Äquator).",
+      "Vertex: nördlichster bzw. südlichster Punkt des Großkreises.",
+      "Der Großkreiskurs ändert sich laufend (außer auf Äquator und Meridianen).",
+      "Loxodrome (rhumb line): schneidet alle Meridiane unter gleichem Winkel, ist länger und liegt auf der Äquatorseite des Großkreises.",
+      "Der Längenunterschied zwischen beiden wächst mit Breite und Längendifferenz."
+     ],
+     "text": "Kurz oder konstant: Beides zugleich geht nur am Äquator und auf Meridianen."
+    }
+   },
+   {
+    "quiz": "nav-karten-1"
+   },
+   {
+    "card": {
+     "nr": 365,
+     "title": "Konvergenz und Conversion Angle",
+     "fig": "nav_konvergenz",
+     "points": [
+      "Meridiankonvergenz zwischen zwei Orten ≈ Längendifferenz × sin(mittlere Breite): 0 am Äquator, voll am Pol.",
+      "Um diesen Betrag ändert sich der Großkreiskurs zwischen beiden Orten.",
+      "Conversion Angle = Konvergenz / 2 = Winkel zwischen Großkreis und Loxodrome.",
+      "Nordhalbkugel: Ostwärts nimmt der Großkreiskurs zu, westwärts ab; Südhalbkugel umgekehrt."
+     ],
+     "text": "Damit rechnet man zwischen Großkreiskurs und konstantem Kurs um."
+    }
+   },
+   {
+    "quiz": "nav-karten-2"
+   },
+   {
+    "card": {
+     "nr": 366,
+     "title": "Kartenprojektionen",
+     "fig": "nav_projektion",
+     "points": [
+      "Forderung: winkeltreu (conformal) und ein Großkreis soll annähernd gerade sein.",
+      "Projektionsarten: azimutal, zylindrisch, konisch.",
+      "Direct Mercator: Loxodrome gerade; Maßstab wächst mit 1/cos φ. Maßstabszahl bei φ2 = Maßstabszahl bei φ1 × cos φ2 / cos φ1; gleiche Kartenlänge bedeutet in höherer Breite weniger Erdentfernung.",
+      "Lambert: Kegel mit 2 Standardparallelen; Meridiane gerade und zusammenlaufend; Konstante n = sin(Ursprungsbreite); Kartenkonvergenz = dLong × n. Maßstab an den Standardparallelen richtig, dazwischen kleiner, außerhalb größer (bei üblichem Abstand der Standardparallelen dazwischen < 1 % Abweichung).",
+      "Polar stereografisch: Meridiane gerade vom Pol, Breitenkreise konzentrisch, Konvergenz = dLong, Gerade nahe Großkreis in Polnähe.",
+      "Kursänderung entlang einer Geraden (Lambert, polar): dLong × n; daraus n, Ursprungsbreite oder dLong bestimmbar.",
+      "Loxodromenkurs ≈ Großkreiskurs in der Streckenmitte."
+     ],
+     "text": "Jede Projektion verzerrt etwas. Wichtig ist, welche Linie gerade erscheint."
+    }
+   },
+   {
+    "quiz": "nav-karten-3"
+   },
+   {
+    "quiz": "nav-karten-4"
+   },
+   {
+    "card": {
+     "nr": 367,
+     "title": "Maßstab und Kartenarbeit",
+     "fig": "nav_massstab",
+     "points": [
+      "Maßstab als Verhältniszahl, Maßstabsbalken oder Angabe; 1 : 500 000 heißt 1 cm = 5 km.",
+      "Erdstrecke = Kartenstrecke × Maßstabszahl.",
+      "Legende: Flugplätze, Lufträume, Hindernisse, Höhen, Funkfeuer nach ICAO-Symbolen.",
+      "Kurse und Strecken an der Karte messen (Meridian in Streckenmitte).",
+      "Standlinien: VOR-Radial (magnetisch, Variation an der Station), DME-Kreis, NDB-Peilung: QTE = MH + RB + VAR (Ost positiv)."
+     ],
+     "text": "Zwei Standlinien ergeben einen Standort."
+    }
+   },
+   {
+    "quiz": "nav-karten-5"
+   }
+  ]
+ },
+ {
+  "id": "nav-sicht",
+  "s": "061",
+  "title": "Zeit und Sichtnavigation",
+  "intro": "UTC, Dämmerung und Fliegen nach Merkmalen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 368,
+     "title": "Ortszeit, UTC, Zonenzeit",
+     "fig": "nav_zeit",
+     "points": [
+      "Mittlerer Sonnentag: 24 h; Local Mean Time (LMT) gilt je Meridian. 15° = 1 h, 1° = 4 min.",
+      "Östliche Länge: UTC = LMT − Längenzeit; westliche: UTC = LMT + Längenzeit.",
+      "Standard Time: gesetzliche Zeit eines Gebiets; Summer Time meist +1 h.",
+      "Internationale Datumsgrenze (etwa 180°): ostwärts einen Tag zurück, westwärts einen Tag vor.",
+      "Sunrise/Sunset: Oberrand der Sonne am Horizont; Civil Twilight: Sonne bis 6° darunter. Zeiten aus Almanach bzw. AIP.",
+      "Tageslänge hängt von Datum und Breite ab; mit der Höhe früherer Aufgang und späterer Untergang."
+     ],
+     "text": "Geflogen und geplant wird in UTC."
+    }
+   },
+   {
+    "quiz": "nav-sicht-1"
+   },
+   {
+    "quiz": "nav-sicht-2"
+   },
+   {
+    "card": {
+     "nr": 369,
+     "title": "Sichtnavigation",
+     "fig": "nav_sicht",
+     "points": [
+      "Map reading: Karte in Flugrichtung ausrichten und Merkmale zwischen Karte und Boden zuordnen.",
+      "Visual checkpoint: eindeutig, groß, kontrastreich (Gewässer, Autobahn, Bahn, Stadt); Aussehen ändert sich mit Jahreszeit, Schnee, Sonne und Sicht.",
+      "Höhenlinien verbinden Punkte gleicher Höhe; Höhenschichtfarben (layer tinting) zeigen das Relief.",
+      "Koppelposition (DR): aus letztem Fix, Heading, TAS, Wind und Zeit; Vergleich mit dem Fix verbessert ETA und Kurs.",
+      "Standlinien aus Merkmalen: zwei schneiden = Fix; eine quer = Fortschritt, eine längs = Versatz.",
+      "Tief: kleiner Sichtbereich, schnelle Vorbeifahrt; Dunst, Regen, Blendung; nachts nur Lichter, Gelände kaum erkennbar.",
+      "Wendepunkt ohne Merkmal: nach Zeit und Kurs drehen. Unsicher: Kurs halten, DR prüfen, FIS/Radar; verloren: zusätzlich Kraftstoff, Höhe, Notfrequenz 121,5. Ausweichen: Kurs, Strecke, Kraftstoff, Gelände und Lufträume prüfen."
+     ],
+     "text": "Sichtnavigation ist Koppeln, das an Merkmalen ständig überprüft wird."
+    }
+   },
+   {
+    "quiz": "nav-sicht-3"
+   }
+  ]
+ },
+ {
   "id": "k13",
   "s": "062",
   "title": "Funknavigation",
@@ -6524,6 +8825,428 @@
    },
    {
     "quiz": "S-bv1-14"
+   }
+  ]
+ },
+ {
+  "id": "ops-recht",
+  "s": "070",
+  "title": "Regelwerk, AOC und Unterlagen",
+  "intro": "ICAO Annex 6, EU Air OPS und was mitzuführen ist.",
+  "steps": [
+   {
+    "card": {
+     "nr": 370,
+     "title": "ICAO Annex 6 und EU Air OPS",
+     "fig": "ops_annex",
+     "points": [
+      "Annex 6 Part I: Flugzeuge im internationalen gewerblichen Luftverkehr (CAT); Part II: internationale Allgemeine Luftfahrt (Flugzeuge); Part III: Hubschrauber (CAT und Allgemeine Luftfahrt, ohne Arbeitsflüge).",
+      "In der EU: Verordnung (EU) Nr. 965/2012 mit Part-CAT, Part-ORO, Part-SPA, Part-NCC, Part-NCO, Part-SPO.",
+      "CAT: Beförderung von Passagieren, Fracht oder Post gegen Entgelt; Ausnahmen (z. B. bestimmte Rundflüge, Flugschulung) sind keine CAT.",
+      "Wer CAT betreibt, muss die Anforderungen erfüllen, weil Fluggäste ein höheres Schutzniveau erwarten; Gesetze, Vorschriften und Verfahren aller überflogenen Staaten sind einzuhalten."
+     ],
+     "text": "ICAO gibt den Rahmen, die EU-Verordnung die verbindlichen Regeln."
+    }
+   },
+   {
+    "quiz": "ops-recht-1"
+   },
+   {
+    "card": {
+     "nr": 371,
+     "title": "Begriffe und Lichter",
+     "fig": "ops_begriffe",
+     "points": [
+      "Flight time (Hubschrauber): vom Beginn der Rotorblattdrehung bis zum Stillstand am Ende des Flugs mit stehenden Rotoren.",
+      "Alternate heliport: Ausweichplatz, wenn Weiterflug zum oder Landung am vorgesehenen Ort nicht möglich oder ratsam ist (Start-, Strecken-, Zielausweichplatz).",
+      "Maintenance release: Bescheinigung, dass die Instandhaltung ordnungsgemäß durchgeführt wurde.",
+      "Flight safety documents system: geordnete, zusammenhängende Betriebsunterlagen. Ein Flugdatenanalyse-Programm (bei größeren Luftfahrzeugen) ist Teil des Sicherheitsmanagements.",
+      "Lichter: rot links, grün rechts, weiß nach hinten, dazu Anti-Collision-Licht."
+     ],
+     "text": "Diese Definitionen werden gern wörtlich abgefragt."
+    }
+   },
+   {
+    "quiz": "ops-recht-2"
+   },
+   {
+    "card": {
+     "nr": 372,
+     "title": "AOC und Managementsystem",
+     "fig": "ops_aoc",
+     "points": [
+      "CAT nur mit Air Operator Certificate (AOC) der zuständigen Behörde.",
+      "Voraussetzungen: Sitz im Staat, geeignete Organisation, benanntes Personal, Handbücher, Luftfahrzeuge, Instandhaltung; Erhalt nur bei fortlaufender Erfüllung.",
+      "Operations specifications: Muster, Gebiete, Betriebsarten, Genehmigungen.",
+      "Managementsystem: klare Verantwortlichkeiten, Safety Policy, Gefahrenerkennung und Risikomanagement, Schulung, Compliance Monitoring; dazu Unfallverhütung und Flugsicherheitsprogramm mit Meldewesen.",
+      "Kommunikationssprache der Crew und Sprache des Betriebshandbuchs müssen von allen verstanden werden."
+     ],
+     "text": "Das AOC ist die Betriebserlaubnis eines Luftfahrtunternehmens."
+    }
+   },
+   {
+    "quiz": "ops-recht-3"
+   },
+   {
+    "card": {
+     "nr": 373,
+     "title": "Dokumente an Bord und am Boden",
+     "fig": "ops_dokumente",
+     "points": [
+      "An Bord u. a.: AFM, Eintragungs- und Lufttüchtigkeitszeugnis (Original), Lärmzeugnis, AOC-Kopie mit Ops Specs, Funklizenz, Haftpflichtversicherung, Bordbuch, technisches Logbuch, Lizenzen/Medicals, ATS-Flugplan, NOTAM, Wetter, Karten, Masse/Schwerpunkt, relevante Handbuchteile.",
+      "Zusätzlich: Operational Flight Plan, Passagier- und Sonderladungsinformationen.",
+      "Am Boden (mindestens für die Flugdauer): Kopie OFP, Teile des technischen Logbuchs, NOTAM-Zusammenstellung, Masse/Schwerpunkt, besondere Ladung.",
+      "Nach Unfall oder schwerer Störung: Flugschreiberdaten 60 Tage (oder länger auf Anordnung) sichern.",
+      "Der Kommandant muss Unterlagen auf Verlangen vorlegen."
+     ],
+     "text": "Vor jedem Flug wird geprüft, ob die Unterlagen vollständig und gültig sind."
+    }
+   },
+   {
+    "quiz": "ops-recht-4"
+   },
+   {
+    "card": {
+     "nr": 374,
+     "title": "Betriebshandbuch, MEL und Flugplan",
+     "fig": "ops_handbuch",
+     "points": [
+      "Betriebshandbuch: Part A (allgemein: u. a. Enteisen, gefährliche Wetterlagen, Wake Turbulence, Incapacitation, MEL/CDL-Anwendung, Security, Unfälle, GPWS/ACAS/Höhenwarnung, Rotor Downwash), Part B (typbezogen: Normal-, abnormale und Notverfahren, MEL, CDL, Evakuierung), Part C (Strecken, Plätze), Part D (Training).",
+      "MMEL: Herstellerliste, was ausfallen darf; MEL: betreibereigene, nie weniger strenge Liste, von der Behörde genehmigt. Inoperative: Gerät erfüllt seine Funktion nicht; Rectification interval: Frist zur Behebung. Gilt bis Flugbeginn; der Kommandant entscheidet, ob er startet.",
+      "Journey log: Flug, Zeiten, Crew, Vorkommnisse. Operational Flight Plan: Route, Zeiten, Kraftstoff.",
+      "Aufbewahrung z. B. OFP und Journey Log 3 Monate.",
+      "Persönliche Elektronik, Rauchen, Alkohol und Drogen sowie Gefährdung: im Handbuch geregelt; Kommandant darf Personen ausschließen."
+     ],
+     "text": "Das Handbuch sagt, wie im Unternehmen geflogen wird."
+    }
+   },
+   {
+    "quiz": "ops-recht-5"
+   },
+   {
+    "quiz": "ops-recht-6"
+   }
+  ]
+ },
+ {
+  "id": "ops-flug",
+  "s": "070",
+  "title": "Flugbetrieb und Ausrüstung",
+  "intro": "Vorbereitung, Minima, Instrumente und Notausrüstung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 375,
+     "title": "Flugvorbereitung und Pflichten des Kommandanten",
+     "fig": "ops_vorbereitung",
+     "points": [
+      "Nur vom Betreiber zugelassene Plätze/Heliports mit festgelegten Minima (Gelände, Länge, Hindernisse, Befeuerung, Anflughilfen, Können der Crew); Strecken mit Mindestflughöhen (Gelände, Hindernisse, Navigationsgenauigkeit, Wetter, Notlandemöglichkeit), nicht über als gefährlich gemeldete Gebiete.",
+      "Start und Fortsetzung nur, wenn Wetterberichte die Minima am Ziel oder Ausweichplatz erwarten lassen; kein Start mit Eis oder Belag an kritischen Flächen.",
+      "Vor dem Flug: Flugplan, Wetter, NOTAM, Masse/Schwerpunkt, Leistung, Kraftstoff, Lufttüchtigkeit prüfen; Reserven im Flug überwachen.",
+      "Passagiere: Briefing über Gurte, Notausgänge, Ausrüstung; Personen mit eingeschränkter Mobilität nicht an Ausgängen; abgeschobene oder in Gewahrsam befindliche Personen nur nach Verfahren und mit Information des Kommandanten.",
+      "Crew am Platz und angeschnallt bei Start und Landung; Kabine und Galley gesichert; Rauchverbot nach Handbuch.",
+      "Betanken mit Passagieren nur nach Verfahren, nie mit AVGAS oder Wide-Cut.",
+      "Sauerstoff: Flight Crew bei Kabinenhöhe über 10 000 ft länger als 30 min und immer über 13 000 ft.",
+      "Besondere Vorkommnisse und Notfälle werden gemeldet."
+     ],
+     "text": "Der Kommandant entscheidet, ob ein Flug sicher begonnen und fortgesetzt werden kann."
+    }
+   },
+   {
+    "quiz": "ops-flug-1"
+   },
+   {
+    "card": {
+     "nr": 376,
+     "title": "Betriebsminima und Low Visibility",
+     "fig": "ops_minima",
+     "points": [
+      "Der Betreiber legt je Platz Aerodrome Operating Minima fest: abhängig von Hubschrauber, Crew, Anflughilfen, Befeuerung, Hindernissen, Wetterdienst.",
+      "Take-off-Minima: Sicht oder RVR, abhängig von Befeuerung, Markierung und Leistungsklasse.",
+      "NPA: MDA/H; Precision Approach: DA/H. Darunter nur mit ausreichender Sichtreferenz weiterfliegen.",
+      "CAT I: DH mindestens 200 ft; CAT II: unter 200 bis 100 ft; CAT III: unter 100 ft oder keine DH, mit entsprechender RVR.",
+      "Circling: Sichtmanöver nach Instrumentenanflug; visual approach: Anflug mit Bodensicht.",
+      "LVTO: Start bei RVR unter 550 m; LVP: besondere Platzverfahren. Nur mit Genehmigung, geschulter Crew und geforderter Ausrüstung.",
+      "Fail-passive Autopilot: Ausfall ohne gefährliche Abweichung, Crew übernimmt; fail-operational: Landung kann trotz eines Ausfalls automatisch vollendet werden.",
+      "FATO: Fläche für Endanflug und Start."
+     ],
+     "text": "Minima schützen davor, ohne Sicht zu tief zu kommen."
+    }
+   },
+   {
+    "quiz": "ops-flug-2"
+   },
+   {
+    "card": {
+     "nr": 377,
+     "title": "Instrumente, Funk und Recorder",
+     "fig": "ops_ausruestung",
+     "points": [
+      "VFR Tag: Magnetkompass, Uhr, Fahrtmesser, Höhenmesser, Variometer, Libelle (Slip), Außentemperatur; Nacht und IFR zusätzlich u. a. Horizont, Kurskreisel, Staurohrheizung, Lichter. Single-Pilot IFR: Autopilot mit mindestens Höhen- und Kurshaltung.",
+      "Manche Kleinteile (z. B. Taschenlampen, Uhr, Kartenhalter) brauchen keine eigene Zulassung; Ersatzsicherungen mitführen; Scheibenwischer für größere Hubschrauber; Fasten-seat-belt-Zeichen, wenn nicht alle Sitze vom Cockpit einsehbar sind.",
+      "Funk: Senden und Empfangen am Boden und im Flug, auch auf 121,5 MHz; Audio-Wahlschalter; Navigation passend zu Strecke und Verfahren (auch redundant bei IFR), RVSM-Ausrüstung nur für Flugzeuge; Transponder, wo der Luftraum es verlangt; Navigationsdatenbanken aktuell.",
+      "Bordsprechanlage bei mehr als einem Flight-Crew-Mitglied; Lautsprecheranlage bei größeren Kabinen.",
+      "CVR: Hubschrauber über 7000 kg, und über 3175 kg mit erstem CofA ab 1987. FDR: über 3175 kg mit CofA ab 1.8.1999. Beide absturzsicher, beginnen vor der ersten Eigenbewegung.",
+      "Radarhöhenmesser bei Überwasserflug außer Sicht zum Land u. a. Fällen; Wetterradar bei IFR oder Nacht mit mehr als 9 Passagiersitzen bei erwarteten Gewittern; TAWS und ACAS sind vor allem Flugzeugvorschriften."
+     ],
+     "text": "Was mitmuss, hängt von Flugregeln, Gewicht, Sitzzahl und Gebiet ab."
+    }
+   },
+   {
+    "quiz": "ops-flug-3"
+   },
+   {
+    "card": {
+     "nr": 378,
+     "title": "Notfall- und Überlebensausrüstung",
+     "fig": "ops_notausruestung",
+     "points": [
+      "Mindestens ein Verbandkasten, Handfeuerlöscher im Cockpit und je nach Sitzzahl in der Kabine; zusätzliche Erste-Hilfe-/Sauerstoffausrüstung und Atemschutz nach Größe und Einsatz.",
+      "Mindestens ein automatischer ELT; Sendefrequenzen 121,5 und 406 MHz.",
+      "Einbruchstellen am Rumpf markiert (rot oder gelb), Axt bzw. Brechstange, Notausstiege, Notbeleuchtung, Megafone je nach Größe; Innentüren und Vorhänge dürfen Ausstiege nicht blockieren.",
+      "Über Wasser: Rettungswesten; Life rafts und Survival-ELTs bei mehr als 10 min (PC1/2) bzw. 3 min (PC3) Flugzeit vom Land; Überlebensanzüge je nach Wassertemperatur und Einsatz; Notschwimmer (flotation).",
+      "Helidecks in hostile sea areas: zusätzliche Anforderungen (Schwimmer, Anzüge, Fensteröffnungen).",
+      "Überlebensausrüstung über abgelegenem Gebiet passend zum Gelände."
+     ],
+     "text": "Die Ausrüstung soll Brand, Unfall und Wassern überlebbar machen."
+    }
+   },
+   {
+    "quiz": "ops-flug-4"
+   },
+   {
+    "card": {
+     "nr": 379,
+     "title": "Besatzung, Training und Flugzeiten",
+     "fig": "ops_crew",
+     "points": [
+      "Zusammensetzung nach AFM und Betriebsart; der Kommandant hat die Entscheidungsgewalt an Bord und entscheidet über Zutritt zum Cockpit; keine unbefugten Personen oder Güter.",
+      "Conversion Training vor Einsatz auf neuem Typ bzw. bei neuem Betreiber; Differences/Familiarisation bei Varianten; Command Course beim Upgrade; Mindestqualifikation und Strecken-/Platzkenntnis für Kommandanten.",
+      "Recurrent Training und Checks: OPC alle 6 Monate, Line Check und Notfalltraining alle 12 Monate; CRM (Erstschulung und wiederkehrend).",
+      "Recency: 3 Starts, Anflüge und Landungen in den letzten 90 Tagen; Fliegen von jedem Sitz nur mit Schulung; bei Flugzeug und Hubschrauber höchstens je ein Typ; mehrere Typen nur nach Verfahren.",
+      "Aufzeichnungen über Training und Qualifikation.",
+      "Cabin Crew: ab MOPSC über 19, Anzahl nach Sitzen, mit Senior Cabin Crew; andere Personen (Task Specialist) sind klar zu unterscheiden.",
+      "FTL: Flight Duty Period, Rest, Standby; Verlängerung bei Unvorhergesehenem im Ermessen des Kommandanten, Bordruhe kann FDP verlängern. Für Hubschrauber gelten nationale FTL-Regeln."
+     ],
+     "text": "Training und Ruhezeiten halten die Crew leistungsfähig."
+    }
+   },
+   {
+    "quiz": "ops-flug-5"
+   }
+  ]
+ },
+ {
+  "id": "ops-gefahren",
+  "s": "070",
+  "title": "Besondere Verfahren und Gefahren",
+  "intro": "Eis, Vögel, Feuer, Security, Gefahrgut und Pisten.",
+  "steps": [
+   {
+    "card": {
+     "nr": 380,
+     "title": "Vereisung und Enteisen",
+     "fig": "ops_eis",
+     "points": [
+      "De-icing entfernt Eis, Schnee, Reif; anti-icing schützt vor Neubildung; one-step oder two-step; Holdover Time = Schutzdauer, verkürzt durch starken Niederschlag, Wind, Temperatur; nach Ablauf neu behandeln.",
+      "Fluids Type I (dünn) und II bis IV (verdickt).",
+      "Clean Aircraft Concept: kein Start mit Belag auf kritischen Flächen; Pre-take-off check kurz vor dem Start; symmetrisch behandeln.",
+      "Wirkung unberechenbar: Auftrieb bis 30 % weniger, Widerstand bis 40 % mehr, Vibration, Eisaufnahme durch Triebwerke, Falschanzeigen an Pitot/Statik.",
+      "Bodeneis wirkt anders als im Flug gebildetes Eis.",
+      "Flug in Vereisung nur mit Zulassung; Grenzen und Verfahren in AFM und OM Part B.",
+      "Sicherheit geht vor Zeit- und Kostendruck; der Betreiber regelt Inspektion und Verfahren."
+     ],
+     "text": "Schon eine dünne Reifschicht kann die Leistung stark verschlechtern."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-1"
+   },
+   {
+    "card": {
+     "nr": 381,
+     "title": "Vogelschlag und Lärm",
+     "fig": "ops_voegel",
+     "points": [
+      "Vogelgefahr gehört zur Flugvorbereitung; AIP ENR 5.6 zu Vogelzug; ICAO Doc 9137 zu Bekämpfung; beobachtete Schwärme an ATS/AIS melden.",
+      "Vögel sammeln sich bei Nahrung: Deponien, Kläranlagen, gepflügte Felder, Gewässer.",
+      "Schäden: Scheiben, Rotorblätter, Triebwerke, Sonden, Sicht.",
+      "Vogelschlag meldet der Kommandant.",
+      "Lärmminderung: Verfahren legt der Betreiber fest (NADP 1 schützt nahe am Platz, NADP 2 weiter entfernt; Flugzeuge); Details AIP AD 2/AD 3; Anfluglichter können die Führung unterstützen.",
+      "Keine Lärmverfahren, wenn Sicherheit entgegensteht (Eis, Belag, Wind, Windshear, Gewitter, geringe Sicht); der Kommandant kann ablehnen."
+     ],
+     "text": "Beides wird vorab geplant, aber die Sicherheit geht vor."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-2"
+   },
+   {
+    "card": {
+     "nr": 382,
+     "title": "Feuer und Rauch",
+     "fig": "ops_feuer",
+     "points": [
+      "Halon bzw. Ersatzmittel und CO₂ für Flüssigkeits- und Elektrobrände; Wasser nur für feste Stoffe; Pulver wirksam, nimmt aber Sicht; Metallbrände mit Spezialpulver.",
+      "Im engen Raum Atemschutz und Lüftung beachten.",
+      "Vergaser- und Triebwerkbrand: typabhängige AFM-Verfahren auswendig kennen.",
+      "Kabinen-/Cockpitbrand oder Rauch: Quelle finden und abschalten, Lüftung nach Verfahren, so rasch wie möglich landen.",
+      "Löscher in Cockpit, Kabine, Galleys und zugänglichen Frachträumen passend zum Brandrisiko.",
+      "Überhitzte Bremsen (Radfahrwerk): nicht von der Seite nähern, Brandgefahr; Carbonbremsen vertragen Wärme besser als Stahl."
+     ],
+     "text": "Feuer an Bord lässt kaum Zeit. Landen hat Vorrang."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-3"
+   },
+   {
+    "card": {
+     "nr": 383,
+     "title": "Security und Transponder",
+     "fig": "ops_security",
+     "points": [
+      "ICAO Annex 17; in der EU VO (EG) 300/2008 setzt gemeinsame Regeln um. Ziel: Schutz vor unrechtmäßigen Eingriffen.",
+      "Screening: Durchsuchung mit technischen Mitteln; aircraft security check: Kontrolle des Luftfahrzeugs; security-restricted area; unidentified baggage wird nicht befördert.",
+      "Schulungsprogramm für Crew, Suchverfahren für das Luftfahrzeug, Meldung jedes Eingriffs an die Behörde.",
+      "Code 7500 unrechtmäßiger Eingriff, 7600 Funkausfall, 7700 Notfall; Abweichungen von Kurs oder Höhe möglichst an ATS melden; ATS bittet zur Bestätigung von 7500, Schweigen gilt als Bestätigung."
+     ],
+     "text": "Der Transponder kann melden, was man nicht sagen kann."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-4"
+   },
+   {
+    "card": {
+     "nr": 384,
+     "title": "Gefahrgut",
+     "fig": "ops_gefahrgut",
+     "points": [
+      "Dangerous goods: Gegenstände/Stoffe, die Gesundheit, Sicherheit, Eigentum oder Umwelt gefährden; 9 Klassen, UN-Nummer, Gefahrzettel.",
+      "Grundlage: ICAO Annex 18 und Technical Instructions (Doc 9284): Liste, Verpackung, Verträglichkeit und Trennung, Sonderregeln für radioaktive Stoffe.",
+      "EU: Betreiber braucht eine Genehmigung (SPA.DG) für Gefahrgut; Annahme nur mit Checkliste und Papieren; vor dem Verladen auf Schäden und Lecks prüfen; Kommandant schriftlich informieren.",
+      "Manches ist ganz verboten, manches nur in Frachtflugzeugen erlaubt; Ausnahmen für Bordausrüstung und Ambulanzflüge.",
+      "Dangerous goods accident/incident, falsch oder nicht deklarierte Güter (auch im Gepäck) werden gemeldet; im Notfall ATC informieren."
+     ],
+     "text": "Gefahrgut ist nicht verboten, aber streng geregelt."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-5"
+   },
+   {
+    "card": {
+     "nr": 385,
+     "title": "Pisten, Bremswirkung, Aquaplaning",
+     "fig": "ops_pisten",
+     "points": [
+      "Runway Condition Codes 6 (trocken) bis 0; 5 = gute Bremswirkung.",
+      "SNOWTAM meldet Belag, Bedeckung, Tiefe und Code für Pisten, Rollwege, Vorfeld; zusammen mit METAR Gefahren erkennen.",
+      "Special air-report, wenn die angetroffene Bremswirkung schlechter ist als gemeldet.",
+      "Aquaplaning (Radfahrwerk): dynamisch, viskos, reverted rubber; dynamisches Aquaplaning ab etwa 9 × √psi kt (Reifendruck).",
+      "Kufen: Anfrieren und Einsinken, White-out beim Schweben."
+     ],
+     "text": "Auch Hubschrauber rollen auf Rädern oder stehen auf Kufen auf glattem Untergrund."
+    }
+   },
+   {
+    "quiz": "ops-gefahren-6"
+   }
+  ]
+ },
+ {
+  "id": "ops-heli",
+  "s": "070",
+  "title": "Gefahren und Sonderflüge beim Hubschrauber",
+  "intro": "Wake, Downwash, Wetter, Notlandung und Arbeitsflüge.",
+  "steps": [
+   {
+    "card": {
+     "nr": 386,
+     "title": "Wirbelschleppen",
+     "fig": "ops_wake",
+     "points": [
+      "Randwirbel aus dem Druckausgleich an den Flügel- bzw. Blattspitzen; Flugzeug: ab Rotation bis zum Aufsetzen. Hubschrauber erzeugen sie im Vorwärtsflug, beim Schweben den Downwash.",
+      "Stärkste Wirbel: schwer, langsam, glatte Konfiguration.",
+      "Sie sinken und driften; am Boden laufen sie nach außen; leichter Querwind kann einen Wirbel über der Bahn halten, Windstille lässt sie lange bestehen.",
+      "Vermeiden: Abstände bzw. Zeitstaffelung einhalten, oberhalb der Flugbahn bleiben, hinter Landenden jenseits des Aufsetzpunkts aufsetzen, vor der Rotationsstelle Startender abheben."
+     ],
+     "text": "Wirbel sind unsichtbar, ihr Verhalten ist aber vorhersagbar."
+    }
+   },
+   {
+    "quiz": "ops-heli-1"
+   },
+   {
+    "card": {
+     "nr": 387,
+     "title": "Rotor Downwash",
+     "fig": "ops_downwash",
+     "points": [
+      "Luftstrom, den der Rotor nach unten beschleunigt; am Boden breitet er sich nach außen aus.",
+      "Wirkungen: Bodenerosion, aufgewirbeltes Wasser (Gischt), Rezirkulation in den Rotor, Sachschäden, herumfliegende lose Gegenstände, gefährdete Personen und kleine Luftfahrzeuge.",
+      "Vorbeugen: Landestelle sichern, Abstand, Anflugweg wählen, Bodenpersonal briefen."
+     ],
+     "text": "Je schwerer der Hubschrauber, desto stärker der Abwind."
+    }
+   },
+   {
+    "quiz": "ops-heli-2"
+   },
+   {
+    "card": {
+     "nr": 388,
+     "title": "White-out, Wind und Gebirge",
+     "fig": "ops_wetter",
+     "points": [
+      "White-out: keine Unterscheidung von Boden und Himmel bzw. Verlust der Sicht durch aufgewirbelten Schnee (brown-out: Staub, Sand); Folge: räumliche Desorientierung.",
+      "Techniken: Landung mit festem Bezugspunkt oder ohne Schweben durchziehen, Start zügig aus der Wolke, Abbruchplan.",
+      "Starker Wind: Windgrenzen laut AFM (wind envelope) für Start, Landung, Anlassen; Blade sailing bei niedriger Drehzahl; Böen und Abwinde beeinflussen Sink- und Steigrate.",
+      "Gebirge: hohe Dichtehöhe, Fallwinde und Rotoren in Lee, Turbulenz, Kabel, schnelle Wetterwechsel, falscher Horizont; Erkundungsanflug und Ausweg planen."
+     ],
+     "text": "Beim Hubschrauber entscheidet oft die Sicht kurz vor dem Boden."
+    }
+   },
+   {
+    "quiz": "ops-heli-3"
+   },
+   {
+    "card": {
+     "nr": 389,
+     "title": "Ditching, Vorsorge- und Notlandung",
+     "fig": "ops_notlandung",
+     "points": [
+      "Ditching: beabsichtigte Notwasserung; precautionary landing: vorsorgliche Landung bei noch beherrschbarer Lage; emergency landing: sofort nötig.",
+      "Ursachen z. B. Triebwerk-, Getriebe- oder Heckrotorprobleme, Feuer, Kraftstoffmangel, Wetter, medizinischer Notfall.",
+      "Vorsorgelandung: Platz auswählen, überfliegen, Wind und Hindernisse prüfen, Meldung, Landung mit Reserve.",
+      "Ditching: gegen den Wind bzw. entlang der Dünung, geringe Fahrt und Sinkrate, Schwimmer, Ausstieg nach Rotorstillstand.",
+      "Passagiere briefen (Gurte, Brace, Westen erst draußen aufblasen, Ausstiege).",
+      "Vor der Evakuierung Luftfahrzeug anhalten und Triebwerk abstellen; Crew führt, sammelt, hilft, meldet.",
+      "Treibstoffschnellablass (jettison): zum Erreichen der zulässigen Landemasse, mit ATC koordiniert, fern von Städten."
+     ],
+     "text": "Früh entscheiden hält die meisten Optionen offen."
+    }
+   },
+   {
+    "quiz": "ops-heli-4"
+   },
+   {
+    "card": {
+     "nr": 390,
+     "title": "Arbeitsflüge, Außenlast und Task Specialists",
+     "fig": "ops_spo",
+     "points": [
+      "Part-SPO regelt Arbeitsflüge (specialised operations); gewerbliche SPO und CAT verlangen wiederkehrende Trainings und Operator Proficiency Checks.",
+      "Task Specialist: führt Aufgaben am oder vom Luftfahrzeug aus; befolgt Anweisungen und SOP, sichert sich und Ausrüstung, meldet Gefahren.",
+      "HESLO: Verfahren, Lastaufnahmemittel mit Notabwurf, Gewichtsermittlung, Kommunikation mit Bodenpersonal, Flugwege ohne Überflug Unbeteiligter.",
+      "HEC: Personen außen am Haken nur mit dafür zugelassener, redundanter Ausrüstung, Leistungsreserve und Training."
+     ],
+     "text": "Arbeitsflüge haben eigene Risiken und deshalb eigene Verfahren."
+    }
+   },
+   {
+    "quiz": "ops-heli-5"
    }
   ]
  },

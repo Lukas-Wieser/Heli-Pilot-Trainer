@@ -7482,5 +7482,2189 @@
    "Keine Flüge im Winter"
   ],
   "e": "Vor dem Abflug."
+ },
+ {
+  "nr": 621,
+  "id": "mb-grenzen-1",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Wie groß ist das Lastvielfache im Kurvenflug mit 60° Querneigung?",
+  "a": [
+   "2,0",
+   "1,4",
+   "1,15",
+   "3,0"
+  ],
+  "e": "n = 1 / cos 60° = 2."
+ },
+ {
+  "nr": 622,
+  "id": "mb-grenzen-2",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Was begrenzt an einem heißen Tag auf einem hoch gelegenen Platz meist zuerst die Startmasse?",
+  "a": [
+   "Die Leistung",
+   "Die Struktur",
+   "Der Kraftstofftank",
+   "Die Sitzzahl"
+  ],
+  "e": "Hohe Dichtehöhe senkt Triebwerksleistung und Rotorschub."
+ },
+ {
+  "nr": 623,
+  "id": "mb-grenzen-3",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Schwerpunkt vor der vorderen Grenze: Was droht?",
+  "a": [
+   "Der Steuerweg nach hinten reicht nicht",
+   "Der Steuerweg nach vorne reicht nicht",
+   "Die Rotordrehzahl fällt ab",
+   "Der Heckrotor wird wirkungslos"
+  ],
+  "e": "Die Nase hängt tief, man braucht viel Zug am Stick."
+ },
+ {
+  "nr": 624,
+  "id": "mb-grenzen-4",
+  "s": "031",
+  "t": "Warum Massen- und Schwerpunktgrenzen",
+  "q": "Was zeigt sich bei zu weit hinten liegendem Schwerpunkt im Schwebeflug?",
+  "a": [
+   "Heck tief, Stick weit vorne",
+   "Nase tief, Stick weit hinten",
+   "Rumpf waagrecht, Pedal am Anschlag",
+   "Starke seitliche Neigung"
+  ],
+  "e": "Der CG hinter dem Mast lässt das Heck hängen."
+ },
+ {
+  "nr": 625,
+  "id": "mb-begriffe-1",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "DOM 1800 kg, Traffic Load 500 kg, Take-off Fuel 400 kg. Wie groß ist die Zero Fuel Mass?",
+  "a": [
+   "2300 kg",
+   "2700 kg",
+   "2200 kg",
+   "1800 kg"
+  ],
+  "e": "ZFM = DOM + Traffic Load."
+ },
+ {
+  "nr": 626,
+  "id": "mb-begriffe-2",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Welche Masse gehört NICHT zur Dry Operating Mass?",
+  "a": [
+   "Ausfliegbarer Kraftstoff",
+   "Crew",
+   "Crewgepäck",
+   "Fest für den Einsatz benötigte Ausrüstung"
+  ],
+  "e": "DOM ist ohne ausfliegbaren Kraftstoff und ohne Verkehrslast."
+ },
+ {
+  "nr": 627,
+  "id": "mb-begriffe-3",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Wie viel wiegen 100 US gal Jet A-1 (0,80 kg/l) ungefähr?",
+  "a": [
+   "303 kg",
+   "364 kg",
+   "379 kg",
+   "273 kg"
+  ],
+  "e": "100 × 3,785 l × 0,80 = 303 kg."
+ },
+ {
+  "nr": 628,
+  "id": "mb-begriffe-4",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Struktur-MTOM 2800 kg, leistungsbegrenzte TOM 2700 kg. Wie groß ist die Regulated Take-off Mass?",
+  "a": [
+   "2700 kg",
+   "2800 kg",
+   "2750 kg",
+   "5500 kg"
+  ],
+  "e": "Der kleinere Wert gilt."
+ },
+ {
+  "nr": 629,
+  "id": "mb-begriffe-5",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Zulässige TOM 2700 kg, DOM 1800 kg, Take-off Fuel 400 kg, Traffic Load 440 kg. Underload?",
+  "a": [
+   "60 kg",
+   "460 kg",
+   "100 kg",
+   "0 kg"
+  ],
+  "e": "2700 − 1800 − 400 = 500 kg zulässig; 500 − 440 = 60 kg."
+ },
+ {
+  "nr": 630,
+  "id": "mb-begriffe-6",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Regulated LM 2500 kg, Trip Fuel 150 kg, Regulated TOM 2700 kg. Zulässige Startmasse?",
+  "a": [
+   "2650 kg",
+   "2700 kg",
+   "2500 kg",
+   "2850 kg"
+  ],
+  "e": "LM + Trip = 2650 kg ist kleiner als 2700 kg."
+ },
+ {
+  "nr": 631,
+  "id": "mb-begriffe-7",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Standardmasse eines männlichen Passagiers, Hubschrauber mit 1 bis 5 Passagiersitzen?",
+  "a": [
+   "104 kg",
+   "96 kg",
+   "88 kg",
+   "85 kg"
+  ],
+  "e": "Tabelle 2 der AMC zu CAT.POL.MAB.100."
+ },
+ {
+  "nr": 632,
+  "id": "mb-begriffe-8",
+  "s": "031",
+  "t": "Massenbegriffe und Höchstmassen",
+  "q": "Welche Standardmasse gilt für ein Mitglied der Flugbesatzung inklusive Handgepäck?",
+  "a": [
+   "85 kg",
+   "75 kg",
+   "92 kg",
+   "104 kg"
+  ],
+  "e": "Flight/Technical Crew 85 kg, Cabin Crew 75 kg."
+ },
+ {
+  "nr": 633,
+  "id": "mb-unterlagen-1",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Auflagen: 500 kg bei 1,50 m und 800 kg bei 3,90 m. Wo liegt der Schwerpunkt?",
+  "a": [
+   "2,98 m",
+   "2,70 m",
+   "3,20 m",
+   "2,40 m"
+  ],
+  "e": "(750 + 3120) / 1300 = 2,98 m."
+ },
+ {
+  "nr": 634,
+  "id": "mb-unterlagen-2",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "In welchem Abstand muss ein einzeln gewogener Hubschrauber im gewerblichen Betrieb neu gewogen werden?",
+  "a": [
+   "Alle 4 Jahre",
+   "Jedes Jahr",
+   "Alle 9 Jahre",
+   "Alle 12 Jahre"
+  ],
+  "e": "CAT.POL.MAB.100(b): 4 Jahre; 9 Jahre gilt für Flottenmassen."
+ },
+ {
+  "nr": 635,
+  "id": "mb-unterlagen-3",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Wo findest du die Schwerpunktgrenzen eines Hubschraubers?",
+  "a": [
+   "Im Flughandbuch",
+   "Im Wiegebericht",
+   "Im Bordbuch",
+   "In der AIP"
+  ],
+  "e": "Grenzen sind Teil des zugelassenen Flughandbuchs."
+ },
+ {
+  "nr": 636,
+  "id": "mb-unterlagen-4",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Welche Zustände prüfst du mindestens in der Hüllkurve?",
+  "a": [
+   "Start, Landung und ohne Kraftstoff",
+   "Nur den Start",
+   "Nur die Leermasse",
+   "Nur die Landung"
+  ],
+  "e": "Der Schwerpunkt wandert mit dem Kraftstoffverbrauch."
+ },
+ {
+  "nr": 637,
+  "id": "mb-unterlagen-5",
+  "s": "031",
+  "t": "Wiegen und Unterlagen",
+  "q": "Was ist der Hauptvorteil der Indexmethode?",
+  "a": [
+   "Kleinere Zahlen und weniger Rechenfehler",
+   "Höhere zulässige Masse",
+   "Man braucht keine Hebelarme",
+   "Der Kraftstoff muss nicht gerechnet werden"
+  ],
+  "e": "Der Index ist nur eine verkleinerte Darstellung des Moments."
+ },
+ {
+  "nr": 638,
+  "id": "mb-verschieben-1",
+  "s": "031",
+  "t": "Schwerpunkt verlegen",
+  "q": "2000 kg, CG 0,05 m zu weit hinten. Wie viel muss 3,00 m nach vorne verschoben werden?",
+  "a": [
+   "33 kg",
+   "100 kg",
+   "50 kg",
+   "17 kg"
+  ],
+  "e": "2000 × 0,05 / 3,00 = 33 kg."
+ },
+ {
+  "nr": 639,
+  "id": "mb-verschieben-2",
+  "s": "031",
+  "t": "Schwerpunkt verlegen",
+  "q": "2000 kg, CG soll von 3,45 auf 3,40 m. Ballastarm 1,00 m. Wie viel Ballast?",
+  "a": [
+   "41,7 kg",
+   "33,3 kg",
+   "62,5 kg",
+   "100 kg"
+  ],
+  "e": "2000 × 0,05 / (3,40 − 1,00) = 41,7 kg."
+ },
+ {
+  "nr": 640,
+  "id": "mb-fracht-1",
+  "s": "031",
+  "t": "Fracht und Sicherung",
+  "q": "300 kg stehen auf 0,80 m × 0,50 m. Wie groß ist die Flächenlast?",
+  "a": [
+   "750 kg/m²",
+   "375 kg/m²",
+   "600 kg/m²",
+   "120 kg/m²"
+  ],
+  "e": "300 / 0,40 = 750 kg/m²."
+ },
+ {
+  "nr": 641,
+  "id": "mb-fracht-2",
+  "s": "031",
+  "t": "Fracht und Sicherung",
+  "q": "Zulässig sind 600 kg/m². Welche Mindestfläche braucht eine Last von 450 kg?",
+  "a": [
+   "0,75 m²",
+   "1,33 m²",
+   "0,60 m²",
+   "0,45 m²"
+  ],
+  "e": "450 / 600 = 0,75 m²."
+ },
+ {
+  "nr": 642,
+  "id": "mb-fracht-3",
+  "s": "031",
+  "t": "Fracht und Sicherung",
+  "q": "Wie wird loses Stückgut typischerweise gesichert?",
+  "a": [
+   "Mit Rückhaltenetzen an Zurrpunkten",
+   "Durch sein Eigengewicht",
+   "Mit Klebeband am Boden",
+   "Durch die Kabinentür"
+  ],
+  "e": "Netze werden an den vorgesehenen Punkten befestigt."
+ },
+ {
+  "nr": 643,
+  "id": "perf-recht-1",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Welche Aussage trifft auf CS-27 zu?",
+  "a": [
+   "Höchstens 3175 kg und höchstens 9 Passagiersitze",
+   "Nur mehrmotorige Hubschrauber",
+   "Ab 9072 kg",
+   "Immer Kategorie A"
+  ],
+  "e": "CS-27 gilt für kleine Drehflügler."
+ },
+ {
+  "nr": 644,
+  "id": "perf-recht-2",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Was ist bei Kategorie B im Fall eines Triebwerkausfalls anzunehmen?",
+  "a": [
+   "Eine ungeplante Landung",
+   "Sicherer Weiterflug",
+   "Startabbruch auf der Piste mit Reserve",
+   "Durchstarten mit OEI"
+  ],
+  "e": "Kategorie B garantiert keine Weiterflugfähigkeit."
+ },
+ {
+  "nr": 645,
+  "id": "perf-recht-3",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Welche Leistungsklasse dürfen einmotorige Hubschrauber nutzen?",
+  "a": [
+   "Performance Class 3",
+   "Performance Class 1",
+   "Performance Class 2",
+   "Alle drei"
+  ],
+  "e": "PC1 und PC2 verlangen Category-A-Zulassung."
+ },
+ {
+  "nr": 646,
+  "id": "perf-recht-4",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Wie viel eines gemeldeten Gegenwinds darf für den Start höchstens angerechnet werden?",
+  "a": [
+   "50 %",
+   "100 %",
+   "150 %",
+   "0 %"
+  ],
+  "e": "CAT.POL.H.105: höchstens die Hälfte."
+ },
+ {
+  "nr": 647,
+  "id": "perf-recht-5",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "10 kt Rückenwind sind gemeldet. Welcher Wert ist mindestens anzusetzen?",
+  "a": [
+   "15 kt",
+   "5 kt",
+   "10 kt",
+   "20 kt"
+  ],
+  "e": "Mindestens 150 %."
+ },
+ {
+  "nr": 648,
+  "id": "perf-pc3-1",
+  "s": "034",
+  "t": "Performance Class 3",
+  "q": "Wann ist in PC3 die HOGE-Masse maßgeblich?",
+  "a": [
+   "Wenn Schweben im Bodeneffekt unwahrscheinlich ist",
+   "Immer bei Start",
+   "Nur bei Nacht",
+   "Nur über Wasser"
+  ],
+  "e": "Z. B. wenn ein Hindernis das Schweben im Bodeneffekt verhindert."
+ },
+ {
+  "nr": 649,
+  "id": "perf-pc3-2",
+  "s": "034",
+  "t": "Performance Class 3",
+  "q": "Bei welcher Bedingung darf in PC3 nicht geflogen werden?",
+  "a": [
+   "Bei Nacht",
+   "Bei Gegenwind",
+   "Bei 5 km Sicht",
+   "Über Ackerland"
+  ],
+  "e": "CAT.POL.H.400(d)."
+ },
+ {
+  "nr": 650,
+  "id": "perf-pc3-3",
+  "s": "034",
+  "t": "Performance Class 3",
+  "q": "400 kg Kraftstoff, 80 kg Reserve, 160 kg/h, GS 100 kt. Reichweite?",
+  "a": [
+   "200 NM",
+   "250 NM",
+   "160 NM",
+   "320 NM"
+  ],
+  "e": "(400 − 80) / 160 = 2 h; 2 h × 100 kt = 200 NM."
+ },
+ {
+  "nr": 651,
+  "id": "perf-theorie-1",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Bei welcher Geschwindigkeit ist die Steigrate am größten?",
+  "a": [
+   "Bei VY, dem größten Leistungsüberschuss",
+   "Im Schwebeflug",
+   "Bei VNE",
+   "Bei VmaxRange"
+  ],
+  "e": "Steigen folgt aus dem Überschuss an Leistung."
+ },
+ {
+  "nr": 652,
+  "id": "perf-theorie-2",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Was zeigt der obere Bereich des HV-Diagramms?",
+  "a": [
+   "Langsame Flugzustände in Höhen ohne sichere Autorotationslandung",
+   "Überschreiten der VNE",
+   "Vortex-Ring-Zustand",
+   "Maximale Reichweite"
+  ],
+  "e": "Zu wenig Fahrt und Höhe, um Rotordrehzahl und Fahrt aufzubauen."
+ },
+ {
+  "nr": 653,
+  "id": "perf-theorie-3",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Welche Bedingung verschlechtert die Schwebeleistung?",
+  "a": [
+   "Hohe Temperatur in großer Höhe",
+   "Kalte Luft auf Meereshöhe",
+   "Gegenwind von 10 kt",
+   "Niedrige Masse"
+  ],
+  "e": "Hohe Dichtehöhe."
+ },
+ {
+  "nr": 654,
+  "id": "perf-theorie-4",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Wie groß ist die Steigrate an der absoluten Gipfelhöhe?",
+  "a": [
+   "0 ft/min",
+   "100 ft/min",
+   "150 ft/min",
+   "500 ft/min"
+  ],
+  "e": "Dort ist kein Überschuss mehr vorhanden."
+ },
+ {
+  "nr": 655,
+  "id": "perf-theorie-5",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "600 ft/min bei 60 kt GS. Wie groß ist der Gradient ungefähr?",
+  "a": [
+   "10 %",
+   "6 %",
+   "1 %",
+   "15 %"
+  ],
+  "e": "600 / (60 × 1,013) = 9,9 %."
+ },
+ {
+  "nr": 656,
+  "id": "perf-begriffe-1",
+  "s": "034",
+  "t": "Begriffe und Category-A-Verfahren",
+  "q": "Wann ist ein Gebiet „hostile“?",
+  "a": [
+   "Wenn eine sichere Notlandung nicht möglich ist",
+   "Wenn es militärisch ist",
+   "Wenn dort Gegenwind herrscht",
+   "Wenn es höher als 2000 m liegt"
+  ],
+  "e": "Auch fehlender Schutz oder Rettungsdienst zählt."
+ },
+ {
+  "nr": 657,
+  "id": "perf-begriffe-2",
+  "s": "034",
+  "t": "Begriffe und Category-A-Verfahren",
+  "q": "Was bedeutet TDP?",
+  "a": [
+   "Punkt, bis zu dem abgebrochen werden kann und ab dem der Weiterflug sicher ist",
+   "Punkt mit der höchsten Steigrate",
+   "Aufsetzpunkt der Landung",
+   "Punkt, ab dem VNE gilt"
+  ],
+  "e": "Take-off decision point."
+ },
+ {
+  "nr": 658,
+  "id": "perf-begriffe-3",
+  "s": "034",
+  "t": "Begriffe und Category-A-Verfahren",
+  "q": "Was gilt bei Triebwerkausfall vor dem LDP in PC1?",
+  "a": [
+   "Landen oder durchstarten, beides sicher möglich",
+   "Nur Notlandung",
+   "Nur Durchstarten",
+   "Autorotation außerhalb der FATO"
+  ],
+  "e": "Erst nach dem LDP ist man auf die Landung festgelegt."
+ },
+ {
+  "nr": 659,
+  "id": "nav-erde-1",
+  "s": "061",
+  "t": "Erde, Position und Richtung",
+  "q": "Wie groß ist der Erdumfang ungefähr?",
+  "a": [
+   "21 600 NM",
+   "10 800 NM",
+   "40 000 NM",
+   "21 600 km"
+  ],
+  "e": "360° × 60 NM."
+ },
+ {
+  "nr": 660,
+  "id": "nav-erde-2",
+  "s": "061",
+  "t": "Erde, Position und Richtung",
+  "q": "Wie groß ist die Längendifferenz zwischen 170° E und 160° W?",
+  "a": [
+   "30°",
+   "330°",
+   "10°",
+   "170°"
+  ],
+  "e": "170 + 160 = 330; 360 − 330 = 30°."
+ },
+ {
+  "nr": 661,
+  "id": "nav-erde-3",
+  "s": "061",
+  "t": "Erde, Position und Richtung",
+  "q": "True Heading 095°, VAR 4° E, DEV 1° W. Compass Heading?",
+  "a": [
+   "092°",
+   "100°",
+   "090°",
+   "098°"
+  ],
+  "e": "095 − 4 = 091 MH; + 1 = 092."
+ },
+ {
+  "nr": 662,
+  "id": "nav-wind-1",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "TAS 120 kt, XWC 16 kt. WCA ungefähr?",
+  "a": [
+   "8°",
+   "16°",
+   "2°",
+   "12°"
+  ],
+  "e": "SF = 2; 16 / 2 = 8°."
+ },
+ {
+  "nr": 663,
+  "id": "nav-wind-2",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "Wind 30 kt im Winkel von 30° zum Kurs. Querwindkomponente?",
+  "a": [
+   "15 kt",
+   "26 kt",
+   "30 kt",
+   "10 kt"
+  ],
+  "e": "30 × sin 30° = 15 kt."
+ },
+ {
+  "nr": 664,
+  "id": "nav-wind-3",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "Heading 090°, TAS 100 kt, Wind aus 360° mit 20 kt. Wohin wird man versetzt?",
+  "a": [
+   "Nach Süden (rechts)",
+   "Nach Norden (links)",
+   "Gar nicht",
+   "Nach Westen"
+  ],
+  "e": "Wind von links drückt nach rechts."
+ },
+ {
+  "nr": 665,
+  "id": "nav-wind-4",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "WCA −5° (nach links vorgehalten), Drift 8° rechts. Track Error?",
+  "a": [
+   "3° rechts",
+   "13° rechts",
+   "3° links",
+   "0°"
+  ],
+  "e": "Vorgehalten 5° links, versetzt 8° rechts: 3° rechts vom Soll."
+ },
+ {
+  "nr": 666,
+  "id": "nav-wind-5",
+  "s": "061",
+  "t": "Wind, Kurs und Winddreieck",
+  "q": "Nach 30 NM ist man 2 NM rechts, noch 60 NM bis zum Ziel. Kursänderung zum Ziel?",
+  "a": [
+   "6° nach links",
+   "4° nach links",
+   "2° nach links",
+   "6° nach rechts"
+  ],
+  "e": "2/30 × 60 = 4°, plus 2/60 × 60 = 2°."
+ },
+ {
+  "nr": 667,
+  "id": "nav-rechnen-1",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "Wie weit ist es auf 60° N zwischen 010° E und 012° E entlang des Breitenkreises?",
+  "a": [
+   "60 NM",
+   "120 NM",
+   "104 NM",
+   "30 NM"
+  ],
+  "e": "120′ × cos 60° = 60 NM."
+ },
+ {
+  "nr": 668,
+  "id": "nav-rechnen-2",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "CAS 100 kt in 10 000 ft, Faustregel. TAS?",
+  "a": [
+   "120 kt",
+   "110 kt",
+   "102 kt",
+   "80 kt"
+  ],
+  "e": "+ 2 % × 10 = + 20 %."
+ },
+ {
+  "nr": 669,
+  "id": "nav-rechnen-3",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "Sinken um 3000 ft mit 500 ft/min bei GS 90 kt. Welche Strecke?",
+  "a": [
+   "9 NM",
+   "6 NM",
+   "15 NM",
+   "4,5 NM"
+  ],
+  "e": "6 min × 1,5 NM/min = 9 NM."
+ },
+ {
+  "nr": 670,
+  "id": "nav-rechnen-4",
+  "s": "061",
+  "t": "Strecken, Geschwindigkeiten, Profile",
+  "q": "In welcher Höhe nimmt man den Wind für den Steigflug auf 9000 ft?",
+  "a": [
+   "6000 ft",
+   "4500 ft",
+   "9000 ft",
+   "3000 ft"
+  ],
+  "e": "2/3 der Reiseflughöhe."
+ },
+ {
+  "nr": 671,
+  "id": "nav-karten-1",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Welche Linie ist die kürzeste Verbindung zweier Orte auf der Kugel?",
+  "a": [
+   "Der Großkreisbogen",
+   "Die Loxodrome",
+   "Der Breitenkreis",
+   "Die Isogone"
+  ],
+  "e": "Nur der Großkreis ist die Orthodrome."
+ },
+ {
+  "nr": 672,
+  "id": "nav-karten-2",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "dLong 30°, mittlere Breite 30°. Konvergenz?",
+  "a": [
+   "15°",
+   "30°",
+   "7,5°",
+   "26°"
+  ],
+  "e": "30 × sin 30° = 15°."
+ },
+ {
+  "nr": 673,
+  "id": "nav-karten-3",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Auf welcher Karte ist die Loxodrome eine Gerade?",
+  "a": [
+   "Direct Mercator",
+   "Lambert",
+   "Polar stereografisch",
+   "Auf keiner"
+  ],
+  "e": "Die Meridiane sind dort parallel."
+ },
+ {
+  "nr": 674,
+  "id": "nav-karten-4",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Lambert-Karte mit n = 0,75. Entlang einer Geraden über 20° Länge ändert sich der Kurs um?",
+  "a": [
+   "15°",
+   "20°",
+   "7,5°",
+   "0°"
+  ],
+  "e": "20 × 0,75 = 15°."
+ },
+ {
+  "nr": 675,
+  "id": "nav-karten-5",
+  "s": "061",
+  "t": "Großkreis, Loxodrome und Karten",
+  "q": "Auf einer Karte 1 : 500 000 misst du 7 cm. Welche Strecke ist das?",
+  "a": [
+   "35 km",
+   "70 km",
+   "3,5 km",
+   "14 km"
+  ],
+  "e": "7 × 5 km."
+ },
+ {
+  "nr": 676,
+  "id": "nav-sicht-1",
+  "s": "061",
+  "t": "Zeit und Sichtnavigation",
+  "q": "LMT ist 12:00 auf 030° E. Wie spät ist UTC?",
+  "a": [
+   "10:00",
+   "14:00",
+   "12:00",
+   "09:30"
+  ],
+  "e": "30° = 2 h; Ost: abziehen."
+ },
+ {
+  "nr": 677,
+  "id": "nav-sicht-2",
+  "s": "061",
+  "t": "Zeit und Sichtnavigation",
+  "q": "Du überquerst die Datumsgrenze von West nach Ost (ostwärts). Was passiert?",
+  "a": [
+   "Das Datum geht um einen Tag zurück",
+   "Das Datum geht um einen Tag vor",
+   "Nichts",
+   "Die UTC ändert sich um 12 h"
+  ],
+  "e": "Ostwärts −1 Tag."
+ },
+ {
+  "nr": 678,
+  "id": "nav-sicht-3",
+  "s": "061",
+  "t": "Zeit und Sichtnavigation",
+  "q": "Du erreichst die geplante Zeit für einen Wendepunkt, siehst ihn aber nicht. Was tun?",
+  "a": [
+   "Nach Plan auf den neuen Kurs drehen und die Position weiter prüfen",
+   "Sofort sinken und suchen",
+   "Bis zum Auftauchen geradeaus fliegen",
+   "Umkehren"
+  ],
+  "e": "DR gilt, bis ein Fix etwas anderes zeigt."
+ },
+ {
+  "nr": 679,
+  "id": "ops-recht-1",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Welcher Teil von ICAO Annex 6 gilt für Hubschrauber?",
+  "a": [
+   "Part III",
+   "Part I",
+   "Part II",
+   "Part IV"
+  ],
+  "e": "Part III: International Operations, Helicopters."
+ },
+ {
+  "nr": 680,
+  "id": "ops-recht-2",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Wann beginnt die Flight Time eines Hubschraubers?",
+  "a": [
+   "Wenn die Rotorblätter zu drehen beginnen",
+   "Beim Abheben",
+   "Beim Anlassen der Avionik",
+   "Beim ersten Rollen"
+  ],
+  "e": "ICAO Annex 6 Part III."
+ },
+ {
+  "nr": 681,
+  "id": "ops-recht-3",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Was braucht ein Unternehmen für gewerblichen Luftverkehr?",
+  "a": [
+   "Ein Air Operator Certificate (AOC)",
+   "Nur eine ATO-Genehmigung",
+   "Nur ein Lufttüchtigkeitszeugnis",
+   "Eine Lärmgenehmigung"
+  ],
+  "e": "Ohne AOC keine CAT."
+ },
+ {
+  "nr": 682,
+  "id": "ops-recht-4",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Wie lange sind Flugschreiberdaten nach einem Unfall mindestens zu bewahren?",
+  "a": [
+   "60 Tage",
+   "7 Tage",
+   "30 Tage",
+   "1 Jahr"
+  ],
+  "e": "CAT.GEN.MPA.195."
+ },
+ {
+  "nr": 683,
+  "id": "ops-recht-5",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "In welchem Teil des Betriebshandbuchs stehen typbezogene Notverfahren?",
+  "a": [
+   "Part B",
+   "Part A",
+   "Part C",
+   "Part D"
+  ],
+  "e": "B = type-related."
+ },
+ {
+  "nr": 684,
+  "id": "ops-recht-6",
+  "s": "070",
+  "t": "Regelwerk, AOC und Unterlagen",
+  "q": "Wie verhält sich die MEL zur MMEL?",
+  "a": [
+   "Sie darf nicht weniger streng sein",
+   "Sie darf beliebig abweichen",
+   "Sie ist vom Hersteller",
+   "Sie gilt nur am Boden"
+  ],
+  "e": "Die MEL wird aus der MMEL abgeleitet."
+ },
+ {
+  "nr": 685,
+  "id": "ops-flug-1",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Ab welcher Kabinenhöhe muss die Flight Crew ununterbrochen Sauerstoff nehmen, auch bei kurzer Dauer?",
+  "a": [
+   "Über 13 000 ft",
+   "Über 8000 ft",
+   "Über 10 000 ft",
+   "Über 25 000 ft"
+  ],
+  "e": "10 000 bis 13 000 ft erst nach 30 min."
+ },
+ {
+  "nr": 686,
+  "id": "ops-flug-2",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Was gilt unterhalb der Decision Height ohne Sichtreferenz?",
+  "a": [
+   "Durchstarten",
+   "Weiterfliegen bis 50 ft",
+   "Warten auf Sicht",
+   "Landen nach Instrumenten"
+  ],
+  "e": "Ohne Sichtreferenz kein Weiterflug."
+ },
+ {
+  "nr": 687,
+  "id": "ops-flug-3",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Welche Notfrequenz muss das Funkgerät nutzen können?",
+  "a": [
+   "121,5 MHz",
+   "118,0 MHz",
+   "123,45 MHz",
+   "406 MHz"
+  ],
+  "e": "406 MHz ist die ELT-Satellitenfrequenz."
+ },
+ {
+  "nr": 688,
+  "id": "ops-flug-4",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Ab welcher Flugzeit vom Land braucht ein PC3-Hubschrauber Life rafts?",
+  "a": [
+   "Mehr als 3 Minuten",
+   "Mehr als 10 Minuten",
+   "Mehr als 30 Minuten",
+   "Immer über Wasser"
+  ],
+  "e": "PC1/2: 10 min, PC3: 3 min."
+ },
+ {
+  "nr": 689,
+  "id": "ops-flug-5",
+  "s": "070",
+  "t": "Flugbetrieb und Ausrüstung",
+  "q": "Wie viele Starts und Landungen in 90 Tagen verlangt die Recency für Passagierflüge?",
+  "a": [
+   "3",
+   "1",
+   "5",
+   "10"
+  ],
+  "e": "FCL.060 und Betriebsregeln."
+ },
+ {
+  "nr": 690,
+  "id": "ops-gefahren-1",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Was ist die Holdover Time?",
+  "a": [
+   "Die Zeit, in der das Anti-icing-Fluid voraussichtlich schützt",
+   "Die Dauer des Enteisens",
+   "Die Wartezeit am Rollhalt",
+   "Die Zeit bis zum Triebwerkstart"
+  ],
+  "e": "Danach ist neu zu behandeln bzw. zu prüfen."
+ },
+ {
+  "nr": 691,
+  "id": "ops-gefahren-2",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Wo stehen Angaben zu Vogelzügen in der AIP?",
+  "a": [
+   "ENR 5.6",
+   "GEN 1.2",
+   "AD 2.24",
+   "ENR 1.1"
+  ],
+  "e": "ENR 5.6: Bird migration and areas with sensitive fauna."
+ },
+ {
+  "nr": 692,
+  "id": "ops-gefahren-3",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Welches Löschmittel eignet sich NICHT für Elektrobrände?",
+  "a": [
+   "Wasser",
+   "CO₂",
+   "Halon-Ersatz",
+   "Löschpulver"
+  ],
+  "e": "Wasser leitet Strom."
+ },
+ {
+  "nr": 693,
+  "id": "ops-gefahren-4",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Welcher Transpondercode steht für unrechtmäßigen Eingriff?",
+  "a": [
+   "7500",
+   "7600",
+   "7700",
+   "7000"
+  ],
+  "e": "Hijack: 7500."
+ },
+ {
+  "nr": 694,
+  "id": "ops-gefahren-5",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Wo stehen die detaillierten Vorschriften für Gefahrgut im Luftverkehr?",
+  "a": [
+   "In den ICAO Technical Instructions (Doc 9284)",
+   "In ICAO Annex 14",
+   "In der AIP GEN 4",
+   "In CS-27"
+  ],
+  "e": "Annex 18 verweist darauf."
+ },
+ {
+  "nr": 695,
+  "id": "ops-gefahren-6",
+  "s": "070",
+  "t": "Besondere Verfahren und Gefahren",
+  "q": "Ein Reifen hat 100 psi. Ab welcher Geschwindigkeit droht dynamisches Aquaplaning bei drehendem Rad?",
+  "a": [
+   "90 kt",
+   "45 kt",
+   "100 kt",
+   "180 kt"
+  ],
+  "e": "9 × √100 = 90 kt."
+ },
+ {
+  "nr": 696,
+  "id": "ops-heli-1",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Welche Konfiguration erzeugt die stärksten Wirbel?",
+  "a": [
+   "Schwer, langsam, clean",
+   "Leicht, schnell, Klappen aus",
+   "Schwer, schnell, Klappen aus",
+   "Leicht, langsam, clean"
+  ],
+  "e": "Heavy, slow, clean."
+ },
+ {
+  "nr": 697,
+  "id": "ops-heli-2",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was beschreibt die Rezirkulation?",
+  "a": [
+   "Abgelenkte Luft wird erneut vom Rotor angesaugt",
+   "Luft strömt im Vorwärtsflug von hinten an",
+   "Der Heckrotor saugt Abgase an",
+   "Wirbel hinter Flugzeugen"
+  ],
+  "e": "Sie kostet Auftrieb und bringt Fremdkörper in den Rotor."
+ },
+ {
+  "nr": 698,
+  "id": "ops-heli-3",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was ist bei einer Landung im Neuschnee die Hauptgefahr?",
+  "a": [
+   "Verlust der Sichtreferenzen (white-out)",
+   "Aquaplaning",
+   "Blade stall",
+   "Mast bumping"
+  ],
+  "e": "Der Downwash wirbelt den Schnee auf."
+ },
+ {
+  "nr": 699,
+  "id": "ops-heli-4",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was ist eine precautionary landing?",
+  "a": [
+   "Eine vorsorgliche Landung, solange die Lage noch beherrschbar ist",
+   "Eine Landung nach Triebwerkausfall ohne Wahl",
+   "Eine Notwasserung",
+   "Eine Übungslandung"
+  ],
+  "e": "Man landet, bevor aus dem Problem ein Notfall wird."
+ },
+ {
+  "nr": 700,
+  "id": "ops-heli-5",
+  "s": "070",
+  "t": "Gefahren und Sonderflüge beim Hubschrauber",
+  "q": "Was verlangt eine Außenlast am Lasthaken mindestens?",
+  "a": [
+   "Eine Möglichkeit zum Notabwurf",
+   "Einen zweiten Piloten immer",
+   "IFR-Ausrüstung",
+   "Wetterradar"
+  ],
+  "e": "Die Last muss im Notfall abgeworfen werden können."
+ },
+ {
+  "nr": 701,
+  "id": "law-lizenz-1",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Wann ist ein Proficiency Check nötig, wenn die Berechtigung schon abgelaufen ist?",
+  "a": [
+   "Zur Erneuerung (renewal)",
+   "Zur Erteilung der Erstlizenz",
+   "Gar nicht",
+   "Nur beim Medical"
+  ],
+  "e": "Vor Ablauf: revalidation, danach: renewal."
+ },
+ {
+  "nr": 702,
+  "id": "law-lizenz-2",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Was darf ein CPL(H)-Inhaber im gewerblichen Luftverkehr?",
+  "a": [
+   "PIC im Single-Pilot-Betrieb",
+   "PIC im Multi-Pilot-Betrieb",
+   "Nichts Gewerbliches",
+   "Nur Rundflüge ohne AOC"
+  ],
+  "e": "FCL.305.CPL."
+ },
+ {
+  "nr": 703,
+  "id": "law-lizenz-3",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Wie lange ist ein Hubschrauber-Type-Rating gültig?",
+  "a": [
+   "12 Monate",
+   "24 Monate",
+   "6 Monate",
+   "Unbefristet"
+  ],
+  "e": "FCL.740.H."
+ },
+ {
+  "nr": 704,
+  "id": "law-lizenz-4",
+  "s": "010",
+  "t": "Lizenzen und Medical (vertieft)",
+  "q": "Welches Medical braucht ein CPL-Inhaber?",
+  "a": [
+   "Klasse 1",
+   "Klasse 2",
+   "LAPL-Medical",
+   "Keines"
+  ],
+  "e": "MED.A.030."
+ },
+ {
+  "nr": 705,
+  "id": "law-atm-1",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wo wird im Steigflug von QNH auf 1013,2 hPa umgestellt?",
+  "a": [
+   "Beim Durchsteigen der Transition Altitude",
+   "Beim Transition Level",
+   "Direkt nach dem Abheben",
+   "Bei FL 100"
+  ],
+  "e": "TA im Steigen, TRL im Sinken."
+ },
+ {
+  "nr": 706,
+  "id": "law-atm-2",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wie heißen die drei grundlegenden Flugverkehrsdienste?",
+  "a": [
+   "ATC, FIS, Alarmdienst",
+   "ATC, AIS, MET",
+   "TWR, APP, ACC",
+   "SAR, FIS, CNS"
+  ],
+  "e": "Annex 11."
+ },
+ {
+  "nr": 707,
+  "id": "law-atm-3",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wann wird eine neue ATIS ausgegeben?",
+  "a": [
+   "Bei jeder wesentlichen Änderung",
+   "Genau alle 3 Stunden",
+   "Nur bei Pistenwechsel",
+   "Einmal täglich"
+  ],
+  "e": "Mit neuem Kennbuchstaben."
+ },
+ {
+  "nr": 708,
+  "id": "law-atm-4",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Welche Phase bedeutet Notlage?",
+  "a": [
+   "DETRESFA",
+   "ALERFA",
+   "INCERFA",
+   "PANFA"
+  ],
+  "e": "Detresse = Not."
+ },
+ {
+  "nr": 709,
+  "id": "law-atm-5",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Was muss immer zurückgelesen werden?",
+  "a": [
+   "SSR-Code und QNH",
+   "Windangabe",
+   "Verkehrsinformation",
+   "ATIS-Wetter"
+  ],
+  "e": "Readback-Pflicht nach SERA und Doc 4444."
+ },
+ {
+  "nr": 710,
+  "id": "law-atm-6",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Welche Wirbelschleppenkategorie hat ein Hubschrauber mit 2500 kg MTOM?",
+  "a": [
+   "Light",
+   "Medium",
+   "Heavy",
+   "Keine"
+  ],
+  "e": "Bis 7000 kg: L."
+ },
+ {
+  "nr": 711,
+  "id": "law-atm-7",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Wie groß ist die vertikale Mindeststaffelung unterhalb FL290?",
+  "a": [
+   "1000 ft",
+   "500 ft",
+   "2000 ft",
+   "300 ft"
+  ],
+  "e": "Doc 4444."
+ },
+ {
+  "nr": 712,
+  "id": "law-atm-8",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "In welchem Bezug gibt der Tower den Bodenwind an?",
+  "a": [
+   "Magnetisch",
+   "Rechtweisend",
+   "Relativ zur Pistenschwelle in Grad GPS",
+   "Nach Kompass des Luftfahrzeugs"
+  ],
+  "e": "METAR ist rechtweisend, ATC magnetisch."
+ },
+ {
+  "nr": 713,
+  "id": "law-atm-9",
+  "s": "010",
+  "t": "Höhenmesser und Flugverkehrsdienste",
+  "q": "Was bedeutet „resume own navigation\"?",
+  "a": [
+   "Das Vektorieren ist beendet",
+   "Der Transponder ist auszuschalten",
+   "Der Anflug ist abzubrechen",
+   "Du darfst VFR weiterfliegen"
+  ],
+  "e": "Der Pilot navigiert wieder selbst."
+ },
+ {
+  "nr": 714,
+  "id": "law-platz-1",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "TORA 1200 m, Stopway 60 m. Wie groß ist die ASDA?",
+  "a": [
+   "1260 m",
+   "1200 m",
+   "1140 m",
+   "1320 m"
+  ],
+  "e": "ASDA = TORA + SWY."
+ },
+ {
+  "nr": 715,
+  "id": "law-platz-2",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Wozu dient eine Clearway?",
+  "a": [
+   "Teil des Anfangssteigflugs darf darüber erfolgen",
+   "Bremsen nach Startabbruch",
+   "Abstellen von Fahrzeugen",
+   "Landen mit Rückenwind"
+  ],
+  "e": "Bremsfläche ist der Stopway."
+ },
+ {
+  "nr": 716,
+  "id": "law-platz-3",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Was zeigt ein rotes Quadrat mit gelbem Andreaskreuz an?",
+  "a": [
+   "Landeverbot",
+   "Segelflugbetrieb",
+   "Rechtsplatzrunde",
+   "Hubschrauberbetrieb"
+  ],
+  "e": "SERA / Annex 2."
+ },
+ {
+  "nr": 717,
+  "id": "law-platz-4",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Welche Farbe haben Pistenmarkierungen?",
+  "a": [
+   "Weiß",
+   "Gelb",
+   "Rot",
+   "Blau"
+  ],
+  "e": "Gelb sind Rollwege."
+ },
+ {
+  "nr": 718,
+  "id": "law-platz-5",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "PAPI zeigt 4 rote Lichter. Was bedeutet das?",
+  "a": [
+   "Deutlich zu tief",
+   "Deutlich zu hoch",
+   "Auf dem Gleitpfad",
+   "Anlage defekt"
+  ],
+  "e": "Viel rot: zu tief."
+ },
+ {
+  "nr": 719,
+  "id": "law-platz-6",
+  "s": "010",
+  "t": "Flugplätze",
+  "q": "Wie wird eine geschlossene Piste markiert?",
+  "a": [
+   "Mit einem weißen Kreuz",
+   "Mit roten Pfeilen",
+   "Mit gelben Punkten",
+   "Gar nicht"
+  ],
+  "e": "Rollwege: gelbes Kreuz."
+ },
+ {
+  "nr": 720,
+  "id": "law-org-1",
+  "s": "010",
+  "t": "Organisationen, SAR, Security und AIS",
+  "q": "Wer stellt das Lufttüchtigkeitszeugnis aus?",
+  "a": [
+   "Der Eintragungsstaat",
+   "ICAO",
+   "Der Hersteller",
+   "Der Flugplatzbetreiber"
+  ],
+  "e": "Annex 8."
+ },
+ {
+  "nr": 721,
+  "id": "law-org-2",
+  "s": "010",
+  "t": "Organisationen, SAR, Security und AIS",
+  "q": "Was ist das Ziel der Flugunfalluntersuchung nach Annex 13?",
+  "a": [
+   "Verhütung künftiger Unfälle",
+   "Feststellung der Schuld",
+   "Bestrafung der Crew",
+   "Regelung der Versicherung"
+  ],
+  "e": "Keine Schuldfrage."
+ },
+ {
+  "nr": 722,
+  "id": "law-org-3",
+  "s": "010",
+  "t": "Organisationen, SAR, Security und AIS",
+  "q": "Wie oft erscheinen AIRAC-Termine?",
+  "a": [
+   "Alle 28 Tage",
+   "Alle 14 Tage",
+   "Jährlich",
+   "Monatlich zum Ersten"
+  ],
+  "e": "Fester 28-Tage-Zyklus."
+ },
+ {
+  "nr": 723,
+  "id": "sys-zelle-1",
+  "s": "021",
+  "t": "Zelle, Fahrwerk und Steuerung",
+  "q": "Was bedeutet „fail-safe“?",
+  "a": [
+   "Mehrere Lastpfade: beim Ausfall eines Teils trägt ein anderer",
+   "Das Teil wird nach fester Zeit getauscht",
+   "Ein Teil kann nie brechen",
+   "Das Teil wird nur nach Befund getauscht"
+  ],
+  "e": "Redundanz durch weitere Lastpfade."
+ },
+ {
+  "nr": 724,
+  "id": "sys-zelle-2",
+  "s": "021",
+  "t": "Zelle, Fahrwerk und Steuerung",
+  "q": "Was beschleunigt Materialermüdung?",
+  "a": [
+   "Korrosion und viele Lastwechsel",
+   "Seltene Flüge",
+   "Niedrige Spannungen",
+   "Trockene Luft"
+  ],
+  "e": "Dazu harte Manöver und schlechte Wartung."
+ },
+ {
+  "nr": 725,
+  "id": "sys-zelle-3",
+  "s": "021",
+  "t": "Zelle, Fahrwerk und Steuerung",
+  "q": "Welcher Nachteil gilt für Composite-Bauteile?",
+  "a": [
+   "Innere Schäden sind von außen schwer zu erkennen",
+   "Sie korrodieren stärker als Aluminium",
+   "Sie sind schwerer als Stahl",
+   "Sie lassen sich nicht formen"
+  ],
+  "e": "Deshalb Klopftest und Sichtkontrolle."
+ },
+ {
+  "nr": 726,
+  "id": "sys-zelle-4",
+  "s": "021",
+  "t": "Zelle, Fahrwerk und Steuerung",
+  "q": "Wozu dient eine Schmelzsicherung (fusible plug) im Rad?",
+  "a": [
+   "Sie lässt bei Überhitzung kontrolliert Reifendruck ab",
+   "Sie schützt die Bordelektrik",
+   "Sie dämpft Shimmy",
+   "Sie verriegelt das Fahrwerk"
+  ],
+  "e": "So platzt der Reifen nicht."
+ },
+ {
+  "nr": 727,
+  "id": "sys-zelle-5",
+  "s": "021",
+  "t": "Zelle, Fahrwerk und Steuerung",
+  "q": "Was ist bei Notschwimmern zu beachten?",
+  "a": [
+   "IAS-Grenzen vor, während und nach dem Auslösen",
+   "Sie dürfen nur am Boden ausgelöst werden",
+   "Sie brauchen Zapfluft im Reiseflug",
+   "Sie erhöhen die VNE"
+  ],
+  "e": "Sonst Schäden oder Steuerprobleme."
+ },
+ {
+  "nr": 728,
+  "id": "sys-zelle-6",
+  "s": "021",
+  "t": "Zelle, Fahrwerk und Steuerung",
+  "q": "Wozu dient künstliches Steuergefühl bei hydraulisch unterstützter Steuerung?",
+  "a": [
+   "Weil die Servos die Rückmeldung der Blattkräfte abfangen",
+   "Um den Hydraulikdruck zu erhöhen",
+   "Um die Rotordrehzahl zu regeln",
+   "Um Bodenresonanz zu erzeugen"
+  ],
+  "e": "Ohne Feel-System kein Kraftgefühl am Stick."
+ },
+ {
+  "nr": 729,
+  "id": "sys-hydraulik-1",
+  "s": "021",
+  "t": "Hydraulik",
+  "q": "Kolben 2 cm² mit 100 N, Arbeitskolben 20 cm². Welche Kraft?",
+  "a": [
+   "1000 N",
+   "100 N",
+   "200 N",
+   "2000 N"
+  ],
+  "e": "100 N / 2 cm² = 50 N/cm²; × 20 = 1000 N."
+ },
+ {
+  "nr": 730,
+  "id": "sys-hydraulik-2",
+  "s": "021",
+  "t": "Hydraulik",
+  "q": "Was ist bei Hydraulikflüssigkeiten richtig?",
+  "a": [
+   "Verschiedene Typen dürfen nicht gemischt werden",
+   "Sie sind für die Haut unbedenklich",
+   "Sie sind stark kompressibel",
+   "Sie sollen leicht verdampfen"
+  ],
+  "e": "Mischen greift Dichtungen an."
+ },
+ {
+  "nr": 731,
+  "id": "sys-hydraulik-3",
+  "s": "021",
+  "t": "Hydraulik",
+  "q": "Welche Pumpe liefert einen von der Drehzahl abhängigen Förderstrom?",
+  "a": [
+   "Zahnradpumpe",
+   "Axialkolbenpumpe mit Regelung auf konstanten Druck",
+   "Speicher",
+   "Überdruckventil"
+  ],
+  "e": "Die Zahnradpumpe fördert proportional zur Drehzahl."
+ },
+ {
+  "nr": 732,
+  "id": "sys-elektrik-1",
+  "s": "021",
+  "t": "Elektrische Anlage",
+  "q": "24 V an 6 Ω. Welcher Strom fließt und welche Leistung wird umgesetzt?",
+  "a": [
+   "4 A und 96 W",
+   "4 A und 24 W",
+   "0,25 A und 6 W",
+   "144 A und 3456 W"
+  ],
+  "e": "I = U/R = 4 A; P = U × I = 96 W."
+ },
+ {
+  "nr": 733,
+  "id": "sys-elektrik-2",
+  "s": "021",
+  "t": "Elektrische Anlage",
+  "q": "Was tut eine Sicherung bei Überstrom?",
+  "a": [
+   "Sie trennt den Stromkreis, indem der Leiter schmilzt",
+   "Sie erhöht die Spannung",
+   "Sie wandelt AC in DC",
+   "Sie speichert Energie"
+  ],
+  "e": "Ein Circuit Breaker dagegen ist rückstellbar."
+ },
+ {
+  "nr": 734,
+  "id": "sys-elektrik-3",
+  "s": "021",
+  "t": "Elektrische Anlage",
+  "q": "Wann liefert ein NAND-Gatter 0?",
+  "a": [
+   "Wenn alle Eingänge 1 sind",
+   "Wenn alle Eingänge 0 sind",
+   "Wenn ein Eingang 0 ist",
+   "Nie"
+  ],
+  "e": "NAND ist ein invertiertes AND."
+ },
+ {
+  "nr": 735,
+  "id": "sys-elektrik-4",
+  "s": "021",
+  "t": "Elektrische Anlage",
+  "q": "Welches Gerät macht aus Gleichstrom Wechselstrom?",
+  "a": [
+   "Inverter",
+   "Transformer Rectifier Unit",
+   "Gleichrichter",
+   "Circuit Breaker"
+  ],
+  "e": "Die TRU arbeitet in die andere Richtung."
+ },
+ {
+  "nr": 736,
+  "id": "sys-elektrik-5",
+  "s": "021",
+  "t": "Elektrische Anlage",
+  "q": "Was bewirkt load shedding?",
+  "a": [
+   "Unwichtige Verbraucher werden abgeschaltet",
+   "Die Batterie wird geladen",
+   "Die Frequenz wird erhöht",
+   "Die Generatoren werden parallel geschaltet"
+  ],
+  "e": "So bleibt Energie für das Wesentliche."
+ },
+ {
+  "nr": 737,
+  "id": "sys-elektrik-6",
+  "s": "021",
+  "t": "Elektrische Anlage",
+  "q": "Welche Folge hat ein blockierter Elektromotor unter Spannung?",
+  "a": [
+   "Hoher Strom und Überhitzung",
+   "Kein Stromfluss",
+   "Höhere Drehzahl",
+   "Negative Spannung"
+  ],
+  "e": "Deshalb schützt eine Sicherung den Kreis."
+ },
+ {
+  "nr": 738,
+  "id": "sys-kolben-1",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Wie ist das Verdichtungsverhältnis definiert?",
+  "a": [
+   "Gesamtvolumen durch Verdichtungsraum",
+   "Hubraum durch Gesamtvolumen",
+   "Verdichtungsraum durch Hubraum",
+   "Bohrung durch Hub"
+  ],
+  "e": "Total volume / clearance volume."
+ },
+ {
+  "nr": 739,
+  "id": "sys-kolben-2",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Welche Bedingung fördert Detonation?",
+  "a": [
+   "Mageres Gemisch bei hoher Leistung und hoher Temperatur",
+   "Fettes Gemisch bei Leerlauf",
+   "Kalte Luft bei Teillast",
+   "Zu hohe Oktanzahl"
+  ],
+  "e": "Auch falscher Kraftstoff mit zu niedriger Oktanzahl."
+ },
+ {
+  "nr": 740,
+  "id": "sys-kolben-3",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Welche Aussage zu Jet A-1 stimmt?",
+  "a": [
+   "Gefrierpunkt höchstens −47 °C, Flammpunkt mindestens 38 °C",
+   "Gefrierpunkt 0 °C",
+   "Flammpunkt etwa −40 °C",
+   "Blaue Farbe"
+  ],
+  "e": "AVGAS 100LL ist blau und sehr leicht entflammbar."
+ },
+ {
+  "nr": 741,
+  "id": "sys-kolben-4",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Was ist unusable fuel?",
+  "a": [
+   "Kraftstoff, der im Flug nicht zum Triebwerk gefördert werden kann",
+   "Die Endreserve",
+   "Falsch getankter Kraftstoff",
+   "Kraftstoff im Zusatztank"
+  ],
+  "e": "Er zählt nicht zur nutzbaren Menge."
+ },
+ {
+  "nr": 742,
+  "id": "sys-kolben-5",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Woran erkennt man Vergaservereisung beim Hubschrauber mit geregelter Drehzahl zuerst?",
+  "a": [
+   "Abfall des Saugrohrdrucks",
+   "Anstieg der Öltemperatur",
+   "Höhere Rotordrehzahl",
+   "Steigende Kraftstoffmenge"
+  ],
+  "e": "Der Regler hält die Drehzahl konstant."
+ },
+ {
+  "nr": 743,
+  "id": "sys-kolben-6",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Woher bekommt ein Magnetzünder seine Energie?",
+  "a": [
+   "Er erzeugt sie selbst durch die Motordrehung",
+   "Aus der Bordbatterie",
+   "Aus der TRU",
+   "Aus dem Hydrauliksystem"
+  ],
+  "e": "Deshalb läuft der Motor auch bei Stromausfall."
+ },
+ {
+  "nr": 744,
+  "id": "sys-kolben-7",
+  "s": "021",
+  "t": "Kolbentriebwerk und Kraftstoff",
+  "q": "Wie ändert sich die Viskosität von Öl mit steigender Temperatur?",
+  "a": [
+   "Sie nimmt ab",
+   "Sie nimmt zu",
+   "Sie bleibt gleich",
+   "Sie wird null"
+  ],
+  "e": "Das Öl wird dünner."
+ },
+ {
+  "nr": 745,
+  "id": "sys-turbine-1",
+  "s": "021",
+  "t": "Turbinentriebwerk",
+  "q": "Was kennzeichnet eine freie Turbine?",
+  "a": [
+   "Die Nutzturbine ist mechanisch nicht mit dem Gaserzeuger verbunden",
+   "Sie hat keinen Verdichter",
+   "Sie dreht ohne Brennstoff",
+   "Sie treibt nur den Starter"
+  ],
+  "e": "Nur das Gas koppelt beide."
+ },
+ {
+  "nr": 746,
+  "id": "sys-turbine-2",
+  "s": "021",
+  "t": "Turbinentriebwerk",
+  "q": "Was passiert in der Brennkammer?",
+  "a": [
+   "Temperatur steigt bei annähernd gleichem Druck",
+   "Druck steigt stark",
+   "Die Luft wird abgekühlt",
+   "Die Strömung wird auf Überschall beschleunigt"
+  ],
+  "e": "Gleichdruckverbrennung."
+ },
+ {
+  "nr": 747,
+  "id": "sys-turbine-3",
+  "s": "021",
+  "t": "Turbinentriebwerk",
+  "q": "Was bezeichnet ein „hung start“?",
+  "a": [
+   "Die Drehzahl bleibt nach der Zündung unter Leerlauf stehen",
+   "Die Temperatur bleibt null",
+   "Das Triebwerk startet zu schnell",
+   "Der Rotor blockiert"
+  ],
+  "e": "Abbrechen nach AFM."
+ },
+ {
+  "nr": 748,
+  "id": "sys-turbine-4",
+  "s": "021",
+  "t": "Turbinentriebwerk",
+  "q": "Wann liegt ein „hot start“ vor?",
+  "a": [
+   "Wenn die Turbinentemperatur beim Start die Grenze überschreitet",
+   "Wenn es draußen warm ist",
+   "Wenn das Öl warm ist",
+   "Wenn der Starter zu kurz läuft"
+  ],
+  "e": "Sofort Kraftstoff abstellen nach Verfahren."
+ },
+ {
+  "nr": 749,
+  "id": "sys-turbine-5",
+  "s": "021",
+  "t": "Turbinentriebwerk",
+  "q": "Wie wirkt Zapfluft (bleed air) auf die verfügbare Leistung?",
+  "a": [
+   "Sie verringert sie",
+   "Sie erhöht sie",
+   "Keine Wirkung",
+   "Sie erhöht nur die Drehzahl"
+  ],
+  "e": "Die Luft fehlt dem Kreisprozess."
+ },
+ {
+  "nr": 750,
+  "id": "sys-getriebe-1",
+  "s": "021",
+  "t": "Getriebe, Rotorkopf und Blätter",
+  "q": "Wozu dient der Freilauf?",
+  "a": [
+   "Damit der Rotor bei Triebwerkausfall frei autorotieren kann",
+   "Um die Rotorbremse zu ersetzen",
+   "Um die Drehzahl zu erhöhen",
+   "Um Öl zu kühlen"
+  ],
+  "e": "Er überträgt Moment nur in eine Richtung."
+ },
+ {
+  "nr": 751,
+  "id": "sys-getriebe-2",
+  "s": "021",
+  "t": "Getriebe, Rotorkopf und Blätter",
+  "q": "Was ist bei der Rotorbremse zu beachten?",
+  "a": [
+   "Nur unter der zulässigen Drehzahl ansetzen, sonst Überhitzung und Brandgefahr",
+   "Sie darf im Flug betätigt werden",
+   "Sie ersetzt den Freilauf",
+   "Sie wirkt nur bei Autorotation"
+  ],
+  "e": "Besonders gefährlich bei ausgelaufener Hydraulikflüssigkeit."
+ },
+ {
+  "nr": 752,
+  "id": "sys-getriebe-3",
+  "s": "021",
+  "t": "Getriebe, Rotorkopf und Blätter",
+  "q": "Welcher Rotorkopf ist bei negativem g besonders gefährdet?",
+  "a": [
+   "Teetering (halbstarr)",
+   "Gelenklos",
+   "Lagerlos",
+   "Koaxial starr"
+  ],
+  "e": "Mast bumping."
+ },
+ {
+  "nr": 753,
+  "id": "sys-getriebe-4",
+  "s": "021",
+  "t": "Getriebe, Rotorkopf und Blätter",
+  "q": "Wie ändert sich die Fliehkraft am Blattanschluss, wenn die Drehzahl um 10 % steigt?",
+  "a": [
+   "Sie steigt um 21 %",
+   "Sie steigt um 10 %",
+   "Sie bleibt gleich",
+   "Sie sinkt um 10 %"
+  ],
+  "e": "F ~ ω²: 1,1² = 1,21."
+ },
+ {
+  "nr": 754,
+  "id": "sys-getriebe-5",
+  "s": "021",
+  "t": "Getriebe, Rotorkopf und Blätter",
+  "q": "Welche Wirkung hat eine Seitenflosse am Heck im Vorwärtsflug?",
+  "a": [
+   "Sie entlastet den Heckrotor und spart Leistung",
+   "Sie erzeugt Rotorschub",
+   "Sie senkt die VNE auf null",
+   "Sie ersetzt die Taumelscheibe"
+  ],
+  "e": "Aerodynamischer Seitenschub."
+ },
+ {
+  "nr": 755,
+  "id": "sys-getriebe-6",
+  "s": "021",
+  "t": "Getriebe, Rotorkopf und Blätter",
+  "q": "Welche Frequenz hat eine Vibration durch ein Blatt außer Spur?",
+  "a": [
+   "Einmal je Rotorumdrehung (1/rev)",
+   "N/rev",
+   "Zehnmal so hoch wie der Heckrotor",
+   "Keine feste Frequenz"
+  ],
+  "e": "Ein einzelnes Blatt verhält sich anders."
+ },
+ {
+  "nr": 756,
+  "id": "sys-schutz-1",
+  "s": "021",
+  "t": "Enteisung, Brandschutz, Luft",
+  "q": "Welches Bauteil nimmt in der Dampfkreisanlage die Kabinenwärme auf?",
+  "a": [
+   "Der Verdampfer",
+   "Der Kondensator",
+   "Der Verdichter",
+   "Das Expansionsventil"
+  ],
+  "e": "Der Kondensator gibt sie nach außen ab."
+ },
+ {
+  "nr": 757,
+  "id": "sys-schutz-2",
+  "s": "021",
+  "t": "Enteisung, Brandschutz, Luft",
+  "q": "Was unterscheidet anti-icing von de-icing?",
+  "a": [
+   "Anti-icing verhindert den Ansatz, de-icing entfernt vorhandenes Eis",
+   "Beides ist dasselbe",
+   "De-icing verhindert den Ansatz",
+   "Anti-icing wirkt nur am Boden"
+  ],
+  "e": "Wirkung vor oder nach dem Ansatz."
+ },
+ {
+  "nr": 758,
+  "id": "sys-schutz-3",
+  "s": "021",
+  "t": "Enteisung, Brandschutz, Luft",
+  "q": "Wie viele Löschentladungen fordert CS-29 je Triebwerk?",
+  "a": [
+   "Zwei",
+   "Eine",
+   "Drei",
+   "Keine"
+  ],
+  "e": "CS 29.1195(c) bzw. 25.1195(c)."
+ },
+ {
+  "nr": 759,
+  "id": "mh-wind-1",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Wie weht der Wind in der Reibungsschicht gegenüber dem geostrophischen Wind (Nordhalbkugel)?",
+  "a": [
+   "Schwächer und quer zu den Isobaren zum Tief",
+   "Stärker und parallel",
+   "Schwächer und zum Hoch",
+   "Gleich"
+  ],
+  "e": "Reibung bremst, die Corioliskraft wird kleiner."
+ },
+ {
+  "nr": 760,
+  "id": "mh-wind-2",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Wann ist die Corioliskraft null?",
+  "a": [
+   "Am Äquator",
+   "An den Polen",
+   "Bei starkem Wind",
+   "In großer Höhe"
+  ],
+  "e": "Sie hängt vom Sinus der Breite ab."
+ },
+ {
+  "nr": 761,
+  "id": "mh-wind-3",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Ab welcher Geschwindigkeit spricht man von einem Jetstream?",
+  "a": [
+   "60 kt",
+   "30 kt",
+   "100 kt",
+   "120 kt"
+  ],
+  "e": "ICAO/WMO-Definition."
+ },
+ {
+  "nr": 762,
+  "id": "mh-wind-4",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Wie entsteht mechanische Turbulenz?",
+  "a": [
+   "Durch Reibung des Windes an Gelände und Hindernissen",
+   "Nur durch Sonneneinstrahlung",
+   "Durch Corioliskraft",
+   "Durch Vereisung"
+  ],
+  "e": "Rauer Boden und Gebäude."
+ },
+ {
+  "nr": 763,
+  "id": "mh-massen-1",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Was geschieht mit einer maritimen Polarluft über wärmerem Land oder Wasser?",
+  "a": [
+   "Sie wird labiler, es entstehen Cumuluswolken",
+   "Sie wird stabiler mit Nebel",
+   "Sie wird trockener und wolkenlos",
+   "Sie bleibt unverändert"
+  ],
+  "e": "Erwärmung von unten."
+ },
+ {
+  "nr": 764,
+  "id": "mh-massen-2",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Wie ändert sich der Wind beim Durchzug einer Kaltfront auf der Nordhalbkugel typisch?",
+  "a": [
+   "Er dreht nach rechts und wird böig",
+   "Er dreht nach links und flaut ab",
+   "Er bleibt gleich",
+   "Er weht nur aus Süd"
+  ],
+  "e": "Dazu Drucktendenz steigend."
+ },
+ {
+  "nr": 765,
+  "id": "mh-massen-3",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Welche Front ist steiler?",
+  "a": [
+   "Die Kaltfront",
+   "Die Warmfront",
+   "Beide gleich",
+   "Die stationäre Front"
+  ],
+  "e": "Die Kaltluft schiebt sich unter die warme Luft, die Warmfront steigt flach auf."
+ },
+ {
+  "nr": 766,
+  "id": "mh-massen-4",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Was ist typisch für ein winterliches Hoch?",
+  "a": [
+   "Inversion mit Dunst und Hochnebel",
+   "Starke Gewitter",
+   "Hohe Turbulenz durch Thermik",
+   "Dauerregen"
+  ],
+  "e": "Absinken und Auskühlung."
+ },
+ {
+  "nr": 767,
+  "id": "mh-massen-5",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Wo liegt beim tropischen Wirbelsturm der stärkste Wind?",
+  "a": [
+   "In der Wand um das Auge",
+   "Im Auge",
+   "Weit außerhalb",
+   "Nur in der Höhe"
+  ],
+  "e": "Im Auge ist es ruhig."
+ },
+ {
+  "nr": 768,
+  "id": "mh-klima-1",
+  "s": "050",
+  "t": "Klima, Tropen und Sicht",
+  "q": "Wo liegt die ITCZ im Juli gegenüber dem Januar?",
+  "a": [
+   "Weiter nördlich",
+   "Weiter südlich",
+   "Am selben Ort",
+   "Nur über den Polen"
+  ],
+  "e": "Sie folgt dem Sonnenstand."
+ },
+ {
+  "nr": 769,
+  "id": "mh-klima-2",
+  "s": "050",
+  "t": "Klima, Tropen und Sicht",
+  "q": "Welcher Niederschlag verschlechtert die Sicht meist am stärksten?",
+  "a": [
+   "Schnee",
+   "Leichter Regen",
+   "Regenschauer mit großen Tropfen",
+   "Keiner"
+  ],
+  "e": "Viele kleine Teilchen streuen das Licht."
+ },
+ {
+  "nr": 770,
+  "id": "mh-klima-3",
+  "s": "050",
+  "t": "Klima, Tropen und Sicht",
+  "q": "Was ist bei einem Microburst im Anflug zu erwarten?",
+  "a": [
+   "Erst Gegenwindzunahme, dann starker Fallwind und Rückenwind",
+   "Nur ruhige Luft",
+   "Nur Gegenwind",
+   "Gleichmäßiger Seitenwind"
+  ],
+  "e": "Die Fahrt bricht abrupt ein."
+ },
+ {
+  "nr": 771,
+  "id": "mh-eis-1",
+  "s": "050",
+  "t": "Vereisung",
+  "q": "Welche Eisart entsteht aus großen unterkühlten Tropfen knapp unter 0 °C?",
+  "a": [
+   "Klareis",
+   "Raueis",
+   "Reif",
+   "Keine"
+  ],
+  "e": "Die Tropfen fließen vor dem Gefrieren."
+ },
+ {
+  "nr": 772,
+  "id": "mh-eis-2",
+  "s": "050",
+  "t": "Vereisung",
+  "q": "Wo ist gefrierender Regen besonders zu erwarten?",
+  "a": [
+   "Unter einer Warmfront mit darüber liegender warmer Schicht",
+   "Im Sommer über dem Mittelmeer",
+   "In der Stratosphäre",
+   "Nur hinter Kaltfronten"
+  ],
+  "e": "Regen fällt in Luft unter 0 °C."
+ },
+ {
+  "nr": 773,
+  "id": "mh-info-1",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Was zeigt ein Wetterradar vor allem?",
+  "a": [
+   "Niederschlag (Tropfen, Hagel)",
+   "Klarluftturbulenz",
+   "Nebel zuverlässig",
+   "Temperaturen"
+  ],
+  "e": "Ohne größere Teilchen gibt es kein Echo."
+ },
+ {
+  "nr": 774,
+  "id": "mh-info-2",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Was sind Isohypsen?",
+  "a": [
+   "Linien gleicher Höhe einer Druckfläche",
+   "Linien gleicher Temperatur",
+   "Linien gleichen Niederschlags",
+   "Linien gleicher Windrichtung"
+  ],
+  "e": "Sie stehen auf Höhenkarten."
+ },
+ {
+  "nr": 775,
+  "id": "mh-info-3",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Wer gibt SIGMET heraus?",
+  "a": [
+   "Das Meteorological Watch Office",
+   "Jeder Flughafen einzeln",
+   "Das VAAC",
+   "Das WAFC"
+  ],
+  "e": "MWO überwacht das FIR-Gebiet."
+ },
+ {
+  "nr": 776,
+  "id": "mh-info-4",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Was liefert das VAAC?",
+  "a": [
+   "Vorhersagen zu Vulkanaschewolken",
+   "Wirbelsturmwarnungen",
+   "METAR",
+   "Eisdetektoren"
+  ],
+  "e": "Volcanic Ash Advisory Centre."
  }
 ]

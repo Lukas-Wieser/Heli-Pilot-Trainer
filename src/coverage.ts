@@ -6,7 +6,10 @@ import type { Question, Step } from './types'
 export const coverage = data.subjects
 export const licences = ['PPL', 'CPL', 'ATPL'] as const
 export type Licence = typeof licences[number]
-export type Filter = Licence | 'all'
+/** 'CPL-PPL': nur Stoff, den CPL(H) zusätzlich zu PPL(H) bringt. */
+export const filters = ['all', 'PPL', 'CPL', 'CPL-PPL', 'ATPL'] as const
+export type Filter = typeof filters[number]
+export const filterName = (f: Filter) => f === 'all' ? 'Alle' : f === 'CPL-PPL' ? 'CPL ohne PPL' : `${f}(H)`
 /** r: eine Ziffer je Prüfpunkt (0 offen, 1 teilweise, 2 abgedeckt), rc: dasselbe für CPL, wenn abweichend. */
 export interface Topic { t: string; k: number[]; r: string; rc?: string; atpl?: number; cpl?: number; c?: string; g?: string }
 
@@ -34,7 +37,11 @@ const byCard = new Map<number, Set<Licence>>()
 for (const s of coverage) for (const l of licences) for (const t of topicsOf(s, l)) for (const nr of t.k) byCard.set(nr, (byCard.get(nr) ?? new Set()).add(l))
 /** Für welche Prüfungen die Karte Stoff liefert. */
 export const licencesOf = (nr: number) => licences.filter(l => byCard.get(nr)?.has(l))
-export const cardFor = (nr: number, f: Filter) => f === 'all' || !byCard.has(nr) || byCard.get(nr)!.has(f)
+export function cardFor(nr: number, f: Filter) {
+  const own = byCard.get(nr)
+  if (f === 'CPL-PPL') return !!own && own.has('CPL') && !own.has('PPL')
+  return f === 'all' || !own || own.has(f)
+}
 
 // Eine Frage gehört zu der Karte, nach der sie im Kapitel steht.
 const questionCard = new Map<string, number>()

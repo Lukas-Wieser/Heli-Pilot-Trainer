@@ -1686,6 +1686,30 @@
   "r44_poh_10": {
    "title": "Robinson R44 POH, Section 10 Safety Tips and Notices",
    "url": "https://www.robinsonheli.com/publications"
+  },
+  "cs29a12": {
+   "title": "EASA Easy Access Rules for Large Rotorcraft (CS-29), Amendment 12",
+   "url": "https://www.easa.europa.eu/en/downloads/143406/en"
+  },
+  "faaawx28a": {
+   "title": "FAA Aviation Weather Handbook (FAA-H-8083-28A)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/FAA-H-8083-28A_FAA_Web.pdf"
+  },
+  "faaamtg": {
+   "title": "FAA Aviation Maintenance Technician Handbook, General (FAA-H-8083-30)",
+   "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf"
+  },
+  "faaifh15b": {
+   "title": "FAA Instrument Flying Handbook (FAA-H-8083-15B)",
+   "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/FAA-H-8083-15B.pdf"
+  },
+  "easa21": {
+   "title": "EASA Easy Access Rules for Initial Airworthiness (Part 21)",
+   "url": "https://www.easa.europa.eu/en/downloads/136660/en"
+  },
+  "easacamo": {
+   "title": "EASA Easy Access Rules for Continuing Airworthiness",
+   "url": "https://www.easa.europa.eu/en/downloads/136699/en"
   }
  },
  "checked": {
@@ -7898,6 +7922,621 @@
    "h": "8870d08e",
    "src": "tkg21",
    "date": "2027-01-01"
+  },
+  "kap:perf-recht:CS-27, CS-29, Kategorie A und B": {
+   "h": "03e706c5",
+   "src": "cs27,cs29a12,easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-recht-1": {
+   "h": "5bf8a5f2",
+   "src": "cs27",
+   "date": "2027-01-02"
+  },
+  "perf-recht-2": {
+   "h": "ba848eea",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-recht-3": {
+   "h": "76df52e7",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-recht-4": {
+   "h": "7c0de5d1",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-pc3-1": {
+   "h": "ad7504d1",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-pc3-2": {
+   "h": "e2555835",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "kap:perf-pc3:Betrieb in PC3": {
+   "h": "2349bae9",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-begriffe-1": {
+   "h": "7490a62b",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-begriffe-2": {
+   "h": "a54d09eb",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-begriffe-3": {
+   "h": "27d84ade",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "txt:perf-begriffe:Category A: Start": {
+   "h": "81192856",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "kap:perf-begriffe:Category A: Landung": {
+   "h": "41020e70",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "txt:perf-begriffe:Category A: Landung": {
+   "h": "a1d002c7",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "perf-recht-5": {
+   "h": "bd26a6cc",
+   "src": "easaairopspdf,rechnung",
+   "date": "2027-01-02"
+  },
+  "perf-pc3-3": {
+   "h": "90fcd930",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "perf-theorie-5": {
+   "h": "fccb2e78",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "perf-theorie-1": {
+   "h": "35456727",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "perf-theorie-4": {
+   "h": "b741382c",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "perf-theorie-2": {
+   "h": "31ca3f87",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "mb-grenzen-1": {
+   "h": "b7aa4d80",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "mb-grenzen-3": {
+   "h": "b65ea29e",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "mb-grenzen-4": {
+   "h": "f39dc85f",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-2": {
+   "h": "a77fe6fe",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "kap:mb-begriffe:Standardmassen": {
+   "h": "ecc4f8f6",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-7": {
+   "h": "d36b438d",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-8": {
+   "h": "09c4f231",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "mb-unterlagen-2": {
+   "h": "5fd3e3e8",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-1": {
+   "h": "48015841",
+   "src": "easaairopspdf,rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-3": {
+   "h": "8bb0f79b",
+   "src": "faaamtg,rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-5": {
+   "h": "0caa5e3d",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-begriffe-6": {
+   "h": "9dd89d5f",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-verschieben-2": {
+   "h": "49ac47fc",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-fracht-1": {
+   "h": "8708f253",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-fracht-2": {
+   "h": "dc98fd7d",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "kap:mb-unterlagen:Wiegen": {
+   "h": "b567763e",
+   "src": "easaairopspdf,faawb",
+   "date": "2027-01-02"
+  },
+  "kap:mb-unterlagen:Mass-and-Balance-Dokumentation und Ladeblatt": {
+   "h": "8625c631",
+   "src": "easaairopspdf,faawb",
+   "date": "2027-01-02"
+  },
+  "mb-unterlagen-1": {
+   "h": "17968780",
+   "src": "faawb,rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-verschieben-1": {
+   "h": "b447bcf8",
+   "src": "faawb,rechnung",
+   "date": "2027-01-02"
+  },
+  "mb-unterlagen-3": {
+   "h": "0698a627",
+   "src": "faawb,easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "mb-unterlagen-4": {
+   "h": "59320ac0",
+   "src": "faawb,easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "mb-unterlagen-5": {
+   "h": "a24d8b25",
+   "src": "faawb",
+   "date": "2027-01-02"
+  },
+  "ops-recht-2": {
+   "h": "ea7c7b7b",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-recht-4": {
+   "h": "d7ddff78",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-recht-5": {
+   "h": "767567fc",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-recht-6": {
+   "h": "b6418515",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-flug-1": {
+   "h": "f67c29cf",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-flug-3": {
+   "h": "a2fdd793",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-flug-4": {
+   "h": "3e0db3fc",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-gefahren-1": {
+   "h": "cf3ab7df",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "ops-flug-5": {
+   "h": "42adbc45",
+   "src": "easaaircrew",
+   "date": "2027-01-02"
+  },
+  "ops-gefahren-4": {
+   "h": "f06371bb",
+   "src": "sera25",
+   "date": "2027-01-02"
+  },
+  "ops-heli-1": {
+   "h": "19115050",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "ops-heli-3": {
+   "h": "930e6b9a",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "ops-gefahren-3": {
+   "h": "0cf82586",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "kap:law-lizenz:Begriffe aus Part-FCL": {
+   "h": "ef4fc329",
+   "src": "easaaircrew",
+   "date": "2027-01-02"
+  },
+  "law-lizenz-1": {
+   "h": "6bd9dc98",
+   "src": "easaaircrew",
+   "date": "2027-01-02"
+  },
+  "law-lizenz-2": {
+   "h": "a0cf447e",
+   "src": "easaaircrew",
+   "date": "2027-01-02"
+  },
+  "law-atm-1": {
+   "h": "8b192ab9",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "law-atm-2": {
+   "h": "0457e451",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "law-atm-4": {
+   "h": "bb35e0cd",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "law-atm-6": {
+   "h": "e04cd63c",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "law-atm-7": {
+   "h": "f73b596f",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "law-atm-9": {
+   "h": "a516cd8d",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "law-atm-5": {
+   "h": "4bcb19db",
+   "src": "sera25",
+   "date": "2027-01-02"
+  },
+  "law-platz-3": {
+   "h": "264aff89",
+   "src": "sera25",
+   "date": "2027-01-02"
+  },
+  "law-platz-1": {
+   "h": "be91911d",
+   "src": "easaadr,rechnung",
+   "date": "2027-01-02"
+  },
+  "law-platz-2": {
+   "h": "95419b93",
+   "src": "easaadr",
+   "date": "2027-01-02"
+  },
+  "law-platz-4": {
+   "h": "8daad1e7",
+   "src": "easaadr",
+   "date": "2027-01-02"
+  },
+  "law-platz-6": {
+   "h": "2bb80f24",
+   "src": "easaadr",
+   "date": "2027-01-02"
+  },
+  "sys-zelle-1": {
+   "h": "0da5b536",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-zelle-3": {
+   "h": "cadcbf94",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-zelle-4": {
+   "h": "cca8eb66",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-hydraulik-2": {
+   "h": "855e8ebf",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-hydraulik-3": {
+   "h": "6fabc09c",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-schutz-1": {
+   "h": "2d0fc77f",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-hydraulik-1": {
+   "h": "45997692",
+   "src": "faaamtg,rechnung",
+   "date": "2027-01-02"
+  },
+  "sys-elektrik-1": {
+   "h": "fc1e3e79",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-4": {
+   "h": "21ec03c7",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "sys-elektrik-3": {
+   "h": "c4527eba",
+   "src": "faaamtg",
+   "date": "2027-01-02"
+  },
+  "sys-kolben-1": {
+   "h": "51b9d8e7",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-kolben-7": {
+   "h": "a041cb43",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-turbine-1": {
+   "h": "d57edca3",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-turbine-2": {
+   "h": "e7ded2db",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-kolben-5": {
+   "h": "8de5afef",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-1": {
+   "h": "87e2b86f",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-3": {
+   "h": "55d03e83",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-6": {
+   "h": "22c3c2c9",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "sys-schutz-3": {
+   "h": "f5e70ee4",
+   "src": "cs29a12",
+   "date": "2027-01-02"
+  },
+  "mh-wind-2": {
+   "h": "8aac89ef",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-massen-3": {
+   "h": "a3833a62",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-eis-1": {
+   "h": "97aa06bb",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-eis-2": {
+   "h": "bc678be7",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-info-4": {
+   "h": "012dc59a",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "nav-karten-1": {
+   "h": "1aa6c9fa",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "nav-erde-2": {
+   "h": "3174e0cb",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-erde-3": {
+   "h": "e6329184",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-1": {
+   "h": "7dcc26fe",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-2": {
+   "h": "daa87e81",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-4": {
+   "h": "206a3b88",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-5": {
+   "h": "68838a14",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-rechnen-1": {
+   "h": "62a30bc6",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-rechnen-2": {
+   "h": "a3f23ef4",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-rechnen-3": {
+   "h": "3ebdc2e8",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-karten-2": {
+   "h": "3996cec9",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-karten-4": {
+   "h": "c127cddb",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-karten-5": {
+   "h": "13ba898c",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-sicht-1": {
+   "h": "73098f44",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02"
+  },
+  "mh-wind-4": {
+   "h": "7556f33a",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-klima-2": {
+   "h": "08cebef6",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-info-1": {
+   "h": "59072eb0",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-klima-3": {
+   "h": "eb4a2b9e",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "mh-info-3": {
+   "h": "d1bb4cae",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "kap:mb-verschieben:Last verschieben": {
+   "h": "3340110c",
+   "src": "faawb,rechnung",
+   "date": "2027-01-02"
+  },
+  "kap:mb-verschieben:Ballast und Entladen": {
+   "h": "37f13932",
+   "src": "faawb,rechnung",
+   "date": "2027-01-02"
+  },
+  "txt:mb-verschieben:Last verschieben": {
+   "h": "2e02de66",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "txt:mb-verschieben:Ballast und Entladen": {
+   "h": "1cbf9513",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "kap:perf-begriffe:Gelände, Plätze, Geschwindigkeiten": {
+   "h": "9bc6f3ff",
+   "src": "easaairopspdf,faaphak",
+   "date": "2027-01-02"
+  },
+  "law-lizenz-4": {
+   "h": "628ca35f",
+   "src": "easaaircrew",
+   "date": "2027-01-02"
+  },
+  "law-atm-8": {
+   "h": "d20c8e57",
+   "src": "sera25",
+   "date": "2027-01-02"
+  },
+  "mh-wind-1": {
+   "h": "3037fa28",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "sys-turbine-3": {
+   "h": "1557735e",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "ops-gefahren-6": {
+   "h": "7ab3631e",
+   "src": "faaphak",
+   "date": "2027-01-02"
   }
  },
  "teil": {
@@ -9415,6 +10054,875 @@
    "h": "43326ac1",
    "src": "wp-tropicalcyclone",
    "date": "2027-01-01"
+  },
+  "kap:perf-recht:Performance Class 1, 2 und 3": {
+   "h": "24fc4e6e",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "txt:perf-recht:Performance Class 1, 2 und 3": {
+   "h": "459b7445",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "kap:perf-recht:Wind, Hindernisse und AFM-Daten": {
+   "h": "aaf4a702",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:perf-theorie:Gipfelhöhen und Bodeneffekt": {
+   "h": "07ce5d6a",
+   "src": "faaphak,faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    5
+   ]
+  },
+  "kap:perf-begriffe:Category A: Start": {
+   "h": "a58b350c",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ]
+  },
+  "kap:mb-grenzen:Masse und Struktur": {
+   "h": "cdc0853d",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "kap:mb-grenzen:Masse und Leistung": {
+   "h": "61fa743f",
+   "src": "faawb,faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:mb-grenzen:Schwerpunkt und Steuerbarkeit": {
+   "h": "41f8cd5d",
+   "src": "faahfh,faawb",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:mb-begriffe:Massenbegriffe": {
+   "h": "392d1463",
+   "src": "faaphak,easaairopspdf,faawb",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    5
+   ]
+  },
+  "kap:mb-begriffe:Verkehrslast und Kraftstoff": {
+   "h": "435e7841",
+   "src": "easaairopspdf,faaamtg",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kap:mb-unterlagen:Indexmethode": {
+   "h": "714c05aa",
+   "src": "faawb",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:mb-fracht:Boden- und Streckenlast": {
+   "h": "a14461c5",
+   "src": "easaairopspdf,faawb,rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "txt:mb-grenzen:Schwerpunkt und Steuerbarkeit": {
+   "h": "cb024cc5",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "kap:ops-recht:ICAO Annex 6 und EU Air OPS": {
+   "h": "75ece40f",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:ops-recht:Begriffe und Lichter": {
+   "h": "26014eca",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:ops-recht:Dokumente an Bord und am Boden": {
+   "h": "5f135cd7",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:ops-recht:Betriebshandbuch, MEL und Flugplan": {
+   "h": "52c06942",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4
+   ]
+  },
+  "kap:ops-flug:Flugvorbereitung und Pflichten des Kommandanten": {
+   "h": "8af3095c",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    6,
+    7
+   ]
+  },
+  "kap:ops-flug:Betriebsminima und Low Visibility": {
+   "h": "b8c524a1",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  "kap:ops-flug:Instrumente, Funk und Recorder": {
+   "h": "452a2da3",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4,
+    5
+   ]
+  },
+  "kap:ops-flug:Notfall- und Überlebensausrüstung": {
+   "h": "ddb5cdae",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "kap:ops-flug:Besatzung, Training und Flugzeiten": {
+   "h": "e81e43a6",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "kap:ops-gefahren:Security und Transponder": {
+   "h": "8322b449",
+   "src": "sera25",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:ops-heli:Wirbelschleppen": {
+   "h": "86a72417",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:ops-heli:Arbeitsflüge, Außenlast und Task Specialists": {
+   "h": "5564044e",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:ops-gefahren:Feuer und Rauch": {
+   "h": "179e52a9",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:ops-gefahren:Pisten, Bremswirkung, Aquaplaning": {
+   "h": "f6f8d48e",
+   "src": "easaadr,sera25,faaamta,faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    3,
+    4
+   ]
+  },
+  "kap:ops-heli:White-out, Wind und Gebirge": {
+   "h": "489797a5",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:law-lizenz:CPL, ATPL, MPL": {
+   "h": "41656b5f",
+   "src": "easaaircrew",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:law-lizenz:Ratings, Alter, Sprache, Dokumente": {
+   "h": "1c2cbfa8",
+   "src": "easaaircrew",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    5
+   ]
+  },
+  "kap:law-lizenz:Part-MED": {
+   "h": "469bce60",
+   "src": "easaaircrew",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4
+   ]
+  },
+  "kap:law-atm:Höhenmessereinstellung": {
+   "h": "5b85dd0b",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:law-atm:ATS und Lufträume": {
+   "h": "1371b4fb",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3
+   ]
+  },
+  "kap:law-atm:FIS und ATIS": {
+   "h": "e51ba3ef",
+   "src": "sera25",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:law-atm:Alarmierung, RNP, Routenkennungen": {
+   "h": "fa4bf756",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    3
+   ]
+  },
+  "kap:law-atm:ATC-Freigaben": {
+   "h": "59769e52",
+   "src": "sera25",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4,
+    6
+   ]
+  },
+  "kap:law-atm:Wake-Kategorien und Meldungen": {
+   "h": "d2d6bc4e",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:law-atm:Radar, Notfälle, Funkausfall": {
+   "h": "bb4849f7",
+   "src": "sera25",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:law-platz:Daten und erklärte Strecken": {
+   "h": "9ebc0703",
+   "src": "easaadr",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4
+   ]
+  },
+  "kap:law-platz:Pisten, Flächen, Rollwege": {
+   "h": "20665e5b",
+   "src": "easaadr",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:law-platz:Signale und Anzeiger": {
+   "h": "44e7b288",
+   "src": "sera25",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:law-platz:Markierungen und Schilder": {
+   "h": "3671ca23",
+   "src": "easaadr",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:law-platz:Befeuerung": {
+   "h": "59a0cc11",
+   "src": "easaadr",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:law-platz:Hindernisse, Sperrflächen, Dienste": {
+   "h": "f872e696",
+   "src": "easaadr",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:law-org:Flugberatungsdienst": {
+   "h": "b9da869d",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    4
+   ]
+  },
+  "kap:sys-zelle:Lasten, Auslegung und Ermüdung": {
+   "h": "fc00d130",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:sys-zelle:Steuerachsen und Taumelscheibe": {
+   "h": "37cf77f7",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-hydraulik:Grundlagen der Hydraulik": {
+   "h": "613e93f3",
+   "src": "faaamtg",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:sys-elektrik:Grundgrößen und Schutz": {
+   "h": "ecac7f15",
+   "src": "faaamtg",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    6
+   ]
+  },
+  "kap:sys-elektrik:Batterien und Erzeugung": {
+   "h": "fa9c5a99",
+   "src": "faaamtg,faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    3,
+    6
+   ]
+  },
+  "kap:sys-kolben:Aufbau und Größen": {
+   "h": "4f3f060b",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4
+   ]
+  },
+  "kap:sys-kolben:Gemisch, Klopfen und Vorentzündung": {
+   "h": "7e9ea837",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:sys-kolben:Kraftstoffsorten und Anlage": {
+   "h": "81eb21b9",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-kolben:Vergaser, Einspritzung, Vereisung": {
+   "h": "4c492049",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4,
+    5
+   ]
+  },
+  "kap:sys-kolben:Kühlung und Schmierung": {
+   "h": "0907c645",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-turbine:Arbeitsweise und Bauarten": {
+   "h": "a46a847b",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:sys-getriebe:Getriebe, Kupplung, Freilauf, Bremse": {
+   "h": "0d682842",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    5
+   ]
+  },
+  "kap:sys-getriebe:Rotorköpfe": {
+   "h": "51dac571",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-getriebe:Vibrationen": {
+   "h": "aa2da1e7",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:sys-schutz:Klimaanlage und Heizung": {
+   "h": "250a3c1f",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:mh-wind:Druckgradient, Coriolis, Reibung": {
+   "h": "995f64aa",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    6
+   ]
+  },
+  "kap:mh-wind:Turbulenz und Windscherung": {
+   "h": "b83a1445",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:mh-massen:Luftmassen": {
+   "h": "72d5b3e3",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:mh-massen:Wirbelstürme und Tornados": {
+   "h": "cd4b1d82",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    4,
+    5
+   ]
+  },
+  "kap:mh-klima:Gewitter und Downburst": {
+   "h": "eeadef38",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    4,
+    5
+   ]
+  },
+  "kap:mh-eis:Eisarten und Bedingungen": {
+   "h": "abbe8b12",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "kap:mh-info:Beobachtung": {
+   "h": "00934ef7",
+   "src": "easaatm,faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:nav-erde:Nordrichtungen, Variation, Deviation": {
+   "h": "47d15e81",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:nav-wind:Querwind, Gegenwind, WCA": {
+   "h": "ae69e870",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:nav-karten:Großkreis und Loxodrome": {
+   "h": "9196b330",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "txt:nav-erde:Nordrichtungen, Variation, Deviation": {
+   "h": "3b8d1c02",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "kap:mh-wind:Jetstreams": {
+   "h": "c9c4bd3d",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:mh-klima:Sichtminderung und Gebirge": {
+   "h": "ab9ed52d",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:nav-erde:Breite und Länge": {
+   "h": "72500367",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "kap:nav-karten:Maßstab und Kartenarbeit": {
+   "h": "de013c7e",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4
+   ]
+  },
+  "kap:nav-sicht:Ortszeit, UTC, Zonenzeit": {
+   "h": "1759940a",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:nav-sicht:Sichtnavigation": {
+   "h": "84b29129",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4
+   ]
+  },
+  "kap:mb-begriffe:Höchstmassen": {
+   "h": "b03a0399",
+   "src": "easaairopspdf,faawb",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:mb-unterlagen:Unterlagen": {
+   "h": "ba4b88f0",
+   "src": "faawb",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    5
+   ]
+  },
+  "kap:perf-theorie:Höhen-Geschwindigkeits-Diagramm": {
+   "h": "631daf9f",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4
+   ]
+  },
+  "kap:ops-recht:AOC und Managementsystem": {
+   "h": "f74fe306",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    4
+   ]
+  },
+  "kap:ops-gefahren:Gefahrgut": {
+   "h": "a903295a",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "txt:ops-gefahren:Vereisung und Enteisen": {
+   "h": "eba74b96",
+   "src": "easaairopspdf",
+   "date": "2027-01-02"
+  },
+  "kap:ops-gefahren:Vereisung und Enteisen": {
+   "h": "7496b624",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:ops-gefahren:Vogelschlag und Lärm": {
+   "h": "7e964c3c",
+   "src": "easaairopspdf",
+   "date": "2027-01-02",
+   "punkte": [
+    5
+   ]
+  },
+  "kap:law-atm:Staffelung": {
+   "h": "a8afe6dc",
+   "src": "sera25",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:mh-massen:Hoch, Westlage, Kaltlufttropfen": {
+   "h": "3c06477d",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:mh-info:Wetterkarten": {
+   "h": "7f1472bd",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    5
+   ]
+  },
+  "kap:mh-info:Meldungen, Warnungen und Stellen": {
+   "h": "2b7c1842",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:nav-wind:Winddreieck": {
+   "h": "a107a164",
+   "src": "rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:nav-wind:1-in-60-Regel": {
+   "h": "a3829a47",
+   "src": "rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kap:nav-rechnen:Entfernungen und Einheiten": {
+   "h": "bc85c60e",
+   "src": "rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    5
+   ]
+  },
+  "kap:nav-rechnen:Steig- und Sinkflug": {
+   "h": "722ecde6",
+   "src": "rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    3
+   ]
+  },
+  "kap:nav-rechnen:CAS, TAS, Mach, GS": {
+   "h": "6dde3176",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:sys-zelle:Fahrwerk, Räder, Bremsen, Schwimmer": {
+   "h": "67f0f8ca",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:sys-elektrik:Magnetismus, Halbleiter, Logik": {
+   "h": "21ddfa96",
+   "src": "faaamtg",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:sys-kolben:Zündung, Aufladung und Leistung": {
+   "h": "8c679c43",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "txt:sys-getriebe:Getriebe, Kupplung, Freilauf, Bremse": {
+   "h": "ccd3e994",
+   "src": "faahfh",
+   "date": "2027-01-02"
   }
  },
  "tipp": {

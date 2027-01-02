@@ -34,7 +34,7 @@ import type { HeadType } from './models/rotorhead/content'
 import { Stats } from './views/Stats'
 import { Coverage } from './views/Coverage'
 import { LicenceSelect } from './views/LicenceSelect'
-import { licences, type Filter } from './coverage'
+import { filters, type Filter } from './coverage'
 import { Settings } from './views/Settings'
 import { Coffee } from './views/Coffee'
 import logo from '../public/logo.svg?inline'
@@ -57,7 +57,7 @@ export default function App() {
   const [chapter, setChapter] = useState('')
   const [model, setModel] = useState<HeadType>()
   const [subject, setSubject] = useStored('fach', 'all', ['all', ...subjects.map(s => s.id)])
-  const [licence, setLicence] = useStored('lizenz', 'all' as Filter, ['all', ...licences])
+  const [licence, setLicence] = useStored('lizenz', 'all' as Filter, filters as unknown as Filter[])
   const [menu, setMenu] = useState(false)
   const [welcome, setWelcome] = useState(() => !welcomeSeen())
   // id des zuletzt gesehenen Versionshinweises, solange das Fenster offen ist

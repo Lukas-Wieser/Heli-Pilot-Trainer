@@ -1,6 +1,6 @@
 import { expect, test } from 'vitest'
 import { chapters, questions, subjects, trainerRules } from './data'
-import { cardFor, coverage, licences, percent, questionFor, type Topic } from './coverage'
+import { cardFor, coverage, licences, licencesOf, percent, questionFor, type Topic } from './coverage'
 
 const chapterCards = chapters.flatMap(c => c.steps.flatMap(s => 'card' in s ? [s.card.nr] : []))
 const known = new Set([...chapterCards, ...Object.values(trainerRules).flatMap(r => r.cards.map(c => c.nr))])
@@ -18,4 +18,11 @@ test('jede Lizenz hat Karten, Fragen und eine Abdeckung', () => {
     expect(questions.some(q => questionFor(q, l))).toBe(true)
     expect(percent(coverage, l)).toBeGreaterThan(0)
   }
+})
+
+test('CPL ohne PPL zeigt nur Karten, die CPL(H), aber nicht PPL(H) braucht', () => {
+  const own = chapterCards.filter(nr => cardFor(nr, 'CPL-PPL'))
+  expect(own.length).toBeGreaterThan(0)
+  expect(own.filter(nr => !licencesOf(nr).includes('CPL') || licencesOf(nr).includes('PPL'))).toEqual([])
+  expect(questions.some(q => questionFor(q, 'CPL-PPL'))).toBe(true)
 })
