@@ -5,7 +5,7 @@ const K = P.ink, W = P.white
 
 /** Kasten mit Titelbalken und zentrierten Zeilen. */
 export const Karte = ({ x, y, w, h, t, z, c = P.blue }: { x: number; y: number; w: number; h: number; t: string; z: string[]; c?: string }) => (
-  <g><rect x={x} y={y} width={w} height={h} rx="10" fill={W} stroke={K} strokeWidth="2" /><path d={`M${x} ${y + 30} V${y + 10} Q${x} ${y} ${x + 10} ${y} H${x + w - 10} Q${x + w} ${y} ${x + w} ${y + 10} V${y + 30} Z`} fill={c} />
+  <g><rect x={x} y={y} width={w} height={Math.max(h, 63 + (z.length - 1) * 19)} rx="10" fill={W} stroke={K} strokeWidth="2" /><path d={`M${x} ${y + 30} V${y + 10} Q${x} ${y} ${x + 10} ${y} H${x + w - 10} Q${x + w} ${y} ${x + w} ${y + 10} V${y + 30} Z`} fill={c} />
     <Label x={x + w / 2} y={y + 20} a="middle" b s={14} c={W}>{t}</Label>{z.map((t, i) => <Label key={i} x={x + w / 2} y={y + 51 + i * 19} a="middle" s={13}>{t}</Label>)}</g>
 )
 

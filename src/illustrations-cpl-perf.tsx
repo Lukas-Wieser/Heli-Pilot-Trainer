@@ -34,11 +34,11 @@ const start = (
     <rect x="0" y="300" width="680" height="14" fill="#a9b0ab" /><rect x="40" y="296" width="210" height="8" fill={K} />
     <Linie d="M70 296 C90 250 100 220 130 205" c={K} w={4} /><circle cx="130" cy="205" r="9" fill={P.ochre} stroke={K} strokeWidth="2.5" /><Label x={118} y={196} a="end" b c={P.ochre}>TDP</Label>
     <Linie d="M130 205 C190 200 200 260 230 296" c={P.red} w={4} dash="9 6" /><Label x={196} y={240} b c={P.red} s={13}>Abbruch</Label>
-    <Linie d="M130 205 C200 190 250 240 300 220 S480 130 640 80" c={P.moss} w={4} /><Label x={470} y={116} b c={P.moss} s={13}>Weiterflug mit OEI</Label>
+    <Linie d="M130 205 C200 190 250 240 300 220 S480 130 640 80" c={P.moss} w={4} /><Label x={430} y={116} b c={P.moss} s={13}>Weiterflug mit OEI</Label>
     <path d="M470 300 V230 H500 V300" fill={G} stroke={K} strokeWidth="2" /><Pfeil from={[485, 228]} to={[485, 150]} c={P.blue} w={3} both /><Label x={496} y={190} b c={P.blue} s={13}>≥ 35 ft</Label>
     <Pfeil from={[40, 332]} to={[250, 332]} w={3} both /><Label x={145} y={354} a="middle" s={13} b>RTODRH ≤ RTODAH</Label>
     <Pfeil from={[40, 370]} to={[380, 370]} w={3} both /><Label x={210} y={392} a="middle" s={13} b>TODRH bis VTOSS und 35 ft ≤ TODAH</Label>
-    <HeliSeite x={590} y={122} s={0.5} /><Label x={20} y={30} b>Performance Class 1: Start</Label>
+    <HeliSeite x={610} y={66} s={0.5} /><Label x={20} y={30} b>Performance Class 1: Start</Label>
   </Bild>
 )
 
@@ -69,12 +69,12 @@ const begriffe = (
 const kurve = (
   <Bild title="Leistungsbedarf und Leistungsangebot über der Geschwindigkeit" h={420}>
     <Achsen x="TAS" y="Leistung" />
-    <path d="M80 110 C200 90 450 90 620 100" fill="none" stroke={P.moss} strokeWidth="4" /><Label x={620} y={88} a="end" b c={P.moss} s={13}>verfügbar</Label>
+    <path d="M80 110 C200 90 450 90 620 100" fill="none" stroke={P.moss} strokeWidth="4" /><Label x={620} y={122} a="end" b c={P.moss} s={13}>verfügbar</Label>
     <Linie d="M80 70 C150 150 200 250 300 250 S500 160 590 60" c={P.blue} w={4} /><Label x={596} y={56} b c={P.blue} s={13}>benötigt</Label>
     <Linie d="M80 310 L560 191" c={P.soft} w={2} dash="7 5" />
     <Punkt x={292} y={249} t="VY / max. Endurance" dy={34} a="middle" dx={-20} /><Punkt x={344} y={244} t="max. Range (Tangente)" c={P.redDark} dx={16} dy={10} />
     <Pfeil from={[292, 244]} to={[292, 96]} c={P.ochre} w={3} both /><Label x={302} y={150} b c={P.ochre} s={13}>Überschuss = Steigen</Label>
-    <Pfeil from={[100, 95]} to={[100, 108]} c={P.red} w={2} /><Label x={140} y={70} s={13}>Schweben: Bedarf hoch</Label>
+    <Pfeil from={[134, 66]} to={[88, 70]} c={P.red} w={2} /><Label x={140} y={70} s={13}>Schweben: Bedarf hoch</Label>
     <Leiste y={360} h={60}>Im Gegenwind Tangente vom Windwert aus: höhere Reisegeschwindigkeit</Leiste>
   </Bild>
 )
@@ -86,7 +86,7 @@ const hv = (
     <Linie d="M80 310 C130 300 150 292 200 286 C300 270 330 220 420 150 S560 80 620 60" c={P.moss} w={4} dash="10 6" /><Label x={440} y={112} b c={P.moss} s={13}>empfohlenes Startprofil</Label>
     <Label x={150} y={180} a="middle" b c={W}>meiden</Label><Label x={500} y={302} a="middle" b c={W} s={13}>meiden (schnell, tief)</Label>
     <Punkt x={270} y={180} t="Knie" c={K} /><Label x={92} y={60} b s={13}>High Hover</Label><Label x={92} y={280} b s={13}>Low Hover</Label>
-    <Leiste y={360} h={60}>Im schraffierten Bereich ist nach Triebwerkausfall keine sichere Autorotation gesichert</Leiste>
+    <Leiste y={360} h={60}>Im roten Bereich ist nach Triebwerkausfall keine sichere Autorotation gesichert</Leiste>
   </Bild>
 )
 
