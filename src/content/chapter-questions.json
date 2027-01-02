@@ -8524,14 +8524,14 @@
   "id": "ops-gefahren-6",
   "s": "070",
   "t": "Besondere Verfahren und Gefahren",
-  "q": "Ein Reifen hat 100 psi. Ab welcher Geschwindigkeit droht Aquaplaning beim Aufsetzen (stehendes Rad)?",
+  "q": "Ein Reifen hat 100 psi. Ab welcher Geschwindigkeit droht dynamisches Aquaplaning bei drehendem Rad?",
   "a": [
-   "77 kt",
    "90 kt",
-   "54 kt",
-   "100 kt"
+   "45 kt",
+   "100 kt",
+   "180 kt"
   ],
-  "e": "7,7 × √100 = 77 kt."
+  "e": "9 × √100 = 90 kt."
  },
  {
   "nr": 696,
@@ -9511,7 +9511,7 @@
    "Beide gleich",
    "Die stationäre Front"
   ],
-  "e": "Etwa 1:50 gegenüber 1:150."
+  "e": "Die Kaltluft schiebt sich unter die warme Luft, die Warmfront steigt flach auf."
  },
  {
   "nr": 766,

@@ -204,7 +204,7 @@ const pisten = (
   <Bild title="Pistenzustand, SNOWTAM und Aquaplaning">
     <Tabelle x={20} y={20} w={320} cols={[14, 306]} sum={false} rows={[['Runway Condition Code', ''], ['6  trocken', 'dry'], ['5  gut (z. B. nass)', 'good'], ['4  mittel bis gut', ''], ['3  mittel', 'medium'], ['2  mittel bis schlecht', ''], ['1  schlecht', 'poor'], ['0  sehr schlecht', 'less than poor']]} />
     <Karte x={360} y={20} w={305} h={120} t="SNOWTAM" c={P.blue} z={['Belag je Pistendrittel: Art,', 'Bedeckung, Tiefe, Code', 'auch Rollwege und Vorfeld', 'Gefahr: Schneefontänen, Gleiten']} />
-    <Karte x={360} y={152} w={305} h={130} t="Aquaplaning (Radfahrwerk)" c={P.red} z={['dynamisch, viskos,', 'reverted rubber', 'rollendes Rad: 9 × √psi kt', 'stehendes Rad: 7,7 × √psi kt', '(gilt beim Aufsetzen)']} />
+    <Karte x={360} y={152} w={305} h={130} t="Aquaplaning (Radfahrwerk)" c={P.red} z={['dynamisch, viskos,', 'reverted rubber', 'dynamisch ab etwa', '9 × √psi kt', '(psi = Reifendruck)']} />
     <Tafel x={20} y={246} w={320} h={80} c={P.ochre} t="Special Air-Report" u="wenn die Bremswirkung" /><Label x={34} y={308} s={14}>schlechter ist als gemeldet</Label>
     <Leiste y={342} h={40}>Hubschrauber mit Kufen: auf Eis, Schnee und Schlamm auf Anfrieren achten</Leiste>
   </Bild>

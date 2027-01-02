@@ -23,7 +23,7 @@ const hydraulik = (
     <Box x={20} y={40} t="Behälter" c={G} /><Box x={150} y={40} t="Pumpe" c={P.blue} /><Box x={280} y={40} t="Filter" /><Box x={410} y={40} t="Speicher" c={P.ochre} /><Box x={540} y={40} w={120} t="Servo" c={P.red} />
     {[116, 246, 376, 506].map(x => <Pfeil key={x} from={[x, 63]} to={[x + 32, 63]} w={4} />)}<Linie d="M600 88 V130 H68 V90" c={P.moss} w={4} /><Pfeil from={[68, 120]} to={[68, 90]} c={P.moss} w={4} /><Label x={340} y={152} a="middle" b c={P.moss} s={13}>Rücklauf · Überdruckventil schützt die Druckleitung</Label>
     <Karte x={20} y={168} w={205} h={206} t="Flüssigkeit" c={P.ochre} z={['mineralisch (rot)', 'oder synthetisch', 'nie mischen', 'hoher Flammpunkt,', 'thermisch stabil,', 'nicht korrosiv,', 'passende Viskosität', 'reizt Haut, Augen']} />
-    <Karte x={238} y={168} w={205} h={206} t="Bauarten" c={P.blue} z={['aktiv: mit Pumpe', 'passiv: ohne Pumpe', '(Radbremse)', 'Dauerdruck oder', 'Druck nur bei Bedarf', '„hoch": typisch', 'ab 3000 psi']} />
+    <Karte x={238} y={168} w={205} h={206} t="Bauarten" c={P.blue} z={['aktiv: mit Pumpe', 'passiv: ohne Pumpe', '(Radbremse)', 'Dauerdruck oder', 'Druck nur bei Bedarf', 'Nieder- oder', 'Hochdruck']} />
     <Karte x={456} y={168} w={204} h={206} t="Hubschrauber" c={P.red} z={['Servos entlasten', 'die Steuerung', 'oft zwei Systeme', 'bei Ausfall: höhere', 'Steuerkräfte, AFM-', 'Verfahren', 'Anzeige: Druck-', 'Warnleuchte']} />
     <Leiste y={390} h={30}>Gegen mechanisch: große Kräfte bei wenig Gewicht und Größe</Leiste>
   </Bild>

@@ -1135,7 +1135,7 @@
       "Corioliskraft: auf der Nordhalbkugel nach rechts, auf der Südhalbkugel nach links; sie wächst mit Windgeschwindigkeit und geografischer Breite.",
       "Geostrophischer Wind: beide Kräfte im Gleichgewicht, parallel zu den Isobaren; bei gleichem Gradienten in niedrigen Breiten stärker.",
       "Gradientwind: bei gekrümmten Isobaren; um Tiefs schwächer, um Hochs stärker als der geostrophische Wind.",
-      "Reibungsschicht: über See etwa 70 % und 10° zum Tief, über Land etwa 50 % und 30°; nach oben dreht der Wind (NH) nach rechts und nimmt zu; nachts schwächer und stärker abgelenkt.",
+      "Reibungsschicht: Wind gebremst und zum Tief abgelenkt (grobe Richtwerte: über See 70 % und 10°, über Land 50 % und 30°); nach oben dreht der Wind (NH) nach rechts und nimmt zu; nachts schwächer und stärker abgelenkt.",
       "Konvergenz am Boden lässt Luft aufsteigen, Divergenz sinken."
      ],
      "text": "Nordhalbkugel: mit dem Wind im Rücken liegt das Tief links."
@@ -1215,8 +1215,8 @@
      "title": "Fronten und Okklusion",
      "fig": "wx_fronten",
      "points": [
-      "Warmfront: warme Luft gleitet auf Kaltluft auf, Neigung flach (≈ 1:150), Ci bis Ns, lang anhaltender Niederschlag, schlechte Sicht.",
-      "Kaltfront: Kaltluft schiebt sich unter, steil (≈ 1:50), Cu und Cb, Schauer, Böen, Gewitter.",
+      "Warmfront: warme Luft gleitet auf Kaltluft auf, Neigung flach, Ci bis Ns, lang anhaltender Niederschlag, schlechte Sicht.",
+      "Kaltfront: Kaltluft schiebt sich unter, steil, Cu und Cb, Schauer, Böen, Gewitter.",
       "Warmsektor: im Sommer oft heiter und dunstig, im Winter Stratus und Niesel; dahinter gute Sicht, Schauer.",
       "Okklusion: Kaltfront holt die Warmfront ein; Kalt- oder Warmokklusion.",
       "Stationäre Front: kaum Bewegung, anhaltendes Wetter.",
@@ -5301,7 +5301,7 @@
       "Behälter (offen oder druckbeaufschlagt), Pumpen (Zahnrad: mit Drehzahl; Axialkolben mit Schrägscheibe: konstanter Druck), Speicher, Filter, Rückschlag-, Überdruck-, Drossel-, Wege-, Bypass-, Shuttle-, Priority-, Fuse- und Brandhahnventile, Aktuatoren, Motoren, Leitungen.",
       "Quellen: Hand, Triebwerk, Getriebe, Elektromotor, Druckluft, Ram Air Turbine, PTU.",
       "Konstantdrucksystem steht immer unter Druck; bedarfsweise Systeme bauen ihn nur bei Anforderung auf. Passive Systeme haben keine Pumpe.",
-      "Niederdruck bis ca. 2000 psi, Hochdruck ab ca. 3000 psi: kleinere Bauteile, aber höhere Anforderungen an Dichtheit.",
+      "Nieder- und Hochdruckanlagen: höherer Druck erlaubt kleinere Bauteile, stellt aber höhere Anforderungen an die Dichtheit.",
       "Störungen: Leck/niedriger Stand, Druckverlust, Übertemperatur; Redundanz durch zwei Systeme."
      ],
      "text": "Beim Ausfall steigen die Steuerkräfte, die AFM-Verfahren gelten."
@@ -7032,7 +7032,7 @@
       "PC1: Bei Ausfall des kritischen Triebwerks jederzeit Landung auf der verfügbaren Startabbruchstrecke oder sicherer Weiterflug. Verlangt Category A.",
       "PC2: Weiterflug ist möglich, außer früh im Start oder spät in der Landung; dann kann eine Notlandung nötig sein. Verlangt Category A.",
       "PC3: Bei Triebwerkausfall kann (mehrmotorig) bzw. wird (einmotorig) eine Notlandung nötig sein. Category A oder B.",
-      "Welches Profil (PC1/2/3) möglich ist, hängt von Größe und Lage des Landeplatzes (ebenerdig, erhöht) und den AFM-Diagrammen ab."
+      "Welche Leistungsklasse möglich ist, hängt von Hubschrauber und AFM-Daten, Betriebsart, Landeplatz und Umgebung ab."
      ],
      "text": "Die Leistungsklasse sagt, was nach einem Triebwerkausfall noch garantiert ist."
     }
@@ -7179,8 +7179,8 @@
      "points": [
       "Absolute ceiling: Höhe, in der die Steigrate 0 ist.",
       "Service ceiling: Höhe mit festgelegter Reststeigrate (üblich 100 ft/min).",
-      "OEI service ceiling: dasselbe mit einem ausgefallenen Triebwerk.",
-      "Operational ceiling: im Betrieb höchstens nutzbare Höhe (Grenzen aus AFM und Betrieb).",
+      "OEI service ceiling: Dienstgipfelhöhe mit ausgefallenem Triebwerk; Reststeigrate und Leistungsstufe laut AFM.",
+      "Operational ceiling: höchste im Betrieb nutzbare Höhe, laut AFM und Betriebsvorgaben.",
       "HIGE: Schweben im Bodeneffekt (Höhe unter etwa einem Rotordurchmesser) braucht weniger Leistung als HOGE; die HOGE-Gipfelhöhe ist deshalb niedriger."
      ],
      "text": "Gipfelhöhen zeigen, wo die Leistungsreserve endet."
@@ -9144,7 +9144,7 @@
       "Runway Condition Codes 6 (trocken) bis 0; 5 = gute Bremswirkung.",
       "SNOWTAM meldet Belag, Bedeckung, Tiefe und Code für Pisten, Rollwege, Vorfeld; zusammen mit METAR Gefahren erkennen.",
       "Special air-report, wenn die angetroffene Bremswirkung schlechter ist als gemeldet.",
-      "Aquaplaning (Radfahrwerk): dynamisch, viskos, reverted rubber; Geschwindigkeit 9 × √psi (drehendes Rad) bzw. 7,7 × √psi (stehendes Rad, maßgeblich beim Aufsetzen).",
+      "Aquaplaning (Radfahrwerk): dynamisch, viskos, reverted rubber; dynamisches Aquaplaning ab etwa 9 × √psi kt (Reifendruck).",
       "Kufen: Anfrieren und Einsinken, White-out beim Schweben."
      ],
      "text": "Auch Hubschrauber rollen auf Rädern oder stehen auf Kufen auf glattem Untergrund."
@@ -9222,7 +9222,7 @@
       "Vorsorgelandung: Platz auswählen, überfliegen, Wind und Hindernisse prüfen, Meldung, Landung mit Reserve.",
       "Ditching: gegen den Wind bzw. entlang der Dünung, geringe Fahrt und Sinkrate, Schwimmer, Ausstieg nach Rotorstillstand.",
       "Passagiere briefen (Gurte, Brace, Westen erst draußen aufblasen, Ausstiege).",
-      "Vor der Evakuierung Luftfahrzeug anhalten und Triebwerk abstellen; Crew führt, sammelt, hilft, meldet. Die CS-25-Evakuierungszeit (90 s) gilt für große Flugzeuge.",
+      "Vor der Evakuierung Luftfahrzeug anhalten und Triebwerk abstellen; Crew führt, sammelt, hilft, meldet.",
       "Treibstoffschnellablass (jettison): zum Erreichen der zulässigen Landemasse, mit ATC koordiniert, fern von Städten."
      ],
      "text": "Früh entscheiden hält die meisten Optionen offen."

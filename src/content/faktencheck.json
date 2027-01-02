@@ -8374,7 +8374,7 @@
    "date": "2027-01-02"
   },
   "mh-massen-3": {
-   "h": "28491648",
+   "h": "a3833a62",
    "src": "faaawx28a",
    "date": "2027-01-02"
   },
@@ -8531,6 +8531,11 @@
   "sys-turbine-3": {
    "h": "1557735e",
    "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "ops-gefahren-6": {
+   "h": "7ab3631e",
+   "src": "faaphak",
    "date": "2027-01-02"
   }
  },
@@ -10051,7 +10056,7 @@
    "date": "2027-01-01"
   },
   "kap:perf-recht:Performance Class 1, 2 und 3": {
-   "h": "b26df308",
+   "h": "24fc4e6e",
    "src": "easaairopspdf",
    "date": "2027-01-02",
    "punkte": [
@@ -10074,7 +10079,7 @@
    ]
   },
   "kap:perf-theorie:Gipfelhöhen und Bodeneffekt": {
-   "h": "e2cd1b55",
+   "h": "07ce5d6a",
    "src": "faaphak,faahfh",
    "date": "2027-01-02",
    "punkte": [
@@ -10293,12 +10298,13 @@
    ]
   },
   "kap:ops-gefahren:Pisten, Bremswirkung, Aquaplaning": {
-   "h": "9f2d1ee2",
-   "src": "easaadr,sera25",
+   "h": "f6f8d48e",
+   "src": "easaadr,sera25,faaamta,faaphak",
    "date": "2027-01-02",
    "punkte": [
     1,
-    3
+    3,
+    4
    ]
   },
   "kap:ops-heli:White-out, Wind und Gebirge": {
@@ -10598,7 +10604,7 @@
    ]
   },
   "kap:mh-wind:Druckgradient, Coriolis, Reibung": {
-   "h": "2b1e97f6",
+   "h": "995f64aa",
    "src": "faaawx28a",
    "date": "2027-01-02",
    "punkte": [

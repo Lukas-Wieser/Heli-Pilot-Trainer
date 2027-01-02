@@ -104,8 +104,8 @@ const gipfel = (
     <Linie d="M560 310 L80 60" c={P.blue} w={4} /><Label x={450} y={240} b c={P.blue} s={13}>alle Triebwerke</Label>
     <Linie d="M360 310 L80 160" c={P.red} w={4} /><Label x={290} y={296} b c={P.red} s={13}>OEI</Label>
     <Punkt x={80} y={60} t="absolute Gipfelhöhe: 0 ft/min" c={P.blue} dy={5} /><Punkt x={118} y={80} t="Dienstgipfelhöhe" c={P.moss} dy={2} />
-    <Tafel x={390} y={60} w={270} h={92} c={P.moss} t="Operational Ceiling" u="im Betrieb nutzbare Höhe" /><Label x={404} y={122} s={13}>mit geforderter Reserve</Label><Label x={404} y={142} s={13}>(meist Dienstgipfel: 100 ft/min)</Label>
-    <Leiste>OEI-Dienstgipfelhöhe: Höhe, bis zu der mit einem Triebwerk noch gestiegen wird</Leiste>
+    <Tafel x={390} y={60} w={270} h={92} c={P.moss} t="Operational Ceiling" u="im Betrieb nutzbare Höhe" /><Label x={404} y={122} s={13}>laut AFM und</Label><Label x={404} y={142} s={13}>Betriebsvorgaben</Label>
+    <Leiste>OEI-Dienstgipfelhöhe: Reststeigrate mit einem Triebwerk laut AFM</Leiste>
   </Bild>
 )
 
