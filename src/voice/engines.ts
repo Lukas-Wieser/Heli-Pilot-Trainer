@@ -4,6 +4,8 @@ import { ENGLISH, sentences } from './speakable'
 export interface Speaker {
   /** Liest die Abschnitte vor; done nur, wenn nicht abgebrochen. */
   say(parts: string[], done: () => void): void
+  /** Berechnet einen Text, der als Nächstes kommt, schon im Hintergrund (nur natürliche Stimme). */
+  prepare?(parts: string[]): void
   stop(): void
 }
 export interface ListenerEvents {
