@@ -1120,6 +1120,333 @@
   ]
  },
  {
+  "id": "mh-wind",
+  "s": "050",
+  "title": "Wind, Jets und Turbulenz",
+  "intro": "Kräfte, Reibungsschicht, Jetstreams und Turbulenz.",
+  "steps": [
+   {
+    "card": {
+     "nr": 441,
+     "title": "Druckgradient, Coriolis, Reibung",
+     "fig": "wx_druck",
+     "points": [
+      "Horizontaler Druckgradient: Druckänderung je Strecke; die Gradientkraft wirkt vom hohen zum tiefen Druck, senkrecht zu den Isobaren.",
+      "Corioliskraft: auf der Nordhalbkugel nach rechts, auf der Südhalbkugel nach links; sie wächst mit Windgeschwindigkeit und geografischer Breite.",
+      "Geostrophischer Wind: beide Kräfte im Gleichgewicht, parallel zu den Isobaren; bei gleichem Gradienten in niedrigen Breiten stärker.",
+      "Gradientwind: bei gekrümmten Isobaren; um Tiefs schwächer, um Hochs stärker als der geostrophische Wind.",
+      "Reibungsschicht: über See etwa 70 % und 10° zum Tief, über Land etwa 50 % und 30°; nach oben dreht der Wind (NH) nach rechts und nimmt zu; nachts schwächer und stärker abgelenkt.",
+      "Konvergenz am Boden lässt Luft aufsteigen, Divergenz sinken."
+     ],
+     "text": "Nordhalbkugel: mit dem Wind im Rücken liegt das Tief links."
+    }
+   },
+   {
+    "quiz": "mh-wind-1"
+   },
+   {
+    "quiz": "mh-wind-2"
+   },
+   {
+    "card": {
+     "nr": 442,
+     "title": "Jetstreams",
+     "fig": "wx_jet",
+     "points": [
+      "Jetstream: Starkwindband ab 60 kt; tausende Kilometer lang, einige hundert Kilometer breit, wenige Kilometer dick.",
+      "Polarfront-Jet an der Polarfront, Subtropen-Jet nahe 30°, Arktik-Jet, tropischer Ostjet im Sommer.",
+      "Höchste Werte im Winter; Lage wandert jahreszeitlich.",
+      "Stärkste Windscherung und CAT meist auf der kalten (polwärtigen) Seite, nahe der Tropopause."
+     ],
+     "text": "Jets entstehen durch große horizontale Temperaturgegensätze."
+    }
+   },
+   {
+    "quiz": "mh-wind-3"
+   },
+   {
+    "card": {
+     "nr": 443,
+     "title": "Turbulenz und Windscherung",
+     "fig": "wx_turbulenz",
+     "points": [
+      "Turbulenz: konvektiv (Thermik), mechanisch (Reibung an Gelände), orografisch (Leewellen, Rotoren), frontal, CAT (ohne Wolken, nahe Jet und Höhentrog).",
+      "Vorhersage begrenzt, Satelliten erkennen CAT nicht; Pilotenmeldungen sind wertvoll.",
+      "Wind shear: Änderung von Richtung oder Stärke auf kurzer Strecke, vertikal oder horizontal; low-level wind shear in Bodennähe (unter etwa 1600 ft).",
+      "Ursachen: Gewitter, Squall line, Front, Inversion, Land-/Seewind, Reibung, Relief.",
+      "Folgen: Fahrt- und Auftriebsänderung, Sinkraten, Kontrollprobleme.",
+      "Vermeiden: Briefing, Höhe und Route wählen, Fahrt nach AFM, Cb und Lee meiden."
+     ],
+     "text": "Eine Windscherung wirkt sich im Anflug und Start am stärksten aus."
+    }
+   },
+   {
+    "quiz": "mh-wind-4"
+   }
+  ]
+ },
+ {
+  "id": "mh-massen",
+  "s": "050",
+  "title": "Luftmassen, Fronten und Druckgebiete",
+  "intro": "Luftmassen, Fronten, Hochs und Lagen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 444,
+     "title": "Luftmassen",
+     "fig": "wx_luftmasse",
+     "points": [
+      "Luftmasse: großräumige Luft mit einheitlicher Temperatur und Feuchte aus einem Ursprungsgebiet (Quellgebiet mit wenig Wind).",
+      "Nach Herkunft: arktisch (A), polar (P), tropisch (T); maritim (m) oder kontinental (c).",
+      "mP bringt Schauer und gute Sicht, cP sehr kalt und trocken, mT Stratus und Nebel im Winter, cT heiß und dunstig.",
+      "Über wärmerem Untergrund wird sie labil (Cumulus), über kälterem stabil (Stratus, Nebel).",
+      "Luftmassengrenzen sind Fronten."
+     ],
+     "text": "Die Herkunft bestimmt Temperatur und Feuchte, der Weg die Stabilität."
+    }
+   },
+   {
+    "quiz": "mh-massen-1"
+   },
+   {
+    "card": {
+     "nr": 445,
+     "title": "Fronten und Okklusion",
+     "fig": "wx_fronten",
+     "points": [
+      "Warmfront: warme Luft gleitet auf Kaltluft auf, Neigung flach (≈ 1:150), Ci bis Ns, lang anhaltender Niederschlag, schlechte Sicht.",
+      "Kaltfront: Kaltluft schiebt sich unter, steil (≈ 1:50), Cu und Cb, Schauer, Böen, Gewitter.",
+      "Warmsektor: im Sommer oft heiter und dunstig, im Winter Stratus und Niesel; dahinter gute Sicht, Schauer.",
+      "Okklusion: Kaltfront holt die Warmfront ein; Kalt- oder Warmokklusion.",
+      "Stationäre Front: kaum Bewegung, anhaltendes Wetter.",
+      "Lebenslauf der Wellenzyklone: Welle, offener Warmsektor, Okklusion, Auflösung; Zug meist mit dem Wind im Warmsektor, Kaltfront schneller.",
+      "Am Durchgang ändern sich Druck, Temperatur, Wind (NH nach rechts drehend)."
+     ],
+     "text": "Wo Fronten liegen, wechseln Wolken, Sicht und Wind."
+    }
+   },
+   {
+    "quiz": "mh-massen-2"
+   },
+   {
+    "quiz": "mh-massen-3"
+   },
+   {
+    "card": {
+     "nr": 446,
+     "title": "Hoch, Westlage, Kaltlufttropfen",
+     "fig": "wx_hochtief",
+     "points": [
+      "Antizyklonen: warme (dynamisch, hochreichend, z. B. subtropisch) und kalte (flach, z. B. winterlich über Kontinenten).",
+      "Konvergenz in der Höhe und Absinken am Rand: Luft erwärmt sich, Inversion, Dunst, Hochnebel.",
+      "Keil (ridge) und blockierendes Hoch: Wetterlagen bleiben lange.",
+      "Westwindlage: Tiefs mit Fronten ziehen nacheinander nach Osten.",
+      "Cold air drop: abgeschnürte Kaltluft in der Höhe, am Boden kaum sichtbar; labil, Schauer und Gewitter, schwer vorherzusagen."
+     ],
+     "text": "Ein Blick auf die Höhenkarte zeigt, was am Boden verborgen bleibt."
+    }
+   },
+   {
+    "quiz": "mh-massen-4"
+   },
+   {
+    "card": {
+     "nr": 447,
+     "title": "Wirbelstürme und Tornados",
+     "fig": "wx_tornado",
+     "points": [
+      "Tropischer Wirbelsturm: warmes Meer (ab etwa 26 °C), Coriolis (nicht direkt am Äquator), geringe Windscherung, Störung; Auge ruhig, Eyewall am stärksten.",
+      "Stufen: disturbance, depression, tropical storm, severe tropical storm, tropical revolving storm; Namen Hurricane, Typhoon, Cyclone; vor allem Spätsommer bis Herbst.",
+      "Zug meist westwärts, dann polwärts; genaue Vorhersage unsicher, großen Abstand halten.",
+      "Tornado: heftiger Wirbel an einer Gewitterwolke, meist wenige hundert Meter, sehr hohe Windgeschwindigkeit; häufig in den USA, auch in Europa.",
+      "Dust devil: kleiner Wirbel durch überhitzten Boden, ohne Gewitter."
+     ],
+     "text": "Beide sind für Luftfahrzeuge extrem gefährlich."
+    }
+   },
+   {
+    "quiz": "mh-massen-5"
+   }
+  ]
+ },
+ {
+  "id": "mh-klima",
+  "s": "050",
+  "title": "Klima, Tropen und Sicht",
+  "intro": "Klimazonen, Tropen, Gebirge und Sichtminderung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 448,
+     "title": "Klimazonen und Tropen",
+     "fig": "wx_klima",
+     "points": [
+      "Klimazonen: tropisch feucht, trocken, gemäßigt, subarktisch, polar; Übergänge durch jahreszeitlichen Sonnenstand.",
+      "ITCZ: Passate aus NE und SE treffen sich, Konvergenz mit Cu und Cb; im Juli nördlicher, im Januar südlicher.",
+      "Doldrums windschwach und gewittrig; Roßbreiten (subtropisches Hoch) trocken.",
+      "Tropische Gewitter: feuchtwarme Luft, hohe Tropopause, Cluster, Squall lines; Easterly waves verstärken Schauer.",
+      "Monsun: Windwechsel zwischen Sommer und Winter (Indien, Westafrika, Fernost/Nordaustralien).",
+      "Harmattan und Sandstürme mindern die Sicht; Kaltausbrüche (Blizzard, Pampero) bringen Polarluft in warme Zonen."
+     ],
+     "text": "In den Tropen bestimmt die ITCZ das Wetter."
+    }
+   },
+   {
+    "quiz": "mh-klima-1"
+   },
+   {
+    "card": {
+     "nr": 449,
+     "title": "Sichtminderung und Gebirge",
+     "fig": "wx_sicht",
+     "points": [
+      "Niederschlag mindert die Sicht: Niesel und Schnee stark, Regen meist weniger.",
+      "BR, FG, HZ, Rauch, Vulkanasche, Sand und Staub; treibender Schnee und Sand; Sandsturm.",
+      "Boden-, Flug-, Schräg- und Vertikalsicht unterscheiden sich; über Dunst wirkt die Sicht gut, schräg aber schlecht.",
+      "Tiefstehende Sonne und Reflexion an Wolken oder Dunst blenden; vereiste Scheiben.",
+      "Talinversion: Kaltluftabfluss nachts oder Warmluft darüber; Nebel und Dunst halten sich; Windsprung beim Steigen.",
+      "Gebirge: Stau und Vereisung, Wellen, Rotoren; Fronten werden gebremst und verstärkt."
+     ],
+     "text": "Die gemeldete Bodensicht sagt wenig über die Sicht im Anflug."
+    }
+   },
+   {
+    "quiz": "mh-klima-2"
+   },
+   {
+    "card": {
+     "nr": 450,
+     "title": "Gewitter und Downburst",
+     "fig": "wx_gewitter",
+     "points": [
+      "Vorboten: Cu con, Altocumulus castellanus.",
+      "Stadien: Wachstum (Aufwind), Reife (Auf- und Abwinde, Niederschlag, Blitz), Auflösung (Abwinde).",
+      "Typen: Luftmassen-, Front-, Gewitterlinie, Multizelle, Superzelle (rotierender Aufwind, Tornados möglich), orografisch.",
+      "Downburst: starker Fallwind; Microburst unter 4 km Ausdehnung und meist 5 bis 15 Minuten, Macroburst größer. Beim Durchflug erst Gegen-, dann Rückenwind.",
+      "Blitze: Wolke-Boden, innerhalb der Wolke, Wolke-Wolke; Elmsfeuer; Schäden, Blendung, Kompass.",
+      "Vorausplanen mit Briefing, Radar, Blitzortung und Beobachtung; großen Abstand halten."
+     ],
+     "text": "Gewitter sind die größte Wettergefahr für Hubschrauber."
+    }
+   },
+   {
+    "quiz": "mh-klima-3"
+   }
+  ]
+ },
+ {
+  "id": "mh-eis",
+  "s": "050",
+  "title": "Vereisung",
+  "intro": "Eisarten, Bedingungen und Vermeidung.",
+  "steps": [
+   {
+    "card": {
+     "nr": 451,
+     "title": "Eisarten und Bedingungen",
+     "fig": "wx_eis",
+     "points": [
+      "Voraussetzungen: Zellentemperatur unter 0 °C und unterkühltes Wasser (Wolken, Nebel, Regen, Niesel) oder Sublimation.",
+      "Clear ice: große Tropfen, etwa 0 bis −10 °C, fließt vor dem Gefrieren, glasig und fest, schwer zu entfernen.",
+      "Rime ice: kleine Tropfen, kälter, friert sofort, weiß und rau.",
+      "Mixed ice: Mischung; nasser Schnee kann ebenfalls haften.",
+      "Hoar frost: Reif durch Sublimation auf kalten Flächen; vor dem Start vollständig entfernen.",
+      "Beim Gefrieren wird latente Wärme frei."
+     ],
+     "text": "Schon wenig Eis ändert Auftrieb und Widerstand der Rotorblätter."
+    }
+   },
+   {
+    "quiz": "mh-eis-1"
+   },
+   {
+    "card": {
+     "nr": 452,
+     "title": "Gefahr und Vermeidung",
+     "fig": "wx_eisgefahr",
+     "points": [
+      "ICAO-Stufen: light, moderate, severe.",
+      "Größte Gefahr: Cu, Cb bis weit unter 0 °C, Warmfront mit gefrierendem Regen, Stau an Bergen.",
+      "Folgen: Gewicht, Widerstand, Auftriebsverlust, Unwucht, Messfehler, Eis im Triebwerkseinlauf.",
+      "Ice crystals in hohen Lagen nahe Cb: Gefahr für Triebwerk und Sensoren, im Radar schwach.",
+      "Vermeiden: Briefing, Route und Höhe, Vereisungszonen im Flug erkennen und verlassen."
+     ],
+     "text": "Ohne Zulassung nie in bekannte Vereisung fliegen."
+    }
+   },
+   {
+    "quiz": "mh-eis-2"
+   }
+  ]
+ },
+ {
+  "id": "mh-info",
+  "s": "050",
+  "title": "Beobachtung, Karten und Dienste",
+  "intro": "Wie Wetterdaten entstehen und zur Crew kommen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 453,
+     "title": "Beobachtung",
+     "fig": "wx_beobachten",
+     "points": [
+      "METAR: Wind (10-Minuten-Mittel, Böen), Sicht, prevailing visibility, RVR (Transmissometer oder Vorwärtsstreuung), Wolken mit Untergrenze (Ceilometer), Temperatur, Taupunkt.",
+      "Vertical visibility, wenn die Untergrenze nicht erkennbar ist.",
+      "Radiosonde: Temperatur, Feuchte, Wind mit der Höhe (T-p-Diagramm).",
+      "Satellit: VIS, IR, Wasserdampf; Wolkenarten, Fronten, Jets aus Bewegungsvektoren.",
+      "Wetterradar: zeigt Niederschlag; am Bordradar Dämpfung und Abschattung hinter starken Echos.",
+      "Flugzeugmeldungen (air-report, special air-report) ergänzen die Daten."
+     ],
+     "text": "Jede Messung hat Grenzen, deshalb mehrere Quellen nutzen."
+    }
+   },
+   {
+    "quiz": "mh-info-1"
+   },
+   {
+    "card": {
+     "nr": 454,
+     "title": "Wetterkarten",
+     "fig": "wx_karten",
+     "points": [
+      "Bodenkarte: Isobaren, Hoch, Tief, Keil, Trog, Sattel, Fronten; Wind aus Windfiedern oder Isobarenabstand.",
+      "Barometer: Quecksilber oder Aneroid.",
+      "SWC (low, medium, high): Wolken, CB, Vereisung, Turbulenz, Jet, Tropopause für einen Gültigkeitszeitpunkt.",
+      "Höhenkarten: Druckfläche mit Isohypsen, Wind und Temperatur.",
+      "Gridded forecasts: 3D-Gitter der WAFC (Wind, Temperatur, Feuchte, Tropopause, CB, Eis, Turbulenz)."
+     ],
+     "text": "Karten zeigen den Zustand zu einer festen Zeit; Vorhersagen mit Gültigkeit lesen."
+    }
+   },
+   {
+    "quiz": "mh-info-2"
+   },
+   {
+    "card": {
+     "nr": 455,
+     "title": "Meldungen, Warnungen und Stellen",
+     "fig": "wx_dienste",
+     "points": [
+      "WAFC: Höhenvorhersagen; MET office: Flugplatzprognosen und Briefing; MWO: SIGMET und AIRMET; Wetterstation: METAR; VAAC: Vulkanasche; TCAC: Wirbelstürme.",
+      "Meldungen: METAR, SPECI, TREND, TAF, SIGMET, AIRMET, GAMET, ARS, Vulkanaschen- und Zyklonhinweise, MET REPORT, Runway state.",
+      "SIGMET z. B. bei Gewittern, schwerer Turbulenz oder Vereisung, Vulkanasche, Wirbelsturm; AIRMET für tiefe Flüge.",
+      "Im Flug: ATIS, VOLMET, FIS; Warnungen für Flugplatz und Windscherung.",
+      "ICAO und WMO setzen die internationalen Regeln."
+     ],
+     "text": "Vor dem Flug: Briefing mit Karten, METAR, TAF, SIGMET und Höhenwind."
+    }
+   },
+   {
+    "quiz": "mh-info-3"
+   },
+   {
+    "quiz": "mh-info-4"
+   }
+  ]
+ },
+ {
   "id": "poh1",
   "s": "082",
   "title": "Auftrieb am Rotor",

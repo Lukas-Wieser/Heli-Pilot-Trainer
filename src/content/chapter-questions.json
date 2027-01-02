@@ -9414,5 +9414,257 @@
    "Keine"
   ],
   "e": "CS 29.1195(c) bzw. 25.1195(c)."
+ },
+ {
+  "nr": 759,
+  "id": "mh-wind-1",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Wie weht der Wind in der Reibungsschicht gegenüber dem geostrophischen Wind (Nordhalbkugel)?",
+  "a": [
+   "Schwächer und quer zu den Isobaren zum Tief",
+   "Stärker und parallel",
+   "Schwächer und zum Hoch",
+   "Gleich"
+  ],
+  "e": "Reibung bremst, die Corioliskraft wird kleiner."
+ },
+ {
+  "nr": 760,
+  "id": "mh-wind-2",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Wann ist die Corioliskraft null?",
+  "a": [
+   "Am Äquator",
+   "An den Polen",
+   "Bei starkem Wind",
+   "In großer Höhe"
+  ],
+  "e": "Sie hängt vom Sinus der Breite ab."
+ },
+ {
+  "nr": 761,
+  "id": "mh-wind-3",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Ab welcher Geschwindigkeit spricht man von einem Jetstream?",
+  "a": [
+   "60 kt",
+   "30 kt",
+   "100 kt",
+   "120 kt"
+  ],
+  "e": "ICAO/WMO-Definition."
+ },
+ {
+  "nr": 762,
+  "id": "mh-wind-4",
+  "s": "050",
+  "t": "Wind, Jets und Turbulenz",
+  "q": "Wie entsteht mechanische Turbulenz?",
+  "a": [
+   "Durch Reibung des Windes an Gelände und Hindernissen",
+   "Nur durch Sonneneinstrahlung",
+   "Durch Corioliskraft",
+   "Durch Vereisung"
+  ],
+  "e": "Rauer Boden und Gebäude."
+ },
+ {
+  "nr": 763,
+  "id": "mh-massen-1",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Was geschieht mit einer maritimen Polarluft über wärmerem Land oder Wasser?",
+  "a": [
+   "Sie wird labiler, es entstehen Cumuluswolken",
+   "Sie wird stabiler mit Nebel",
+   "Sie wird trockener und wolkenlos",
+   "Sie bleibt unverändert"
+  ],
+  "e": "Erwärmung von unten."
+ },
+ {
+  "nr": 764,
+  "id": "mh-massen-2",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Wie ändert sich der Wind beim Durchzug einer Kaltfront auf der Nordhalbkugel typisch?",
+  "a": [
+   "Er dreht nach rechts und wird böig",
+   "Er dreht nach links und flaut ab",
+   "Er bleibt gleich",
+   "Er weht nur aus Süd"
+  ],
+  "e": "Dazu Drucktendenz steigend."
+ },
+ {
+  "nr": 765,
+  "id": "mh-massen-3",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Welche Front ist steiler?",
+  "a": [
+   "Die Kaltfront",
+   "Die Warmfront",
+   "Beide gleich",
+   "Die stationäre Front"
+  ],
+  "e": "Etwa 1:50 gegenüber 1:150."
+ },
+ {
+  "nr": 766,
+  "id": "mh-massen-4",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Was ist typisch für ein winterliches Hoch?",
+  "a": [
+   "Inversion mit Dunst und Hochnebel",
+   "Starke Gewitter",
+   "Hohe Turbulenz durch Thermik",
+   "Dauerregen"
+  ],
+  "e": "Absinken und Auskühlung."
+ },
+ {
+  "nr": 767,
+  "id": "mh-massen-5",
+  "s": "050",
+  "t": "Luftmassen, Fronten und Druckgebiete",
+  "q": "Wo liegt beim tropischen Wirbelsturm der stärkste Wind?",
+  "a": [
+   "In der Wand um das Auge",
+   "Im Auge",
+   "Weit außerhalb",
+   "Nur in der Höhe"
+  ],
+  "e": "Im Auge ist es ruhig."
+ },
+ {
+  "nr": 768,
+  "id": "mh-klima-1",
+  "s": "050",
+  "t": "Klima, Tropen und Sicht",
+  "q": "Wo liegt die ITCZ im Juli gegenüber dem Januar?",
+  "a": [
+   "Weiter nördlich",
+   "Weiter südlich",
+   "Am selben Ort",
+   "Nur über den Polen"
+  ],
+  "e": "Sie folgt dem Sonnenstand."
+ },
+ {
+  "nr": 769,
+  "id": "mh-klima-2",
+  "s": "050",
+  "t": "Klima, Tropen und Sicht",
+  "q": "Welcher Niederschlag verschlechtert die Sicht meist am stärksten?",
+  "a": [
+   "Schnee",
+   "Leichter Regen",
+   "Regenschauer mit großen Tropfen",
+   "Keiner"
+  ],
+  "e": "Viele kleine Teilchen streuen das Licht."
+ },
+ {
+  "nr": 770,
+  "id": "mh-klima-3",
+  "s": "050",
+  "t": "Klima, Tropen und Sicht",
+  "q": "Was ist bei einem Microburst im Anflug zu erwarten?",
+  "a": [
+   "Erst Gegenwindzunahme, dann starker Fallwind und Rückenwind",
+   "Nur ruhige Luft",
+   "Nur Gegenwind",
+   "Gleichmäßiger Seitenwind"
+  ],
+  "e": "Die Fahrt bricht abrupt ein."
+ },
+ {
+  "nr": 771,
+  "id": "mh-eis-1",
+  "s": "050",
+  "t": "Vereisung",
+  "q": "Welche Eisart entsteht aus großen unterkühlten Tropfen knapp unter 0 °C?",
+  "a": [
+   "Klareis",
+   "Raueis",
+   "Reif",
+   "Keine"
+  ],
+  "e": "Die Tropfen fließen vor dem Gefrieren."
+ },
+ {
+  "nr": 772,
+  "id": "mh-eis-2",
+  "s": "050",
+  "t": "Vereisung",
+  "q": "Wo ist gefrierender Regen besonders zu erwarten?",
+  "a": [
+   "Unter einer Warmfront mit darüber liegender warmer Schicht",
+   "Im Sommer über dem Mittelmeer",
+   "In der Stratosphäre",
+   "Nur hinter Kaltfronten"
+  ],
+  "e": "Regen fällt in Luft unter 0 °C."
+ },
+ {
+  "nr": 773,
+  "id": "mh-info-1",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Was zeigt ein Wetterradar vor allem?",
+  "a": [
+   "Niederschlag (Tropfen, Hagel)",
+   "Klarluftturbulenz",
+   "Nebel zuverlässig",
+   "Temperaturen"
+  ],
+  "e": "Ohne größere Teilchen gibt es kein Echo."
+ },
+ {
+  "nr": 774,
+  "id": "mh-info-2",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Was sind Isohypsen?",
+  "a": [
+   "Linien gleicher Höhe einer Druckfläche",
+   "Linien gleicher Temperatur",
+   "Linien gleichen Niederschlags",
+   "Linien gleicher Windrichtung"
+  ],
+  "e": "Sie stehen auf Höhenkarten."
+ },
+ {
+  "nr": 775,
+  "id": "mh-info-3",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Wer gibt SIGMET heraus?",
+  "a": [
+   "Das Meteorological Watch Office",
+   "Jeder Flughafen einzeln",
+   "Das VAAC",
+   "Das WAFC"
+  ],
+  "e": "MWO überwacht das FIR-Gebiet."
+ },
+ {
+  "nr": 776,
+  "id": "mh-info-4",
+  "s": "050",
+  "t": "Beobachtung, Karten und Dienste",
+  "q": "Was liefert das VAAC?",
+  "a": [
+   "Vorhersagen zu Vulkanaschewolken",
+   "Wirbelsturmwarnungen",
+   "METAR",
+   "Eisdetektoren"
+  ],
+  "e": "Volcanic Ash Advisory Centre."
  }
 ]
