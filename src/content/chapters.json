@@ -5645,6 +5645,284 @@
   ]
  },
  {
+  "id": "perf-recht",
+  "s": "034",
+  "title": "Zulassung und Leistungsklassen",
+  "intro": "CS-27/29, Kategorie A und B, Performance Class 1 bis 3.",
+  "steps": [
+   {
+    "card": {
+     "nr": 342,
+     "title": "CS-27, CS-29, Kategorie A und B",
+     "fig": "perf_cs",
+     "points": [
+      "CS-27 (Small Rotorcraft): bis 3175 kg höchste Masse und höchstens 9 Passagiersitze.",
+      "CS-29 (Large Rotorcraft): darüber, mit strengeren Forderungen an Struktur, Systeme und Leistung; über 9072 kg und ab 10 Passagiersitzen ist Kategorie A Pflicht.",
+      "Category A: mehrmotorig mit getrennten Triebwerken und Systemen; Leistungsdaten sichern bei Ausfall des kritischen Triebwerks die Weiterflug- oder Abbruchmöglichkeit.",
+      "Category B: ein- oder mehrmotorig ohne diese Garantie; bei Ausfall wird eine ungeplante Landung angenommen.",
+      "Für die Einhaltung der Betriebsverfahren ist der Kommandant verantwortlich."
+     ],
+     "text": "Die Bauvorschrift beschreibt, was der Hubschrauber kann. Die Leistungsklasse beschreibt, wie er betrieben wird."
+    }
+   },
+   {
+    "quiz": "perf-recht-1"
+   },
+   {
+    "quiz": "perf-recht-2"
+   },
+   {
+    "card": {
+     "nr": 343,
+     "title": "Performance Class 1, 2 und 3",
+     "fig": "perf_klassen",
+     "points": [
+      "PC1: Bei Ausfall des kritischen Triebwerks jederzeit Landung auf der verfügbaren Startabbruchstrecke oder sicherer Weiterflug. Verlangt Category A.",
+      "PC2: Weiterflug ist möglich, außer früh im Start oder spät in der Landung; dann kann eine Notlandung nötig sein. Verlangt Category A.",
+      "PC3: Bei Triebwerkausfall ist eine Notlandung möglich (mehrmotorig) bzw. nötig (einmotorig). Category A oder B.",
+      "Welches Profil (PC1/2/3) möglich ist, hängt von Größe und Lage des Landeplatzes (ebenerdig, erhöht) und den AFM-Diagrammen ab."
+     ],
+     "text": "Die Leistungsklasse sagt, was nach einem Triebwerkausfall noch garantiert ist."
+    }
+   },
+   {
+    "quiz": "perf-recht-3"
+   },
+   {
+    "card": {
+     "nr": 344,
+     "title": "Wind, Hindernisse und AFM-Daten",
+     "fig": "perf_diagramm",
+     "points": [
+      "Maßgeblich sind die zugelassenen Leistungsdaten des Flughandbuchs (AFM).",
+      "Gegenwind darf für Start, Steigflugbahn und Landung höchstens zu 50 % angerechnet werden (bei ≥ 5 kt gemeldet); Rückenwind ist mindestens zu 150 % zu berücksichtigen.",
+      "Diagramm lesen: mit Druckhöhe beginnen, zur Temperatur gehen, Masse ablesen; Windkorrektur zuletzt.",
+      "Nur innerhalb der angegebenen Bereiche ablesen, nicht extrapolieren.",
+      "Ebenso liest man maximale Windkomponente, Start- und Landemasse, HV-Grenzen, Zeit, Strecke und Kraftstoff im Steig- und Sinkflug, Steigrate bei VY, Reisegeschwindigkeit und Verbrauch."
+     ],
+     "text": "Jede Leistungsaufgabe beginnt mit den richtigen Eingangswerten: Druckhöhe, Temperatur, Masse, Wind."
+    }
+   },
+   {
+    "quiz": "perf-recht-4"
+   },
+   {
+    "quiz": "perf-recht-5"
+   }
+  ]
+ },
+ {
+  "id": "perf-pc3",
+  "s": "034",
+  "title": "Performance Class 3",
+  "intro": "Einmotorig: Bedingungen, Massen, Reise.",
+  "steps": [
+   {
+    "card": {
+     "nr": 345,
+     "title": "Betrieb in PC3",
+     "fig": "perf_klasse3",
+     "points": [
+      "Nur über nicht feindlichem Gelände (non-hostile environment), wo eine sichere Notlandung möglich ist; Ausnahmen mit Genehmigung (CAT.POL.H.305 für Start/Landung, H.420 über feindlichem Gelände außerhalb dicht besiedelter Gebiete).",
+      "Nicht ohne Bodensicht, nicht bei Nacht, nicht bei Wolkenuntergrenze unter 600 ft oder Sicht unter 800 m.",
+      "Startmasse: höchstens MCTOM und die Masse für Schweben im Bodeneffekt (HIGE) mit Startleistung; ist HIGE unwahrscheinlich (z. B. Hindernis), die HOGE-Masse. Landung sinngemäß.",
+      "Auf der Strecke nie unter der Mindestflughöhe; bei Ausfall sichere Notlandung möglich."
+     ],
+     "text": "Mit einem Triebwerk muss immer ein Platz für die Autorotation erreichbar sein."
+    }
+   },
+   {
+    "quiz": "perf-pc3-1"
+   },
+   {
+    "quiz": "perf-pc3-2"
+   },
+   {
+    "card": {
+     "nr": 346,
+     "title": "Reichweite und Flugdauer",
+     "fig": "perf_reichweite",
+     "points": [
+      "Flugdauer = nutzbarer Kraftstoff (ohne Reserve) / Verbrauch je Stunde.",
+      "Reichweite = Flugdauer × Geschwindigkeit über Grund.",
+      "Maximale Flugdauer: Geschwindigkeit des kleinsten Leistungsbedarfs (VmaxEnd).",
+      "Maximale Reichweite: Geschwindigkeit mit dem kleinsten Verbrauch je Strecke (VmaxRange); Gegenwind erhöht, Rückenwind senkt sie.",
+      "Größere Höhe: Turbine verbraucht weniger, die TAS für maximale Flugdauer steigt meist etwas; VNE sinkt."
+     ],
+     "text": "Aus Kraftstoff und Verbrauch folgen Zeit und Strecke. Die Reserve wird immer zuerst abgezogen."
+    }
+   },
+   {
+    "quiz": "perf-pc3-3"
+   }
+  ]
+ },
+ {
+  "id": "perf-theorie",
+  "s": "034",
+  "title": "Leistungstheorie",
+  "intro": "Flugphasen, Kurven, HV-Diagramm und Einflüsse.",
+  "steps": [
+   {
+    "card": {
+     "nr": 347,
+     "title": "Leistungsbedarf und Leistungsangebot",
+     "fig": "perf_kurve",
+     "points": [
+      "Flugphasen: Start, Steigflug, Horizontalflug, Sinkflug, Anflug und Landung; je nach Platz und Hindernissen sind unterschiedliche Start- und Landeverfahren nötig.",
+      "Bedarf hoch im Schwebeflug, Minimum bei mittlerer Fahrt, dann starker Anstieg.",
+      "VY: größter Leistungsüberschuss, beste Steigrate; nahe VmaxEnd (geringster Verbrauch je Stunde).",
+      "VmaxRange: Tangente vom Ursprung an die Bedarfskurve.",
+      "Schnittpunkt von Bedarf und Angebot: höchste Horizontalgeschwindigkeit (sofern nicht VNE früher begrenzt).",
+      "Maximale Reisegeschwindigkeit: bei höchster Dauerleistung."
+     ],
+     "text": "Aus dem Abstand zwischen beiden Kurven ergibt sich, was der Hubschrauber bei welcher Fahrt kann."
+    }
+   },
+   {
+    "quiz": "perf-theorie-1"
+   },
+   {
+    "card": {
+     "nr": 348,
+     "title": "Höhen-Geschwindigkeits-Diagramm",
+     "fig": "perf_hv",
+     "points": [
+      "Zeigt Kombinationen aus Höhe und Fahrt, aus denen nach Triebwerkausfall keine sichere Autorotationslandung gewährleistet ist.",
+      "Oberer Bereich: langsam und mittlere Höhe; unterer: schnell und sehr tief.",
+      "Das „Knie“ ist die höchste Fahrt des oberen Bereichs.",
+      "Hohe Dichtehöhe und Masse vergrößern die Bereiche.",
+      "Start- und Landeprofile führen außen herum."
+     ],
+     "text": "Man nennt es auch Dead Man’s Curve. Wer außerhalb bleibt, hat genug Höhe oder Fahrt, um die Autorotation einzuleiten."
+    }
+   },
+   {
+    "quiz": "perf-theorie-2"
+   },
+   {
+    "card": {
+     "nr": 349,
+     "title": "Einflüsse auf die Leistung",
+     "fig": "perf_einfluss",
+     "points": [
+      "Druckhöhe und Temperatur erhöhen die Dichtehöhe: weniger Triebwerksleistung und Rotorschub.",
+      "Feuchte Luft ist etwas weniger dicht.",
+      "Masse: mehr Bedarf; Gegenwind: früher Übergangsauftrieb, Rückenwind verschlechtert Start und Steigen.",
+      "Konfiguration: Außenlasten, Partikelfilter, Zapfluft (bleed air), Heizung kosten Leistung oder erhöhen den Widerstand.",
+      "Schwerpunkt weit außerhalb der Mitte begrenzt Fahrt und erhöht den Widerstand.",
+      "Steigen, Reise und Sinken: hohe Temperatur und Höhe senken Steigrate und VNE; Wind ändert Gradient und Reichweite über Grund."
+     ],
+     "text": "Vor jedem Flug wird für die erwarteten Bedingungen geprüft, ob die Leistung reicht."
+    }
+   },
+   {
+    "quiz": "perf-theorie-3"
+   },
+   {
+    "card": {
+     "nr": 350,
+     "title": "Gipfelhöhen und Bodeneffekt",
+     "fig": "perf_gipfel",
+     "points": [
+      "Absolute ceiling: Höhe, in der die Steigrate 0 ist.",
+      "Service ceiling: Höhe mit festgelegter Reststeigrate (üblich 100 ft/min).",
+      "OEI service ceiling: dasselbe mit einem ausgefallenen Triebwerk.",
+      "Operational ceiling: im Betrieb höchstens nutzbare Höhe (Grenzen aus AFM und Betrieb).",
+      "HIGE: Schweben im Bodeneffekt (Höhe unter etwa einem Rotordurchmesser) braucht weniger Leistung als HOGE; die HOGE-Gipfelhöhe ist deshalb niedriger."
+     ],
+     "text": "Gipfelhöhen zeigen, wo die Leistungsreserve endet."
+    }
+   },
+   {
+    "quiz": "perf-theorie-4"
+   },
+   {
+    "card": {
+     "nr": 351,
+     "title": "Steigwinkel und Gradient",
+     "fig": "perf_gradient",
+     "points": [
+      "Climb angle: Winkel der Flugbahn gegen die Horizontale (in ruhender Luft).",
+      "Climb gradient: Höhengewinn / Horizontalstrecke in Prozent, ohne Wind.",
+      "Flight path angle und gradient: dasselbe über Grund, also mit Wind.",
+      "Gradient (%) ≈ Steigrate (ft/min) / (GS in kt × 1,013).",
+      "Er folgt aus dem Leistungsüberschuss, geteilt durch Gewicht und Geschwindigkeit: Wind und Masse verändern ihn."
+     ],
+     "text": "Für Hindernisse zählt, wie steil man steigt, nicht nur wie schnell."
+    }
+   },
+   {
+    "quiz": "perf-theorie-5"
+   }
+  ]
+ },
+ {
+  "id": "perf-begriffe",
+  "s": "034",
+  "title": "Begriffe und Category-A-Verfahren",
+  "intro": "Definitionen, TDP, LDP und Distanzen.",
+  "steps": [
+   {
+    "card": {
+     "nr": 352,
+     "title": "Gelände, Plätze, Geschwindigkeiten",
+     "fig": "perf_begriffe",
+     "points": [
+      "Hostile environment: sichere Notlandung nicht möglich, Insassen nicht ausreichend vor den Elementen geschützt oder kein angemessener Such- und Rettungsdienst.",
+      "Congested area: Stadt- oder Siedlungsgebiet mit Wohn-, Gewerbe- oder Erholungsnutzung.",
+      "Elevated heliport (FATO mindestens 3 m über Umgebung), helideck (auf Offshore-Bauwerk), TLOF: Aufsetz- und Abhebefläche. Obstacle: Hindernis.",
+      "Safe forced landing: unvermeidbare Landung oder Notwasserung ohne zu erwartende Verletzte an Bord und am Boden.",
+      "MOPSC: höchste betrieblich genutzte Passagiersitzzahl. Take-off mass: Masse beim Start. R: Rotorradius.",
+      "AEO: alle Triebwerke arbeiten; OEI: ein Triebwerk ausgefallen.",
+      "VY, VNE, VLE (höchste Fahrt mit ausgefahrenem Fahrwerk), VLO (Fahrwerk ein-/ausfahren)."
+     ],
+     "text": "Diese Begriffe tauchen in Prüfungsfragen wörtlich auf."
+    }
+   },
+   {
+    "quiz": "perf-begriffe-1"
+   },
+   {
+    "card": {
+     "nr": 353,
+     "title": "Category A: Start",
+     "fig": "perf_start",
+     "points": [
+      "TDP (take-off decision point): Bei Erkennen des Ausfalls davor oder dort kann abgebrochen werden; ab TDP ist auch der Weiterflug sicher.",
+      "RTODRH: Strecke vom Startbeginn bis zum Stillstand nach Abbruch; ≤ RTODAH.",
+      "TODRH: Strecke bis VTOSS, 35 ft und positivem Steiggradienten; ≤ TODAH (oder Hindernisse mit mindestens 35 ft überfliegen).",
+      "Reported headwind: gemeldete Gegenwindkomponente. Bis TDP in Sicht zum Boden.",
+      "PC2: statt TDP-Logik gilt DPATO (defined point after take-off): davor kann eine Notlandung nötig sein. RP (rotation point) ist der Punkt des Drehens in die Vorwärtsbeschleunigung, CP (committal point) der Punkt, ab dem man auf die Plattform festgelegt ist.",
+      "DR: horizontale Strecke ab Ende der TODAH (für Hindernisfreiheit)."
+     ],
+     "text": "Der Entscheidungspunkt trennt Abbruch und Weiterflug."
+    }
+   },
+   {
+    "quiz": "perf-begriffe-2"
+   },
+   {
+    "card": {
+     "nr": 354,
+     "title": "Category A: Landung",
+     "fig": "perf_landung",
+     "points": [
+      "LDP (landing decision point): Bei Ausfall davor oder dort kann sicher gelandet oder durchgestartet werden (35 ft Hindernisfreiheit).",
+      "Ausfall nach dem LDP: Hindernisse überfliegen und in der FATO landen.",
+      "Der Teil nach dem LDP wird mit Bodensicht geflogen.",
+      "LDRH: horizontale Strecke von 50 ft über der Fläche bis zum Stillstand; ≤ LDAH (FATO plus erklärte Zusatzfläche).",
+      "PC2: DPBL (defined point before landing) markiert, ab wann bei Ausfall eine Notlandung nötig sein kann."
+     ],
+     "text": "Der LDP ist das Gegenstück zum TDP."
+    }
+   },
+   {
+    "quiz": "perf-begriffe-3"
+   }
+  ]
+ },
+ {
   "id": "k10",
   "s": "040",
   "title": "Physiologie",

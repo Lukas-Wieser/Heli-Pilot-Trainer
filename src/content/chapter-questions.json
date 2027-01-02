@@ -7790,5 +7790,229 @@
    "Durch die Kabinentür"
   ],
   "e": "Netze werden an den vorgesehenen Punkten befestigt."
+ },
+ {
+  "nr": 643,
+  "id": "perf-recht-1",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Welche Aussage trifft auf CS-27 zu?",
+  "a": [
+   "Höchstens 3175 kg und höchstens 9 Passagiersitze",
+   "Nur mehrmotorige Hubschrauber",
+   "Ab 9072 kg",
+   "Immer Kategorie A"
+  ],
+  "e": "CS-27 gilt für kleine Drehflügler."
+ },
+ {
+  "nr": 644,
+  "id": "perf-recht-2",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Was ist bei Kategorie B im Fall eines Triebwerkausfalls anzunehmen?",
+  "a": [
+   "Eine ungeplante Landung",
+   "Sicherer Weiterflug",
+   "Startabbruch auf der Piste mit Reserve",
+   "Durchstarten mit OEI"
+  ],
+  "e": "Kategorie B garantiert keine Weiterflugfähigkeit."
+ },
+ {
+  "nr": 645,
+  "id": "perf-recht-3",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Welche Leistungsklasse dürfen einmotorige Hubschrauber nutzen?",
+  "a": [
+   "Performance Class 3",
+   "Performance Class 1",
+   "Performance Class 2",
+   "Alle drei"
+  ],
+  "e": "PC1 und PC2 verlangen Category-A-Zulassung."
+ },
+ {
+  "nr": 646,
+  "id": "perf-recht-4",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "Wie viel eines gemeldeten Gegenwinds darf für den Start höchstens angerechnet werden?",
+  "a": [
+   "50 %",
+   "100 %",
+   "150 %",
+   "0 %"
+  ],
+  "e": "CAT.POL.H.105: höchstens die Hälfte."
+ },
+ {
+  "nr": 647,
+  "id": "perf-recht-5",
+  "s": "034",
+  "t": "Zulassung und Leistungsklassen",
+  "q": "10 kt Rückenwind sind gemeldet. Welcher Wert ist mindestens anzusetzen?",
+  "a": [
+   "15 kt",
+   "5 kt",
+   "10 kt",
+   "20 kt"
+  ],
+  "e": "Mindestens 150 %."
+ },
+ {
+  "nr": 648,
+  "id": "perf-pc3-1",
+  "s": "034",
+  "t": "Performance Class 3",
+  "q": "Wann ist in PC3 die HOGE-Masse maßgeblich?",
+  "a": [
+   "Wenn Schweben im Bodeneffekt unwahrscheinlich ist",
+   "Immer bei Start",
+   "Nur bei Nacht",
+   "Nur über Wasser"
+  ],
+  "e": "Z. B. wenn ein Hindernis das Schweben im Bodeneffekt verhindert."
+ },
+ {
+  "nr": 649,
+  "id": "perf-pc3-2",
+  "s": "034",
+  "t": "Performance Class 3",
+  "q": "Bei welcher Bedingung darf in PC3 nicht geflogen werden?",
+  "a": [
+   "Bei Nacht",
+   "Bei Gegenwind",
+   "Bei 5 km Sicht",
+   "Über Ackerland"
+  ],
+  "e": "CAT.POL.H.400(d)."
+ },
+ {
+  "nr": 650,
+  "id": "perf-pc3-3",
+  "s": "034",
+  "t": "Performance Class 3",
+  "q": "400 kg Kraftstoff, 80 kg Reserve, 160 kg/h, GS 100 kt. Reichweite?",
+  "a": [
+   "200 NM",
+   "250 NM",
+   "160 NM",
+   "320 NM"
+  ],
+  "e": "(400 − 80) / 160 = 2 h; 2 h × 100 kt = 200 NM."
+ },
+ {
+  "nr": 651,
+  "id": "perf-theorie-1",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Bei welcher Geschwindigkeit ist die Steigrate am größten?",
+  "a": [
+   "Bei VY, dem größten Leistungsüberschuss",
+   "Im Schwebeflug",
+   "Bei VNE",
+   "Bei VmaxRange"
+  ],
+  "e": "Steigen folgt aus dem Überschuss an Leistung."
+ },
+ {
+  "nr": 652,
+  "id": "perf-theorie-2",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Was zeigt der obere Bereich des HV-Diagramms?",
+  "a": [
+   "Langsame Flugzustände in Höhen ohne sichere Autorotationslandung",
+   "Überschreiten der VNE",
+   "Vortex-Ring-Zustand",
+   "Maximale Reichweite"
+  ],
+  "e": "Zu wenig Fahrt und Höhe, um Rotordrehzahl und Fahrt aufzubauen."
+ },
+ {
+  "nr": 653,
+  "id": "perf-theorie-3",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Welche Bedingung verschlechtert die Schwebeleistung?",
+  "a": [
+   "Hohe Temperatur in großer Höhe",
+   "Kalte Luft auf Meereshöhe",
+   "Gegenwind von 10 kt",
+   "Niedrige Masse"
+  ],
+  "e": "Hohe Dichtehöhe."
+ },
+ {
+  "nr": 654,
+  "id": "perf-theorie-4",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "Wie groß ist die Steigrate an der absoluten Gipfelhöhe?",
+  "a": [
+   "0 ft/min",
+   "100 ft/min",
+   "150 ft/min",
+   "500 ft/min"
+  ],
+  "e": "Dort ist kein Überschuss mehr vorhanden."
+ },
+ {
+  "nr": 655,
+  "id": "perf-theorie-5",
+  "s": "034",
+  "t": "Leistungstheorie",
+  "q": "600 ft/min bei 60 kt GS. Wie groß ist der Gradient ungefähr?",
+  "a": [
+   "10 %",
+   "6 %",
+   "1 %",
+   "15 %"
+  ],
+  "e": "600 / (60 × 1,013) = 9,9 %."
+ },
+ {
+  "nr": 656,
+  "id": "perf-begriffe-1",
+  "s": "034",
+  "t": "Begriffe und Category-A-Verfahren",
+  "q": "Wann ist ein Gebiet „hostile“?",
+  "a": [
+   "Wenn eine sichere Notlandung nicht möglich ist",
+   "Wenn es militärisch ist",
+   "Wenn dort Gegenwind herrscht",
+   "Wenn es höher als 2000 m liegt"
+  ],
+  "e": "Auch fehlender Schutz oder Rettungsdienst zählt."
+ },
+ {
+  "nr": 657,
+  "id": "perf-begriffe-2",
+  "s": "034",
+  "t": "Begriffe und Category-A-Verfahren",
+  "q": "Was bedeutet TDP?",
+  "a": [
+   "Punkt, bis zu dem abgebrochen werden kann und ab dem der Weiterflug sicher ist",
+   "Punkt mit der höchsten Steigrate",
+   "Aufsetzpunkt der Landung",
+   "Punkt, ab dem VNE gilt"
+  ],
+  "e": "Take-off decision point."
+ },
+ {
+  "nr": 658,
+  "id": "perf-begriffe-3",
+  "s": "034",
+  "t": "Begriffe und Category-A-Verfahren",
+  "q": "Was gilt bei Triebwerkausfall vor dem LDP in PC1?",
+  "a": [
+   "Landen oder durchstarten, beides sicher möglich",
+   "Nur Notlandung",
+   "Nur Durchstarten",
+   "Autorotation außerhalb der FATO"
+  ],
+  "e": "Erst nach dem LDP ist man auf die Landung festgelegt."
  }
 ]
