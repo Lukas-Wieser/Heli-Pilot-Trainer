@@ -5554,7 +5554,7 @@
       "Ansaugen, Verdichten, Verbrennen, Expandieren: Brayton-Kreisprozess, fortlaufend.",
       "Module: Einlauf, Verdichter, Brennkammer, Turbine, Abgas, Nebenantrieb; Stationen z. B. P2/T2, TOT/ITT.",
       "Turboshaft: fast die ganze Energie geht auf die Welle; meist freie Nutzturbine.",
-      "Verschiedene Bauarten mit Umkehrbrennkammer und Radialstufe sparen Baulänge; Reduktionsgetriebe senkt die Drehzahl.",
+      "Bauarten mit Umkehrbrennkammer und Radialstufe sparen Baulänge; ein Reduktionsgetriebe senkt die Drehzahl.",
       "Schub beim Strahltriebwerk: Massenstrom × Geschwindigkeitszuwachs."
      ],
      "text": "Die freie Turbine trennt Gaserzeuger und Rotorantrieb."
@@ -5638,7 +5638,7 @@
       "Hauptgetriebe senkt die Drehzahl, treibt Haupt- und Heckrotor, Generatoren, Pumpen, Lüfter; eigene Ölversorgung mit Druck, Temperatur, Chip Detector.",
       "Antriebswellen mit Kupplungen gleichen kleine Fluchtfehler aus; bei gleicher Leistung: höhere Drehzahl, kleineres Moment.",
       "Zwischen- und Heckgetriebe lenken um; im Heckgetriebe sitzt oft die Blattverstellung; Ölstand über Schauglas.",
-      "Zweimotorige Getriebe haben eigene Leistungsgrenzen bei OEI.",
+      "Getriebe zweimotoriger Hubschrauber haben eigene Leistungsgrenzen bei OEI.",
       "Freilauf (Sprag oder Rollen): Rotor kann schneller drehen als der Antrieb (Autorotation). Kupplung (Fliehkraft, Riemen) zum Anlassen ohne Last.",
       "Rotorbremse (Scheibe, hydraulisch oder Seil): nur unter der Höchstdrehzahl; Blattsegeln bei Wind, Brandgefahr bei Überhitzung.",
       "Getriebelager dämpfen Vibrationen."
@@ -8252,7 +8252,7 @@
       "Forderung: winkeltreu (conformal) und ein Großkreis soll annähernd gerade sein.",
       "Projektionsarten: azimutal, zylindrisch, konisch.",
       "Direct Mercator: Loxodrome gerade; Maßstab wächst mit 1/cos φ. Maßstabszahl bei φ2 = Maßstabszahl bei φ1 × cos φ2 / cos φ1; gleiche Kartenlänge bedeutet in höherer Breite weniger Erdentfernung.",
-      "Lambert: Kegel mit 2 Standardparallelen; Meridiane gerade und zusammenlaufend; Konstante n = sin(Ursprungsbreite); Kartenkonvergenz = dLong × n. Maßstab an den Standardparallelen richtig, dazwischen kleiner, außerhalb größer (dazwischen < 1 % Abweichung).",
+      "Lambert: Kegel mit 2 Standardparallelen; Meridiane gerade und zusammenlaufend; Konstante n = sin(Ursprungsbreite); Kartenkonvergenz = dLong × n. Maßstab an den Standardparallelen richtig, dazwischen kleiner, außerhalb größer (bei üblichem Abstand der Standardparallelen dazwischen < 1 % Abweichung).",
       "Polar stereografisch: Meridiane gerade vom Pol, Breitenkreise konzentrisch, Konvergenz = dLong, Gerade nahe Großkreis in Polnähe.",
       "Kursänderung entlang einer Geraden (Lambert, polar): dLong × n; daraus n, Ursprungsbreite oder dLong bestimmbar.",
       "Loxodromenkurs ≈ Großkreiskurs in der Streckenmitte."

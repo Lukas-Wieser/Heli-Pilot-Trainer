@@ -8260,6 +8260,221 @@
    "h": "2bb80f24",
    "src": "easaadr",
    "date": "2027-01-02"
+  },
+  "sys-zelle-1": {
+   "h": "0da5b536",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-zelle-3": {
+   "h": "cadcbf94",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-zelle-4": {
+   "h": "cca8eb66",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-hydraulik-2": {
+   "h": "855e8ebf",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-hydraulik-3": {
+   "h": "6fabc09c",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-schutz-1": {
+   "h": "2d0fc77f",
+   "src": "faaamta",
+   "date": "2027-01-02"
+  },
+  "sys-hydraulik-1": {
+   "h": "45997692",
+   "src": "faaamtg,rechnung",
+   "date": "2027-01-02"
+  },
+  "sys-elektrik-1": {
+   "h": "fc1e3e79",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-4": {
+   "h": "21ec03c7",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "sys-elektrik-3": {
+   "h": "c4527eba",
+   "src": "faaamtg",
+   "date": "2027-01-02"
+  },
+  "sys-kolben-1": {
+   "h": "51b9d8e7",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-kolben-7": {
+   "h": "a041cb43",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-turbine-1": {
+   "h": "d57edca3",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-turbine-2": {
+   "h": "e7ded2db",
+   "src": "faaamtp",
+   "date": "2027-01-02"
+  },
+  "sys-kolben-5": {
+   "h": "8de5afef",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-1": {
+   "h": "87e2b86f",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-3": {
+   "h": "55d03e83",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "sys-getriebe-6": {
+   "h": "22c3c2c9",
+   "src": "faahfh",
+   "date": "2027-01-02"
+  },
+  "sys-schutz-3": {
+   "h": "f5e70ee4",
+   "src": "cs29a12",
+   "date": "2027-01-02"
+  },
+  "mh-wind-2": {
+   "h": "8aac89ef",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-massen-3": {
+   "h": "28491648",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-eis-1": {
+   "h": "97aa06bb",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-eis-2": {
+   "h": "bc678be7",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-info-4": {
+   "h": "012dc59a",
+   "src": "easaatm",
+   "date": "2027-01-02"
+  },
+  "nav-karten-1": {
+   "h": "1aa6c9fa",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "nav-erde-2": {
+   "h": "3174e0cb",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-erde-3": {
+   "h": "e6329184",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-1": {
+   "h": "7dcc26fe",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-2": {
+   "h": "daa87e81",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-4": {
+   "h": "206a3b88",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-wind-5": {
+   "h": "68838a14",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-rechnen-1": {
+   "h": "62a30bc6",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-rechnen-2": {
+   "h": "a3f23ef4",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-rechnen-3": {
+   "h": "3ebdc2e8",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-karten-2": {
+   "h": "3996cec9",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-karten-4": {
+   "h": "c127cddb",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-karten-5": {
+   "h": "13ba898c",
+   "src": "rechnung",
+   "date": "2027-01-02"
+  },
+  "nav-sicht-1": {
+   "h": "73098f44",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02"
+  },
+  "mh-wind-4": {
+   "h": "7556f33a",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-klima-2": {
+   "h": "08cebef6",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-info-1": {
+   "h": "59072eb0",
+   "src": "faaawx28a",
+   "date": "2027-01-02"
+  },
+  "mh-klima-3": {
+   "h": "eb4a2b9e",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "mh-info-3": {
+   "h": "d1bb4cae",
+   "src": "easaatm",
+   "date": "2027-01-02"
   }
  },
  "teil": {
@@ -10187,6 +10402,275 @@
    "date": "2027-01-02",
    "punkte": [
     3
+   ]
+  },
+  "kap:sys-zelle:Lasten, Auslegung und Ermüdung": {
+   "h": "fc00d130",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3
+   ]
+  },
+  "kap:sys-zelle:Steuerachsen und Taumelscheibe": {
+   "h": "37cf77f7",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-hydraulik:Grundlagen der Hydraulik": {
+   "h": "613e93f3",
+   "src": "faaamtg",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2,
+    4
+   ]
+  },
+  "kap:sys-elektrik:Grundgrößen und Schutz": {
+   "h": "ecac7f15",
+   "src": "faaamtg",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    6
+   ]
+  },
+  "kap:sys-elektrik:Batterien und Erzeugung": {
+   "h": "fa9c5a99",
+   "src": "faaamtg,faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    3,
+    6
+   ]
+  },
+  "kap:sys-kolben:Aufbau und Größen": {
+   "h": "4f3f060b",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4
+   ]
+  },
+  "kap:sys-kolben:Gemisch, Klopfen und Vorentzündung": {
+   "h": "7e9ea837",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    4
+   ]
+  },
+  "kap:sys-kolben:Kraftstoffsorten und Anlage": {
+   "h": "81eb21b9",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-kolben:Vergaser, Einspritzung, Vereisung": {
+   "h": "4c492049",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    4,
+    5
+   ]
+  },
+  "kap:sys-kolben:Kühlung und Schmierung": {
+   "h": "0907c645",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-turbine:Arbeitsweise und Bauarten": {
+   "h": "a46a847b",
+   "src": "faaamtp",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:sys-getriebe:Getriebe, Kupplung, Freilauf, Bremse": {
+   "h": "0d682842",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    5
+   ]
+  },
+  "kap:sys-getriebe:Rotorköpfe": {
+   "h": "51dac571",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:sys-getriebe:Vibrationen": {
+   "h": "aa2da1e7",
+   "src": "faahfh",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:sys-schutz:Klimaanlage und Heizung": {
+   "h": "250a3c1f",
+   "src": "faaamta",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:mh-wind:Druckgradient, Coriolis, Reibung": {
+   "h": "2b1e97f6",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:mh-wind:Turbulenz und Windscherung": {
+   "h": "b83a1445",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    3
+   ]
+  },
+  "kap:mh-massen:Luftmassen": {
+   "h": "72d5b3e3",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:mh-massen:Wirbelstürme und Tornados": {
+   "h": "cd4b1d82",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:mh-klima:Gewitter und Downburst": {
+   "h": "eeadef38",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    3,
+    4
+   ]
+  },
+  "kap:mh-eis:Eisarten und Bedingungen": {
+   "h": "abbe8b12",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    2,
+    3,
+    6
+   ]
+  },
+  "kap:mh-info:Beobachtung": {
+   "h": "00934ef7",
+   "src": "easaatm",
+   "date": "2027-01-02",
+   "punkte": [
+    1,
+    2
+   ]
+  },
+  "kap:nav-erde:Nordrichtungen, Variation, Deviation": {
+   "h": "47d15e81",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:nav-wind:Querwind, Gegenwind, WCA": {
+   "h": "ae69e870",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:nav-karten:Großkreis und Loxodrome": {
+   "h": "9196b330",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "txt:nav-erde:Nordrichtungen, Variation, Deviation": {
+   "h": "3b8d1c02",
+   "src": "faaphak",
+   "date": "2027-01-02"
+  },
+  "kap:mh-wind:Jetstreams": {
+   "h": "c9c4bd3d",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:mh-klima:Sichtminderung und Gebirge": {
+   "h": "ab9ed52d",
+   "src": "faaawx28a",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:nav-erde:Breite und Länge": {
+   "h": "72500367",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    2
+   ]
+  },
+  "kap:nav-karten:Maßstab und Kartenarbeit": {
+   "h": "de013c7e",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    4
+   ]
+  },
+  "kap:nav-sicht:Ortszeit, UTC, Zonenzeit": {
+   "h": "1759940a",
+   "src": "faaphak,rechnung",
+   "date": "2027-01-02",
+   "punkte": [
+    1
+   ]
+  },
+  "kap:nav-sicht:Sichtnavigation": {
+   "h": "84b29129",
+   "src": "faaphak",
+   "date": "2027-01-02",
+   "punkte": [
+    4
    ]
   }
  },
