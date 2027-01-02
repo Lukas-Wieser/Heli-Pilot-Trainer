@@ -149,6 +149,17 @@ export class Style {
     }
 }
 
+/** Lokale Ergänzung: Zufallsfolge mit Startwert (mulberry32). */
+export function seeded(seed) {
+    let a = seed >>> 0;
+    return () => {
+        a = (a + 0x6D2B79F5) >>> 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+}
+
 /**
  * Text-to-Speech class
  */
@@ -199,12 +210,15 @@ export class TextToSpeech {
         const textEmb = textEncOutputs.text_emb;
         
         // Sample noisy latent
+        // Lokale Ergänzung: Stimmen mit festem Seed klingen bei gleichem Text immer gleich
+        const random = style.seed === undefined ? Math.random : seeded(style.seed);
         let { xt, latentMask } = this.sampleNoisyLatent(
             duration,
             this.sampleRate,
             this.cfgs.ae.base_chunk_size,
             this.cfgs.ttl.chunk_compress_factor,
-            this.cfgs.ttl.latent_dim
+            this.cfgs.ttl.latent_dim,
+            random
         );
         
         const latentMaskFlat = new Float32Array(latentMask.flat(2));
@@ -303,7 +317,7 @@ export class TextToSpeech {
         return await this._infer(textList, langList, style, totalStep, speed, progressCallback);
     }
 
-    sampleNoisyLatent(duration, sampleRate, baseChunkSize, chunkCompress, latentDim) {
+    sampleNoisyLatent(duration, sampleRate, baseChunkSize, chunkCompress, latentDim, random = Math.random) {
         const bsz = duration.length;
         const maxDur = Math.max(...duration);
         
@@ -321,8 +335,8 @@ export class TextToSpeech {
                 const row = [];
                 for (let t = 0; t < latentLen; t++) {
                     // Box-Muller transform
-                    const u1 = Math.max(0.0001, Math.random());
-                    const u2 = Math.random();
+                    const u1 = Math.max(0.0001, random());
+                    const u2 = random();
                     const val = Math.sqrt(-2.0 * Math.log(u1)) * Math.cos(2.0 * Math.PI * u2);
                     row.push(val);
                 }
